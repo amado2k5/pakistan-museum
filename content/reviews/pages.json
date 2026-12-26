@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "monument/shrine-of-data-ganj-bakhsh",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-26",
+   "saw": "6bf50a49307c5ae566ed926be1456c8fd122c7b4c24145c614a2f9ff87027126",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Read three times on this day, twice before corrections. Opened over these readings: Nicholson 1911 (scan text of the Internet Archive, every cited page), Wikipedia Data Darbar at revision 1378076705 (at its /wiki/ address), UN News of 2 July 2010, Wikidata Q3399894. For the last reading the changed sentences were compared with the text opened earlier that day.",
+   "second": {
+    "reader": "Claude Opus 5.6, fresh reader B",
+    "date": "2026-12-26"
+   }
+  },
+  {
+   "id": "tension/the-year-ali-al-hujwiri-died",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-26",
+   "saw": "8ad64badef0bd01d471d54b4f9c80e177f09d9d51de16b6961f4fe20fe5d84f3",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Opened: Nicholson 1911, the translator's preface, pages xvii to xxi with their notes, in the scan text of the Internet Archive, at the first reading. The card did not change between the readings, and every date on it stands there.",
+   "second": {
+    "reader": "Claude Opus 5.6, fresh reader B",
+    "date": "2026-12-26"
+   }
+  }
+ ]
+}
