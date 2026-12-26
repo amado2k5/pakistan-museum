@@ -35,7 +35,7 @@ and opens a note where a word asks for one.
 
 | Part | Address | What it is |
 |---|---|---|
-| The first page (home) | `/` | A short text about the land. Around it, in the margin: the seals of the ages, the provinces and territories, and the field "Find a place". |
+| The first page (home) | `/` | A short text about the land. Around it, in the margin: the seals of the ages, the provinces and territories, and the field "Type a name". |
 | An age | `/age/<slug>/` | The text of one age. Its seal stands at the head. |
 | A province or territory | `/place/<slug>/` | A land with its languages, its places, and the row of seals of its ages. |
 | A place | `/place/<slug>/` | A city, a town, a village, a site. |
