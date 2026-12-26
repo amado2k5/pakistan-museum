@@ -1,0 +1,71 @@
+{
+ "about": "Naqsh, the museum of Pakistan in the family of islam.museum. This is the thin slice: Lahore under the Mughal emperors.",
+ "country": {
+  "slug": "pakistan",
+  "name": "Pakistan",
+  "wikidata": "Q843",
+  "iso": "PK"
+ },
+ "engine": {
+  "ref": "ba327f12780a3936c7882e8b999e55378ad8af6e",
+  "sha": "ba327f12780a3936c7882e8b999e55378ad8af6e"
+ },
+ "lang": "en",
+ "title": "Naqsh",
+ "short_title": "Naqsh",
+ "tagline": "A museum of Pakistan, set as a text with its commentary in the margin: every place, age and thing with its names in its own tongues and its sources.",
+ "themes": {
+  "dark": "Lamp black",
+  "light": "Paper"
+ },
+ "scripts": [
+  {
+   "id": "arab",
+   "lang": "ur",
+   "font": "Noto Nastaliq Urdu",
+   "note": "Urdu and Punjabi in Shahmukhi are set in Noto Nastaliq Urdu; Arabic, Persian, Sindhi and Pashto in Lateef."
+  },
+  {
+   "id": "guru",
+   "lang": "pa",
+   "font": "Noto Sans Gurmukhi"
+  }
+ ],
+ "map": {
+  "frame": [
+   60.5,
+   23.5,
+   78,
+   37.5
+  ],
+  "known": {
+   "north_of": [
+    "monument/tomb-of-jahangir",
+    "place/lahore"
+   ],
+   "east_of": [
+    "monument/shalamar-gardens",
+    "place/lahore"
+   ]
+  }
+ },
+ "floors": {
+  "connections": 2,
+  "same_point": 3,
+  "chapter_words": 300,
+  "chapter_citations": 5,
+  "chapter_pages": 20,
+  "cornerstone_accounts": 1,
+  "major_accounts": 0.5,
+  "stories": 20,
+  "guides": 50,
+  "start_people": 40,
+  "typed_queries": 12,
+  "min_nodes": 15000,
+  "min_pages": 60,
+  "max_writes": 2000
+ },
+ "budgets": {
+  "scripts": 60000
+ }
+}

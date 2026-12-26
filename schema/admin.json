@@ -1,0 +1,61 @@
+{
+ "about": "The provinces and territories. The districts follow with the first import of places.",
+ "unit_key": "unit",
+ "levels": [
+  {
+   "kind": "country",
+   "rank": 5
+  },
+  {
+   "kind": "province",
+   "rank": 4,
+   "words": [
+    "Province"
+   ]
+  },
+  {
+   "kind": "territory",
+   "rank": 4,
+   "words": [
+    "Territory"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "unit": "gb",
+   "kind": "territory",
+   "name": "Gilgit-Baltistan"
+  },
+  {
+   "unit": "ajk",
+   "kind": "territory",
+   "name": "Azad Jammu and Kashmir"
+  },
+  {
+   "unit": "kp",
+   "kind": "province",
+   "name": "Khyber Pakhtunkhwa"
+  },
+  {
+   "unit": "ict",
+   "kind": "territory",
+   "name": "Islamabad"
+  },
+  {
+   "unit": "pb",
+   "kind": "province",
+   "name": "Punjab"
+  },
+  {
+   "unit": "ba",
+   "kind": "province",
+   "name": "Balochistan"
+  },
+  {
+   "unit": "sd",
+   "kind": "province",
+   "name": "Sindh"
+  }
+ ]
+}

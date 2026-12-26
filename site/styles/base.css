@@ -1,0 +1,109 @@
+/* Naqsh: the page, its type, its links and controls, the header and the footer.
+   Every colour is a token of tokens.css (site/design.json); no colour is typed here. Space is counted in steps of 4 px. */
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: Merriweather, "Merriweather fallback Georgia", "Merriweather fallback Times New Roman", Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  line-height: var(--leading);
+  overflow-wrap: break-word;
+}
+[hidden] { display: none !important; }
+
+/* Type. Headings are bold and close-set; running text keeps the measure. */
+h1, h2, h3, h4 { font-weight: var(--heading-weight); line-height: 1.2; margin: 24px 0 8px; }
+h1 { font-size: var(--step-3); margin: 0 0 8px; }
+h2 { font-size: var(--step-2); }
+h3 { font-size: var(--step-1); }
+h4 { font-size: 1rem; }
+p, ul, ol, dl { margin: 0 0 16px; }
+p, li, dd { max-width: var(--measure); }
+ul, ol { padding-inline-start: 24px; }
+cite { font-style: italic; }
+sup { line-height: 1; }
+.small, .meta, .desc, .says, .kind, .under, .m-written, .derived, .status { font-size: var(--step-small); }
+.meta, .kind, .derived, .says { color: var(--ink2); }
+.figure, .meta, .facts dd { font-variant-numeric: tabular-nums; }
+.address { overflow-wrap: anywhere; }
+
+/* Names in the scripts of the land, each in its own face. Nastaliq is set larger and with a high line, and its block is never cut.
+   The rule names the element that carries the language itself, so that a name inside a name does not grow twice. */
+[lang="ur"], [lang="pnb"] { font-family: "Noto Nastaliq Urdu", Merriweather, serif; font-size: calc(1em * var(--nastaliq-scale)); line-height: var(--nastaliq-leading); overflow: visible; }
+[lang="ar"], [lang="fa"], [lang="sd"], [lang="ps"], [lang="bal"] { font-family: Lateef, Merriweather, serif; font-size: 1.35em; line-height: 1.5; }
+[lang="pa"] { font-family: "Noto Sans Gurmukhi", Merriweather, sans-serif; }
+
+/* Links: crimson, and always with a line under them. */
+a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+main:focus { outline: none; }
+
+/* Controls: square corners, a double rule (1 px, a gap of 3 px, 1 px), 44 px at the least. */
+button, input { font: inherit; color: var(--ink); border-radius: var(--radius); }
+button, input[type="search"] {
+  min-height: 44px; min-width: 44px; padding: 4px 12px; margin: 4px;
+  background: var(--ground); border: 1px solid var(--link); outline: 1px solid var(--link); outline-offset: 3px;
+}
+button { cursor: pointer; font-weight: var(--heading-weight); }
+button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+button[aria-pressed="true"]:focus-visible { outline-color: var(--focus); box-shadow: inset 0 0 0 3px var(--focus-on-accent); }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+input[type="search"] { width: 100%; max-width: 18rem; }
+label { font-size: var(--step-small); }
+summary { min-height: 44px; padding: 8px 0; cursor: pointer; font-weight: var(--heading-weight); font-size: var(--step-small); }
+
+/* The skip link: the first stop of the keyboard, seen when it has the focus. */
+.skip { position: absolute; left: 8px; top: -96px; z-index: 2; padding: 12px 16px; background: var(--accent); color: var(--on-accent); }
+.skip:visited { color: var(--on-accent); }
+.skip:focus { top: 8px; outline-color: var(--focus-on-accent); outline-offset: -6px; }
+
+/* The header. It is never fixed. On a phone upright: the name and the link to the field, then the words on the next lines. */
+.site-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; padding: 8px 16px; border-bottom: 1px solid var(--rule); }
+.site-name { font-size: var(--step-1); font-weight: var(--heading-weight); color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+.site-name:visited { color: var(--ink); }
+.site-head nav { order: 3; flex: 1 0 100%; }
+.site-head ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 8px; }
+.site-head li { max-width: none; }
+.site-head nav a, .lookup-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; font-size: var(--step-small); }
+.site-head nav a[aria-current="page"] { text-decoration: underline double; text-decoration-thickness: 1px; text-underline-offset: 5px; font-weight: var(--heading-weight); }
+.lookup-link { margin-inline-start: auto; }
+.lookup { display: none; align-items: center; gap: 4px; margin: 0 0 0 auto; }
+.lookup input[type="search"] { width: 11rem; }
+@media (min-width: 560px) {
+  .site-head nav { order: 0; flex: 0 1 auto; }
+}
+@media (min-width: 1024px) and (min-height: 481px) {
+  .lookup { display: flex; }
+  .lookup-link { display: none; }
+}
+
+/* The page between header and footer. */
+main { display: block; padding: 16px 16px 48px; }
+
+/* The footer: the museum's own words, the switch of the theme, the family. */
+.site-foot { border-top: 1px solid var(--rule); padding: 16px 16px 32px; font-size: var(--step-small); }
+.site-foot ul { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 0 16px; }
+.site-foot li { max-width: none; }
+.site-foot nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 24px; }
+/* The switch of the theme works with a script alone; it has its room from the first paint, so the footer does not move. */
+.themes { display: none; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; }
+html[data-js]:not([data-broken]) .themes { display: flex; }
+.foot-line { color: var(--ink2); max-width: 80ch; }
+
+/* What only helps a page without scripts, and what only works with them. theme.js sets data-js before the first paint. */
+html[data-js]:not([data-broken]) .no-script { display: none; }
+html:not([data-js]) .needs-script, html[data-broken] .needs-script { display: none; }
+
+/* Nothing moves where the device asks for less movement. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  .site-head nav, .lookup, .lookup-link, .themes, .skip { display: none; }
+}

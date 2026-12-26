@@ -149,3 +149,26 @@ AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
+
+## D13 · Lands stay at `/area/<slug>/`
+
+**Decided.** A province or a land of this museum stands at `/area/<slug>/`, the address of its class, and not at
+`/place/<slug>/` beside the towns. This replaces the sentence of D3 on provinces.
+
+**Why.** The family of museums shares one address scheme: the address of a record begins with the word of its
+class in every museum, so that a link to a shared subject holds everywhere. The engine keeps this rule
+(`site/lib/address.ts`): an address of the museum's own that begins with the word of another class is refused.
+
+**To reverse.** The rule is the engine's, so the change is asked of the engine first, for all museums together.
+Every address that was published then needs a row in the redirect table.
+
+## D14 · No web manifest in engine `v0.1.0`
+
+**Decided.** The museum has no web manifest. Its head carries the favicon, the touch icon and the share picture,
+and nothing that makes the site installable.
+
+**Why.** The head of every page is the engine's (`site/kit/head.ts`), and at `v0.1.0` it has no place for a link to
+a manifest; the check `head` lets no other link stand there. The museum does not patch the engine.
+
+**To reverse.** When the engine's head takes a manifest, add the file to `site/static/`, with the names and the
+colours read from `site/design.json`, and add its address to `site/addresses.lock`.

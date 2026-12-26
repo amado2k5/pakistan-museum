@@ -1,0 +1,16 @@
+{
+ "about": "The steps of the import of Naqsh, in their order.",
+ "steps": [
+  {
+   "name": "base",
+   "run": "base",
+   "stage": "base"
+  },
+  {
+   "name": "first-records",
+   "run": "selected",
+   "stage": "objects",
+   "list": "first"
+  }
+ ]
+}

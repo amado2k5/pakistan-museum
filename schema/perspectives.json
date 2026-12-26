@@ -1,0 +1,28 @@
+{
+ "about": "The labels of Naqsh (docs/engineering/05-editorial-frames.md, section 1) that the thin slice uses, and its one frame: the shrine of Data Ganj Bakhsh at Lahore, kind F. The page has no Shi'i account and no account of the schools of the subcontinent from their own sources, and it says so in its last part: the museum's library for Pakistan is not gathered yet. The label of each is added with its source.",
+ "labels": [
+  "Academic consensus",
+  "Academic debate",
+  "As Sunni tradition tells it",
+  "As Sufi tradition tells it"
+ ],
+ "frames": {
+  "monument/shrine-of-data-ganj-bakhsh": {
+   "frame": "shrine-of-data-ganj-bakhsh",
+   "kind": "F",
+   "order": "islamic",
+   "labels": [
+    "As Sunni tradition tells it",
+    "Academic debate",
+    "As Sufi tradition tells it"
+   ],
+   "left_to_others": [
+    "grave worship",
+    "innovation",
+    "Wahhabi",
+    "sectarian"
+   ],
+   "way_out": "place/lahore"
+  }
+ }
+}

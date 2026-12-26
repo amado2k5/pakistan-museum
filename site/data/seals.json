@@ -1,0 +1,8 @@
+{
+ "about": "The signs of the ages of Naqsh, by the slug of the age. Each is a path of plain lines in a square of 24 units, drawn for this museum and copied from no object. The sign of the age of the Mughals is the plan of a garden in four parts. `museum` is the museum's own sign: a block of text with marks in its margin.",
+ "seals": {
+  "the-mughals-and-the-rulers-of-sindh": "M5 5h14v14H5z M12 5v5 M12 14v5 M5 12h5 M14 12h5 M10 10h4v4h-4z"
+ },
+ "blank": "M7 12h10",
+ "museum": "M8 5h8v14H8z M4 8h2 M4 12h2 M18 10h2 M18 15h2"
+}

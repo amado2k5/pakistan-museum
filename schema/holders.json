@@ -1,0 +1,14 @@
+{
+ "about": "The holders of the thin slice.",
+ "holders": [
+  {
+   "id": "holder/cleveland-museum-of-art",
+   "label": "The Cleveland Museum of Art",
+   "short": "Cleveland Museum of Art",
+   "city": "Cleveland",
+   "country": "United States",
+   "url": "https://www.clevelandart.org/",
+   "source": "source/cleveland-museum-of-art"
+  }
+ ]
+}

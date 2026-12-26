@@ -1,0 +1,163 @@
+{
+ "about": "One address of every page family of Naqsh, and the parts of its pages that a script fills (the engine's tools/check/check-pages.ts). The family `quiet` is the page of a subject under a frame: it is looked at when its second reader has read it.",
+ "families": {
+  "home": "/",
+  "places": "/place/",
+  "ages": "/age/",
+  "people": "/person/",
+  "things": "/object/",
+  "tongues": "/tongue/",
+  "age": "/age/the-mughals-and-the-rulers-of-sindh/",
+  "land": "/area/punjab/",
+  "land-age": "/area/punjab/the-mughals-and-the-rulers-of-sindh/",
+  "place": "/place/lahore/",
+  "tongue": "/tongue/urdu/",
+  "object": "/object/portrait-of-raja-jagat-singh-of-nurpur/",
+  "record": "/monument/wazir-khan-mosque/",
+  "holder": "/holder/cleveland-museum-of-art/",
+  "source": "/source/nicholson-kashf-al-mahjub-1911/",
+  "stories": "/story/",
+  "story": "/story/a-walk-through-mughal-lahore/",
+  "quiet": "/monument/shrine-of-data-ganj-bakhsh/",
+  "group": "/source/wikidata/rests-on-it/",
+  "names": "/names/monument/",
+  "find": "/search/",
+  "map": "/map/",
+  "between": "/between/",
+  "about": "/about/",
+  "method": "/about/method/"
+ },
+ "also": [
+  "/person/akbar/",
+  "/state/mughal-empire/",
+  "/area/gilgit-baltistan/",
+  "/names/monument/l/",
+  "/names/object/kind/painting/",
+  "/about/privacy/",
+  "/about/sources/"
+ ],
+ "scripted": [
+  {
+   "fills": "names",
+   "page": "/search/#q=lahore",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#answers",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "names",
+   "page": "/search/#q=garden+tiles",
+   "service": "texts",
+   "ready": "[data-answered]",
+   "region": "#answers",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "map",
+   "page": "/map/",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#map",
+   "reply": {
+    "empty": {
+     "v": 1,
+     "frame": [
+      60.5,
+      23.5,
+      78,
+      37.5
+     ],
+     "points": []
+    }
+   }
+  },
+  {
+   "fills": "between",
+   "page": "/between/?from=person/akbar&to=monument/lahore-fort",
+   "service": "graph",
+   "ready": "[data-answered]",
+   "region": "#ties",
+   "reply": {
+    "answer": {
+     "endpoint": "path",
+     "query": {
+      "from": "person/akbar",
+      "to": "monument/lahore-fort"
+     },
+     "from": {
+      "id": "person/akbar",
+      "cls": "person",
+      "kind": "person",
+      "label": "Akbar"
+     },
+     "to": {
+      "id": "monument/lahore-fort",
+      "cls": "monument",
+      "kind": "fortress",
+      "label": "Lahore Fort"
+     },
+     "found": true,
+     "via": "direct",
+     "length": 1,
+     "paths": [
+      {
+       "length": 1,
+       "nodes": [
+        {
+         "id": "person/akbar",
+         "cls": "person",
+         "kind": "person",
+         "label": "Akbar"
+        },
+        {
+         "id": "monument/lahore-fort",
+         "cls": "monument",
+         "kind": "fortress",
+         "label": "Lahore Fort"
+        }
+       ],
+       "steps": [
+        {
+         "predicate": "commissioned_by",
+         "a": "monument/lahore-fort",
+         "b": "person/akbar",
+         "forward": false
+        }
+       ]
+      }
+     ],
+     "limits": {
+      "steps": 6,
+      "paths": 3
+     }
+    },
+    "empty": {
+     "endpoint": "path",
+     "query": {
+      "from": "person/akbar",
+      "to": "monument/lahore-fort"
+     },
+     "from": {
+      "id": "person/akbar",
+      "cls": "person",
+      "kind": "person",
+      "label": "Akbar"
+     },
+     "to": {
+      "id": "monument/lahore-fort",
+      "cls": "monument",
+      "kind": "fortress",
+      "label": "Lahore Fort"
+     },
+     "found": false,
+     "paths": [],
+     "limits": {
+      "steps": 6,
+      "paths": 3
+     }
+    }
+   }
+  }
+ ]
+}

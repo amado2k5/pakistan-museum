@@ -1,0 +1,9 @@
+{
+ "about": "The museum's own words for the classes (docs/engineering/03-information-architecture.md, section 1.2). What a class means is the engine's.",
+ "classes": {
+  "period": { "label": "age", "plural": "ages" },
+  "area": { "label": "province or territory", "plural": "provinces and territories" },
+  "group": { "label": "people, community or institution", "plural": "peoples, communities and institutions" },
+  "object": { "label": "thing", "plural": "things" }
+ }
+}
