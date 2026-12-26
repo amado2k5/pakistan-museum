@@ -14,12 +14,17 @@
     "Open the note"
   ],
   "own": [
-    "/age/<seal>/",
-    "/tongue/<language>/"
+    "/age/<slug>/",
+    "/tongue/<slug>/"
   ],
   "standsFor": {
-    "period": "/age/<slug>/"
+    "period": "/age/<slug>/",
+    "area": "/place/<slug>/",
+    "topic:language": "/tongue/<slug>/"
   },
+  "lists": "/names/",
+  "graph": "/between/",
+  "field": "Type a name",
   "faces": {
     "reading": "Merriweather",
     "interface": "Merriweather",

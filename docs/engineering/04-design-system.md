@@ -151,6 +151,13 @@ museum are in `schema/search.json`.
 - Layout: text and margin. Text column 38 rem at most. Margin: commentary on both sides from 1280 px up, on one
   side from 768 px, under its paragraph on phones.
 
+### 3.1 Addresses and words that are this museum's own
+
+- The museum's own structures: `/age/<slug>/`, `/tongue/<slug>/`.
+- A class whose page stands at an own address: `period` at `/age/<slug>/`; `area` at `/place/<slug>/`; `topic:language` at `/tongue/<slug>/`. The class address redirects to it (engine decision E16).
+- Lists by name stand under `/names/`, and the page that ties two records is `/between/`.
+- The header: Places, Ages, People, Things, Tongues, Verse. The field in it says "Type a name". The move words: Open the note.
+
 ## 4. Motion
 
 | Move | Time | Curve | What moves |
@@ -166,7 +173,7 @@ museum are in `schema/search.json`.
 
 | Screen | What changes |
 |---|---|
-| Phone, upright (320 to 430 wide) | One column. A note opens under its paragraph, inside a single rule, when its word is chosen. Without scripts every note stands under its paragraph. |
+| Phone, upright (320 to 430 wide) | One column. A note opens under its paragraph, inside a single rule, when its word is chosen. Without scripts the notes stand at the foot of the page, and each marked word is a link to its note. |
 | Phone, on its side (740 × 360, 844 × 390) | The text on the left (62 %), the open note on the right. |
 | Tablet (768 to 1024) | The margin stands on one side (the outer side in the reading direction). |
 | Laptop (1280 to 1440) | Margins on both sides: "In its own tongue" on the inner side, commentary on the outer side. |
