@@ -47,6 +47,7 @@
  "rec.account": "The text",
  "rec.written.how": "How the pages are written",
  "frame.core": "What the sources agree on",
+ "frame.gap": "What this page does not hold yet",
  "quiet.wayOut": "A way on from this page",
  "list.titled": "{0}, page {1}",
  "list.empty": "This museum has no record of this kind yet.",

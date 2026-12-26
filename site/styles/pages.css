@@ -121,7 +121,8 @@
 
 /* A page with several accounts: each stands under its label, with equal room, its sources directly under it. */
 .accounts { background: var(--ground2); padding: 16px; font-size: var(--step-small); }
-.accounts > h2 { font-size: var(--step-1); margin-top: 0; }
+.accounts > h2, .gap > h2 { font-size: var(--step-1); margin-top: 0; }
+.gap { margin-bottom: 16px; }
 .account { border-top: 1px solid var(--ink2); padding-top: 12px; margin-top: 16px; }
 .account h3 { font-size: 1rem; margin: 0 0 8px; }
 .account-sources { color: var(--ink2); }

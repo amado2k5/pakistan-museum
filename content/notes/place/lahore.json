@@ -2,6 +2,6 @@
  "about": "The marked words of the text on Lahore. A note explains a word; it holds no fact that the text needs.",
  "notes": [
   {"word": "Lahawur", "text": "This is how Reynold Nicholson writes the name of the city in his English of the Kashf al-Mahjub, the book that Ali al-Hujwiri wrote in Persian.", "source": "source/nicholson-kashf-al-mahjub-1911", "loc": "the translation, page 91"},
-  {"word": "Shahdara", "text": "The article of Wikipedia on the tomb calls the place Shahdara Bagh, and says that it lies along the western bank of the Ravi.", "source": "source/wikipedia-en", "loc": "the article Tomb of Jahangir"}
+  {"word": "Shahdara", "text": "The article of Wikipedia on the tomb calls the place Shahdara Bagh, and says that it lies along the western bank of the Ravi.", "source": "source/wikipedia-en", "loc": "the article Tomb of Jahangir, revision 1392403498"}
  ]
 }

@@ -2,19 +2,19 @@
  "by": "Claude Fable 5.2",
  "written": "2026-12-26",
  "question": "In which year did Ali al-Hujwiri die?",
- "agreed": "He wrote the Kashf al-Mahjub in the later years of his life, in part at Lahore, and his tomb is visited there.",
- "open": "The books that give a year for his death do not give the same year, and his own book gives none.",
+ "agreed": "He wrote the Kashf al-Mahjub in the later years of his life, in part at Lahore, and people visit the shrine at Lahore as his tomb.",
+ "open": "The dates that are given for his death differ. The museum has read one scholar on them, Reynold Nicholson, who wrote in 1911; both readings below rest on his preface.",
  "readings": [
   {
    "label": "Academic debate",
-   "says": "The books of the lives of saints that Reynold Nicholson read give 456 or 464 of the Hijra, which are 1063 to 1064 and 1071 to 1072 of the common era. Azad, in the Ma'athir al-Kiram, gives 465.",
+   "says": "Reynold Nicholson wrote in 1911 that the date of his death is given as 456 or 464 of the Hijra, which he sets beside 1063 to 1064 and 1071 to 1072 of the common era. He does not say which books give these two dates. In a note he adds that Azad gives 465 in the Ma'athir al-Kiram.",
    "sources": [
     "source/nicholson-kashf-al-mahjub-1911"
    ]
   },
   {
    "label": "Academic debate",
-   "says": "Reynold Nicholson proposed a year between 465 and 469 of the Hijra, because he judged that al-Hujwiri outlived al-Qushayri, who died in 465.",
+   "says": "Nicholson himself judged it likely that al-Hujwiri outlived al-Qushayri, who died in 465, and proposed a year between 465 and 469 of the Hijra. He calls this his conjecture.",
    "sources": [
     "source/nicholson-kashf-al-mahjub-1911"
    ]

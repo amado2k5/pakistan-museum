@@ -34,7 +34,7 @@
    "id": "source/wikipedia-en",
    "kind": "encyclopedia",
    "label": "Wikipedia, the English edition",
-   "desc": "Single articles, each named with its title where a text cites it",
+   "desc": "Single articles. A text that cites one names its title and the number of the revision that was read; the address of that revision stands beside the citation on the page of a record, and in ingest/own-manifest.jsonl.",
    "lic": "cc-by-sa",
    "url": "https://en.wikipedia.org/",
    "publisher": "Wikimedia Foundation",
@@ -67,8 +67,8 @@
   {
    "id": "source/un-news",
    "kind": "web-page",
-   "label": "UN News: the report of 2 July 2010 on the attack at the shrine at Lahore",
-   "desc": "One report of the news service of the United Nations; read for its facts, and linked",
+   "label": "UN News: Ban decries suicide bomb attack at Islamic shrine in Pakistan",
+   "desc": "One report of the news service of the United Nations, of 2 July 2010, under its own title; read for its facts, and linked. The museum has read no other report of the service.",
    "lic": "read-only",
    "url": "https://news.un.org/en/story/2010/07/343852",
    "publisher": "United Nations"

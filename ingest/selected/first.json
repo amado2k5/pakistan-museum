@@ -11,31 +11,38 @@
    "names": [
     {
      "t": "لاہور",
-     "lang": "ur"
+     "lang": "ur",
+     "s": 0
     },
     {
      "t": "لاهور",
-     "lang": "fa"
+     "lang": "fa",
+     "s": 0
     },
     {
      "t": "لاهور",
-     "lang": "ar"
+     "lang": "ar",
+     "s": 0
     },
     {
      "t": "لہور",
-     "lang": "pnb"
+     "lang": "pnb",
+     "s": 0
     },
     {
      "t": "ਲਾਹੌਰ",
-     "lang": "pa"
+     "lang": "pa",
+     "s": 0
     },
     {
      "t": "لاهور",
-     "lang": "sd"
+     "lang": "sd",
+     "s": 0
     },
     {
      "t": "لاهور",
-     "lang": "ps"
+     "lang": "ps",
+     "s": 0
     }
    ],
    "desc": "A city of the Punjab, on the list of capitals of the Mughal Empire.",
@@ -47,11 +54,17 @@
    "rel": [
     [
      "in_area",
-     "area/punjab"
+     "area/punjab",
+     {
+      "s": 0
+     }
     ],
     [
      "capital_of",
-     "state/mughal-empire"
+     "state/mughal-empire",
+     {
+      "s": 0
+     }
     ]
    ],
    "ext": {
@@ -68,8 +81,39 @@
       "wikidata/Q11739.json",
       "wikidata/Q33296.json"
      ]
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Lahore Fort, revision 1391550046",
+     "line": "wikipedia/Lahore_Fort.html",
+     "url": "https://en.wikipedia.org/w/index.php?title=Lahore_Fort&oldid=1391550046"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Shalamar Gardens, Lahore, revision 1381826902",
+     "line": "wikipedia/Shalimar_Gardens,_Lahore.html",
+     "url": "https://en.wikipedia.org/w/index.php?title=Shalamar_Gardens,_Lahore&oldid=1381826902"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Tomb of Jahangir, revision 1392403498",
+     "line": "wikipedia/Tomb_of_Jahangir.html",
+     "url": "https://en.wikipedia.org/w/index.php?title=Tomb_of_Jahangir&oldid=1392403498"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Wazir Khan Mosque, revision 1392994022",
+     "line": "wikipedia/Wazir_Khan_Mosque.html",
+     "url": "https://en.wikipedia.org/w/index.php?title=Wazir_Khan_Mosque&oldid=1392994022"
     }
-   ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "geo": 0,
+     "ext": 0
+    }
+   }
   },
   {
    "id": "state/mughal-empire",
@@ -581,31 +625,38 @@
    "names": [
     {
      "t": "مسجد وزیر خان",
-     "lang": "ur"
+     "lang": "ur",
+     "s": 0
     },
     {
      "t": "مسجد وزیر خان",
-     "lang": "fa"
+     "lang": "fa",
+     "s": 0
     },
     {
      "t": "مسجد وزير خان",
-     "lang": "ar"
+     "lang": "ar",
+     "s": 0
     },
     {
      "t": "مسجد وزیر خان",
-     "lang": "pnb"
+     "lang": "pnb",
+     "s": 0
     },
     {
      "t": "ਵਜ਼ੀਰ ਖਾਨ ਮਸਜਿਦ",
-     "lang": "pa"
+     "lang": "pa",
+     "s": 0
     },
     {
      "t": "وزير خان مسجد",
-     "lang": "sd"
+     "lang": "sd",
+     "s": 0
     },
     {
      "t": "د وزیر خان جومات",
-     "lang": "ps"
+     "lang": "ps",
+     "s": 0
     }
    ],
    "desc": "A mosque inside old Lahore; the source dates it to 3 December 1641.",
@@ -613,7 +664,8 @@
     "y": 1641,
     "m": 12,
     "d": 3,
-    "p": "day"
+    "p": "day",
+    "s": 0
    },
    "geo": [
     31.583056,
@@ -623,7 +675,10 @@
    "rel": [
     [
      "located_in",
-     "place/lahore"
+     "place/lahore",
+     {
+      "s": 0
+     }
     ]
    ],
    "ext": {
@@ -637,8 +692,21 @@
     {
      "id": "source/wikidata",
      "line": "wikidata/Q2352054.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Wazir Khan Mosque, revision 1392994022",
+     "line": "wikipedia/Wazir_Khan_Mosque.html",
+     "url": "https://en.wikipedia.org/w/index.php?title=Wazir_Khan_Mosque&oldid=1392994022"
     }
-   ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0,
+     "geo": 0,
+     "ext": 0
+    }
+   }
   },
   {
    "id": "monument/shrine-of-data-ganj-bakhsh",
@@ -666,7 +734,7 @@
      "s": 0
     }
    ],
-   "desc": "The shrine at Lahore over the grave of Ali al-Hujwiri, whom its visitors call Data Ganj Bakhsh.",
+   "desc": "The shrine at Lahore that people visit as the tomb of Ali al-Hujwiri, who is also called Data Ganj Bakhsh.",
    "geo": [
     31.579,
     74.3047
@@ -705,6 +773,17 @@
      "id": "source/nicholson-kashf-al-mahjub-1911",
      "loc": "pp. xvii to xix",
      "line": "archive/kashfalmahjub00usmauoft_djvu.txt"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Data Darbar, revision 1378076705",
+     "line": "wikipedia/Data_Darbar.html",
+     "url": "https://en.wikipedia.org/w/index.php?title=Data_Darbar&oldid=1378076705"
+    },
+    {
+     "id": "source/un-news",
+     "loc": "the report of 2 July 2010",
+     "line": "un/news-343852.html"
     }
    ]
   },

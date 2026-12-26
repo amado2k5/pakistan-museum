@@ -265,7 +265,7 @@ function framedPage(ctx: Ctx, v: RecordView): void {
 <div class="text"><section aria-labelledby="h-core"><h2 id="h-core">${f.core.title}</h2>${f.core.text}</section></div>
 <section class="accounts accounts-first" aria-labelledby="h-accounts"><h2 id="h-accounts">${f.accounts.title}</h2><p class="order">${q.order}</p>${f.accounts.list.slice(0, half).map(account)}</section>
 ${f.accounts.list.length > half ? h`<div class="accounts accounts-second">${f.accounts.list.slice(half).map(account)}</div>` : ''}
-<div class="more">${f.after ?? ''}<p class="small">${q.verdict}</p>${cards(store, v.r.id, false)}${f.written}${tongue(v, false)}${block(t('margin.facts'), facts(v))}${identifiers(v)}</div>
+<div class="more">${f.after ? h`<section class="gap" aria-labelledby="h-gap"><h2 id="h-gap">${t('frame.gap')}</h2>${f.after}</section>` : ''}<p class="small">${q.verdict}</p>${cards(store, v.r.id, false)}${f.written}${tongue(v, false)}${block(t('margin.facts'), facts(v))}${identifiers(v)}</div>
 </article>${sources(v.sources, v.citeName, v.r.url)}<nav class="last-note way-out" aria-label="${t('quiet.wayOut')}"><p>${q.wayOut.text} <a href="${q.wayOut.href}">${q.wayOut.label}</a></p></nav>`;
   ctx.page(v.r.url, page(store, { url: v.r.url, title: v.fullTitle, desc: v.description, jsonLd: v.jsonLd }, body), { family: 'quiet' });
 }
