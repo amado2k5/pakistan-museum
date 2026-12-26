@@ -1,0 +1,77 @@
+{
+ "about": "The sources of the thin slice. Each was read as one page, after its host's robots.txt, on 26 December 2026.",
+ "sources": [
+  {
+   "id": "source/pakistan-museum",
+   "kind": "reference",
+   "label": "Naqsh, the museum of Pakistan",
+   "desc": "The choices of this museum itself: its ages, its lands and its words",
+   "lic": "cc0",
+   "url": "https://pakistan.islam.museum/",
+   "publisher": "islam.museum"
+  },
+  {
+   "id": "source/wikidata",
+   "kind": "dataset",
+   "label": "Wikidata",
+   "desc": "The free knowledge base; one entity page was read for each record that names it",
+   "lic": "cc0",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/cleveland-museum-of-art",
+   "kind": "museum-collection",
+   "label": "The Cleveland Museum of Art: Open Access",
+   "desc": "The open collection data of the Cleveland Museum of Art, read through its own interface for programs",
+   "lic": "cc0",
+   "url": "https://www.clevelandart.org/open-access",
+   "publisher": "The Cleveland Museum of Art",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/wikipedia-en",
+   "kind": "encyclopedia",
+   "label": "Wikipedia, the English edition",
+   "desc": "Single articles, each named with its title where a text cites it",
+   "lic": "cc-by-sa",
+   "url": "https://en.wikipedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/nicholson-kashf-al-mahjub-1911",
+   "kind": "book",
+   "label": "The Kashf al-mahjub, the oldest Persian treatise on Sufiism",
+   "desc": "The book of Ali al-Hujwiri in the English of Reynold A. Nicholson, with the translator's preface on the author; read in the scan of the Internet Archive",
+   "lic": "pd",
+   "url": "https://archive.org/details/kashfalmahjub00usmauoft",
+   "publisher": "E. J. Brill, Leyden",
+   "facts": [
+    [
+     "author",
+     "Ali ibn Uthman al-Jullabi al-Hujwiri"
+    ],
+    [
+     "translator",
+     "Reynold Alleyne Nicholson"
+    ],
+    [
+     "year",
+     1911
+    ]
+   ],
+   "terms": "Public domain: published in 1911; the translator died in 1945"
+  },
+  {
+   "id": "source/un-news",
+   "kind": "web-page",
+   "label": "UN News: the report of 2 July 2010 on the attack at the shrine at Lahore",
+   "desc": "One report of the news service of the United Nations; read for its facts, and linked",
+   "lic": "read-only",
+   "url": "https://news.un.org/en/story/2010/07/343852",
+   "publisher": "United Nations"
+  }
+ ]
+}

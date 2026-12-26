@@ -1,0 +1,68 @@
+{
+ "about": "The provinces and territories of Pakistan as this museum shows them: as equals, in one fixed order from north to south (docs/engineering/01-concept.md, section 5).",
+ "areas": [
+  {
+   "id": "area/gilgit-baltistan",
+   "order": 1,
+   "label": "Gilgit-Baltistan",
+   "units": [
+    "gb"
+   ],
+   "note": "One of the two lands in the part of Jammu and Kashmir that Pakistan administers. The final status of Jammu and Kashmir has not been agreed."
+  },
+  {
+   "id": "area/azad-jammu-and-kashmir",
+   "order": 2,
+   "label": "Azad Jammu and Kashmir",
+   "units": [
+    "ajk"
+   ],
+   "note": "One of the two lands in the part of Jammu and Kashmir that Pakistan administers. The final status of Jammu and Kashmir has not been agreed."
+  },
+  {
+   "id": "area/khyber-pakhtunkhwa",
+   "order": 3,
+   "label": "Khyber Pakhtunkhwa",
+   "units": [
+    "kp"
+   ],
+   "note": "One of the seven provinces and territories as this museum shows them, in one fixed order from north to south."
+  },
+  {
+   "id": "area/islamabad-territory",
+   "order": 4,
+   "label": "Islamabad",
+   "units": [
+    "ict"
+   ],
+   "note": "One of the seven provinces and territories as this museum shows them, in one fixed order from north to south."
+  },
+  {
+   "id": "area/punjab",
+   "order": 5,
+   "label": "Punjab",
+   "units": [
+    "pb"
+   ],
+   "note": "One of the seven provinces and territories as this museum shows them, in one fixed order from north to south."
+  },
+  {
+   "id": "area/balochistan",
+   "order": 6,
+   "label": "Balochistan",
+   "units": [
+    "ba"
+   ],
+   "note": "One of the seven provinces and territories as this museum shows them, in one fixed order from north to south."
+  },
+  {
+   "id": "area/sindh",
+   "order": 7,
+   "label": "Sindh",
+   "units": [
+    "sd"
+   ],
+   "note": "One of the seven provinces and territories as this museum shows them, in one fixed order from north to south."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "about": "The ages of Naqsh. The thin slice holds one: the age of the Mughal emperors. Its two years are read from Wikidata; the cut into ages is the museum's own (docs/engineering/01-concept.md, section 4). The other ages follow with their records.",
+ "first_sure_year": 1526,
+ "first_dated_year": 1526,
+ "chapters": [
+  {
+   "n": 1,
+   "id": "period/the-mughals-and-the-rulers-of-sindh",
+   "label": "The Mughals, and the rulers of Sindh",
+   "long": "The age in which the Mughal emperors ruled from Lahore among other capitals, and Sindh had rulers of its own.",
+   "start": 1526,
+   "end": 1747,
+   "src": {
+    "start": {
+     "wikidata": "Q33296",
+     "label": "Mughal Empire",
+     "note": "Wikidata gives 1526 as the year in which it began."
+    },
+    "end": {
+     "wikidata": "Q467627",
+     "label": "Durrani Empire",
+     "note": "Wikidata gives 1747 as the year in which it began; the next age of the museum starts with it."
+    }
+   }
+  }
+ ],
+ "words": [
+  [
+   "mughal",
+   "period/the-mughals-and-the-rulers-of-sindh"
+  ]
+ ]
+}
