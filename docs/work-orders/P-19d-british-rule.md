@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B; it touches only the files of its own age |
+| May run beside | every other order of group B; it shares `site/data/seals.json`, `site/data/pages.json`, `content/reviews/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 60 to 100 accounts, from 44 persons of the check list who died between 1850 and 1947, 13 wars and battles, and the buildings. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: the page, and every account of a person who was killed, hanged or banished, or who stands for a community |
@@ -22,9 +22,9 @@ The page “British rule” at `/age/british-rule/` tells this age in the museum
 ## Inputs
 
 - The record `period/british-rule` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
-- **Sources, in the order in which they are opened:** the gazetteers of `books-by-order.md`; the censuses of 1901 and 1911, `in.ernet.dli.2015.55952`, `in.ernet.dli.2015.55929`, `in.ernet.dli.2015.116053`; Irrigation in India 1923, `irrigationinindi00harruoft`; the guide to the railways, `touristsguidetoa00unse_0`; the Indian Independence Act, manifest source `legislation.gov.uk`; Iqbal in Nicholson's English, `secretsofselfasr00iqbauoft`.
+- **Sources, in the order in which they are opened:** the gazetteers of `books-by-order.md`; the censuses of 1901 and 1911, `in.ernet.dli.2015.55952`, `in.ernet.dli.2015.55929`, `in.ernet.dli.2015.116053`; Irrigation in India 1923, `irrigationinindi00harruoft`; the guide to the railways, `touristsguidetoa00unse_0`; the Indian Independence Act, manifest source `legislation.gov.uk`; Iqbal in Nicholson's English, `secretsofselfasr00iqbauoft`. Where a source is named by its number at archive.org, no scan of it was in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` (129 words, below the floor of 300; this age needs the full text), `site/data/seals.json`, `content/notes/place/lahore.json`.
-- **Files that this order writes:** `content/en/period/british-rule.md` with its `.cites.json`; `content/notes/period/british-rule.json`; the accounts and their notes; one row of `site/data/seals.json`; the tension cards below. Nothing under `data/`.
+- **Files that this order writes:** `content/en/period/british-rule.md` with its `.cites.json`; `content/notes/period/british-rule.json`; the accounts and their notes; one row of `site/data/seals.json`; the tension cards below. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -55,10 +55,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -w content/en/period/british-rule.md` | 600 to 900 words |
-| `grep -o '{cite:' content/en/period/british-rule.md` piped to `wc -l` | 10 or more, from at least 4 sources |
-| the accounts that stand in `content/en/` against the rows of this order in `docs/work-orders/accounts.md` | none missing |
-| the list of step 4 | each name has a page, or a reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words content/en/period/british-rule.md` | 600 to 900; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited content/en/period/british-rule.md` | 10 citations or more, 4 sources or more |
+| `python3 -I docs/work-orders/proof.py accounts P-19d` | 0 missing or outside the form |
+| `python3 -I docs/work-orders/proof.py names P-19d`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

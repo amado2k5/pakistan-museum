@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B that touches other pages |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 4 pages and 2 cards; the core of each 400 to 600 words, each account 100 to 200 words. Counted from the row and section 5 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -30,7 +30,7 @@ Four rulers and moments that divide their readers are told by the earliest books
    - The museum's own words: conquered, taxed, built, destroyed, endowed.
    - Left to those who use them: "first Pakistani"; "invader"; "liberator"; "idol-breaker" as praise or blame.
 
-- **Sources, by whose account they carry:** **711 and 712:** al-Baladhuri, `FutuhAlBoldan` and `originsofislamic02albauoft`; the Chachnama in English, `in.ernet.dli.2015.285133`, and its extracts on Zenodo, 16140704 and 16211689; Elliot and Dowson, `cu31924024066593`. **Mahmud:** al-Biruni in Sachau's English, `alberunisindiaac01biru`; Juzjani, `in.ernet.dli.2015.23988`. **Aurangzeb:** the chronicles in Elliot and Dowson's later volumes (ask for them); Latif 1891, `in.ernet.dli.2015.34649`; Macauliffe 1909 for the Sikh account of Guru Tegh Bahadur. **Ranjit Singh:** Osborne 1840, `courtcampofrunje00osboiala`; Shahamat Ali 1847, `sikhsafghansinco00shahrich`; Latif 1891; Ahmed 2024 on Sikh buildings in Lahore, `https://journals.umt.edu.pk/index.php/JAABE/article/view/4206` (CC BY 4.0). **Pakistan's textbooks:** a textbook with its year and page; the ground work has none: ask, and until then say that it is missing.
+- **Sources, by whose account they carry:** **711 and 712:** al-Baladhuri, `FutuhAlBoldan` and `originsofislamic02albauoft`; the Chachnama in English, `in.ernet.dli.2015.285133`, and its extracts on Zenodo, 16140704 and 16211689; Elliot and Dowson, `cu31924024066593`. **Mahmud:** al-Biruni in Sachau's English, `alberunisindiaac01biru`; Juzjani, `in.ernet.dli.2015.23988`. **Aurangzeb:** the chronicles in Elliot and Dowson's later volumes (ask for them); Latif 1891, `in.ernet.dli.2015.34649`; Macauliffe 1909 for the Sikh account of Guru Tegh Bahadur. **Ranjit Singh:** Osborne 1840, `courtcampofrunje00osboiala`; Shahamat Ali 1847, `sikhsafghansinco00shahrich`; Latif 1891; Ahmed 2024 on Sikh buildings in Lahore, `https://journals.umt.edu.pk/index.php/JAABE/article/view/4206` (CC BY 4.0). **Pakistan's textbooks:** a textbook with its year and page; the ground work has none: ask, and until then say that it is missing. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”.
 
@@ -81,9 +81,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check hard-block` | no hit |
-| pages with a line in `content/reviews/pages.json` | 4 pages and 2 cards, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| the longest and the shortest account of each page, by `wc -w` | at most 1.5 to 1 |
-| `npm run check:built`, on a page of the kinds A, B and C | the text card, no seal, no picture as decoration |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 2 cards, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views` with the texts of this order | core 300 to 600 words; two accounts or more; the longest at most 1.5 times the shortest |
+| `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card, without a seal and without a picture as decoration |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

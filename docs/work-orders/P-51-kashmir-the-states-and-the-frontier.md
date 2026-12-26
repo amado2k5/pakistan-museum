@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B that touches other pages |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 4 pages and 1 card; the core of each 400 to 600 words, each account 100 to 200 words. Counted from the three rows and section 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -44,7 +44,7 @@ The status of Jammu and Kashmir, the accession of the princely states and the bo
    - The museum's own words: "the border drawn in 1893, called the Durand Line".
    - Left to those who use them: "imaginary line"; "Pashtunistan" as a settled name.
 
-- **Sources, by whose account they carry:** **UN:** resolutions 38, 39, 47, 51, 80, 91, 96, 98, 122, 123 and 126, and 209, 210, 211, 214 and 215 of 1965, on English Wikisource, by number; the reports of the UN human rights office of 2018 and 2019: ask the ground work (`un.org` answers it badly). **Agreements:** the ceasefire line of 1949, the Simla Agreement of 1972 and the boundary agreement of 1963 have no permitted copy yet; they are on the ground work's by-hand list, and are cited only when a page of them has been read. **Pakistan:** `https://www.mofa.gov.pk/kashmir`; Kashmir in Maps 1954, `dli.pahar.3012`; Zafrulla Khan's speech of 1948, `India-pakistanDisputeOnKashmirextractsFromTheSpeechDeliveredBefore`. **India:** Defending Kashmir 1949, `DefendingKashmir`; Kashmir 1956, `Kashmir_1956`. **China:** nothing in the harvest. **Scholars:** the two chapters of 2022, `oapen-20.500.12657-54352` and `oapen-20.500.12657-54354`; Foreign Relations of the United States 1948, vol. V part 1. **Kashmiri:** Chronicles from Kashmir 2020, `oapen-20.500.12657-41764`; the governments of both parts are administrations, not the people's own account. **The states:** Foreign Relations of the United States 1947, vol. III; the instruments of accession where a page can be read; Raisani 2018 for Kalat. **The frontier:** the agreement of 1893 and the treaties of 1919 and 1921. Most are read and cited, never copied.
+- **Sources, by whose account they carry:** **UN:** resolutions 38, 39, 47, 51, 80, 91, 96, 98, 122, 123 and 126, and 209, 210, 211, 214 and 215 of 1965, on English Wikisource, by number; the reports of the UN human rights office of 2018 and 2019: ask the ground work (`un.org` answers it badly). **Agreements:** the ceasefire line of 1949, the Simla Agreement of 1972 and the boundary agreement of 1963 have no permitted copy yet; they are on the ground work's by-hand list, and are cited only when a page of them has been read. **Pakistan:** `https://www.mofa.gov.pk/kashmir`; Kashmir in Maps 1954, `dli.pahar.3012`; Zafrulla Khan's speech of 1948, `India-pakistanDisputeOnKashmirextractsFromTheSpeechDeliveredBefore`. **India:** Defending Kashmir 1949, `DefendingKashmir`; Kashmir 1956, `Kashmir_1956`. **China:** nothing in the harvest. **Scholars:** the two chapters of 2022, `oapen-20.500.12657-54352` and `oapen-20.500.12657-54354`; Foreign Relations of the United States 1948, vol. V part 1. **Kashmiri:** Chronicles from Kashmir 2020, `oapen-20.500.12657-41764`; the governments of both parts are administrations, not the people's own account. **The states:** Foreign Relations of the United States 1947, vol. III; the instruments of accession where a page can be read; Raisani 2018 for Kalat. **The frontier:** the agreement of 1893 and the treaties of 1919 and 1921. Most are read and cited, never copied. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”.
 
@@ -99,10 +99,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check hard-block` | no hit |
-| pages with a line in `content/reviews/pages.json` | 4 pages and 1 cards, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| the longest and the shortest account of each page, by `wc -w` | at most 1.5 to 1 |
-| `npm run check:built`, on a page of the kinds A, B and C | the text card, no seal, no picture as decoration |
-| `grep -L "final status of Jammu and Kashmir"` over the built pages of both lands and of this order | prints nothing |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views` with the texts of this order | core 300 to 600 words; two accounts or more; the longest at most 1.5 times the shortest |
+| `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card, without a seal and without a picture as decoration |
+| `grep -L "final status of Jammu and Kashmir" dist/area/gilgit-baltistan/index.html dist/area/azad-jammu-and-kashmir/index.html dist/topic/jammu-and-kashmir/index.html dist/topic/the-line-of-control/index.html` | prints nothing |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

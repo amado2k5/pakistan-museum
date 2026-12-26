@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-09 |
-| May run beside | every other order of group B; it touches only the files of its own groups |
+| Needs | P-09; P-30a |
+| May run beside | every other order of group B but P-30a to P-30d: these four run one after the other, because all write `ingest/selected/communities.json` |
 | Model | Opus; both readers Opus |
 | Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (20 communities) |
 | Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
@@ -31,10 +31,10 @@ Each community of this order has its page under the name that it uses for itself
    - The museum's own words: the name the community uses for itself.
    - Left to those who use them: names given by others; "kafir" for the Kalash; "untouchable"; "tribal" as a rank.
 
-- **Sources of the communities themselves, and beside them:** Punjabi: the legends that singers told to Temple, `in.ernet.dli.2015.54803`; the page of the Academy of the Punjab in North America, `https://apnaorg.com/`, read and cited. Saraiki: Skemp's Multani stories 1917, `multanistoriesco00skemuoft`, told by speakers. Sindhi: Shah Abdul Latif by Gidvani, `shahabdullatif00gidv`; the Sindhi Adabi Board, `https://www.sindhiadabiboard.org/`, read and cited. Baloch: the ballads in Dames 1907, `popularpoetryofb01dameuoft`, in which the tribes tell their own past; Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12`, for the academic view. Sheedi: no source of their own in the harvest. Beside them: Rose 1919, `b2901086x_0001`, and Ibbetson 1916, `panjabcastes00ibbe`, for numbers and dates.
+- **Sources of the communities themselves, and beside them:** Punjabi: the legends that singers told to Temple, `in.ernet.dli.2015.54803`; the page of the Academy of the Punjab in North America, `https://apnaorg.com/`, read and cited. Saraiki: Skemp's Multani stories 1917, `multanistoriesco00skemuoft`, told by speakers. Sindhi: Shah Abdul Latif by Gidvani, `shahabdullatif00gidv`; the Sindhi Adabi Board, `https://www.sindhiadabiboard.org/`, read and cited. Baloch: the ballads in Dames 1907, `popularpoetryofb01dameuoft`, in which the tribes tell their own past; Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12`, for the academic view. Sheedi: no source of their own in the harvest. Beside them: Rose 1919, `b2901086x_0001`, and Ibbetson 1916, `panjabcastes00ibbe`, for numbers and dates. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
-- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that P-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that P-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (P-30a writes it, the other three find it); the records that the import makes of them in `data/group/`; `site/addresses.lock`.
 
 ## Steps
 
@@ -49,9 +49,9 @@ Each community of this order has its page under the name that it uses for itself
    | Baloch | `baloch` | none found |
    | Sheedi | `sheedis` | Q13685 (the item covers Siddis of India too: say so) |
 
-3. **The frame of each page:** `kind` D; `order` with the community's account first; `labels`: `<Community>'s own account`, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place where the community lives, or its language.
+3. **The frame of each page:** `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`, the community's account first: `<Community>'s own account`, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place where the community lives, or its language.
 4. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; “Academic consensus” beside it; the names that others gave, with who used them; the way out.
-5. **When no source of the community's own is in the harvest or on an open page,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. The list “People” then says “Its page is not written yet.”
+5. **When no source of the community's own is in the harvest or on an open page,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name: P-01 wrote that sentence into the list, and this order only looks that it is there.
 6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -76,10 +76,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `ls content/en/group/` | 5 texts of this order, or fewer with one line each in `docs/work-orders/QUESTIONS.md` |
+| `ls content/en/group/*.md` piped to `wc -l` | 10 (the texts of the orders before are among them), or fewer with one row each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views` with the texts of this order | two accounts or more on each page; the longest at most 1.5 times the shortest |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `/person/` in the built site | lists the communities from A to Z; one without a page says “Its page is not written yet.” |
+| `grep -o 'Its page is not written yet' dist/person/index.html` piped to `wc -l` | the number of records in `data/group/` that have no page; the communities stand from A to Z |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

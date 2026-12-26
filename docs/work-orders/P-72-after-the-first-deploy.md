@@ -25,7 +25,7 @@ The open museum is looked at with the eyes of a visitor, and a small second depl
 ## Steps
 
 1. Read the log of the deploy and the result of the smoke test. Copy the numbers of files and writes into `docs/work-orders/launch.md`.
-2. Look at the site as step 9 of the runbook lists it: the first page, one page of each type, the map, the field with a name in Urdu, a quiet page, a wrong address, the preview card.
+2. Look at the site as step 9 of the runbook lists it: one page of each of the 27 types of the information architecture (the first page, the map and a quiet page are among them), the field with a name in Urdu, a wrong address, the preview card: 30 looks, at 390 and at 1440 pixels, one row each in `docs/work-orders/proof/P-72-looks.md`.
 3. Compare ten pages with the build: the same text and the same stamp.
 4. Prepare a small second change that is worth making, for example ten repaired accounts. Predict the number of writes from the build's list of changed files, and write the number down **before** the founder runs it.
 5. After the founder ran it: compare. A difference of more than 10% gets a cause, or an issue in the engine.
@@ -45,9 +45,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| the smoke test in the log | passed, quoted from the log |
-| the list of step 2 | each page looked at on two screens |
-| predicted against real writes | within 10%, or a cause |
+| `gh run view <the run> -R amado2k5/pakistan-museum --log` piped to `grep -i smoke` | passed; the lines stand in the pull request |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-72-looks.md 60` | the 30 looks of step 2 on two screens, and last what was seen; 0 open |
+| `grep -c 'second deploy' docs/work-orders/launch.md` | 1: the predicted writes, the real ones, and the difference: within 10%, or its cause |
 
 ## Hand back
 

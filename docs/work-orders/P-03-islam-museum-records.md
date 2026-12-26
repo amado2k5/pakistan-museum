@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-02; E-02; the engine command `museum private:check` (an engine pull request that was not merged on 26 December 2026) |
-| May run beside | P-08, in its own files |
+| May run beside | P-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Haiku |
 | Size | estimated: 100 to 1,100 records, from the four counts of `contracts/im.md`, section 8 (472, 1,085, 709 and 98). Pakistan was not counted: the plan of step 3 gives the number |
 | Second reader | no |
@@ -52,7 +52,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `node .engine/bin/museum.ts private:check` | 0 numbers of a private list stand in the repository |
-| `ingest/reports/im.md` | names the commit and the number of records by class; the number is within 15% of `expect.records` |
+| `grep -c dd36d8908e15967c3c6641aad2968990a322bd81 ingest/reports/im.md` | 1 or more; the number of records stands beside it and is within 15% of `expect.records`, else the import stops by itself |
 | `git -C "$IM_REPO" status --short` | empty |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 

@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-02; E-12 |
-| May run beside | P-03 to P-06, in its own files |
+| May run beside | P-03 to P-06; all write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | 12 routes by hand (the list of “Steps”); the roads of Itiner-e in this land were not measured, because the harvest holds no line of `itiner-e` for Pakistan on 26 December 2026 |
 | Second reader | no |
@@ -43,7 +43,7 @@ A visitor can follow a road stop by stop: the pass, the river, the port. Each st
    | `route/the-pilgrims-road-to-hinglaj` | Las Bela Gazetteer, `in.ernet.dli.2015.279673` |
    | `route/khyber-railway` | Q30588087 and its article; the stations in their order |
    | `route/indus-steamers` | Sukkur to Kotri: Gazetteer of the Province of Sind 1907, `in.ernet.dli.2015.181584` |
-3. A road whose book is not in the harvest waits: name it in the pull request and ask for the book. At least six of the twelve can be written from pages that are open today.
+3. None of these books is in the harvest: “A book that is queued” of this folder's README says how its pages are read. A road that cannot be written so waits: name it in the pull request.
 4. A line on the map is drawn only where a source has the line. Else the stops are points.
 5. One sentence `desc` for each road; the account belongs to the order of the land in which most of its stops lie.
 6. Add the steps `routes` and the list `routes` after the media in `ingest/order.json`. Import, check, build, `addresses:lock`.
@@ -65,7 +65,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `wc -l data/route/*.jsonl` | at least 6 and at most 12 records by hand; more only from Itiner-e |
-| each `stops` entry of `ingest/selected/routes.json` | has `s`, and its source names the stop on this road |
+| `python3 -I docs/work-orders/proof.py road ingest/selected/routes.json` | each road has three stops or more, each stop its `s`, and the distances show no jump back that the source does not tell |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-04; E-13 |
-| May run beside | P-08, in its own files |
+| May run beside | P-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | Measured on 26 December 2026: `met` 401 records and 400 pictures, `walters` 265 records, `aic` 57, `smithsonian` 3, `penn-museum` 1 file. Expected in all, from `sources-raw/open-museums-pakistan.md`: Cleveland 85, Penn more than 308, Chicago 58, Minneapolis 48, Wellcome 121; the Rijksmuseum was not tried. Records estimated: 500 to 1,000 |
 | Second reader | yes: 100 objects chosen as every n-th, each against its holder's page; every sentence about where an object came from |
@@ -23,7 +23,7 @@ The things of this land that stand in open collections abroad have their page, f
 
 - Manifest sources: `met` (`metadata` 401, `image` 400), `walters` (`metadata` 265, `dump` 2), `aic` 57, `smithsonian` 3, all `cc0`; `penn-museum` 1 (`cc-by`); and Cleveland, Minneapolis and Wellcome when they have lines.
 - Record classes: `object`, `media`, `holder`. Example, `data/object/selected-first-00.jsonl`: `object/portrait-of-raja-jagat-singh-of-nurpur`, with `["made_in","place/lahore",{"cert":"possibly"}]`, `["held_by","holder/cleveland-museum-of-art"]` and the facts of its provenance. The slice has no example of `media`: see the engine's `fixture/data/media/test-00.jsonl`.
-- Not to be touched: the object of the slice.
+- Not to be touched: the object of the slice, but for the step “One thing, one record”.
 
 ## Steps
 
@@ -31,11 +31,12 @@ The things of this land that stand in open collections abroad have their page, f
 2. Write `ingest/objects.json`: `v` 1; `holders` ["met","walters","cleveland","aic","mia","smithsonian","wellcome"]; `units` ["chndm","saam","fsg"]; `penn-museum` and `nmnhanthro` stay off, because most of their rows have no picture and many name a grave.
 3. `home`: "pakistan*", "gandhara*", "taxila", "sirkap", "peshawar", "swat", "buner", "charsadda", "mardan", "takht-i-bahi", "sahri bahlol", "jamalgarhi", "mohenjo-daro", "mohenjodaro", "harappa*", "chanhu-daro", "mehrgarh", "baluchistan", "balochistan", "sind", "sindh", "thatta", "hyderabad, sind", "karachi", "lahore", "multan", "sialkot", "bahawalpur", "chitral", "gilgit", "hunza", "baltistan". `elsewhere`: "afghan*", "iran*", "persia*", "iraq*", "turkey", "delhi", "agra", "rajasthan", "deccan", "kashmir", "nepal*", "tibet*", "china", "england", "france", "bangladesh". `not_the_country`: ["punjab hills", "hyderabad, deccan"].
 4. “Mughal”, “Kashmir” and “Gandhara” alone are no place in Pakistan (the ground work's decision). “Gandhara” as a region gives the object its age and the tie “from the region of Gandhara, whose sites lie in today's Pakistan and Afghanistan”, and no `found_at`. About 253 of the 265 rows of the Walters say “Mughal” alone: they are counted and not imported.
-5. `places`: one row for each word of `home` that is a town or a site, with the Q number read from the file of the harvest, for example Taxila Q156093, Harappa Q185562, Takht-i-Bahi Q117623, Chanhu-daro Q1062208, Lahore Q11739, Peshawar Q1113311, Multan Q185453.
-6. One step for each holder in the order of `holders`, after `wikidata` in `ingest/order.json`. Plan, compare with the counts, import.
-7. Read the list “things from graves” and the flags. Human remains from the cemeteries of the Indus cities are records in words, without a picture.
-8. Read the ten objects with the longest provenance. The museum repeats the holder's words: “excavated”, “divided in 1947”, “purchased”, “gift of”. It never calls a thing a gift or a find of its own accord.
-9. Second reader, repair, then the end of “Run an import”. The pictures wait for P-06.
+5. `places`: rows `{ "word", "name", "id", "line" }`; `line` is the path of the file in which the item stands (`zgrep -l '"id":"Q156093"' "$MUSEUM_RAW"/wikidata/entities/*.gz`), and `name` its label there. These rows and no others: Taxila Q156093, Sirkap Q1340954, Peshawar Q1113311, Charsadda Q1642808, Mardan Q993859, Takht-i-Bahi Q117623, Jamal Garhi Q6127550 (word `jamalgarhi`), Seri Bahlol Q1511531 (word `sahri bahlol`), Harappa Q185562, Chanhu-daro Q1062208, Mohenjo-daro Q5725 (words `mohenjo-daro` and `mohenjodaro`), Mehrgarh Q242148, Thatta Q27212, Hyderabad Q1640079 (word `hyderabad, sind`), Karachi Q8660, Lahore Q11739, Multan Q185453, Sialkot Q643883, Bahawalpur Q318156, Chitral Q12126543, Gilgit Q609024. The other words of `home` name a region: such an object gets its land where the holder's word says it, and no place. A further word that the plan lists more than five times is added in the same way, with its item.
+6. **One thing, one record.** The slice's `object/portrait-of-raja-jagat-singh-of-nurpur` is number 170834 of Cleveland, and the importer makes `object/cleveland-170834` of it. While Cleveland has no line in the harvest nothing is done. In the run that brings its line: take the slice's object out of `ingest/selected/first.json`, name the new id in the story (`:: see`) and in `site/check-pages.json`, and look that the old address has its row in the redirect table.
+7. One step for each holder in the order of `holders`, after `wikidata` in `ingest/order.json`. Plan, compare with the counts, import.
+8. Read the list “things from graves” and the flags. Human remains from the cemeteries of the Indus cities are records in words, without a picture.
+9. Read the ten objects with the longest provenance. The museum repeats the holder's words: “excavated”, “divided in 1947”, “purchased”, “gift of”. It never calls a thing a gift or a find of its own accord.
+10. Second reader, repair, then the end of “Run an import”. The pictures wait for P-06.
 
 ## Rules of this order
 
@@ -55,8 +56,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `wc -l data/object/*.jsonl` | at least 330 and at most 1,000 records; the number is named by holder |
-| the second reader's table | 100 objects; every provenance sentence stands in the holder's record |
-| `grep -L held_by` over the lines of `data/object/` | no object without `held_by` |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-05-reader.md 100` | 100 rows, 0 open: object, sentence on its provenance, the holder's words, and last the answer |
+| `cat data/object/*.jsonl` piped to `grep -vc held_by` | 0 |
+| `cat data/object/*.jsonl` piped to `grep -c -e object/cleveland-170834 -e portrait-of-raja-jagat-singh` | 1: one record of the portrait |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

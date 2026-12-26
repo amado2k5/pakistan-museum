@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09; the seven sentences of section 4 of the frames, which the founder kept on 26 December 2026 |
-| May run beside | every other order of group B that touches other pages |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 4 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the three rows and section 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -44,7 +44,7 @@ The violence of the last decades is told with dates, places and counts, and the 
    - The museum's own words: "five periods of armed conflict between Baloch groups and the state: <years>"; "people whom their families report as taken by state forces"; "armed Baloch groups", not named.
    - Left to those who use them: "insurgent"; "terrorist"; "freedom fighter"; "missing persons" and "enforced disappearance" each under the label of who uses it; "sardars' revolt".
 
-- **Sources, by whose account they carry:** **Peshawar 2014:** the report of the judicial commission that the Supreme Court released in 2020: ask the ground work for a page that is open. **Counts:** the yearly reports of the Human Rights Commission of Pakistan, `https://hrcp-web.org/hrcpweb/publications/`; official counts in the National Assembly's papers; the UN refugee agency's figures on Afghan refugees and on the displaced of 2009 and 2014 (not in the harvest: ask). **UN:** the reports on Afghanistan and those of the working group on enforced disappearances, by document number: the ground work has none. **United States:** Foreign Relations of the United States for 1979 and after, and dated statements. **Balochistan:** Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12`; the counts of the commission of inquiry on its own page. **Community voices:** thin or missing; the pages say so.
+- **Sources, by whose account they carry:** **Peshawar 2014:** the report of the judicial commission that the Supreme Court released in 2020: ask the ground work for a page that is open. **Counts:** the yearly reports of the Human Rights Commission of Pakistan, `https://hrcp-web.org/hrcpweb/publications/`; official counts in the National Assembly's papers; the UN refugee agency's figures on Afghan refugees and on the displaced of 2009 and 2014 (not in the harvest: ask). **UN:** the reports on Afghanistan and those of the working group on enforced disappearances, by document number: the ground work has none. **United States:** Foreign Relations of the United States for 1979 and after, and dated statements. **Balochistan:** Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12`; the counts of the commission of inquiry on its own page. **Community voices:** thin or missing; the pages say so. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”.
 
@@ -95,9 +95,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check hard-block` | no hit |
-| pages with a line in `content/reviews/pages.json` | 4 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| the longest and the shortest account of each page, by `wc -w` | at most 1.5 to 1 |
-| `npm run check:built`, on a page of the kinds A, B and C | the text card, no seal, no picture as decoration |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views` with the texts of this order | core 300 to 600 words; two accounts or more; the longest at most 1.5 times the shortest |
+| `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card, without a seal and without a picture as decoration |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

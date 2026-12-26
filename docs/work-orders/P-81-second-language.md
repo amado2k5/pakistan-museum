@@ -21,7 +21,8 @@ Ten pages can be read in a second language from end to end: words, direction, ty
 ## Inputs
 
 - `site/strings/en.json`; ten finished texts.
-- The ten pages: the first page; `/place/lahore/`; `/age/the-mughals-and-the-rulers-of-sindh/`; `/monument/wazir-khan-mosque/`; `/object/portrait-of-raja-jagat-singh-of-nurpur/`; `/person/akbar/`; `/tongue/urdu/`; `/area/sindh/`; `/map/`; `/about/method/`.
+- The ten pages: the first page; `/place/lahore/`; `/age/the-mughals-and-the-rulers-of-sindh/`; `/monument/wazir-khan-mosque/`; the painting of Raja Jagat Singh of Nurpur (`/object/portrait-of-raja-jagat-singh-of-nurpur/`, or its later address after P-05); `/person/akbar/`; `/tongue/urdu/`; `/area/sindh/`; `/map/`; `/about/method/`.
+- **Example:** `site/strings/en.json` for the strings; the English text of each of the ten pages.
 - No record class is changed. No framed page is among the ten.
 
 ## Steps
@@ -50,10 +51,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| the built pages of the language | 10, each linked with its English page and back |
-| the strings that are missing in the new file | 0 |
-| the 20 questions | 20 find their page |
-| the reader's table | ten pages, no open row |
+| `find dist/<language> -name index.html` piped to `wc -l`, and `grep -L hreflang` over them | 10; and nothing |
+| `python3 -I -c "import json;a,b=[json.load(open(f'site/strings/{x}.json')) for x in ('en','<language>')];print(sorted(set(a)-set(b)))"` | `[]` |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-81-search.md 20` | 20 questions, the page of each, and last “found”; 0 open |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-81-reader.md 10` | ten pages, and last the answer; 0 open |
 | `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
 
 ## Hand back

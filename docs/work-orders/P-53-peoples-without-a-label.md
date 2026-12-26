@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-30a; P-30b; P-30c; P-30d |
-| May run beside | every other order of group B |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | estimated: 10 to 20 peoples as records, and a page for each that has a published source of its own; the list of step 1 gives both numbers |
 | Second reader | yes: the list and its sources; and two fresh readers for every page, neither the writer nor the corrector |
@@ -38,8 +38,8 @@ A Brahui, a Balti or a Gujjar who looks for their people under “People” find
 
 ## Steps
 
-1. Branch `wo/P-53-peoples-without-a-label` from `main`. Write the list: each people or faith that a source of the harvest names as living in this land today, with the name that it uses for itself, the source of that name, number and counter where one exists, and the page of the source.
-2. Make a `group` record for each by “Records by hand”: label, names, places, language, sources. The list “People” then says “Its page is not written yet.”
+1. Branch `wo/P-53-peoples-without-a-label` from `main`. Write the list into `docs/work-orders/proof/P-53-peoples.md`, one row each: every people or faith that a source of the harvest names as living in this land today, with the name that it uses for itself, the source of that name, number and counter where one exists, the page of the source, and last the answer of step 3 with its proof.
+2. Make a `group` record for each by “Records by hand”: label, names, places, language, sources. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name (P-01 wrote the sentence into the list; look that it is there).
 3. For each people answer one question, with the page that proves it: **has it a published source of its own?** That is a book, an article, a site or a recording whose author, or whose named speaker, says that they belong to the people, and which speaks about it. A grammar, a word list, a Bible of a mission or a book by an outsider is none. Bray 1913 counts only if the book names the Brahui who told it.
 4. The second reader checks the list and each answer. Repair.
 5. **For each people with yes:** add `<People>'s own account` to `labels` of `schema/perspectives.json`, and the people's name to the line `<Community>'s own account` in section 1 of `docs/engineering/05-editorial-frames.md`, in the same pull request, so that both lists are one. Write the frame (kind D, own account first, then the academic view) and the page, as P-30a says: 400 to 700 words, five citations. Then `node .engine/bin/museum.ts check frames`: it must pass.
@@ -63,10 +63,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| the table in the pull request | one row for each record of `ingest/selected/peoples.json`: source, page, own source yes or no with its proof |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-53-peoples.md 10` | 0 open: each has its answer, yes or no, with the page that proves it |
+| `grep -c '"id": *"group/' ingest/selected/peoples.json` | the number of rows of that table |
 | `node .engine/bin/museum.ts check frames`, `check own-voice` and `check second-reader` | all pass; no page of this order is unread |
-| the names in `labels` of `schema/perspectives.json` against section 1 of the frames | the same peoples in both |
-| `/person/` in the built site | each people stands from A to Z; one without a page says “Its page is not written yet.” |
+| `grep -o "[A-Z][A-Za-z' -]*'s own account" schema/perspectives.json` piped to `sort -u` | each people of the list stands in the line of labels in section 1 of the frames, and each people of that line that has a page stands here |
+| `grep -o 'Its page is not written yet' dist/person/index.html` piped to `wc -l` | the number of records in `data/group/` that have no page |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

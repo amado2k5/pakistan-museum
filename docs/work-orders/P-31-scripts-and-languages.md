@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-08 |
-| May run beside | every other order of group B |
+| May run beside | every other order of group B; it shares `ingest/order.json`, `museum.json` (`scripts` alone) and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus for the texts; Sonnet for the records |
 | Size | 11 languages and 7 scripts: 17 new pages, because Urdu is done. Counted from the concept, section 6, and from the languages with an open text in `research-A.md`, section 6a |
 | Second reader | no; each text in a script is compared with its source letter by letter by a second run of the writer |
@@ -22,7 +22,7 @@ A visitor who speaks Sindhi, Balochi or Brahui finds the page of their language:
 
 - **Languages:** Urdu Q1617 (done in the slice), Punjabi Q58635, Sindhi, Pashto Q58680, Balochi Q33049, Kashmiri Q33552, Persian, Arabic, Saraiki Q33902, Brahui Q33202, Balti Q33086, Palula Q2449549 is the twelfth only when its open dictionary has been imported (`zenodo` 7136169, held). Khowar Q938216, Burushaski Q216286, Shina and Torwali Q2665246 have a page only when a free text in the language is in the harvest on that day.
 - **Scripts:** Kharoshthi, Brahmi, Sharada, Greek, Gurmukhi, the Arabic script in its two hands Nastaliq and Naskh, and the signs of the Indus cities.
-- **Sources:** the Linguistic Survey, `in.ernet.dli.2015.32108`, `in.ernet.dli.2015.32109`, `in.ernet.dli.2015.224580`; Trumpp's Sindhi grammar `grammarofsindhil00trum`; Raverty's Pashto dictionary `in.ernet.dli.2015.108705`; Jukes 1900 for Saraiki, `204912920SaraikiDictionary`; Dames's Balochi text book `textbookofbaloch00damerich`; Bray's Brahui language `in.ernet.dli.2015.13132`; the Brahui corpus (`huggingface`, held, CC BY 4.0); the Pashto sets (`mendeley` and `zenodo` 25469680, held, CC BY 4.0); Liljegren's grammar and dictionary of Palula (CC BY 4.0); St Matthew in Balti 1908, `stmatthewinbalti00brit`; Konow 1929 `in.ernet.dli.2015.32007` for Kharoshthi; Hultzsch 1925 for the edicts; CLEAR Global's table for numbers of speakers (`hdx`, held).
+- **Sources:** the Linguistic Survey, `in.ernet.dli.2015.32108`, `in.ernet.dli.2015.32109`, `in.ernet.dli.2015.224580`; Trumpp's Sindhi grammar `grammarofsindhil00trum`; Raverty's Pashto dictionary `in.ernet.dli.2015.108705`; Jukes 1900 for Saraiki, `204912920SaraikiDictionary`; Dames's Balochi text book `textbookofbaloch00damerich`; Bray's Brahui language `in.ernet.dli.2015.13132`; the Brahui corpus (`huggingface`, held, CC BY 4.0); the Pashto sets (`mendeley` and `zenodo` 25469680, held, CC BY 4.0); Liljegren's grammar and dictionary of Palula (CC BY 4.0); St Matthew in Balti 1908, `stmatthewinbalti00brit`; Konow 1929 `in.ernet.dli.2015.32007` for Kharoshthi; Hultzsch 1925 for the edicts; CLEAR Global's table for numbers of speakers (`hdx`, held). A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - Record class: `topic`, kinds `language` and `script`. Example: `topic/urdu` in `data/topic/selected-first-00.jsonl`, `content/en/topic/urdu.md`. The slice has no example of the kind `script`: see the engine's `docs/engineering/02-architecture.md`, section 5.
 - **Files that this order writes:** `ingest/selected/languages.json` and its step; `content/en/topic/<slug>.md`; typefaces in `site/fonts/`; `scripts` of `museum.json`.
 
@@ -34,7 +34,7 @@ A visitor who speaks Sindhi, Balochi or Brahui finds the page of their language:
 4. **The text of each script,** 200 to 400 words: when and where it is attested in this land, its direction, five letters or signs with their sound, one real line with its reading and its translation, from an inscription that the museum has a source for.
 5. **The signs of the Indus cities:** what they are, how many inscriptions are known and who counted, that nobody reads them. The signs appear only as part of an object's picture. No sign is typed. The card “What the Indus signs say” of P-12 stands here too.
 6. **Typefaces** as the design says: Noto Nastaliq Urdu for Urdu, Lateef for Arabic, Persian, Sindhi, Pashto and Balochi, Noto Sans Gurmukhi, Devanagari, Kharoshthi, Brahmi and Sharada. Kashmiri is set in Nastaliq if `check fonts` finds all its letters there, and else in Lateef. Add each face with its licence file, then `node .engine/bin/museum.ts fonts:subset`.
-7. Compare every string in a script with its source, letter by letter, in a second run after an hour or on another day; write the list of strings with source and page into the pull request.
+7. Compare every string in a script with its source, letter by letter, in a second run after an hour or on another day; write each string into the table of `docs/work-orders/proof/P-31-strings.md`: page, string, reading, source with page, first comparison, second comparison.
 8. Build; look at every page at 390 and 1440 pixels: no letter is cut, no box stands for a letter, Nastaliq has its line height.
 
 ## Rules of this order
@@ -56,9 +56,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `grep -c '"kind":"language"' data/topic/*.jsonl` and the same for `script` | at least 11 and 7 |
-| `ls content/en/topic/` | 17 new texts, or fewer with the reason for each |
+| `python3 -I docs/work-orders/proof.py words content/en/topic/*.md` | 18 texts with Urdu, or fewer with the reason for each; a language 250 to 500 words, a script 200 to 400 |
 | `node .engine/bin/museum.ts check fonts` | passes |
-| the list of strings in the pull request | each has a source and a page, and was compared twice |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-31-strings.md 55` | 0 open: each string has its source with a page and both comparisons |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

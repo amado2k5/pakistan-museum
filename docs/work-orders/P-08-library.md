@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-01; E-10; E-11 |
-| May run beside | P-02 to P-07, in its own files |
+| May run beside | P-02 to P-07; all write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | Measured on 26 December 2026: `zenodo` 48 paths, `huggingface` and `mendeley` 6, 26 articles with a link only, 3 files of `archive-org` to read and cite. 191 books are chosen and queued (`sources-raw/ia-candidates.tsv`, one line each) |
 | Second reader | no |
@@ -32,8 +32,8 @@ Every book, article and inscription that a page cites has its own page: title, a
 3. Write `ingest/inscriptions.json` with the defaults, and `off` for every collection of another country. Pakistan's inscriptions come as articles and books: Konow 1929 `in.ernet.dli.2015.32007`, Majumdar 1924 `in.gov.ignca.3066`, Hultzsch 1925, the Taxila papers of Zenodo 2485119, 1530350 and 1615836, Rapson 1780603, Cope 16210042, Fleet 3508478, the seal of Shah Kas 20678176.
 4. Add the steps `library` and `inscriptions` after the routes. Plan, import.
 5. For each book that a content order names, look that its title page and its page index are there. What is missing goes into one request to `ground-work`: the item, and the pages that are cited.
-6. Write `docs/work-orders/books-by-order.md`: for each order from P-10 to P-55 the sources of the harvest that serve it, by `source/…` id, from the section headings of `research-A.md` and `research-B.md`. The content orders read this list first.
-7. Write `docs/work-orders/free-verse.md`: each poem or song whose text **and** English translation the harvest holds under a free licence, with language, poet, both sources and pages. The pairs are in `research-A.md`, “Text and translation pairs”. P-32 works from it.
+6. Write `docs/work-orders/books-by-order.md`: a part `## P-…` for each order from P-10 to P-55 with the sources of the harvest that serve it, by `source/…` id, from the section headings of `research-A.md` and `research-B.md`. The content orders read this list first.
+7. Write `docs/work-orders/free-verse.md`: each poem or song whose text **and** English translation the harvest holds under a free licence, in a table: poem, language, poet, source of the text, source of the translation, pages. The pairs are in `research-A.md`, “Text and translation pairs”. P-32 works from it.
 8. Import again, check, build, `addresses:lock`.
 
 ## Rules of this order
@@ -54,9 +54,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/source/*.jsonl` | one record for each distinct work of the inputs, and the six of the slice |
-| `docs/work-orders/books-by-order.md` | a part for each order from P-10 to P-55, none empty; a part without a source names the request |
-| `docs/work-orders/free-verse.md` | exists; each row has two sources with pages, or the file says that there is none |
+| `wc -l data/source/*.jsonl` | 24 in `schema-00.jsonl`, and in the files of the library one record for each distinct work of the inputs; the plan's number and this one are the same |
+| `grep -c '^## P-' docs/work-orders/books-by-order.md` | 41: one part for each order from P-10 to P-55; a part without a source names the request |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/free-verse.md` | 0 open: each row has a poem, a language, two sources, and last their pages; or the file says in words that there is none |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

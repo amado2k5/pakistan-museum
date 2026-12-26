@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-01; E-01; the manifest lines for `index/` (asked by P-01, step 9) |
-| May run beside | P-08, in its own files |
+| May run beside | P-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
 | Size | Measured on 26 December 2026: 116,490 items in `index/wikidata/compact.jsonl.gz` (`index/wikidata/compact-summary.json`), 72,727 of them with a position; about 71,000 lie inside the outline of the seven units, and most of them are schools, streams, peaks and villages. The number of records is estimated: 4,000 to 12,000, from the four countries of `contracts/places.md`, section 8 |
 | Second reader | no |
@@ -33,12 +33,14 @@ The museum has the towns, villages, rivers, mountains and ancient sites of Pakis
 2. Get the engine as “The engine” of this folder's README says, and look that it holds E-01. The pin in `museum.json` is not touched here: it is moved for all museums together.
 3. Write `ingest/places.json`: `v` 1; `floor` "A"; `max_records` 20000; `expect` {"records": the number of the first plan, "within": 0.15}; `nature_wikipedias` 5; `pleiades_only` true once Pleiades has a line, else false; `join_km` {"pleiades":25,"thurayya":10,"same_name":3}; `units` null; `name_languages` as in step 4; `hold_types`, `keep`, `leave_out` empty; `contested` [].
 4. `name_languages`: `en` Latn; `ur` Arab; `pnb` Arab; `pa` Guru; `sd` Arab and Deva; `ps` Arab; `bal`, `bcc`, `bgn` Arab; `ks` Arab and Deva; `skr` Arab; `brh` Arab and Latn; `fa` Arab; `ar` Arab; `khw` Arab; `sa` Deva; `grc` Grek. Labels in the harvest: ur 32,184, pnb 7,022, fa 6,755, ar 6,545, sd 4,185, pa 4,166, skr 2,614, ps 1,576, ks 1,178, sa 422, brh 151, bgn 27, bcc 16, khw 10 (`index/wikidata/compact-summary.json`). `hi` and `bn` are not kept: they are not languages of the names in the concept, section 6.
-5. Write the museum's rows of `schema/wikidata-types.json` for division, district, tehsil and union council, from the list of types in the report of the first plan. Add the levels `division`, `district` and `tehsil` to `schema/admin.json`, with their ranks below `province` and `territory`, and the units themselves with the unit of the land that holds each.
-6. Add the step `{ "name": "places", "run": "places", "stage": "places" }` to `ingest/order.json`, after `base` and before `first-records`. Plan, read the plan, then import.
-7. **The unit that a source states comes before the outline.** The outline of the harvest is rough: by it Rawalpindi lies in Islamabad, Jacobabad in Balochistan and Chaklala in Azad Jammu and Kashmir (measured with the file `places/admin-divisions/geoBoundaries-PAK-ADM1.geojson`). Rawalpindi and Chaklala belong to Punjab and Jacobabad to Sindh, by their units in Wikidata. Look at these three in the result.
-8. Check the first 100 rows of `places-top-1000.json` by hand, one line each in `ingest/reports/places-by-hand.md`: record or reason, land, position, name in Urdu. Repair by a row in `keep`, `leave_out` or `contested`, never in `data/`.
-9. Choose the slugs once: a land and a city of one name follow section 1.1 of the information architecture; two places of one name follow section 4.4.
-10. Run the import a second time, then the checks, the build and `addresses:lock`.
+5. Write the museum's rows of `schema/wikidata-types.json`, in the shape of the engine's file (`[Q, label, class, kind]`): `["Q4814017","division of Pakistan","place","region"]`, `["Q2379075","district of Pakistan","place","district"]`, `["Q18670606","tehsil of Pakistan","place","subdistrict"]` (532 items), `["Q2592651","union council of Pakistan","place","settlement"]` (1,090 items; most are the town or village of that name). The kinds `district` and `subdistrict` come with E-01. In `site/strings/en.json` `kind.place.subdistrict` is “tehsil”.
+6. **The levels.** Add two rows to `levels` of `schema/admin.json`: `{"kind":"district","rank":3}` and `{"kind":"subdistrict","rank":2}`. A higher rank holds a lower one: country is 5, province and territory are 4, and every kind without a row is 1, so divisions, towns and union councils need none. **`units` stays the seven rows.** The launch check `places-complete` asks each row of `units` for a page and for a line for each of the fifteen ages (`x.chapter_lines`); no tool of the engine wrote `x.unit` or these lines on 26 December 2026. Look whether E-01 does; if not, write a row for `engine` into `docs/work-orders/QUESTIONS.md` and go on: P-71 needs the answer, no order before it does.
+7. Add the step `{ "name": "places", "run": "places", "stage": "places" }` to `ingest/order.json`, after `base` and before `first-records`. Plan, read the plan, then import.
+8. **The land of a place.** The importer goes up from a place to a unit of `areas[].units` in `schema/areas.json`. This museum's units are short keys (`gb`, `ajk`, `kp`, `ict`, `pb`, `ba`, `sd`). Look in the code of E-01 how a key is tied to an item. If it compares Q numbers, the items are Gilgit-Baltistan Q200697, Azad Kashmir Q200130, Khyber Pakhtunkhwa Q183314, Punjab Q4478, Balochistan Q163239, Sindh Q37211 and the Islamabad Capital Territory Q848613: write them where that code reads them, and keep the keys, because the site reads those. A first plan in which no place has a land means that this step is not done.
+9. **The unit that a source states comes before the outline.** The outline of the harvest is rough: by it Rawalpindi lies in Islamabad, Jacobabad in Balochistan and Chaklala in Azad Jammu and Kashmir (measured with the file `places/admin-divisions/geoBoundaries-PAK-ADM1.geojson`). Rawalpindi and Chaklala belong to Punjab and Jacobabad to Sindh, by their units in Wikidata. Look at these three in the result.
+10. Check the first 100 rows of `places-top-1000.json` by hand, one row each in the table of `ingest/reports/places-by-hand.md`: Q number, land, position, name in Urdu, and last the record or the reason. Repair by a row in `keep`, `leave_out` or `contested`, never in `data/`.
+11. Choose the slugs once: a land and a city of one name follow section 1.1 of the information architecture; two places of one name follow section 4.4.
+12. Run the import a second time, then the checks, the build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -58,9 +60,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| the first 100 rows of `ingest/reports/places-by-hand.md` | 100 lines, each a record or a reason |
-| `grep -c '"in_area"' data/place/*.jsonl` summed, against `wc -l data/place/*.jsonl` | at most 2% of the places have no land; each is listed in `ingest/reports/places.md` |
-| the second run of the import, then `git status --short` | no new change |
+| `python3 -I docs/work-orders/proof.py table ingest/reports/places-by-hand.md 100` | 100 rows or more, 0 open |
+| `cat data/place/*.jsonl` piped to `grep -vc '"in_area"'`, and to `wc -l` | the first is at most 2% of the second; each such place is listed in `ingest/reports/places.md` |
+| `node .engine/bin/museum.ts ingest --on <today>` a second time, then `git status --short` | no new change |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

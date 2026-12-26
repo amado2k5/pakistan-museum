@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-40 |
-| May run beside | every other order of group B, the other two orders of stories among them |
+| May run beside | every other order of group B, the other two orders of stories among them; it shares `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
 | Size | Six stories of 600 to 1,200 words, each with five to eight parts |
 | Second reader | no: no story touches a subject of the frames |
@@ -29,7 +29,7 @@ Six more stories can be read: the numbers 7 to 12 of the list, each told in part
 
 1. Branch `wo/P-40b-stories-7-to-12` from `main`. Look that each stop still has its record and no frame. A stop that has gone is replaced by the next full record of the same land and age, by the alphabet; if fewer than five are left, stop that story and write a question.
 2. Write each story: an opening of 40 to 80 words that says what is told; five to eight parts of 80 to 180 words, each at its place, in its age, with the records it names; a last part that leads to one place. One citation or more for each part, from at least three sources in the whole.
-3. A road and a walk give the distance between the stops, from the positions of the records. A life goes by dates. A craft shows the thing, the hand and the tool, each from a source.
+3. A road and a walk give the distance between the stops, as `proof.py road` prints it from the positions of the records. A life goes by dates. A craft shows the thing, the hand and the tool, each from a source.
 4. Two to five notes on marked words. A picture for a part only when it passed its look.
 5. Read each story aloud against its sources. A sentence that no source carries goes out.
 6. Build; look at `/story/`, each new page, and the age and land pages that now list it; `addresses:lock`.
@@ -50,9 +50,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| the numbers 7 to 12 of the list against `content/en/story/` | six new stories, or fewer with a row in `docs/work-orders/QUESTIONS.md` |
-| `grep -c '^:: place'` for each | 5 to 8 |
-| `wc -w` for each | 600 to 1,200 |
+| `git diff --name-only --diff-filter=A main -- content/en/story` piped to `grep -c '\.md$'` | six: the numbers 7 to 12 of the list, or fewer with a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py parts` with the new stories | each 600 to 1,200 words and five to eight parts; each part a place with a record and a citation |
+| `python3 -I docs/work-orders/proof.py cited` with the new stories | 3 sources or more in each |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

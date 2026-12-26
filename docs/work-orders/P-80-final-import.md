@@ -22,13 +22,14 @@ The museum holds what the ground work has gathered in the end, and nothing that 
 
 - `/Volumes/LaCie/country-museums/HARVEST-STATUS.md`; every manifest; the ledgers in `ingest/ledger/`; the settings files of P-02 to P-08.
 - Sources that had no line on 26 December 2026: Pleiades, al-Thurayya, Natural Earth, Copernicus, ESA WorldCover, OpenStreetMap, Wikimedia Commons, Cleveland, Minneapolis, Wellcome, the Rijksmuseum, and the 191 books.
+- **Example:** the pull requests of P-02 to P-08: the plan, the numbers and the reports stand there in the form that is wanted here.
 - Record classes: all of them.
 
 ## Steps
 
 1. `node .engine/bin/museum.ts private:check`. An import without the lists stops.
 2. Count the harvest, and put the table beside that of this folder's README: new sources, new paths, withdrawn paths.
-3. For each source that is new, look into the order that names it (P-05 holders, P-06 sets, P-08 books) and switch it on in its settings file as that order says.
+3. For each source that is new, look into the order that names it (P-05 holders, P-06 sets, P-08 books) and switch it on in its settings file as that order says. A holder or a source that P-01 left out gets its row first, with the id of `contracts/objects.md`, section 5: `holder/penn-museum` with `source/penn-museum`, `holder/rijksmuseum` with `source/rijksmuseum`.
 4. Plan the whole import. Read the list of records that would be removed. A record that has an account, a story stop or a framed page is not removed in silence: find why its source went, then repair or take the text out with it.
 5. Import. Picture looks as in P-06, flags and gaps as in P-09, with `flags:lock`. Renew `docs/work-orders/pictures-to-delete.md`, `docs/work-orders/missing.md` and `docs/work-orders/accounts.md`.
 6. The accounts that are new in `docs/work-orders/accounts.md`: list them by order. If there are more than 30, the session that leads this folder writes follow-up orders; else write them here.
@@ -52,8 +53,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `node .engine/bin/museum.ts private:check` | 0 |
-| the import run a second time, then `git status --short` | no new change |
-| the reader's table | every removed record and every new waiting picture |
+| `node .engine/bin/museum.ts ingest --on <today>` a second time, then `git status --short` | no new change |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-80-reader.md` | one row for each removed record and each new picture that waited, and last the answer; 0 open |
+| `python3 -I docs/work-orders/proof.py base` | 0 faults |
+| `python3 -I docs/work-orders/proof.py pictures` and `python3 -I docs/work-orders/proof.py accounts all` | 0 waiting; no record twice |
 | `npm run check`, `npm run build`, `npm run check:built`, `node .engine/bin/museum.ts check:launch` | all pass |
 
 ## Hand back

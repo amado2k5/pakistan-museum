@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-05; P-09 |
-| May run beside | every other order of group B that touches other pages |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 5 pages and 2 cards; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row, section 5 and section 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -30,7 +30,7 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
    - The museum's own words: excavated, divided in 1947, exported, smuggled, seized, returned.
    - Left to those who use them: "gift" for a thing surrendered; "saved"; "discovered".
 
-- **Sources, by whose account they carry:** **The division:** the agreements between India and Pakistan, `in.ernet.dli.2015.35519`, read and cited; the annual reports of the Archaeological Survey; the holders' own pages: the National Museum at New Delhi and the National Museum of Pakistan. **Gandhara:** the records of P-05 with their provenance, by number; Lim 1970, `https://bulletin.rijksmuseum.nl/article/view/21107` (CC BY 4.0); The Rediscovery and Reception of Gandharan Art, `oapen-20.500.12657-58985`, read and cited; seizures and returns by the statement of the court or office that made them. **The Koh-i-Noor:** the treaty of Lahore of 1849; the statement of its holder; dated statements of the four states. **Remains and relics:** the holders' statements; Marshall 1918 for Taxila; the annual report 1908-09, `in.ernet.dli.2015.35539`, for the casket of Peshawar.
+- **Sources, by whose account they carry:** **The division:** the agreements between India and Pakistan, `in.ernet.dli.2015.35519`, read and cited; the annual reports of the Archaeological Survey; the holders' own pages: the National Museum at New Delhi and the National Museum of Pakistan. **Gandhara:** the records of P-05 with their provenance, by number; Lim 1970, `https://bulletin.rijksmuseum.nl/article/view/21107` (CC BY 4.0); The Rediscovery and Reception of Gandharan Art, `oapen-20.500.12657-58985`, read and cited; seizures and returns by the statement of the court or office that made them. **The Koh-i-Noor:** the treaty of Lahore of 1849; the statement of its holder; dated statements of the four states. **Remains and relics:** the holders' statements; Marshall 1918 for Taxila; the annual report 1908-09, `in.ernet.dli.2015.35539`, for the casket of Peshawar. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”.
 
@@ -85,9 +85,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check hard-block` | no hit |
-| pages with a line in `content/reviews/pages.json` | 5 pages and 2 cards, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| the longest and the shortest account of each page, by `wc -w` | at most 1.5 to 1 |
-| `npm run check:built`, on a page of the kinds A, B and C | the text card, no seal, no picture as decoration |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 5 pages and 2 cards, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views` with the texts of this order | core 300 to 600 words; two accounts or more; the longest at most 1.5 times the shortest |
+| `npm run check:built` | passes |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

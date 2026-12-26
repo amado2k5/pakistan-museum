@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B; it touches only the files of its own land |
+| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `site/addresses.lock` with all (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 15 to 25 accounts of places. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no. The Kashmir note and the words for the status are read by the second reader of P-51 |
@@ -24,9 +24,9 @@ The page “Azad Jammu and Kashmir” at `/area/azad-jammu-and-kashmir/` tells t
 
 - The record `area/azad-jammu-and-kashmir` in `data/area/schema-00.jsonl`; the places, monuments, events and routes whose land it is.
 - **Measured on 26 December 2026** with the outline of geoBoundaries over `index/wikidata/compact.jsonl.gz` and the check lists: 767 items with a position; 41 of the 1,000 best-known places and one site of the check lists: the thinnest of the seven lands.
-- **Sources, in the order in which they are opened:** the Gazetteer of Kashmir 1873, `in.ernet.dli.2015.181583`; the Imperial Gazetteer, Kashmir and Jammu 1909, `in.ernet.dli.2015.207011`; Lawrence 1895, `valleyofkashmir00lawruoft`; Kalhana's Rajatarangini in Stein's English for Sharada, `RajataranginiVol1`; the government's own page, `https://ajk.gov.pk/` (a link); the articles of the towns, by revision.
+- **Sources, in the order in which they are opened:** the Gazetteer of Kashmir 1873, `in.ernet.dli.2015.181583`; the Imperial Gazetteer, Kashmir and Jammu 1909, `in.ernet.dli.2015.207011`; Lawrence 1895, `valleyofkashmir00lawruoft`; Kalhana's Rajatarangini in Stein's English for Sharada, `RajataranginiVol1`; the government's own page, `https://ajk.gov.pk/` (a link); the articles of the towns, by revision. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/place/lahore.md`, `content/notes/place/lahore.json`, `data/place/selected-first-00.jsonl`.
-- **Files that this order writes:** `content/en/area/azad-jammu-and-kashmir.md` with its `.cites.json`; `content/notes/area/azad-jammu-and-kashmir.json`; the accounts and their notes. Nothing under `data/`.
+- **Files that this order writes:** `content/en/area/azad-jammu-and-kashmir.md` with its `.cites.json`; `content/notes/area/azad-jammu-and-kashmir.json`; the accounts and their notes. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -36,7 +36,7 @@ The page “Azad Jammu and Kashmir” at `/area/azad-jammu-and-kashmir/` tells t
 4. **Towns and nature that must have a page** (Q numbers read in the harvest): Muzaffarabad Q461307, Mirpur Q2579925, Bagh Q3321319, Kotli Q2586558, Rawalakot Q2985170, Sharda Q7489457, Bhimber Q3631249, Athmuqam Q4815616, the Neelum River Q3696512, the Poonch River Q7228711, the Mangla Dam Q1286541.
 5. **Sites and buildings that must have a page:** Sharada Peeth Q3765487. The forts of Muzaffarabad, Mangla and Ramkot, where P-02 made them. A name that has no record goes under “Not in the import”.
 6. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: places and routes. The account of a monument belongs to its age.
-7. **The pages of the ages** at `/area/azad-jammu-and-kashmir/<age>/`: open each of the fifteen, compare ten records with their sources for the right land and age, and repair in the settings of the importer.
+7. **The pages of the ages** at `/area/azad-jammu-and-kashmir/<age>/`: open each that the build made (an age without a record in this land has no page: its seal says “nothing recorded yet” and is no link), compare ten records with their sources for the right land and age. A wrong one is repaired as “A repair of a record” of this folder's README says: the row in the settings file, the import, and the changed records in the same pull request.
 8. The margin, the build, and the look at `/area/azad-jammu-and-kashmir/`: the last note leads to Khyber Pakhtunkhwa. Read the page aloud once against its sources.
 
 ## Rules of this order
@@ -57,10 +57,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -w content/en/area/azad-jammu-and-kashmir.md` | 500 to 800 words |
-| `grep -o '{cite:' content/en/area/azad-jammu-and-kashmir.md` piped to `wc -l` | 8 or more |
-| the accounts in `content/en/` against the rows of this order in `docs/work-orders/accounts.md` | none missing |
-| the lists of steps 4 and 5 | each name has a page, or a reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words content/en/area/azad-jammu-and-kashmir.md` | 500 to 800; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited content/en/area/azad-jammu-and-kashmir.md` | 8 citations or more |
+| `python3 -I docs/work-orders/proof.py accounts P-21` | 0 missing or outside the form |
+| `python3 -I docs/work-orders/proof.py names P-21`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
+| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | empty, or the rows of the repair and the records that they changed |
 | `grep -L "final status of Jammu and Kashmir" dist/area/azad-jammu-and-kashmir/index.html dist/area/azad-jammu-and-kashmir/*/index.html` | prints nothing |
 | “The proof of a content order” of this folder's README | all rows |
 

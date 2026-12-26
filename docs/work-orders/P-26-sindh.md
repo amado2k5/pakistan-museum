@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B; it touches only the files of its own land |
+| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `site/addresses.lock` with all (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 65 to 90 accounts of places. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
@@ -23,9 +23,9 @@ The page “Sindh” at `/area/sindh/` tells this land with its rivers, towns, l
 
 - The record `area/sindh` in `data/area/schema-00.jsonl`; the places, monuments, events and routes whose land it is.
 - **Measured on 26 December 2026** with the outline of geoBoundaries over `index/wikidata/compact.jsonl.gz` and the check lists: 38,209 items with a position, most of them schools and villages of a list; 132 of the 1,000 best-known places and 57 sites of the check lists.
-- **Sources, in the order in which they are opened:** the gazetteers of Sindh 1874 `agazetteerprovi00unkngoog`, 1907 `in.ernet.dli.2015.181584`, Karachi `in.ernet.dli.2015.280098`, Hyderabad `in.ernet.dli.2015.281433`; Cousens 1929, `in.ernet.dli.2015.36039`; Kincaid 1922, `talesofoldsindby00kinc`; the articles on the Empress Market and on Saddar, by their pages in `research-B.md`, section 8; the directorate's own page, `https://antiquities.sindhculture.gov.pk/` (a link).
+- **Sources, in the order in which they are opened:** the gazetteers of Sindh 1874 `agazetteerprovi00unkngoog`, 1907 `in.ernet.dli.2015.181584`, Karachi `in.ernet.dli.2015.280098`, Hyderabad `in.ernet.dli.2015.281433`; Cousens 1929, `in.ernet.dli.2015.36039`; Kincaid 1922, `talesofoldsindby00kinc`; the articles on the Empress Market and on Saddar, by their pages in `research-B.md`, section 8; the directorate's own page, `https://antiquities.sindhculture.gov.pk/` (a link). A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/place/lahore.md`, `content/notes/place/lahore.json`, `data/place/selected-first-00.jsonl`.
-- **Files that this order writes:** `content/en/area/sindh.md` with its `.cites.json`; `content/notes/area/sindh.json`; the accounts and their notes. Nothing under `data/`.
+- **Files that this order writes:** `content/en/area/sindh.md` with its `.cites.json`; `content/notes/area/sindh.json`; the accounts and their notes. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -35,7 +35,7 @@ The page “Sindh” at `/area/sindh/` tells this land with its rivers, towns, l
 4. **Towns and nature that must have a page** (Q numbers read in the harvest): Karachi Q8660, Hyderabad Q1640079, Sukkur Q868631, Rohri Q33687, Larkana Q696605, Thatta Q27212, Khairpur Q1179634, Shikarpur Q1250069, Sehwan Q3308397, Umerkot Q2625910, the Indus Q7348, Manchar Lake Q2977085, the Kirthar National Park Q1743664.
 5. **Sites and buildings that must have a page:** Mohenjo-daro Q5725, Kot Diji Q1017084, Amri Q477620, Chanhu-daro Q1062208, Banbhore Q491993, Mansura Q6751906, Makli Q155043, the Shah Jahan Mosque Q4022334, the Chaukhandi tombs Q5088157, Ranikot Fort Q2131024, Frere Hall Q3924620, Mohatta Palace Q3456819, the Lansdowne Bridge Q3396616, the shrines of Shah Abdul Latif Bhittai Q30593539 and Lal Shahbaz Qalandar Q28793115, the tombs of the Talpur Mirs Q7818706, Allahdino Q4730348, Jhukar Q52084093, Mazar-e-Quaid Q2571455. A name that has no record goes under “Not in the import”.
 6. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: places and routes. The account of a monument belongs to its age.
-7. **The pages of the ages** at `/area/sindh/<age>/`: open each of the fifteen, compare ten records with their sources for the right land and age, and repair in the settings of the importer.
+7. **The pages of the ages** at `/area/sindh/<age>/`: open each that the build made (an age without a record in this land has no page: its seal says “nothing recorded yet” and is no link), compare ten records with their sources for the right land and age. A wrong one is repaired as “A repair of a record” of this folder's README says: the row in the settings file, the import, and the changed records in the same pull request.
 8. The margin, the build, and the look at `/area/sindh/`: the last note leads to Gilgit-Baltistan. Read the page aloud once against its sources.
 
 ## Rules of this order
@@ -56,10 +56,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -w content/en/area/sindh.md` | 500 to 800 words |
-| `grep -o '{cite:' content/en/area/sindh.md` piped to `wc -l` | 8 or more |
-| the accounts in `content/en/` against the rows of this order in `docs/work-orders/accounts.md` | none missing |
-| the lists of steps 4 and 5 | each name has a page, or a reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words content/en/area/sindh.md` | 500 to 800; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited content/en/area/sindh.md` | 8 citations or more |
+| `python3 -I docs/work-orders/proof.py accounts P-26` | 0 missing or outside the form |
+| `python3 -I docs/work-orders/proof.py names P-26`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
+| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | empty, or the rows of the repair and the records that they changed |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09; P-30d |
-| May run beside | every other order of group B that touches other pages |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 4 pages; the core of each 300 to 500 words, each account 100 to 200 words. Counted from the two rows |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -37,7 +37,7 @@ A reader can learn what Muslims of this land differ on, from the books of each s
    - The museum's own words: "the Ahmadiyya community"; "the constitution of Pakistan has classed Ahmadis as non-Muslims since 1974".
    - Left to those who use them: "Qadiani" and "Mirzai", which the law and some writers use and the community rejects; "sect"; "heretic".
 
-- **Sources, by whose account they carry:** The founding documents of the schools, each by its own printed book with year and page: the ground work has none of them; ask for the free editions, and take care that no title or publisher is one that the hard block covers. Arabic, Persian and Urdu books of 1931 or later: citation only. Nicholson 1911, `kashfalmahjub00usmauoft`, for a Sufi book of this land; the slice's page of the shrine at Lahore. For the Ahmadis: the second amendment and the ordinance of 1984 in the Pakistan Code; the court judgments; `in.ernet.dli.2015.219408` and `in.ernet.dli.2015.215977`; the academic view is missing: ask.
+- **Sources, by whose account they carry:** The founding documents of the schools, each by its own printed book with year and page: the ground work has none of them; ask for the free editions, and take care that no title or publisher is one that the hard block covers. Arabic, Persian and Urdu books of 1931 or later: citation only. Nicholson 1911, `kashfalmahjub00usmauoft`, for a Sufi book of this land; the slice's page of the shrine at Lahore. For the Ahmadis: the second amendment and the ordinance of 1984 in the Pakistan Code; the court judgments; `in.ernet.dli.2015.219408` and `in.ernet.dli.2015.215977`; the academic view is missing: ask. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”.
 
@@ -82,9 +82,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check hard-block` | no hit |
-| pages with a line in `content/reviews/pages.json` | 4 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| the longest and the shortest account of each page, by `wc -w` | at most 1.5 to 1 |
-| `npm run check:built`, on a page of the kinds A, B and C | the text card, no seal, no picture as decoration |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views` with the texts of this order | core 300 to 600 words; two accounts or more; the longest at most 1.5 times the shortest |
+| `npm run check:built` | passes |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

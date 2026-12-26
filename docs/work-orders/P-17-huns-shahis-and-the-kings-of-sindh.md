@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B; it touches only the files of its own age |
+| May run beside | every other order of group B; it shares `site/data/seals.json`, `site/data/pages.json`, `content/reviews/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 12 to 25 accounts, from 12 names of the check lists. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
@@ -22,9 +22,9 @@ The page “Huns, Shahis, and the kings of Sindh” at `/age/huns-shahis-and-the
 ## Inputs
 
 - The record `period/huns-shahis-and-the-kings-of-sindh` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
-- **Sources, in the order in which they are opened:** Cribb and Bracey 2025 for the coins of the Kidarites; Xuanzang, `siyukibuddhistre01hsuoft`, by page; the Chachnama in English, `in.ernet.dli.2015.285133`, with its distance from the events; Kalhana, `RajataranginiVol1`; Cousens 1929, `in.ernet.dli.2015.36039`; the epigraphic articles of `research-A.md`, section 2.
+- **Sources, in the order in which they are opened:** Cribb and Bracey 2025 for the coins of the Kidarites; Xuanzang, `siyukibuddhistre01hsuoft`, by page; the Chachnama in English, `in.ernet.dli.2015.285133`, with its distance from the events; Kalhana, `RajataranginiVol1`; Cousens 1929, `in.ernet.dli.2015.36039`; the epigraphic articles of `research-A.md`, section 2. Where a source is named by its number at archive.org, no scan of it was in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` (129 words, below the floor of 300; this age needs the full text), `site/data/seals.json`, `content/notes/place/lahore.json`.
-- **Files that this order writes:** `content/en/period/huns-shahis-and-the-kings-of-sindh.md` with its `.cites.json`; `content/notes/period/huns-shahis-and-the-kings-of-sindh.json`; the accounts and their notes; one row of `site/data/seals.json`. Nothing under `data/`.
+- **Files that this order writes:** `content/en/period/huns-shahis-and-the-kings-of-sindh.md` with its `.cites.json`; `content/notes/period/huns-shahis-and-the-kings-of-sindh.json`; the accounts and their notes; one row of `site/data/seals.json`. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -44,7 +44,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No year comes from the working table of the concept.
 - The seal is a drawing of the museum, copied from no object, coin, inscription or photograph.
 - Katas Raj has its framed page in P-54a: here one sentence and the link.
-- Dahir is told here to the year 711. The events of 711 and 712 belong to P-54b.
+- The age ends with 711, the year in which the Arab campaign began (P-01, the note of the row). Dahir is told here as a king, to that year; the battle of 712 in which he died lies in age 9, and the events of 711 and 712 belong to P-54b.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
@@ -54,10 +54,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -w content/en/period/huns-shahis-and-the-kings-of-sindh.md` | 600 to 900 words |
-| `grep -o '{cite:' content/en/period/huns-shahis-and-the-kings-of-sindh.md` piped to `wc -l` | 10 or more, from at least 4 sources |
-| the accounts that stand in `content/en/` against the rows of this order in `docs/work-orders/accounts.md` | none missing |
-| the list of step 4 | each name has a page, or a reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words content/en/period/huns-shahis-and-the-kings-of-sindh.md` | 600 to 900; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited content/en/period/huns-shahis-and-the-kings-of-sindh.md` | 10 citations or more, 4 sources or more |
+| `python3 -I docs/work-orders/proof.py accounts P-17` | 0 missing or outside the form |
+| `python3 -I docs/work-orders/proof.py names P-17`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

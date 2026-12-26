@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B that touches other pages |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 5 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the three rows; no card belongs to them |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -44,7 +44,7 @@ What the courts found, what the state said and what the people who were hurt say
    - The museum's own words: accused, tried, sentenced, acquitted, killed by a crowd; a private person is named only as a judgment names them.
    - Left to those who use them: "blasphemer"; "defender of the faith"; "martyr".
 
-- **Sources, by whose account they carry:** **Courts:** the judgments of the Supreme Court of Pakistan on its own site, read page by page after its robots.txt: the four judgments on military rule, the appeal of 1979 and the opinion of 2024 on the Bhutto trial, the acquittal of 2018 in the best-known case under the blasphemy laws and the review of 2019. **Laws:** the Pakistan Code, `https://pakistancode.gov.pk/english/index.php`; the constitution of the National Assembly, `https://na.gov.pk/uploads/documents/1549886415_632.pdf`. **State:** proclamations and dated statements in Foreign Relations of the United States 1955–57 vol. VIII and 1964–68 vol. XXV. **Scholars and counts:** Kirmani 2024 on Lyari, `https://journals.openedition.org/samaj/9435`; the yearly reports of the Human Rights Commission of Pakistan, `https://hrcp-web.org/hrcpweb/publications/`, read and cited. **Communities:** thin; name what is missing.
+- **Sources, by whose account they carry:** **Courts:** the judgments of the Supreme Court of Pakistan on its own site, read page by page after its robots.txt: the four judgments on military rule, the appeal of 1979 and the opinion of 2024 on the Bhutto trial, the acquittal of 2018 in the best-known case under the blasphemy laws and the review of 2019. **Laws:** the Pakistan Code, `https://pakistancode.gov.pk/english/index.php`; the constitution of the National Assembly, `https://na.gov.pk/uploads/documents/1549886415_632.pdf`. **State:** proclamations and dated statements in Foreign Relations of the United States 1955–57 vol. VIII and 1964–68 vol. XXV. **Scholars and counts:** Kirmani 2024 on Lyari, `https://journals.openedition.org/samaj/9435`; the yearly reports of the Human Rights Commission of Pakistan, `https://hrcp-web.org/hrcpweb/publications/`, read and cited. **Communities:** thin; name what is missing. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”.
 
@@ -89,9 +89,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check hard-block` | no hit |
-| pages with a line in `content/reviews/pages.json` | 5 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| the longest and the shortest account of each page, by `wc -w` | at most 1.5 to 1 |
-| `npm run check:built`, on a page of the kinds A, B and C | the text card, no seal, no picture as decoration |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 5 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views` with the texts of this order | core 300 to 600 words; two accounts or more; the longest at most 1.5 times the shortest |
+| `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card, without a seal and without a picture as decoration |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

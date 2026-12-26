@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B that touches other pages |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 7 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row; the shrine of Data Ganj Bakhsh at Lahore is done in the slice |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -23,21 +23,21 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
 
 - **The frames of this order:**
 
-1. **The row “The Buddha in Gandhara; the saints of Lahore, Multan, Sehwan and Pakpattan; the birthplace of Guru Nanak; Hinglaj and Katas Raj”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “The Buddha in Gandhara; the birthplace of Guru Nanak; Hinglaj and Katas Raj”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: E.
    - The agreed core is taken from: what stands at the place, and since when it is attested.
    - Perspectives, in this order: Academic consensus on the texts and the sites; As each tradition tells it.
    - The museum's own words: "is told", "pilgrims visit", "the inscription says".
    - Left to those who use them: "myth", "really", "proved", "idol".
 
-2. **The row “Shi'i and Sunni; Deobandi, Barelvi and Ahl-i Hadith; the Sufi shrines”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+2. **The row “The saints of Lahore, Multan, Sehwan and Pakpattan, and their shrines”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: F.
-   - The agreed core is taken from: dated events; the founding documents of the schools.
-   - Perspectives, in this order: Sunni sources first; Academic consensus; Shi'i account; each school under its own name.
-   - The museum's own words: founded, taught, visited, attacked.
-   - Left to those who use them: "grave worship"; "innovation"; "Wahhabi" as an insult; "sectarian" as blame for one side.
+   - The agreed core is taken from: what stands at the place, and since when it is attested.
+   - Perspectives, in this order: Sunni sources first; Academic consensus or debate; every other account: Sufi, Shi'i, and Hindu and Sikh where the saint is theirs too.
+   - The museum's own words: "is told", "pilgrims visit", "the inscription says".
+   - Left to those who use them: "myth", "really", "proved", "grave worship".
 
-- **Sources, by whose account they carry:** **Nankana Sahib:** the Puratan Janam Sakhi 1926, `puratan-janam-sakhi`; Macauliffe 1909, `thesikhreligion01macauoft`; Bainiwal 2020, `https://www.mdpi.com/2077-1444/11/11/560`. **The Buddha:** Xuanzang, `siyukibuddhistre01hsuoft`, and Faxian, `recordofbuddhist00fahsuoft`, for what pilgrims were told at each place; Olivieri 2022; Foucher 1905. **Hinglaj:** the Hinglaj Puran 1905, `hinglaj-puran_202604`; the Las Bela gazetteer, `in.ernet.dli.2015.279673`. **Katas Raj:** the Archaeological Survey's reports; Cunningham 1871, `cu31924023029485`; an own account is missing. **Multan:** the gazetteer 1902, `in.ernet.dli.2015.181748`; Epigraphia Indo-Moslemica 1921. **Sehwan:** the gazetteer of 1907, `in.ernet.dli.2015.181584`; Cousens 1929, `in.ernet.dli.2015.36039`. **Pakpattan:** the gazetteer of Montgomery 1900, `in.ernet.dli.2015.105623`; Temple's legends, `in.ernet.dli.2015.54803`. A tradition speaks through its own books: name each one that is missing.
+- **Sources, by whose account they carry:** **Nankana Sahib:** the Puratan Janam Sakhi 1926, `puratan-janam-sakhi`; Macauliffe 1909, `thesikhreligion01macauoft`; Bainiwal 2020, `https://www.mdpi.com/2077-1444/11/11/560`. **The Buddha:** Xuanzang, `siyukibuddhistre01hsuoft`, and Faxian, `recordofbuddhist00fahsuoft`, for what pilgrims were told at each place; Olivieri 2022; Foucher 1905. **Hinglaj:** the Hinglaj Puran 1905, `hinglaj-puran_202604`; the Las Bela gazetteer, `in.ernet.dli.2015.279673`. **Katas Raj:** the Archaeological Survey's reports; Cunningham 1871, `cu31924023029485`; an own account is missing. **Multan:** the gazetteer 1902, `in.ernet.dli.2015.181748`; Epigraphia Indo-Moslemica 1921. **Sehwan:** the gazetteer of 1907, `in.ernet.dli.2015.181584`; Cousens 1929, `in.ernet.dli.2015.36039`. **Pakpattan:** the gazetteer of Montgomery 1900, `in.ernet.dli.2015.105623`; Temple's legends, `in.ernet.dli.2015.54803`. A tradition speaks through its own books: name each one that is missing. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”.
 
@@ -56,7 +56,7 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
    | `monument/shrine-of-lal-shahbaz-qalandar`, at Sehwan (Q28793115) | F, `islamic` | the same, and `As Shi'i tradition tells it`, `As Hindu tradition tells it` | `place/sehwan` |
    | `monument/shrine-of-baba-farid`, at Pakpattan (Q38251923) | F, `islamic` | the same as Multan, and `As Sikh tradition tells it` | `area/punjab` |
 
-   The three shrines follow the slice's page, which is kind F by section 7 of the frames. The four pages of kind E have the academic view first, then the tradition, as the row and the engine's order `ancient` have it.
+   The three shrines are kind F, as the row on the saints and the slice's page have it. The four pages of kind E have the academic view first, then the tradition, as the row and the engine's order `ancient` have it.
 
 3. No tension card belongs to this order by section 5 of the frames.
 4. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
@@ -85,9 +85,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check hard-block` | no hit |
-| pages with a line in `content/reviews/pages.json` | 7 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| the longest and the shortest account of each page, by `wc -w` | at most 1.5 to 1 |
-| `npm run check:built`, on a page of the kinds A, B and C | the text card, no seal, no picture as decoration |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 7 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views` with the texts of this order | core 300 to 600 words; two accounts or more; the longest at most 1.5 times the shortest |
+| `npm run check:built` | passes |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

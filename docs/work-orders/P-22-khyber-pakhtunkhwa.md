@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B; it touches only the files of its own land |
+| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `site/addresses.lock` with all (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 80 to 100 accounts of places. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
@@ -23,9 +23,9 @@ The page “Khyber Pakhtunkhwa” at `/area/khyber-pakhtunkhwa/` tells this land
 
 - The record `area/khyber-pakhtunkhwa` in `data/area/schema-00.jsonl`; the places, monuments, events and routes whose land it is.
 - **Measured on 26 December 2026** with the outline of geoBoundaries over `index/wikidata/compact.jsonl.gz` and the check lists: 7,500 items with a position; 152 of the 1,000 best-known places and 56 sites of the check lists.
-- **Sources, in the order in which they are opened:** the gazetteers of Peshawar 1899 `in.ernet.dli.2015.35247`, Hazara 1908 `in.ernet.dli.2015.31463`, Bannu `gaz-bannu-district-1883` and Dera Ismail Khan `gaz-dera-ismail-khan-1883`; Stein in Upper Swat, `in.ernet.dli.2015.35509`; Olivieri 2022 on Swat (CC BY 4.0); the directorate's own page, `https://kparchaeology.gkp.pk/` (a link).
+- **Sources, in the order in which they are opened:** the gazetteers of Peshawar 1899 `in.ernet.dli.2015.35247`, Hazara 1908 `in.ernet.dli.2015.31463`, Bannu `gaz-bannu-district-1883` and Dera Ismail Khan `gaz-dera-ismail-khan-1883`; Stein in Upper Swat, `in.ernet.dli.2015.35509`; Olivieri 2022 on Swat (CC BY 4.0); the directorate's own page, `https://kparchaeology.gkp.pk/` (a link). A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/place/lahore.md`, `content/notes/place/lahore.json`, `data/place/selected-first-00.jsonl`.
-- **Files that this order writes:** `content/en/area/khyber-pakhtunkhwa.md` with its `.cites.json`; `content/notes/area/khyber-pakhtunkhwa.json`; the accounts and their notes. Nothing under `data/`.
+- **Files that this order writes:** `content/en/area/khyber-pakhtunkhwa.md` with its `.cites.json`; `content/notes/area/khyber-pakhtunkhwa.json`; the accounts and their notes. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -35,7 +35,7 @@ The page “Khyber Pakhtunkhwa” at `/area/khyber-pakhtunkhwa/` tells this land
 4. **Towns and nature that must have a page** (Q numbers read in the harvest): Peshawar Q1113311, Abbottabad Q170315, Mardan Q993859, Mingora Q31356, Chitral Q12126543, Kohat Q1195983, Dera Ismail Khan Q1249888, Charsadda Q1642808, Bannu Q806916, Mansehra Q2662991, the Swat River Q2372276, Terich Mir Q207132, the Khyber Pass Q191333, the Tarbela Dam Q1551258.
 5. **Sites and buildings that must have a page:** Takht-i-Bahi Q117623, Seri Bahlol Q1511531, the Mohabbat Khan Mosque Q2420356, Pushkalavati Q625407, Peshawar Museum Q1416493, Rehman Dheri Q4393874, Ranigat Q7293050, Jamal Garhi Q6127550, the Mansehra edicts Q6751573, Shahbaz Garhi Q7461477, Hund Q3695597, All Saints Church Q4729512, Barikot Ghundai Q100371614, Sanghao Q17113866, Akra Q6665783, Gorkhatri Q5586577, Bhamala Q18110458, Kalasha Dur Q48730555, Islamia College Q3695156. A name that has no record goes under “Not in the import”.
 6. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: places and routes. The account of a monument belongs to its age.
-7. **The pages of the ages** at `/area/khyber-pakhtunkhwa/<age>/`: open each of the fifteen, compare ten records with their sources for the right land and age, and repair in the settings of the importer.
+7. **The pages of the ages** at `/area/khyber-pakhtunkhwa/<age>/`: open each that the build made (an age without a record in this land has no page: its seal says “nothing recorded yet” and is no link), compare ten records with their sources for the right land and age. A wrong one is repaired as “A repair of a record” of this folder's README says: the row in the settings file, the import, and the changed records in the same pull request.
 8. The margin, the build, and the look at `/area/khyber-pakhtunkhwa/`: the last note leads to Islamabad. Read the page aloud once against its sources.
 
 ## Rules of this order
@@ -56,10 +56,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -w content/en/area/khyber-pakhtunkhwa.md` | 500 to 800 words |
-| `grep -o '{cite:' content/en/area/khyber-pakhtunkhwa.md` piped to `wc -l` | 8 or more |
-| the accounts in `content/en/` against the rows of this order in `docs/work-orders/accounts.md` | none missing |
-| the lists of steps 4 and 5 | each name has a page, or a reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words content/en/area/khyber-pakhtunkhwa.md` | 500 to 800; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited content/en/area/khyber-pakhtunkhwa.md` | 8 citations or more |
+| `python3 -I docs/work-orders/proof.py accounts P-22` | 0 missing or outside the form |
+| `python3 -I docs/work-orders/proof.py names P-22`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
+| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | empty, or the rows of the repair and the records that they changed |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
