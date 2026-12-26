@@ -1,0 +1,8 @@
+{
+ "about": "The marked words of the first page. Each explains a word of the museum's own.",
+ "notes": [
+  {"word": "Naqsh", "text": "The makers of this museum chose the word for its name. In the plan of the museum it stands for an imprint, a pattern, a mark that stays.", "source": "source/pakistan-museum", "loc": "the concept of the museum, section 1"},
+  {"word": "margin", "text": "The room beside the text. On a wide screen it stands at the side; on a telephone each part of it follows the text that it belongs to.", "source": "source/pakistan-museum", "loc": "the design of the museum, section 5"},
+  {"word": "seal", "text": "A small square mark that this museum draws for each of its ages, from plain lines. It is copied from no object.", "source": "source/pakistan-museum", "loc": "the concept of the museum, section 4"}
+ ]
+}
