@@ -90,12 +90,12 @@
   "reducedMotion": "every movement is replaced by an immediate change",
   "themes": {
     "light": {
-      "ground": "#E9E1C2",
+      "ground": "#E4DEC2",
       "link": "#981B33",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#E9E1C2",
+          "ground": "#E4DEC2",
           "text": [
             "#151413",
             "#4B4740",
@@ -114,7 +114,7 @@
         },
         {
           "name": "ground2",
-          "ground": "#E2D9BE",
+          "ground": "#D9D3B8",
           "text": [
             "#151413",
             "#4B4740",
@@ -132,13 +132,13 @@
             "#FFFFFF"
           ],
           "ui": [
-            "#E9E1C2"
+            "#E4DEC2"
           ]
         }
       ],
       "tokens": {
-        "ground": "#E9E1C2",
-        "ground2": "#E2D9BE",
+        "ground": "#E4DEC2",
+        "ground2": "#D9D3B8",
         "ink": "#151413",
         "ink2": "#4B4740",
         "rule": "#7D7662",
@@ -151,16 +151,16 @@
         "truckGreen": "#1E7A3C",
         "truckBlue": "#1D56B3",
         "truckOrange": "#B85A00",
-        "focus_on_accent": "#E9E1C2"
+        "focus_on_accent": "#E4DEC2"
       }
     },
     "dark": {
-      "ground": "#121110",
+      "ground": "#1D1B18",
       "link": "#F0909F",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#121110",
+          "ground": "#1D1B18",
           "text": [
             "#EDE6D0",
             "#B9B29D",
@@ -197,12 +197,12 @@
             "#161514"
           ],
           "ui": [
-            "#121110"
+            "#1D1B18"
           ]
         }
       ],
       "tokens": {
-        "ground": "#121110",
+        "ground": "#1D1B18",
         "ground2": "#2A1E20",
         "ink": "#EDE6D0",
         "ink2": "#B9B29D",
@@ -216,7 +216,7 @@
         "truckGreen": "#5FD08A",
         "truckBlue": "#7FB0FF",
         "truckOrange": "#FFC247",
-        "focus_on_accent": "#121110"
+        "focus_on_accent": "#1D1B18"
       }
     }
   }
