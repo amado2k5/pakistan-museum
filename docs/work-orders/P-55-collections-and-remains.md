@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-05; P-09; the answer to question 1 of the README for the order of the accounts |
+| Needs | P-05; P-09 |
 | May run beside | every other order of group B that touches other pages |
 | Model | Opus; both readers Opus |
 | Size | 5 pages and 2 cards; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row, section 5 and section 7 of the frames |
@@ -26,7 +26,7 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
 1. **The row “What was taken and what was divided: the finds of the Indus cities, the sculpture of Gandhara, the Koh-i-Noor; human remains from the Indus cemeteries; relics of the Buddha”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: G.
    - The agreed core is taken from: each holder's statement; the agreement on the division of collections in 1947; seizure and return records.
-   - Perspectives, in this order: Holder's statement; Official positions of Pakistan and India; Academic consensus.
+   - Perspectives, in this order: Holder's statement, in the agreed core; Academic consensus; Official positions of Pakistan and India.
    - The museum's own words: excavated, divided in 1947, exported, smuggled, seized, returned.
    - Left to those who use them: "gift" for a thing surrendered; "saved"; "discovered".
 
@@ -41,15 +41,15 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
 
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
-   | `event/the-division-of-the-finds-of-mohenjo-daro-in-1947`, “The division of the finds of Mohenjo-daro in 1947”: the example page of kind G | G, `modern` | `Official position of Pakistan`, `Official position of India`; `Academic consensus` | `place/mohenjo-daro` |
+   | `event/the-division-of-the-finds-of-mohenjo-daro-in-1947`, “The division of the finds of Mohenjo-daro in 1947”: the example page of kind G | G, `modern` | `Academic consensus`; `Official position of Pakistan`, `Official position of India` | `place/mohenjo-daro` |
    | `topic/the-sculpture-of-gandhara-abroad`, “The sculpture of Gandhara in museums abroad” | G, `modern` | the same | `monument/takht-i-bahi` |
-   | `object/the-koh-i-noor`, “The Koh-i-Noor” | G, `modern` | the official positions of Afghanistan, India, Iran and Pakistan, dated; `Academic consensus` | `monument/lahore-fort` |
-   | `topic/human-remains-from-the-indus-cemeteries`, “Human remains from the cemeteries of the Indus cities” | G, `modern` | `Official position of Pakistan`, `Official position of India`; `Academic consensus` | `place/harappa` |
-   | `topic/relics-of-the-buddha`, “Relics of the Buddha from Taxila and Peshawar” | G, `modern` | the same, and `As Buddhist tradition tells it` if the engine's order gives it a place | `place/taxila` |
+   | `object/the-koh-i-noor`, “The Koh-i-Noor” | G, `modern` | `Academic consensus`; the official positions of Afghanistan, India, Iran and Pakistan, dated | `monument/lahore-fort` |
+   | `topic/human-remains-from-the-indus-cemeteries`, “Human remains from the cemeteries of the Indus cities” | G, `modern` | `Academic consensus`; `Official position of Pakistan`, `Official position of India` | `place/harappa` |
+   | `topic/relics-of-the-buddha`, “Relics of the Buddha from Taxila and Peshawar” | G, `modern` | the same; what Buddhist tradition tells of the relics stands on the page of the Buddha in Gandhara (P-54a), and this page links to it | `place/taxila` |
 
-   **“Holder's statement”** is the first perspective of the row. It is no label of the closed list, and the engine has no form for it. It stands in the agreed core, attributed and dated: “The museum in <city> states: …”, as the engine's method says of kind G (“the provenance as the holder states it”).
+   **“Holder's statement”** is the first perspective of the row. It is no label. It stands in the agreed core, attributed and dated: “The museum in <city> states: …”, as the engine's method says of kind G (“the provenance as the holder states it”).
 
-   The row puts the official positions before the academic view; the engine's order `modern` puts the academic view first: question 1. Write the pages in the order of the row, keep them on their branch, and do not give them to the readers before the answer.
+   After the core comes the academic view, then the official positions, as the row and the engine's order `modern` have it.
 
 3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and place them in `cards` of `site/data/pages.json`:
 
@@ -57,8 +57,6 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
    |---|---|---|
    | `whose-is-the-koh-i-noor.json`, “Whose is the Koh-i-Noor” | the holder's statement, in `agreed`; the official positions of Afghanistan, India, Iran and Pakistan | `object/the-koh-i-noor` |
    | `where-the-dancing-girl-belongs.json`, “Where the Dancing Girl belongs” | the agreement on the division of 1947, in `agreed`; the official positions of India and Pakistan | the record of the Dancing Girl (Q17008494) and the page on the division |
-
-   A card has no order in the check: both can be written, read and published before the answer.
 
 4. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
 5. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.

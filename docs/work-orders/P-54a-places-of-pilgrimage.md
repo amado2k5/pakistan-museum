@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-09; for the four pages of kind E the answer to question 1 of the README |
+| Needs | P-09 |
 | May run beside | every other order of group B that touches other pages |
 | Model | Opus; both readers Opus |
 | Size | 7 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row; the shrine of Data Ganj Bakhsh at Lahore is done in the slice |
@@ -26,7 +26,7 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
 1. **The row “The Buddha in Gandhara; the saints of Lahore, Multan, Sehwan and Pakpattan; the birthplace of Guru Nanak; Hinglaj and Katas Raj”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: E.
    - The agreed core is taken from: what stands at the place, and since when it is attested.
-   - Perspectives, in this order: As each tradition tells it; Academic consensus on the texts and the sites.
+   - Perspectives, in this order: Academic consensus on the texts and the sites; As each tradition tells it.
    - The museum's own words: "is told", "pilgrims visit", "the inscription says".
    - Left to those who use them: "myth", "really", "proved", "idol".
 
@@ -48,15 +48,15 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
 
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
-   | `monument/gurdwara-janam-asthan`, “The birthplace of Guru Nanak at Nankana Sahib” (Q3695654): the example page of kind E | E, `ancient` | by the row: `As Sikh tradition tells it`; `Academic consensus` | `place/nankana-sahib` |
-   | `topic/the-buddha-in-gandhara`, “The Buddha in Gandhara” (the person: Q9441) | E, `ancient` | by the row: `As Buddhist tradition tells it`; `Academic consensus` | `monument/takht-i-bahi` |
-   | `monument/hinglaj-mata`, “Hinglaj” (Q2722882) | E, `ancient` | by the row: `As Hindu tradition tells it`; `Academic consensus` | `area/balochistan` |
-   | `monument/katas-raj`, “Katas Raj” (Q3629175) | E, `ancient` | by the row: `As Hindu tradition tells it`; `Academic consensus` | `area/punjab` |
+   | `monument/gurdwara-janam-asthan`, “The birthplace of Guru Nanak at Nankana Sahib” (Q3695654): the example page of kind E | E, `ancient` | `Academic consensus`; `As Sikh tradition tells it` | `place/nankana-sahib` |
+   | `topic/the-buddha-in-gandhara`, “The Buddha in Gandhara” (the person: Q9441) | E, `ancient` | `Academic consensus`; `As Buddhist tradition tells it` | `monument/takht-i-bahi` |
+   | `monument/hinglaj-mata`, “Hinglaj” (Q2722882) | E, `ancient` | `Academic consensus`; `As Hindu tradition tells it` | `area/balochistan` |
+   | `monument/katas-raj`, “Katas Raj” (Q3629175) | E, `ancient` | `Academic consensus`; `As Hindu tradition tells it` | `area/punjab` |
    | `monument/shrine-of-baha-ud-din-zakariya`, at Multan (Q39061227) | F, `islamic` | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `As Sufi tradition tells it` | `place/multan` |
    | `monument/shrine-of-lal-shahbaz-qalandar`, at Sehwan (Q28793115) | F, `islamic` | the same, and `As Shi'i tradition tells it`, `As Hindu tradition tells it` | `place/sehwan` |
    | `monument/shrine-of-baba-farid`, at Pakpattan (Q38251923) | F, `islamic` | the same as Multan, and `As Sikh tradition tells it` | `area/punjab` |
 
-   The three shrines follow the slice's page, which is kind F by section 7 of the frames. For the four pages of kind E the row puts the tradition first, and the engine's order `ancient` puts the academic view first: question 1. Until it is answered, write them in the order of the row, keep them on their own branch, and do not give them to the readers. The three shrines go first.
+   The three shrines follow the slice's page, which is kind F by section 7 of the frames. The four pages of kind E have the academic view first, then the tradition, as the row and the engine's order `ancient` have it.
 
 3. No tension card belongs to this order by section 5 of the frames.
 4. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.

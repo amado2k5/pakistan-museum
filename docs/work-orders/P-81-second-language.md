@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-63; question 5 of the README |
+| Needs | P-63; question 2 of the README |
 | May run beside | P-72; P-80 |
 | Model | Opus; the reader Opus, and a person who speaks the language if the founder names one |
 | Size | 10 pages and the strings of `site/strings/en.json` (counted with `grep -c '": "' site/strings/en.json` on the day) |
@@ -26,7 +26,7 @@ Ten pages can be read in a second language from end to end: words, direction, ty
 
 ## Steps
 
-1. Wait for the answer to question 5. Until then this order does not begin.
+1. Wait for the answer to question 2. Until then this order does not begin.
 2. Branch `wo/P-81-second-language` from `main`. Translate the strings. A string that is the exact wording of a document keeps its meaning word by word; the Kashmir note is given as a proposal with a literal back-translation in the pull request.
 3. Translate the ten texts from the English, sentence by sentence, with the same citations. Names come from the records' names in that language; a name that a record lacks stays in Latin letters. No name is made up.
 4. Set direction, typeface and line height by the design; numbers and dates in the form of that language; the Hijri year stays.

@@ -33,7 +33,7 @@ A reader can learn what Muslims of this land differ on, from the books of each s
 2. **The row “The Ahmadis”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: D and F.
    - The agreed core is taken from: The second amendment of 1974; the ordinance of 1984; court judgments.
-   - Perspectives, in this order: On the page about the community (D): Ahmadi account in the community's own words; Academic consensus; Official position of Pakistan. On the question on which Muslims differ (F): Sunni sources first; Academic consensus; Ahmadi account.
+   - Perspectives, in this order: On the page about the community (D): Ahmadi account in the community's own words; Academic consensus; the law of Pakistan stands in the agreed core, dated. On the question on which Muslims differ (F): Sunni sources first; Academic consensus; Ahmadi account.
    - The museum's own words: "the Ahmadiyya community"; "the constitution of Pakistan has classed Ahmadis as non-Muslims since 1974".
    - Left to those who use them: "Qadiani" and "Mirzai", which the law and some writers use and the community rejects; "sect"; "heretic".
 
@@ -49,11 +49,11 @@ A reader can learn what Muslims of this land differ on, from the books of each s
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
    | `topic/shii-and-sunni-in-pakistan`, “Shi'i and Sunni in this land” | F, `islamic` | `As Sunni tradition tells it`; `Academic consensus`; `As Shi'i tradition tells it` | `place/multan` |
-   | `topic/deobandi-barelvi-and-ahl-i-hadith`, “Deobandi, Barelvi and Ahl-i Hadith” | F, `islamic` | `As Sunni tradition tells it`, with each school under its own name inside the account; `Academic consensus`; one label for each school if question 4 adds them | `area/punjab` |
+   | `topic/deobandi-barelvi-and-ahl-i-hadith`, “Deobandi, Barelvi and Ahl-i Hadith” | F, `islamic` | `As Sunni tradition tells it`, with each school under its own name inside the account; `Academic consensus` | `area/punjab` |
    | `topic/the-sufi-shrines`, “The Sufi shrines, and what Muslims say about visiting them” | F, `islamic` | `As Sunni tradition tells it`; `Academic consensus`; `As Sufi tradition tells it`; `As Shi'i tradition tells it` | `area/sindh` |
    | `topic/the-question-on-the-ahmadis`, “The question on which Muslims and the Ahmadiyya community differ” | F, `islamic` | `As Sunni tradition tells it`; `Academic consensus`; `Ahmadi's own account` | `group/the-ahmadiyya-community` only when that page has no frame; else `area/punjab` |
 
-   The fourth page has the order Sunni sources, academic view, Ahmadi account, as the row of the frames and the engine's order `islamic` have it. If the row in your clone still puts the Ahmadi account second, merge `main`: the wording was corrected at the end of December 2026. The community's own page (P-30d, kind D) keeps the Ahmadi account first. A way out never leads to a framed page (the check stops it): use `area/punjab`.
+   The fourth page has the order Sunni sources, academic view, Ahmadi account, as the row of the frames and the engine's order `islamic` have it. The community's own page (P-30d, kind D) keeps the Ahmadi account first. A way out never leads to a framed page (the check stops it): use `area/punjab`.
 
 3. No tension card belongs to this order by section 5 of the frames.
 4. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.

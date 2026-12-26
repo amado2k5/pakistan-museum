@@ -30,7 +30,7 @@ Every place page shows where it lies, and the atlas shows the land with its rive
 
 1. Branch `wo/P-60-maps` from `main`. Count the harvest for the map's sources.
 2. Write `ingest/maps.json` as `contracts/maps.md` says: `frame` from `museum.json`; `zooms` [4, 12]; `detail_tiles` 6000; `osm` the extract; `units` the outline; `pairs` from `map.known` and five more, one in each land that has none; `overlays` empty; `notes`: the Kashmir note; `no_points` empty.
-3. **Borders.** Draw the coast, the rivers and the outlines of the seven lands as equals, in one weight. **The Line of Control is not drawn** until question 3 of the README is answered: the map shows the land of both parts without a line between them, and the note “The final status of Jammu and Kashmir has not been agreed” stands on the map itself, at every size. No other state's claim is drawn or coloured.
+3. **Borders.** Draw the coast, the rivers and the outlines of the seven lands as equals, in one weight. **The Line of Control is not drawn** until question 1 of the README is answered: the map shows the land of both parts without a line between them, and the note “The final status of Jammu and Kashmir has not been agreed” stands on the map itself, at every size. No other state's claim is drawn or coloured.
 4. The border with Afghanistan is drawn as the outline gives it; its name on the map is none. The note of P-51 explains the name “Durand Line”.
 5. Names on the map: from the records, in Latin letters and in Urdu. Neighbours have their plain names. Contested names follow `contested` of `ingest/places.json`.
 6. Run the builder in a plan, compare the number and weight of the tiles with the runbook's budget, then build. The still map `site/static/map-pakistan.svg` has at most 40,000 bytes.

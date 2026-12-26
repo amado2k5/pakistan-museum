@@ -33,9 +33,8 @@ Every record carries the flags that protect it, before anybody writes about it. 
 4. Read 200 records that have no flag, chosen as every n-th over all classes, and look for a prophet, a Companion, remains, the modern dead, a tie to a blocked organisation, and a living private person.
 5. Every picture that waits gets its look, and the import and the packing run again.
 6. Write `docs/work-orders/accounts.md` as “How the accounts are shared out” says: a table with record, label, class, age, land, importance, order. One order for each record. A record of two ages goes to the age of its beginning, a record of two lands to the first in the fixed order.
-7. Count, for each district, the ages that have records there: the table “districts and ages” in the pull request. It is the material for question 5 of the README.
-8. Write `docs/work-orders/missing.md` from `ingest/reports/missing.json`: for each class, how many records have no date, place, picture, licence or second source; for each age and each land, how many records there are; which rows of `index/must-not-miss/` have no record, and why. Send it to `ground-work` as one request.
-9. Second reader, repair in the settings, import again, check, build.
+7. Write `docs/work-orders/missing.md` from `ingest/reports/missing.json`: for each class, how many records have no date, place, picture, licence or second source; for each age and each land, how many records there are; which rows of `index/must-not-miss/` have no record, and why. Send it to `ground-work` as one request.
+8. Second reader, repair in the settings, import again, check, build.
 
 ## Rules of this order
 

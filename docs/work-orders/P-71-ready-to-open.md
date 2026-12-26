@@ -26,7 +26,7 @@ The founder gets one message with everything that is needed to open the museum: 
 
 ## Steps
 
-1. Branch `wo/P-71-ready-to-open` from `main`. Set the floors in `museum.json` from the real counts, each at 80% to 90% of what is there, never below the floor that stands there today without a reason. `min_nodes` comes from P-62.
+1. Branch `wo/P-71-ready-to-open` from `main`. Set the floors in `museum.json` from the real counts, each at 80% to 90% of what is there, and give a reason for each that becomes lower than it is today. The present `min_nodes`, 15000, is Egypt's number and not a target: take the proposal of P-62, compared with a new `graph:plan`.
 2. `node .engine/bin/museum.ts check:launch`. Repair each finding, or name the order that owes it and stop.
 3. The fresh reader walks the eight journeys on the built site, one by one, as the person that each describes, and writes where it was lost, what it did not understand and what it missed. Repair, and let the reader walk the failed ones again.
 4. Look that the folder `pakistan` is on the protected list of islam.museum's clean-up script. If it is not, write the line for the founder; do not edit.

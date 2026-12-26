@@ -31,7 +31,7 @@ The museum has its fifteen ages with their years, its seven lands, its holders a
 ## Steps
 
 1. Branch `wo/P-01-base-lists` from `main`. Get the engine as “The engine” of the README says.
-2. Put the 25 files of `ingest/own-manifest.jsonl` into `/Volumes/country-build/work/pakistan/own/`, each at its `local_path`. They were read for the slice on 26 December 2026 and are not in git. If the folder is empty, fetch each `source_url` again after reading the host's `robots.txt`, and compare the `sha256`. A file of Wikidata or of a Wikipedia revision page may have changed: then keep the new file, write its new hash and time into its line, and compare each value that `ingest/selected/first.json` takes from it.
+2. The 25 files that `ingest/own-manifest.jsonl` names are saved in `/Volumes/country-build/work/pakistan/own/`. Check them, and fetch nothing: each `local_path` is there and its `sha256` is that of the manifest (on 26 December 2026: 25 of 25). A file that is missing or differs is a question, not a new fetch.
 3. Write the fifteen rows of `chapters` in `schema/periods.json`, in this order, with `n` 1 to 15. The slice's row becomes `n` 12 and keeps its id. The years are read from the source that is named; a source that gives another year than the working span wins, and the difference goes into the pull request.
 
    | n | `id` | `label` | Where the first year is read | Where the last year is read |
@@ -58,7 +58,8 @@ The museum has its fifteen ages with their years, its seven lands, its holders a
 7. `schema/sources.json`: keep the slice's six and add one row for each `source` value of “Count the harvest”, for each holder of step 6 that has open data, and for the books of step 3. Each row has the licence words as the holder prints them. An article of the 13 hosts gets its own row with `lic` as its page states it; the class `unknown` of the manifest means that nothing is copied.
 8. Write the empty lists that the importers ask for: `schema/states.json` and `schema/caution.json`, each with `about` and an empty list. P-04 fills them.
 9. Send one message to `ground-work` with these requests: `manifests/harvest_manifest-index.jsonl` for the files of `index/` (the importers `places` and `wikidata` stop without it); an outline of the seven units under a licence that the engine opens (geoBoundaries' first level says “public domain” without a reason, and its second and third levels speak of the licence of the metadata alone); the rows for Pleiades, Natural Earth, Copernicus and ESA WorldCover; the extract of OpenStreetMap; the books of step 3.
-10. Run the step `base`: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Then `npm run check`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
+10. **Two repairs of the slice, through the import and never by hand in `data/`.** (a) Lahore Fort has importance 1 in `ingest/selected/first.json` and 2 in `data/monument/selected-first-00.jsonl`. The cause: the engine gives the first rank among persons, events and monuments only to the slugs of `schema/first-rank.json` (`tools/ingest/lib/rank.ts`), and the museum has no such file. Write it with `about`, `person` [], `event` [] and `monument` ["lahore-fort"]; the import of step 11 then writes 1. (b) The note in `data/area/schema-00.jsonl` says that an area is “a natural and historical region, not an administrative one”, which is false here. The sentence stands in the engine, `tools/ingest/base.ts`, for every museum. Look whether your engine still has it; if so, open an issue in `amado2k5/museum-engine` that asks for the note from the museum's `schema/areas.json`, and write a row for `engine` into `docs/work-orders/QUESTIONS.md`.
+11. Run the step `base`: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Then `npm run check`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
 
 ## Rules of this order
 
@@ -79,7 +80,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node -e "console.log(JSON.parse(require('fs').readFileSync('schema/periods.json')).chapters.length)"` | 15 |
 | `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl` | 15, 7 and 15 lines |
-| `ls /Volumes/country-build/work/pakistan/own -R` against the 25 `local_path` values | 25 files |
+| the 25 `local_path` and `sha256` values of `ingest/own-manifest.jsonl` against `/Volumes/country-build/work/pakistan/own/` | 25 of 25 |
+| `grep -c '"imp":1' data/monument/selected-first-00.jsonl` | 1: Lahore Fort |
 | `npm run check` | passes |
 | `npm run build`, then `npm run check:built` | both pass; `/age/` lists fifteen ages |
 

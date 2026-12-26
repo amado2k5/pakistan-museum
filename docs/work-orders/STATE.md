@@ -43,6 +43,9 @@ The last column holds the numbers of “Hand back” in one line.
 | P-31 | open | | |
 | P-32 | open | | |
 | P-40 | open | | |
+| P-40a | open | | |
+| P-40b | open | | |
+| P-40c | open | | |
 | P-50a | open | | |
 | P-50b | open | | |
 | P-51 | open | | |

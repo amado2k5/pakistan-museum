@@ -1,6 +1,6 @@
 # The work orders of Naqsh, the museum of Pakistan
 
-This folder holds 57 work orders that turn the thin slice into the whole museum: 9 for its foundation (A), 43 for its content (B)
+This folder holds 60 work orders that turn the thin slice into the whole museum: 9 for its foundation (A), 46 for its content (B)
 and 5 for the opening and after it (C). Whoever takes an order needs that order, this file, and the documents that the order names, and nothing else.
 
 The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
@@ -50,16 +50,19 @@ wording stands in the head of each order.
 | P-30d | [Christian, Parsi, Ahmadi, Twelver Shi'i and Ismaili](P-30d-faiths-of-the-land.md) | P-09 | every other order of group B; it touches only the files of its own groups | Opus; both readers Opus | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
 | P-31 | [Scripts and languages](P-31-scripts-and-languages.md) | P-08 | every other order of group B | Opus for the texts; Sonnet for the records | no | 11 languages and 7 scripts: 17 new pages, because Urdu is done. Counted from the concept, … |
 | P-32 | [Verse](P-32-verse.md) | P-08, P-31 | every other order of group B | Opus; the reader Opus | yes | the number of rows of `docs/work-orders/free-verse.md`, which P-08 makes. Four pairs of books … |
-| P-40 | [Stories](P-40-stories.md) | P-09, question 2 | every other order of group B | Opus; the reader Opus | yes | 1 story now and a list of candidates; the floor of `museum.json` is 20 stories. After the … |
+| P-40 | [Stories: the first walk, and the choice of the next nineteen](P-40-stories.md) | P-09, P-07 | every other order of group B | Opus | no | 1 story and a list of 30 candidates; the floor of `museum.json` is 20 stories, so 19 are chosen |
+| P-40a | [Stories 1 to 6](P-40a-stories-1-to-6.md) | P-40 | every other order of group B, the other two orders of stories among them | Opus | no | Six stories of 600 to 1,200 words, each with five to eight parts |
+| P-40b | [Stories 7 to 12](P-40b-stories-7-to-12.md) | P-40 | every other order of group B, the other two orders of stories among them | Opus | no | Six stories of 600 to 1,200 words, each with five to eight parts |
+| P-40c | [Stories 13 to 19](P-40c-stories-13-to-19.md) | P-40 | every other order of group B, the other two orders of stories among them | Opus | no | Seven stories of 600 to 1,200 words, each with five to eight parts |
 | P-50a | [1947 and 1971](P-50a-1947-and-1971.md) | P-09 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 3 pages and 2 cards; the core of each page 400 to 600 words, each account 100 to 200 words. … |
 | P-50b | [Military rule, Karachi, and the laws on blasphemy](P-50b-military-rule-karachi-and-the-laws-on-blasphemy.md) | P-09 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 5 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
 | P-51 | [Jammu and Kashmir, the princely states, and the frontier](P-51-kashmir-the-states-and-the-frontier.md) | P-09 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 4 pages and 1 card; the core of each 400 to 600 words, each account 100 to 200 words. Counted … |
 | P-52 | [The wars since 1979, the attacks since 2001, and Balochistan since 1948](P-52-wars-and-attacks-since-1979.md) | P-09 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 4 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
-| P-53 | [Peoples for whom the museum has no label yet](P-53-peoples-without-a-label.md) | P-30a, P-30b, P-30c, P-30d, question 4 | every other order of group B | Opus; the reader Opus | yes | estimated: 10 to 20 peoples; the list of step 1 gives the number |
-| P-54a | [The Buddha in Gandhara, and the places of pilgrimage](P-54a-places-of-pilgrimage.md) | P-09, question 1 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 7 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
+| P-53 | [Peoples for whom the museum has no label yet](P-53-peoples-without-a-label.md) | P-30a, P-30b, P-30c, P-30d | every other order of group B | Opus; both readers Opus | yes | estimated: 10 to 20 peoples as records, and a page for each that has a published source of its … |
+| P-54a | [The Buddha in Gandhara, and the places of pilgrimage](P-54a-places-of-pilgrimage.md) | P-09 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 7 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
 | P-54b | [Sindh in 711 and 712, Mahmud of Ghazni, Aurangzeb, Ranjit Singh](P-54b-rulers-whose-memory-is-divided.md) | P-09 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 4 pages and 2 cards; the core of each 400 to 600 words, each account 100 to 200 words. Counted … |
 | P-54c | [Shi'i and Sunni, the schools, the shrines, and the question on the Ahmadis](P-54c-schools-shrines-and-the-question-on-the-ahmadis.md) | P-09, P-30d | every other order of group B that touches other pages | Opus; both readers Opus | yes | 4 pages; the core of each 300 to 500 words, each account 100 to 200 words. Counted from the … |
-| P-55 | [What was taken and what was divided](P-55-collections-and-remains.md) | P-05, P-09, question 1 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 5 pages and 2 cards; the core of each 300 to 600 words, each account 100 to 200 words. Counted … |
+| P-55 | [What was taken and what was divided](P-55-collections-and-remains.md) | P-05, P-09 | every other order of group B that touches other pages | Opus; both readers Opus | yes | 5 pages and 2 cards; the core of each 300 to 600 words, each account 100 to 200 words. Counted … |
 | P-60 | [The maps](P-60-maps.md) | P-02, E-09, outline, extract, terrain | every order of groups A and B after P-02 | Sonnet | no | frame `[60.5, 23.5, 78, 37.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from … |
 | P-61 | [Search](P-61-search.md) | P-09, P-31 | every other order of groups A and B | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of 200 … |
 | P-62 | [The graph](P-62-graph.md) | P-09 | every other order of groups A and B | Haiku | no | the number of records after P-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 … |
@@ -69,7 +72,7 @@ wording stands in the head of each order.
 | P-71 | [Ready to open](P-71-ready-to-open.md) | P-70 | nothing | Sonnet; the reader Opus | yes | 8 journeys, 5 workflows, one list of launch checks |
 | P-72 | [After the founder's first deploy](P-72-after-the-first-deploy.md) | P-71, the founder's first deploy | P-81 | Sonnet | no | one deploy; a second one of at most 50 changed files |
 | P-80 | [The final import](P-80-final-import.md) | P-09, `private:check`, the state FINAL | P-70 to P-72 wait for it when it starts first; else nothing | Sonnet; Opus for the looks and the reader | yes | the difference between the count of that day and the counts in the pull requests of P-02 to … |
-| P-81 | [A second language, proved on ten pages](P-81-second-language.md) | P-63, question 5 | P-72; P-80 | Opus; the reader Opus, and a person who speaks the language … | yes | 10 pages and the strings of `site/strings/en.json` (counted with `grep -c '": "' … |
+| P-81 | [A second language, proved on ten pages](P-81-second-language.md) | P-63, question 2 | P-72; P-80 | Opus; the reader Opus, and a person who speaks the language … | yes | 10 pages and the strings of `site/strings/en.json` (counted with `grep -c '": "' … |
 
 ## What can run at the same time
 
@@ -82,25 +85,24 @@ wording stands in the head of each order.
   before the pull request.
 - **Good first orders of group B:** P-19b (the slice is its base), P-24 and P-26 (the most records), P-12, P-30a (the example page of kind D), P-51 (its words
   stand on two lands and every map), P-31.
-- **Best after others:** P-18 after P-54b, P-19e after P-50a to P-52, P-54c after P-30d, P-63 after all ages and lands, P-64 after P-60.
+- **Best after others:** P-18 after P-54b, P-19e after P-50a to P-52, P-54c after P-30d, P-40a to P-40c after P-40, P-63 after all ages and lands, P-64 after P-60.
 - **P-70, P-71 and P-72 stand at the end, one after the other.** P-80 runs whenever the harvest is FINAL, but not while P-70 or P-71 is open.
 - **The machine is shared:** one full build or one import at a time on it. Writing and reading can go on beside.
 
 ## Open for the founder
 
-The founder's decisions of 26 December 2026 (E25 in the engine) are not asked again; the seven sentences of section 4 of the frames are among them. Until
-an answer is there, the stricter reading holds, as each row says.
+Three questions. The founder's decisions of 26 December 2026 (E25 in the engine) are not asked again; the seven sentences of section 4 of the frames are among them.
+Until an answer is there, the stricter reading holds, as each row says.
 
 | No. | Question | Answers to choose from | Waits | Until the answer |
 |---|---|---|---|---|
-| 1 | For three rows of the frames the order of the accounts, or one label, is another than the order that the engine's check asks for (“Where a row and the engine's check differ”). Which one holds? | (a) The row: the engine gets the orders and the label. (b) The engine: the three rows are changed. (c) The row for pages of faith (kind E, and the third account on the Ahmadiyya community's own page), the engine for collections (kind G). | P-30d (one page), P-54a (four), P-55 (five) | The pages are written in the order of the row and stay on their branch: not read by the readers, not published. |
-| 2 | Which stories does the museum tell? The floor is 20; the documents name one. | (a) The founder chooses 19 from the 30 candidates of P-40. (b) The 19 with the best sources, at least one for each age and two for each land. (c) A lower floor for the opening, for example 10. | P-40, after its first part; P-71 | One story, “A walk through Mughal Lahore”. No other is written or announced. |
-| 3 | The frames say that every map draws the Line of Control as the UN draws it. The harvest has no UN geodata with clear terms. From which source is the line drawn? | (a) From the UN's own geodata, after its terms are cleared in writing. (b) From the public-domain boundary data of the United States Department of State, compared with the UN's map. (c) No line, for good: the note alone. | P-60 | No line is drawn. The note “The final status of Jammu and Kashmir has not been agreed” stands on every map. |
-| 4 | The closed list of labels names 20 communities. The data show more: Brahui, Balti, Burusho, Shina speakers, Kho, Gujjar, Kohistani, Zikri, Noorbakhshi, and the schools Deobandi, Barelvi and Ahl-i Hadith. Do they get labels of their own? | (a) Yes, each that has a published source of its own. (b) Only the peoples, not the schools and faiths. (c) No: they stay names in a list. | P-53, second part; P-54c, for the schools | Records with a name and sources, and the sentence “Its page is not written yet.” The schools stand by name inside the Sunni account. |
-| 5 | Which language comes first after English? The concept names none. | (a) Urdu. (b) Punjabi or Sindhi, the languages that most people of the land speak at home. (c) None before the museum has been open for some months. | P-81 | English alone; every name in its own tongues. |
-| 6 | Do the districts get a row of seals of their own, as the towns have? The concept leaves it to the counts. | (a) Every district with records of three ages or more. (b) Only the towns and the lands. | P-02's district pages; P-63 | No row on a district's page. P-09 gives the count of ages by district. |
-| 7 | The books of 1931, Marshall's three volumes on Mohenjo-daro and Stein's Gedrosia, become free in the United States on 1 January 2027. By life and 70 years Marshall's stay closed elsewhere to the end of 2028. Is the date in the United States enough? | (a) Yes, from 1 January 2027. (b) Text yes, plates only after 2028. (c) No, only after 2028. | P-11, P-12, P-25, P-55: nothing stops | Read and cite. No plate and no page is copied. |
-| 8 | The ground work asks: may the manuscripts of the Qasimiyya Library (Sindh) be shown now, although the public-domain mark is only the uploader's, and may the editors of gandhari.org be asked for permission to show some inscriptions as text? | (a) Write to both first. (b) Write to gandhari.org, and leave the library's pages out. (c) Neither. | P-08; P-31 | Both are links only. Nobody writes to anybody. |
+| 1 | The frames say that every map draws the Line of Control as the UN draws it. The harvest has no UN geodata with clear terms. From which source is the line drawn? | (a) From the UN's own geodata, after its terms are cleared in writing. (b) From the public-domain boundary data of the United States Department of State, compared with the UN's map. (c) No line, for good: the note alone. | P-60, for the line only | No line is drawn. The note “The final status of Jammu and Kashmir has not been agreed” stands on every map. |
+| 2 | Which language comes first after English? The concept names none. | (a) Urdu: the lead's advice. (b) Punjabi or Sindhi. (c) None before the museum has been open for some months. | P-81 | English alone; every name in its own tongues. |
+| 3 | The ground work asks: may the manuscripts of the Qasimiyya Library (Sindh) be shown, although the public-domain mark is only the uploader's, and may the editors of gandhari.org be asked for permission to show some inscriptions as text? Any contact with an institution or a person is the founder's. | (a) The founder writes to both. (b) The founder writes to gandhari.org, and the library's pages stay out. (c) Neither. | nothing; P-08 and P-31 go on | Both are links only. Nobody writes to anybody. |
+
+**Settled on 26 December 2026 by the lead, and written into the orders:** the order of the accounts for the kinds D, E, F and G, as the rows of the frames now have it;
+the stories are chosen by count (P-40); a people with a published source of its own gets a label, a school or the faiths Zikri and Noorbakhshi do not (P-53); the row of
+seals stands on towns and lands only; from the books of 1931, Marshall's on Mohenjo-daro and Stein's Gedrosia, no plate and no page is copied before 2029.
 
 ## Passages that several orders share
 
@@ -117,8 +119,8 @@ git -C ../engine checkout <the commit that holds the engine orders which your or
 ln -s ../engine .engine
 ```
 
-`.engine` is ignored by git. When a version exists, P-01 or the order that needs it first writes it into `engine.ref` and its commit into
-`engine.sha`, and `npm run engine` is used from then on. `museum <command>` in an order means `node .engine/bin/museum.ts <command>`.
+`.engine` is ignored by git. The pin in `museum.json` (`engine.ref`, `engine.sha`) is moved by the lead for all museums together: no order changes it. Once it names a
+version, `npm run engine` is used. `museum <command>` in an order means `node .engine/bin/museum.ts <command>`.
 
 Two commands were not in the engine's `main` on 26 December 2026: `private:check` and `flags:lock` (pull request 30, open). An order whose head names one of
 them waits for it. An order after P-09 that imports runs both.
@@ -266,7 +268,7 @@ records of importance 2 with the most language editions of Wikipedia (`floors.co
 | Record | Order |
 |---|---|
 | a subject of `docs/engineering/05-editorial-frames.md`, section 2 | the frame's order, P-50a to P-55 |
-| `group` of the kinds people, community and faith | P-30a to P-30d, P-53 |
+| `group` of the kinds people, community and faith | P-30a to P-30d; P-53 for a people that these four do not name |
 | `topic` of the kinds language and script | P-31 |
 | `area`, `place`, `route` | the order of its land, P-20 to P-26 |
 | every other record | the order of its age, P-10 to P-19e |
@@ -345,22 +347,9 @@ The orders P-30a to P-30d and P-50a to P-55 make pages of type 20 (`docs/enginee
 12. A page of the kinds A, B or C is quiet: the text card, no seal, no colour, no movement, no picture as decoration. A page of
     the kinds D to G has the same blocks in the museum's usual frame.
 
-### Where a row and the engine's check differ
+### The readings of a tension card
 
-`check frames` of the engine knows the orders of its `schema/perspectives.json`. Read on 26 December 2026, three rows of the frames ask for
-another order or another label:
-
-| Row of the frames | What the row asks for | What the engine's order does |
-|---|---|---|
-| The Buddha, Nanak, Hinglaj, Katas Raj (kind E) | the tradition, then the academic view | `ancient`: the academic view first |
-| The Ahmadis, the community's own page (part D) | a third account, the official position of Pakistan | `strand`: no place for an official position |
-| What was taken and what was divided (kind G) | the holder's statement, the official positions, the academic view | `modern`: the academic view before the official positions; no label “Holder's statement” |
-
-This is question 1 of “Open for the founder”. **Until the answer, the stricter reading holds:** the page is written in the order of the
-row, stays on its own branch, is not given to the readers and is not published. Nobody changes a row, a label or the engine's list. All other
-pages of the order go on.
-
-**Cards.** The check of a card wants each reading under a label of the closed list, and asks for no order. What section 5 of the frames
+The check of a card wants each reading under a label of the closed list, and asks for no order. What section 5 of the frames
 calls “the text of the speech”, “the early chronicles”, “the Persian chronicles of Lahore”, “the agreement on the division of 1947” or
 “Holder's statement” is no label: it stands in `agreed`, attributed and dated. A count stands under the label of who counted. A
 proposed reading of the Indus signs stands under `Academic debate`.

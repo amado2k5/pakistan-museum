@@ -41,7 +41,7 @@ Every book, article and inscription that a page cites has its own page: title, a
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
 - A source whose title or address the hard block catches has no record and is not cited.
-- Read and cite only, no copy of text or picture: Marshall's Mohenjo-daro volumes and Stein's Gedrosia, all of 1931 (question 4 of the README); the manuscripts of the Qasimiyya Library, whose mark is the uploader's; every licence with NC or ND; an Arabic, Persian or Urdu book of 1931 or later.
+- Read and cite only, no copy of text or picture: Marshall's Mohenjo-daro volumes and Stein's Gedrosia, all of 1931: no plate and no page is copied before 2029 (decided on 26 December 2026); the manuscripts of the Qasimiyya Library, whose mark is the uploader's; every licence with NC or ND; an Arabic, Persian or Urdu book of 1931 or later.
 - A transcription by a third party is a citation only. “CC BY-IGO” without a version is a link only.
 - The text of the Qur'an is never typed. The text of the Guru Granth Sahib and of the Risalo is taken only from a source whose licence covers the text itself.
 

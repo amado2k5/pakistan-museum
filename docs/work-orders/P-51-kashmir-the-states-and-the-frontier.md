@@ -66,9 +66,9 @@ The status of Jammu and Kashmir, the accession of the princely states and the bo
 
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
-   | `whose-is-jammu-and-kashmir.json`, “Whose is Jammu and Kashmir” | `Finding of the UN Security Council`; the official positions of India and Pakistan; the Kashmiri accounts | both pages on Kashmir |
+   | `whose-is-jammu-and-kashmir.json`, “Whose is Jammu and Kashmir” | `Finding of the UN Security Council`; the official positions of China, India and Pakistan; the Kashmiri accounts | both pages on Kashmir |
 
-   The row of the card names India and Pakistan; the row of the subject names China, India and Pakistan. The method (section 4) gives one subject one order: the card carries `Official position of China` too, before India's, when a source of it has been read, and otherwise says in `open` that China's is missing.
+   When no source of China's own has been read, the card leaves the label out and says so in `open`.
 
 4. Read `/area/gilgit-baltistan/` and `/area/azad-jammu-and-kashmir/`, their ages and their towns: the note stands on each, and no page says more about the status than the row does. Repair what P-20 and P-21 wrote.
 5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.

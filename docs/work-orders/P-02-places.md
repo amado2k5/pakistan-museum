@@ -30,7 +30,7 @@ The museum has the towns, villages, rivers, mountains and ancient sites of Pakis
 ## Steps
 
 1. Read the state of the harvest. If `manifests/harvest_manifest-index.jsonl` is not there, stop: the importer needs it.
-2. Raise `engine.ref` and `engine.sha` in `museum.json` to the engine's first version that holds E-01, and run `npm run engine`.
+2. Get the engine as “The engine” of this folder's README says, and look that it holds E-01. The pin in `museum.json` is not touched here: it is moved for all museums together.
 3. Write `ingest/places.json`: `v` 1; `floor` "A"; `max_records` 20000; `expect` {"records": the number of the first plan, "within": 0.15}; `nature_wikipedias` 5; `pleiades_only` true once Pleiades has a line, else false; `join_km` {"pleiades":25,"thurayya":10,"same_name":3}; `units` null; `name_languages` as in step 4; `hold_types`, `keep`, `leave_out` empty; `contested` [].
 4. `name_languages`: `en` Latn; `ur` Arab; `pnb` Arab; `pa` Guru; `sd` Arab and Deva; `ps` Arab; `bal`, `bcc`, `bgn` Arab; `ks` Arab and Deva; `skr` Arab; `brh` Arab and Latn; `fa` Arab; `ar` Arab; `khw` Arab; `sa` Deva; `grc` Grek. Labels in the harvest: ur 32,184, pnb 7,022, fa 6,755, ar 6,545, sd 4,185, pa 4,166, skr 2,614, ps 1,576, ks 1,178, sa 422, brh 151, bgn 27, bcc 16, khw 10 (`index/wikidata/compact-summary.json`). `hi` and `bn` are not kept: they are not languages of the names in the concept, section 6.
 5. Write the museum's rows of `schema/wikidata-types.json` for division, district, tehsil and union council, from the list of types in the report of the first plan. Add the levels `division`, `district` and `tehsil` to `schema/admin.json`, with their ranks below `province` and `territory`, and the units themselves with the unit of the land that holds each.
@@ -46,7 +46,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - The records of Gilgit-Baltistan and of Azad Jammu and Kashmir carry the Kashmir note. No place across the Line of Control becomes a place of Pakistan; it may be a neighbour with `own` or a point of a route.
 - Places of today's Bangladesh are out (the ground work's decision). East Pakistan is told in P-19e and P-50a.
-- A district page shows no row of seals until question 5 of the README is answered.
+- The row of seals stands on the pages of towns and lands only. A district's page has none (decided on 26 December 2026).
 - No name is written from memory, in any script.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:

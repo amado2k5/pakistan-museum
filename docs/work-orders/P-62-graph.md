@@ -6,7 +6,7 @@
 | Needs | P-09 |
 | May run beside | every other order of groups A and B |
 | Model | Haiku |
-| Size | the number of records after P-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). `min_nodes` 15000 in `museum.json` is a number of another museum: this order sets the right one |
+| Size | the number of records after P-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). `min_nodes` 15000 in `museum.json` is an old number of the museum of Egypt and no target; P-71 sets the floors |
 | Second reader | no |
 
 ## Goal
@@ -28,7 +28,7 @@ The connections of the museum fit into the graph database with room to spare, an
 
 1. Branch `wo/P-62-graph` from `main`. `node .engine/bin/museum.ts graph:plan --summary "$MUSEUM_WORK/graph.md"`. Write down nodes, relations and the largest classes.
 2. If a number is above 85%: leave out of the projection first the villages without a relation of their own beyond `in_area`, then the works without a page, through `schema/graph.json`. Plan again.
-3. Set `floors.min_nodes` to 80% of the planned nodes, rounded down to a thousand.
+3. Write the planned numbers into `docs/work-orders/STATE.md` as the proposal for `floors.min_nodes`: 80% of the planned nodes, rounded down to a thousand. `museum.json` is not changed here: P-71 sets the floors.
 4. Choose twelve pairs for `between` in `site/data/pages.json`: records that a visitor would think far apart, of different ages and lands, with a path of three to six steps. No pair has a page under a frame at an end. Read each path aloud: every step is a true sentence with a source.
 5. Check, build, look at `/between/` with and without scripts.
 
@@ -48,7 +48,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `node .engine/bin/museum.ts graph:plan` | at most 144,500 nodes and 289,000 relations |
-| `floors.min_nodes` | 80% of the plan, and the pull request names both numbers |
+| the line of P-62 in `docs/work-orders/STATE.md` | the planned nodes and relations, and the proposal for `floors.min_nodes` |
 | the twelve pairs | each has a path in the built site |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 

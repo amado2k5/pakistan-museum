@@ -16,7 +16,7 @@ The page “Gilgit-Baltistan” at `/area/gilgit-baltistan/` tells this land wit
 ## Read
 
 - “A land”, “A text and its citations”, “How the accounts are shared out” and “The proof of a content order” of this folder's README: they give the shape of everything that this order makes.
-- `docs/engineering/03-information-architecture.md`, sections 1.1, 2.2, 2.9, 2.10, 2.11 and 4.1. Where it writes `/place/<land>/`, decision D13 of `docs/engineering/decisions.md` stands: `/area/<slug>/`.
+- `docs/engineering/03-information-architecture.md`, sections 1.1, 2.2, 2.9, 2.10, 2.11 and 4.1. A land stands at `/area/<slug>/` (decision D13 of `docs/engineering/decisions.md`).
 - This order's part of `docs/work-orders/accounts.md` and of `docs/work-orders/books-by-order.md`.
 - “The Kashmir note” of this folder's README; `docs/engineering/05-editorial-frames.md`, the row “Jammu and Kashmir”.
 
