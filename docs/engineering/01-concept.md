@@ -4,7 +4,7 @@
 rules. The charter of the eight museums is `docs/engineering/07-eight-designs.md` in `amado2k5/museum-engine`; this
 museum must stay apart from the other seven and from Egypt and Morocco as that charter says.
 
-The harvest for Pakistan has not started (`/Volumes/LaCie/country-museums/HARVEST-STATUS.md`). This concept is
+For the state of the harvest, see `/Volumes/LaCie/country-museums/HARVEST-STATUS.md`. This concept is
 written from general knowledge and the founder's decisions. It states no fact for a page. Section 11 names the
 choices that wait for the material.
 
@@ -37,7 +37,7 @@ and opens a note where a word asks for one.
 |---|---|---|
 | The first page (home) | `/` | A short text about the land. Around it, in the margin: the seals of the ages, the provinces and territories, and the field "Type a name". |
 | An age | `/age/<slug>/` | The text of one age. Its seal stands at the head. |
-| A province or territory | `/place/<slug>/` | A land with its languages, its places, and the row of seals of its ages. |
+| A province or territory | `/area/<slug>/` | A land with its languages, its places, and the row of seals of its ages. |
 | A place | `/place/<slug>/` | A city, a town, a village, a site. |
 | A language | `/tongue/<slug>/` | One language of the land: where it is spoken, how it is written, its poets, its words for the things of this museum. |
 | An object | `/object/<slug>/` | The thing, where it was made or found, and where it is kept. |

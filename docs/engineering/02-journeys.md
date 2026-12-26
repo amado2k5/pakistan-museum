@@ -47,7 +47,7 @@ its age. A marked word is an ordinary link.
 - A link to a note (`#note-<n>`) opens the page at that note. With scripts the note stands open beside its word.
   Without scripts the page opens at the note in the list at the foot, with the link "Back to the word".
 - A link to an age at a place (`/place/<slug>/#<age>`) opens the page at that part of the text.
-- A link to a name that was looked up (`/search/?q=<name>`) shows the answer for that name. Without scripts it shows
+- A link to a name that was looked up (`/search/#q=<name>`) shows the answer for that name. Without scripts it shows
   the names from A to Z.
 - If the address leads nowhere, the visitor gets the page for a wrong address, with the field and the header words.
 
@@ -164,7 +164,7 @@ at a shared link to a place.
 
 1. `/`: writes the name of the place in the field **Type a name**, as the family says it, and presses **Look it
    up**.
-2. `/search/?q=<name>`: chooses the right one. Each row names the district and the province, because many places
+2. `/search/#q=<name>`: chooses the right one. Each row names the district and the province, because many places
    share a name.
 3. `/place/<slug>/`: reads the older names, each with its language, its script and its source.
 4. `/place/<slug>/`: reads the row of seals and presses the one for the years in which the family lived there.
@@ -205,12 +205,12 @@ without a link, and says "Its page is not written yet."
 **Who.** A person who types the name of `<a village>`. **Arrives at** the first page or at `/search/`.
 
 1. `/`: writes the name in **Type a name**, in any spelling or script that they use, and presses **Look it up**.
-2. `/search/?q=<name>`: chooses the village by its district.
+2. `/search/#q=<name>`: chooses the village by its district.
 3. `/place/<slug>/`: sees the name in its own languages.
 4. `/place/<slug>/`: reads the row of seals. For a small place most are empty, and each says "nothing recorded yet".
 5. `/place/<slug>/`: looks at "Near here" for the nearest places and monuments with a page.
 6. `/place/<slug>/`: goes up to the district or the land through the head line.
-7. `/place/<land>/`: sees the languages, the places and the seals of the land, and follows **The last note**.
+7. `/area/<land>/`: sees the languages, the places and the seals of the land, and follows **The last note**.
 
 **Leaves with** their own place on a page of the same form as a great city, and a clear view of what is missing.
 
@@ -329,10 +329,11 @@ and it never stands among the "start here" choices of a landing page.
 **What the page does not show.** No photograph of the dead, the wounded or the detained, the trains and camps
 included. No picture as decoration. No preview card with a picture. No verdict.
 
-**Where an armed group took part.** The page says "an armed group" or "militants", or "armed Baloch groups" where
-the frame gives those words. It says what was done, where, when and to whom. The museum's one public sentence about
-this stands on `/about/method/`: "This museum does not name armed groups of the modern period that an official list
-holds. It tells what was done, where, when and to whom."
+**Where an armed group took part.** The page says "an armed group" or "militants", or "armed Baloch groups" where the
+frame gives those words. It says what was done, where, when and to whom. The museum's one public sentence about this
+stands on `/about/method/`: "This museum names an armed group of the modern period only if it became a government, an
+army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations
+holds it. For every other group it tells what was done, where, when and to whom."
 
 **How they leave.** Three ways, and none is a jump. The way out leads to the page of the place, where all its ages
 stand. The head line leads to the land or the age. The header is the same as on every page. The visitor is never
@@ -384,7 +385,7 @@ to the museum's own page by a permanent redirect.
 - **No account.** Nothing is kept behind a sign-in.
 - **No cookie banner.** The museum sets no cookies, so it has nothing to ask.
 - **No tracking.** The browser itself looks up what a visitor types. The typed name stands in the address of the
-  page (`/search/?q=<name>`), and the museum makes no list of such names. The two names chosen on `/between/` go to
+  page (`/search/#q=<name>`), and the museum makes no list of such names. The two names chosen on `/between/` go to
   the museum's own graph service, and the page says so. The theme is stored on the device alone.
 - **No AI at run time.** Texts are written and checked before they are published. The page says who wrote them, and
   "How the pages are written" says that AI agents built the museum under the direction of the founder of islam.museum.
