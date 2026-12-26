@@ -8,8 +8,8 @@ Balochistan are told as labelled perspectives from UN, academic and official sou
 labelled and no verdict.
 
 No sentence in this document is a fact for a page. Every date and number on a page comes from a cited source.
-Pakistan's harvest has not started (`HARVEST-STATUS.md`), so the sources below are kinds of source. The work orders
-name the documents once they are in the manifests.
+The sources below are kinds of source; the work orders name the documents once they are in the manifests. For the
+state of the harvest, see `/Volumes/LaCie/country-museums/HARVEST-STATUS.md`.
 
 In this museum the text stands in the middle and the commentary stands around it (the concept, section 1). On a
 framed page the agreed core is the text, and each perspective is a note in the margin with its label. No note is
@@ -98,7 +98,7 @@ The founder saw these forms on 26 December 2026 and kept them. No question is op
 |---|---|
 | How many died in 1947, and how many in 1971 | each count with who counted and how |
 | What Jinnah meant on 11 August 1947 | the text of the speech; Academic debate; Official position of Pakistan, dated |
-| Whose is Jammu and Kashmir | Findings of the Security Council; Official positions of India and Pakistan; Kashmiri accounts |
+| Whose is Jammu and Kashmir | Findings of the Security Council; Official positions of China, India and Pakistan; Kashmiri accounts |
 | Sindh in 711 and 712: whose story is told | the early chronicles; Sindhi account; Official position of Pakistan as its textbooks give it; Academic debate |
 | What the Indus signs say | each proposed reading with its evidence; Academic consensus that they are not read |
 | Who the people of the Indus cities were, and where the Vedic peoples came from | Academic consensus; Academic debate; as Hindu tradition tells it |

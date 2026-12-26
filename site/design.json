@@ -22,7 +22,6 @@
   ],
   "standsFor": {
     "period": "/age/<slug>/",
-    "area": "/place/<slug>/",
     "topic:language": "/tongue/<slug>/"
   },
   "lists": "/names/",

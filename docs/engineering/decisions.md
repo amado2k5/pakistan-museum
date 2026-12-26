@@ -22,9 +22,9 @@ first.
 
 ## D2 · One page for each thing
 
-**Decided.** The classes that stand at this museum's own addresses: `period` at `/age/<slug>/`; `area` at
-`/place/<slug>/`; `topic:language` at `/tongue/<slug>/`. The class address answers with a permanent redirect. Every
-other class keeps `/<class>/<slug>/`.
+**Decided.** The classes that stand at this museum's own addresses: `period` at `/age/<slug>/`;
+`topic:language` at `/tongue/<slug>/`. Their class address answers with a permanent redirect. A province or territory
+stays at `/area/<slug>/` (D13), and every other class keeps `/<class>/<slug>/`.
 
 **Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
 the class address.
@@ -37,7 +37,7 @@ writes the redirects the other way.
 **Decided.** Lists by name stand under `/names/`, the page that ties two records is `/between/`, and the field in
 the header says "Type a name". The caption that says where a thing is kept: "Kept at <holder>, <city>". The field
 says "Type a name"; the concept's first wording, "Find a place", is another museum's. A province stands at
-`/place/<slug>/` beside the towns, as the concept says, and a language at `/tongue/<slug>/`. The header has five
+`/area/<slug>/` (D13), and a language at `/tongue/<slug>/`. The header has five
 words. "Verse" becomes the sixth word when the first import shows poems whose texts and translations are free to
 use.
 
@@ -153,7 +153,7 @@ engine against the other seven.
 ## D13 · Lands stay at `/area/<slug>/`
 
 **Decided.** A province or a land of this museum stands at `/area/<slug>/`, the address of its class, and not at
-`/place/<slug>/` beside the towns. This replaces the sentence of D3 on provinces.
+`/place/<slug>/` beside the towns. The other documents say the same since 26 December 2026.
 
 **Why.** The family of museums shares one address scheme: the address of a record begins with the word of its
 class in every museum, so that a link to a shared subject holds everywhere. The engine keeps this rule

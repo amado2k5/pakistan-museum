@@ -13,9 +13,8 @@ const museum: Museum = {
   engineScripts: ['theme.js', 'search-keys.js', 'search-text.js'],
   themeColour: LOOK.themeColour,
   classIndex: CLASS_INDEX,
-  // An age and a language stand at an address of the museum's own (site/design.json, "own"). The design also asks for a
-  // province or territory at /place/<slug>/; the engine gives no record an own address that begins with the word of
-  // another class (site/lib/address.ts), so a land keeps the address of its class, /area/<slug>/.
+  // An age and a language stand at an address of the museum's own (site/design.json, "own"). A province or territory
+  // keeps the address of its class, /area/<slug>/ (docs/engineering/decisions.md, D13).
   standsFor: {
     period: (r) => `/age/${r.slug}/`,
     topic: (r) => (r.kind === 'language' ? `/tongue/${r.slug}/` : null),
