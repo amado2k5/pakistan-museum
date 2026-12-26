@@ -34,8 +34,9 @@ Pages have pictures with their maker, licence and a description for people who c
 5. The sets `partition-maps`, `maps-of-kashmir`, `old-maps-of-kashmir` and `maps-of-pakistan`: each map that draws a border gets the credit with its maker and year, and the Kashmir note. A map without a maker or a year is left out.
 6. Write the alt text of each picture that is the first of a record of importance 1 or 2: what is seen, in one or two sentences, without a judgment. The others take the engine's line from their record.
 7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
-8. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
-9. Second reader: every protective flag that was removed, and 300 pictures that passed (all of them when there are fewer). Repair, and run step 7 again.
+8. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now; the check `media` finds one that is forgotten.
+9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
+10. Second reader: every protective flag that was removed, and 300 pictures that passed (all of them when there are fewer). Repair, and run step 7 again.
 
 ## Rules of this order
 
