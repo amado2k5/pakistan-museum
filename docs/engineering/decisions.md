@@ -9,8 +9,8 @@ All decisions below are of 26 December 2026.
 ## D1 · The idea: Naqsh
 
 **Decided.** A ruled page with its commentary in the margin: the text in the middle, the voices around it, as
-manuscripts and lithographs are set. The header says Places, Ages, People, Things, Tongues, Verse. The move words
-are Open the note.
+manuscripts and lithographs are set. The header says Places, Ages, People, Things, Tongues, and later Verse. The
+move words are Open the note.
 
 **Why.** Naqsh is the drawn and written mark. The pages of this land's manuscripts and lithographs are ruled, with
 the commentary in the margin; the museum sets its voices in the margin in the same way, each in its own tongue.
@@ -35,9 +35,10 @@ writes the redirects the other way.
 ## D3 · Words and addresses that are this museum's own
 
 **Decided.** Lists by name stand under `/names/`, the page that ties two records is `/between/`, and the field in
-the header says "Type a name". The field says "Type a name"; the concept's first wording, "Find a place", is
-Turkey's. A province stands at `/place/<slug>/` beside the towns, as the concept says, and a language at
-`/tongue/<slug>/`.
+the header says "Type a name". The caption that says where a thing is kept: "Kept at <holder>, <city>". The field
+says "Type a name"; the concept's first wording, "Find a place", is Turkey's. A province stands at `/place/<slug>/`
+beside the towns, as the concept says, and a language at `/tongue/<slug>/`. The header has five words. "Verse"
+becomes the sixth word when the first import shows poems whose texts and translations are free to use.
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
 two museums share makes them one site.
@@ -51,8 +52,9 @@ redirect table for an address that was published.
 face sets every name.
 
 **Why.** Merriweather keeps its shape when small, as a lithographed page does, and sets the commentary as well. Urdu
-is written in Nastaliq; Lateef was drawn for Sindhi and holds Pashto and Balochi. The choice rests on measured
-coverage (`docs/engineering/notes/font-lab.md` in the engine), and no sister uses these faces in these roles.
+is written in Nastaliq; Lateef was drawn for Sindhi. It sets Arabic, Persian and Sindhi, and Pashto and Balochi.
+Gurmukhi and Devanagari have the Noto Sans faces. The choice rests on measured coverage
+(`docs/engineering/notes/font-lab.md` in the engine), and no sister uses these faces in these roles.
 
 **To reverse.** Change the face in `site/design.json`, run the lab's script for it, and let `check fonts` read the
 built pages.
@@ -94,9 +96,9 @@ editorial method's (section 4).
 
 ## D8 · Names of armed parties
 
-**Decided.** Kashmir is told as labelled perspectives (Pakistani, Indian, Kashmiri, academic, United Nations), and
-every map carries the note that the final status has not been agreed. Armed groups are "militants" or "an armed
-group"; "armed Baloch groups" are not named.
+**Decided.** Kashmir is told as labelled perspectives (United Nations, academic, the official positions of China,
+India and Pakistan, and Kashmiri), and every map carries the note that the final status has not been agreed. Armed
+groups are "militants" or "an armed group"; "armed Baloch groups" are not named.
 
 **Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
 put to the founder stays out until he answers.
@@ -105,8 +107,8 @@ put to the founder stays out until he answers.
 
 ## D9 · Plain words in titles
 
-**Decided.** The frames' row on Sindh is titled "Sindh in 711 and 712". Without scripts the notes stand at the foot
-of the page.
+**Decided.** The frames' row on Sindh is titled "Sindh in 711 and 712: whose story is told". Without scripts the
+notes stand at the foot of the page.
 
 **Why.** The editorial method (section 5) leaves words that carry a judgment to those who use them, also in the
 title of an age or of a page.
@@ -121,3 +123,14 @@ is never a preview card.
 **Why.** The founder's rule for all museums.
 
 **To reverse.** Not to be reversed without the founder.
+
+## D11 · What the review of 26 December 2026 changed
+
+**Decided.** The notes are closed at every width until the visitor opens them, so that a teacher can reveal them.
+"Verse" waits for free texts. The double line is this museum's alone: Iraq, Syria and Algeria gave theirs up.
+
+**Why.** Two readers with no stake read the eight designs, and the lead ruled on each finding. The changes that
+touch what two museums shared are in `09-eight-designs-compared.md` in the engine.
+
+**To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
+comparison to pass again.

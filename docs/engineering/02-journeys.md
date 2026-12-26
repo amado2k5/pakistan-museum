@@ -10,8 +10,8 @@ fact for a page: `<…>` marks what the data fills in.
 **The words used here.** Every page has a **text** and a **margin**. A marked word in the text leads to its
 **note**. The move is **Open the note**. Each age has a **seal**, and a place has a **row of seals**. "**In its own
 tongue**" holds a name in each language. "**The last note**" ends every page with a way on. The header words are
-**Places**, **Ages**, **People**, **Things**, **Tongues**, **Verse**, and the field **Type a name** with the button
-**Look it up**.
+**Places**, **Ages**, **People**, **Things** and **Tongues**, and the field **Type a name** with the button **Look it
+up**. **Verse** becomes the sixth word when the first import shows poems whose texts and translations are free to use.
 
 ## 1. Where visitors arrive
 
@@ -19,7 +19,7 @@ tongue**" holds a name in each language. "**The last note**" ends every page wit
 
 The first screen gives:
 
-1. The header: the name Naqsh, the six words, and the field "Type a name".
+1. The header: the name Naqsh, the header words, and the field "Type a name".
 2. A short text about the land. Some words in it are marked, and each leads to its note.
 3. In the margin, the start of the seals of the ages. The provinces and territories follow, from north to south.
 
@@ -49,7 +49,7 @@ its age. A marked word is an ordinary link.
 - A link to an age at a place (`/place/<slug>/#<age>`) opens the page at that part of the text.
 - A link to a name that was looked up (`/search/?q=<name>`) shows the answer for that name. Without scripts it shows
   the names from A to Z.
-- If the address leads nowhere, the visitor gets the page for a wrong address, with the field and the six words.
+- If the address leads nowhere, the visitor gets the page for a wrong address, with the field and the header words.
 
 ## 2. Eight journeys
 
@@ -98,8 +98,10 @@ written.
 **Who.** A teacher who shows one subject to a class. **Arrives at** a shared link to `/age/<slug>/` or
 `/story/<slug>/`.
 
-1. `/age/<slug>/`: chooses the theme "Paper" with the theme switch, because a projector is weak in dark colours.
-2. `/age/<slug>/`: reads the text with the class. The notes stand closed in the margin.
+1. `/age/<slug>/`: chooses the theme "Paper" with the theme switch in the footer, because a projector is weak in
+   dark colours.
+2. `/age/<slug>/`: reads the text with the class. The notes stand closed in the margin, at every width of screen,
+   until the teacher opens one.
 3. `/age/<slug>/`: asks the class about a marked word, then presses **Open the note** to show the answer.
 4. `/age/<slug>/`: chooses a story under "Stories of this age".
 5. `/story/<slug>/`: goes from part to part with the list of parts at its head.
@@ -252,7 +254,8 @@ bar that stays fixed.
 
 ### 3.4 On a classroom projector, 1280 × 720 with weak contrast
 
-**Stays.** The text in the middle and a margin on both sides. The theme "Paper" gives dark letters on light paper. A
+**Stays.** The text in the middle and a margin on both sides, as on a laptop, with the running text one step larger.
+The notes are closed until the teacher opens one. The theme "Paper" gives dark letters on light paper. A
 link has a line under it, so it does not depend on the crimson. A seal has its name beside it, so it does not depend
 on fine lines. An empty seal also says "nothing recorded yet" in words.
 
@@ -262,9 +265,9 @@ on the wall, and nothing depends on it.
 ### 3.5 On a large TV, from three metres, with a remote control
 
 **Stays.** The text and both margins, in larger letters (the sizes are in `04-design-system.md`). The width of the
-text stays readable: the page gets larger letters, not longer lines. The arrow keys and the OK key move through
-links in reading order. The focus mark is a thick indigo frame that can be seen from the seat. A second press on a
-marked word closes its note.
+text stays readable: the page gets larger letters, not longer lines. The notes are closed until the visitor opens
+them, on the largest screen too. The arrow keys and the OK key move through links in reading order. The focus mark
+is a thick indigo frame that can be seen from the seat. A second press on a marked word closes its note.
 
 **Absent.** Nothing needs a pointer, a drag or a long press. No keyboard is needed: a visitor who does not want to
 type goes from **Places** to a land and its places.
@@ -339,8 +342,9 @@ sent from one quiet page straight to another as the only way on.
 the subject shows its name without a link.
 
 **A page that touches Kashmir** carries this note in its margin, also when it is not a quiet page: "The final status
-of Jammu and Kashmir has not been agreed". Each map carries the same note and draws the Line of Control as the UN
-draws it.
+of Jammu and Kashmir has not been agreed". Each map carries the same note, draws the Line of Control as the UN draws
+it, and names three parts in the frame's words: the part that Pakistan administers, the part that India administers
+and the part that China administers.
 
 ## 5. Journeys between museums
 
@@ -382,7 +386,8 @@ to the museum's own page by a permanent redirect.
 - **No tracking.** The browser itself looks up what a visitor types. The typed name stands in the address of the
   page (`/search/?q=<name>`), and the museum makes no list of such names. The two names chosen on `/between/` go to
   the museum's own graph service, and the page says so. The theme is stored on the device alone.
-- **No AI at run time.** Texts are written and checked before they are published. The page says who wrote them.
+- **No AI at run time.** Texts are written and checked before they are published. The page says who wrote them, and
+  "How the pages are written" says that AI agents built the museum under the direction of the founder of islam.museum.
 - **No dead end.** Every page ends with **The last note**: one to three links that say in words what stands at the
   other end. An empty list, a wrong address and a service that is away each have a way on as well.
 - **No knowledge of the idea.** A visitor who never learns what the margin or the seals mean can still read every

@@ -25,7 +25,7 @@ page.
 /object/<slug>/                       an object
 /tongue/                              Tongues: the languages of the land
 /tongue/<slug>/                       a language
-/verse/                               Verse: poets, poems and couplets
+/verse/                               Verse: poets, poems and couplets; opens later (section 3.1)
 /work/<slug>/                         a work; a poem or a couplet is set as verse
 /state/<slug>/                        a state or dynasty
 /event/<slug>/                        an event
@@ -135,6 +135,9 @@ answers with a permanent redirect (301). A link inside the museum always uses th
 | 26 | The pages about the museum | `/about/…` | `about` |
 | 27 | A wrong address | `/404.html` | `notfound` |
 
+There are 27 page types. Types 7 and 13 wait: they open when the first import shows poems whose texts and translations
+are free to use (section 3.1). Until then the museum has 25, and a poem uses type 15.
+
 ### 2.0 What every page has
 
 Every page is a text with a margin. These blocks stand on each page, in this order. The subsections below name only
@@ -178,7 +181,9 @@ human remains in words and publishes no picture of them until a reviewer has mar
 
 **The Kashmir note.** Each page that touches Jammu and Kashmir carries the margin note "The final status of Jammu
 and Kashmir has not been agreed". This holds for the two lands that Pakistan administers there, for every record in
-them, and for every map.
+them, and for every map. On a map the note also names the three parts in the frame's words: "the part of Jammu and
+Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan"; "the part that India administers";
+"the part that China administers".
 
 **Parts that a script fills.** There are three in the whole museum. Each has `data-fills`.
 
@@ -283,11 +288,13 @@ them, and for every map.
 - **Fields:** `kind`, `names` with `lang`, `rel` to places and groups.
 - **Without scripts:** complete. **Scripted parts:** none.
 - **Title:** "Tongues · Naqsh". **Description:** a line in the strings. **Card:** the text card.
-- **The last note:** one language; Verse.
+- **The last note:** one language; Verse, once it is open.
 
 ### 2.7 Verse
 
 - **Address:** `/verse/`. **For:** the poems and couplets, and their poets.
+- **It exists** only when the first import shows poems whose texts and translations are free to use. Until then the
+  address leads nowhere, and no page links to it.
 - **Blocks, in order:**
   1. One couplet, set as verse in its own script, with its reading and its translation. It is fixed in the museum's
      data.
@@ -297,7 +304,7 @@ them, and for every map.
 - **Data:** `store.byClass` for `work`, by the kinds `poem` and `song`; `rowOf`; `name`.
 - **Fields:** `kind`, `author_of`, the language, the text, its reading, its translation and their sources.
 - **Without scripts:** complete. **Scripted parts:** none.
-- **An empty language** is not listed. If no work has a text yet, the page says "No verse is set here yet."
+- **An empty language** is not listed.
 - **Title:** "Verse · Naqsh". **Description:** a line in the strings. **Card:** the text card.
 - **The last note:** one poem; Tongues.
 
@@ -420,7 +427,7 @@ This is the page that most visitors look for.
 
 - **Address:** `/object/<slug>/`. **For:** a thing, where it was made or found, and where it is kept.
 - **Blocks, in order:**
-  1. The kind, the name, the date, and one line with the holder and its number (`kept`).
+  1. The kind, the name, the date, and the line "Kept at <holder>, <city>" with the holder's number (`kept`).
   2. The lead picture with its credit and licence (`figure`), or the notice that stands in its place.
   3. The text.
   4. **Where it comes from:** the place where it was made or found, with a link.
@@ -544,8 +551,8 @@ This is the page that most visitors look for.
 - **Which pages:** a subject whose frame has the kind A, B or C is quiet: `data-tone="quiet"`, a single thin rule,
   nothing in colour, no seal, no movement. A subject whose frame has only the kinds D, E, F or G has the same blocks
   in the same order, with the museum's usual frame.
-- **It exists only after a second reader has read it** (`content/reviews/<page>.json`). Until then its name stands
-  elsewhere without a link.
+- **It exists only after a second reader has read it** (`content/reviews/<page>.json`). The reader is an AI model
+  with no part in writing the page, and the page says so. Until then its name stands elsewhere without a link.
 - **Blocks, in order:**
   1. The title and one plain line: what, where, when.
   2. **What the sources agree on.** Dated facts and counted figures, each with its source and who counted it. Its
@@ -561,7 +568,12 @@ This is the page that most visitors look for.
   is that of the list. On a phone the accounts follow the core.
 - **Community pages** (kind D): the accounts begin with the community's own, as the frame says.
 - **Status of land** (kind B): the core gives the status as the frame words it. A map draws the Line of Control as
-  the UN draws it and carries the Kashmir note.
+  the UN draws it and carries the Kashmir note. The page on Jammu and Kashmir tells all three parts, the part that
+  China administers included, and its official positions are those of China, India and Pakistan, in that order.
+- **The war of 1971** (kind A): the Bengali accounts come after the official positions, the Hindu Bengali account
+  among them, and then the Bihari account. Each has its own label and equal space.
+- **The title of the page on Sindh** is "Sindh in 711 and 712". Its tension card is "Sindh in 711 and 712: whose story
+  is told".
 - **Names:** an armed group has no name, no flag and no slogan. The words are "an armed group", "militants", "armed
   Baloch groups" and "the authorities in Kabul", as the frame gives them.
 - **Pictures:** a map, a document, a memorial, a building, a published list of names. Nothing else.
@@ -627,6 +639,15 @@ This is the page that most visitors look for.
 - **Before a visitor types** the part is empty and takes no space.
 - **Without scripts:** the page says "The answers need a script, and it is off in this browser. The names from A to
   Z below hold every record."
+- **Spellings that count as one.** This list is the content of `schema/search.json`:
+  - Arabic letters with and without vowel marks; the forms of hamza and alif; ta marbuta and ha; alif maqsura and ya;
+  - the Urdu and Persian forms of kaf and ya beside the Arabic ones, and the Urdu forms of ha;
+  - the extra letters of Sindhi, Pashto and Balochi beside the plain letters that other writers use for them;
+  - Latin letters with and without dots and macrons (ṛ, ṇ, ś, ṣ, ṭ, ḍ, ā), and the common English spellings of one
+    sound, such as "q" and "k", "w" and "v", "ee" and "i", "oo" and "u".
+
+  The list grows from the names in the data. The thin slice proves it with a list of questions, each with the record
+  that must answer it.
 - **Title:** "Type a name · Naqsh". **Description:** a line in the strings. **Card:** the text card.
 - **The last note:** Places; the map.
 
@@ -692,7 +713,7 @@ scripted part, and the same form without scripts. Their figures are in section 6
 | Page | Address | Its blocks, in order |
 |---|---|---|
 | About Naqsh | `/about/` | what naqsh means; the text and the margin; what the museum holds; its pages |
-| How the pages are written | `/about/method/` | records, sources, labels, order, second reader, names, corrections |
+| How the pages are written | `/about/method/` | who built it, records, sources, labels, order, second reader, names, corrections |
 | Sources and licences | `/about/sources/` | the collections of data, each with its licence; the kinds of source |
 | Licences | `/about/licences/` | texts, data, pictures, typefaces, each with its licence |
 | How to cite | `/about/cite/` | the form of a citation; a page, a note, a thing; an example from Lahore |
@@ -704,6 +725,9 @@ scripted part, and the same form without scripts. Their figures are in section 6
 - **Data:** `store.byClass` for `source`, `dataTermsLine`, `textLicence`, `licenceName`, `holdings`, `family`,
   `repositoryUrl`, `/data/index.json`.
 - **Fields:** `kind`, `lic` and `page` of each source.
+- **The method page** is the page on how this museum was made. It begins: "AI agents built this museum under the
+  direction of the founder of islam.museum." It also says that the second reader of a page is an AI model. The
+  colophon repeats the first sentence.
 - **The method page** holds the public sentence about names of armed groups, word for word: "This museum does not
   name armed groups of the modern period that an official list holds. It tells what was done, where, when and to
   whom." No page has another sentence about it.
@@ -715,7 +739,7 @@ scripted part, and the same form without scripts. Their figures are in section 6
 
 - **Address:** `404.html`, served for every address that leads nowhere. **For:** a way on.
 - **Blocks, in order:** the title "There is no page at this address"; "The address may be mistyped, or the record
-  may have been joined with another."; the field **Type a name**; the six header words as a list; the names from A
+  may have been joined with another."; the field **Type a name**; the header words as a list; the names from A
   to Z.
 - **Data:** `head` with `index: false`. **Fields:** none.
 - **Without scripts:** complete. **Scripted parts:** none. It does not guess what the visitor wanted.
@@ -735,12 +759,15 @@ scripted part, and the same form without scripts. Their figures are in section 6
 | 4 | People | `/person/` | `person`, `group` |
 | 5 | Things | `/object/` | `object`, `holder`, `work`, `topic` |
 | 6 | Tongues | `/tongue/` | `topic` of the kinds `language` and `script` |
-| 7 | Verse | `/verse/` | `work` of the kinds `poem` and `song` |
+| 7 | Verse, when it opens | `/verse/` | `work` of the kinds `poem` and `song` |
 | 8 | Type a name (field), Look it up (button) | `/search/` | every record |
 
+- **When Verse opens.** The header has five words until the first import shows poems whose texts and translations are
+  free to use: Places, Ages, People, Things, Tongues. Then Verse becomes the sixth. While it is closed, poems stand
+  under Things.
 - The word of the current part has `aria-current` and a double line under it.
-- **On a phone upright:** the first line has the name and the link "Type a name", which leads to `/search/`. The six
-  words stand on the next lines as plain links. There is no menu to open.
+- **On a phone upright:** the first line has the name and the link "Type a name", which leads to `/search/`. The
+  header words stand on the next lines as plain links. There is no menu to open.
 - **On a phone on its side:** one line, with "Type a name" as a link. A second line follows if the words need it.
 - The header is not fixed to the screen on any device.
 - The field is a plain form. It shows no suggestions while the visitor types, so it needs no script.
@@ -821,9 +848,10 @@ gives the address, and it gives none for a sister that is not live. Then the lin
 ### 4.2 Faces
 
 - **The reading face, Merriweather, sets every name** in Latin letters, also in the header, the lists and the field.
-- **Noto Nastaliq Urdu** sets Urdu, and verse in the languages that are written in Nastaliq. **Lateef** sets Sindhi,
-  Pashto and Balochi.
-- Kharoshthi, Brahmi, Sharada, Gurmukhi, Devanagari, Tibetan and Greek each use their Noto face.
+- **Noto Nastaliq Urdu** sets Urdu and, where a text is given in Nastaliq, Persian and Punjabi (Shahmukhi).
+  **Lateef** sets Arabic, Persian and Sindhi, and also Pashto and Balochi.
+- Kharoshthi, Brahmi, Sharada, Tibetan and Greek each use the face that `04-design-system.md` names. If that document
+  names no face for Gurmukhi and Devanagari, the first work order chooses it.
 - A Nastaliq line has its own line height, so it is never cut. No name is ever shortened with dots.
 
 ### 4.3 Dates
@@ -865,10 +893,11 @@ gives the address, and it gives none for a sister that is not live. Then the lin
 | Large TV, 1920 × 1080 | first page | the laptop form, in larger letters |
 | | record | the same; a line keeps its number of letters |
 | | place | the same; the seals are larger |
-| Projector, 1280 × 720 | first page | the laptop form |
+| Projector, 1280 × 720 | first page | the laptop form, with the running text one step larger |
 | | record | the laptop form; links keep their underline |
 | | place | the laptop form; each seal has its name in words |
 
+- The notes are closed until the visitor opens them, at every width, 2560 px and wider included.
 - The sizes of the letters are in `04-design-system.md`. The header takes one or two lines on a phone on its side.
 - The width of the text never passes the measure of `design.json`.
 - Every control is at least 44 × 44 px on a touch screen.
@@ -907,6 +936,9 @@ A holder whose country no source states is not counted as abroad. The page says 
 | Which languages get a page at the start, and which scripts each needs | 6, 12, and the names on all record pages |
 | The exact ages and their names | 3, 8, 10, and every row of seals |
 | Whether districts get their own row of seals | 11, for a place that is a district |
+| Which lines there are, the Line of Control among them, each with its source; until then the map draws none and shows its note | 24 |
+| Whether Verse opens as the sixth header word | 7, 13, and the header |
+| The faces for Gurmukhi and Devanagari, if none is named | 12, and the names on all record pages |
 | The thin slice has no harvested picture | 1, 8, 11, 14, 15: each must be complete without a picture |
 
 Until the third choice is made, a district page shows no row of seals and lists its towns and villages.
@@ -940,21 +972,16 @@ Until the third choice is made, a district page shows no row of seals and lists 
 
 **Where the inputs differ, and the side taken**
 
-1. The concept puts a land at `/place/<slug>/`; `design.json` names only `period` under `standsFor`. The concept is
-   followed, so `design.json` needs `area` and the languages as well.
-2. The frames use a word in the title of the subject of 711 and 712, and in a tension card, that the method leaves
-   to those who use it. The method is followed: the page is called "Sindh in 711 and 712".
-3. The method puts community accounts in alphabetical order; the frames sometimes give another order. The frames are
+1. The method puts community accounts in alphabetical order; the frames sometimes give another order. The frames are
    followed, as the brief's later rules say.
-4. The concept sets the accounts in the margin; the brief fixes one order of blocks. Both hold: the order is that of
+2. The concept sets the accounts in the margin; the brief fixes one order of blocks. Both hold: the order is that of
    the file, and the margin is only where a wide screen shows them.
-5. The registry's words for a link to a home museum are barred by the brief. The museum says "The full text is at
+3. The registry's words for a link to a home museum are barred by the brief. The museum says "The full text is at
    the museum of <name>".
-6. The concept's last age runs to the day of reading. The page says "to the present", as `chapterYears` does.
-
-7. `04-design-system.md` puts the notes under their paragraphs when there are no scripts; the concept puts them at
+4. The concept's last age runs to the day of reading. The page says "to the present", as `chapterYears` does.
+5. `04-design-system.md` puts the notes under their paragraphs when there are no scripts; the concept puts them at
    the foot of the page, numbered. The concept is followed.
-8. `design.json` gives a margin from 768 px; `04-design-system.md` gives one also on a phone on its side. The second
+6. `design.json` gives a margin from 768 px; `04-design-system.md` gives one also on a phone on its side. The second
    is followed, because that document says that it corrects the file.
 
 **Known gaps of the engine**

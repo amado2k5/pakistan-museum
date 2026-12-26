@@ -7,9 +7,12 @@
     "Ages",
     "People",
     "Things",
-    "Tongues",
-    "Verse"
+    "Tongues"
   ],
+  "headerLater": {
+    "word": "Verse",
+    "when": "the first import shows poems whose texts and translations are free to use"
+  },
   "moves": [
     "Open the note"
   ],
@@ -25,6 +28,21 @@
   "lists": "/names/",
   "graph": "/between/",
   "field": "Type a name",
+  "words": {
+    "kept": "Kept at <holder>, <city>",
+    "footer": [
+      "About Naqsh",
+      "Sources and licences",
+      "Open data"
+    ],
+    "made": [
+      "How the pages are written",
+      "/about/method/"
+    ]
+  },
+  "map": {
+    "borders": "none until the map data is in"
+  },
   "faces": {
     "reading": "Merriweather",
     "interface": "Merriweather",
@@ -41,7 +59,13 @@
     "interfaceSize": 14,
     "headingWeight": 700,
     "nastaliqLeading": 2.2,
-    "nastaliqScale": 1.25
+    "nastaliqScale": 1.25,
+    "steps": {
+      "1600": 18,
+      "1920": 19,
+      "2560": 26,
+      "3840": 37
+    }
   },
   "radius": {
     "control": 0,
@@ -51,7 +75,7 @@
   "layout": {
     "kind": "text and margin",
     "column": 38,
-    "margin": "commentary on both sides from 1280 px up, on one side from 768 px, under its paragraph on phones"
+    "margin": "commentary on both sides from 1280 px up, on one side from 768 px, under its paragraph on phones; the notes are closed at every width until the visitor opens them"
   },
   "texture": [
     "a double rule around the text block: 1 px, a 3 px gap, 1 px"
@@ -107,7 +131,9 @@
           "text": [
             "#FFFFFF"
           ],
-          "ui": []
+          "ui": [
+            "#E9E1C2"
+          ]
         }
       ],
       "tokens": {
@@ -124,7 +150,8 @@
         "truckRed": "#C2261C",
         "truckGreen": "#1E7A3C",
         "truckBlue": "#1D56B3",
-        "truckOrange": "#B85A00"
+        "truckOrange": "#B85A00",
+        "focus_on_accent": "#E9E1C2"
       }
     },
     "dark": {
@@ -169,7 +196,9 @@
           "text": [
             "#161514"
           ],
-          "ui": []
+          "ui": [
+            "#121110"
+          ]
         }
       ],
       "tokens": {
@@ -186,7 +215,8 @@
         "truckRed": "#FF7A6B",
         "truckGreen": "#5FD08A",
         "truckBlue": "#7FB0FF",
-        "truckOrange": "#FFC247"
+        "truckOrange": "#FFC247",
+        "focus_on_accent": "#121110"
       }
     }
   }

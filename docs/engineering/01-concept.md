@@ -12,9 +12,9 @@ choices that wait for the material.
 
 *Naqsh* means an imprint, a pattern, a mark that stays. This land has made such marks for more than four thousand
 years. The cities of the Indus pressed square seals into clay. The printers of Sindh press carved blocks onto cloth,
-layer over layer, to make Ajrak. And when printing came to Lahore, its presses did not use metal type, which could not
-carry Nastaliq. They printed from the stone, by hand, and so they could print a page as a scholar wrote it: **the text
-in the middle, and the commentary around it.**
+layer over layer, to make Ajrak. And when printing came to Lahore, books were printed from the stone. Nastaliq was
+hard to set in metal type, and most Urdu books were printed by lithography until computer typesetting. So a printed
+page could look as a scholar wrote it: **the text in the middle, and the commentary around it.**
 
 **This museum is that page.** Every page has a text and a margin. The text holds what the sources agree on. The margin
 holds the notes, the name in each language of the land, the other voices, and the sources. A visitor reads the text
@@ -42,10 +42,11 @@ and opens a note where a word asks for one.
 | A language | `/tongue/<slug>/` | One language of the land: where it is spoken, how it is written, its poets, its words for the things of this museum. |
 | An object | `/object/<slug>/` | The thing, where it was made or found, and where it is kept. |
 | A person, a state, a monument, an event, a work, a group | `/<class>/<slug>/` | Record pages, each with its margin. |
-| Verse | `/work/<slug>/` | A poem or a couplet set as verse, in its own script, with a cited reading and translation. |
+| Verse | `/work/<slug>/` | A poem or a couplet set as verse, in its own script, with a cited reading and translation. It opens only when free texts and translations are there. |
 
-Header words: **Places**, **Ages**, **People**, **Things**, **Tongues**, **Verse**, and the search field. The footer
-has this museum's own words: "About Naqsh", "Sources and licences", "Open data".
+Header words: **Places**, **Ages**, **People**, **Things**, **Tongues**, and the search field. A sixth word,
+**Verse**, joins them when the first import shows poems whose texts and translations are free to use. Until then the
+header has five words. The footer has this museum's own words: "About Naqsh", "Sources and licences", "Open data".
 
 ## 4. Time: the seals
 
@@ -80,21 +81,22 @@ no record behind it is drawn empty, so a visitor sees at a glance what a place h
   Azad Jammu and Kashmir, Khyber Pakhtunkhwa, Islamabad, Punjab, Balochistan, Sindh. **No part of the country is drawn
   as its centre and no part as its edge.** Then come divisions, districts, towns and villages, read from the data.
 - **Kashmir** is told as labelled perspectives: Pakistani, Indian, Kashmiri, academic, and the United Nations
-  (founder's decision). Maps and names follow the frame in `05-editorial-frames.md`, and a note in the margin of every
-  page that touches it says so.
+  (founder's decision). The frame in `05-editorial-frames.md` adds the official position of China, which administers a
+  part of the land. Maps and names follow that frame, and a note in the margin of every page that touches it says so.
 - Neighbouring lands appear where an age reaches over today's border: Kabul and Kandahar, Delhi and Agra, Kashmir
   across the Line of Control, eastern Punjab, Gujarat, the coast of Oman. A subject whose home is a sister museum gets
   the link there.
 - **Objects held abroad come home in the margin.** An object stands on the page of its place and its age, and the
-  margin says where it is kept, with the provenance the holder states.
+  margin says "Kept at <holder>, <city>", with the provenance the holder states.
 
 ## 6. Many scripts on one page: in its own tongue
 
 A name is set once in the text, in Latin letters. Its margin note, "In its own tongue", gives it in each language
-that uses it, each in its own script: Urdu in Nastaliq, Sindhi in its Arabic letters, Pashto, Balochi, Punjabi in
-Shahmukhi and in Gurmukhi, Kashmiri, and the old scripts where a source writes the name in them: Kharoshthi, Brahmi,
-Sharada, Greek. The signs of the Indus cities are not read by anyone yet, and the museum says so; it shows them only
-as part of an object. Every string is text, marked with its language and direction, and isolated.
+that uses it, each in its own script: Urdu in Nastaliq, Persian and Arabic, Sindhi in its Arabic letters, Pashto,
+Balochi, Punjabi in Shahmukhi and in Gurmukhi, Kashmiri, and the old scripts where a source writes the name in them:
+Kharoshthi, Brahmi, Sharada, Greek. The signs of the Indus cities are not read by anyone yet, and the museum says
+so; it shows them only as part of an object. Every string is text, marked with its language and direction, and
+isolated.
 
 ## 7. Shape, colour, type and motion
 
@@ -104,9 +106,9 @@ as part of an object. Every string is text, marked with its language and directi
 - **Colour.** Lithograph paper and lamp black. Madder crimson for the rules and the links. Indigo as the second
   colour, as on Ajrak. The bright colours of truck painting appear in one place only: the frame of a story page.
 - **Type.** One clear reading face that holds the letters of South Asian names in Latin letters (ṛ, ṇ, ś, ṣ, ṭ, ḍ, ā).
-  Nastaliq for Urdu and for verse, with enough line height that it is never cut. A second Arabic-script face for
-  Sindhi and Pashto, which need letters that Nastaliq faces often lack. The measured choice is in
-  `04-design-system.md`.
+  Nastaliq for Urdu, and for Persian and Punjabi (Shahmukhi) where a text is given in Nastaliq, with enough line
+  height that it is never cut. A second Arabic-script face for Arabic, Persian and Sindhi, and for Pashto and Balochi,
+  which need letters that Nastaliq faces often lack. The measured choice is in `04-design-system.md`.
 - **Motion.** One movement: a note opens beside or under its word. It stops for a visitor who asks for reduced motion.
 
 ## 8. The signature interactions, exactly
@@ -116,8 +118,9 @@ as part of an object. Every string is text, marked with its language and directi
    again. A note never holds a fact that the text needs in order to be true.
 2. **The row of seals.** On a place, each seal is a link to that age at that place. An empty seal is not a link and
    says "nothing recorded yet".
-3. **In its own tongue.** A `<details>` block with the name in each language. The search field has three designed and
-   tested states: results, no result, and search not loaded (a link to the list of places A to Z).
+3. **In its own tongue.** A `<details>` block with the name in each language. The search field has three states:
+   results, no result, and search not loaded (a link to the list of places A to Z). They are designed; the thin slice
+   tests them.
 
 ## 9. The quiet page
 
@@ -139,10 +142,15 @@ record and their text, and the picture is never shown.
 - Which languages get a page at the start, and which scripts each needs: decided from the gazetteer and the texts.
 - The exact ages and their names: fixed from the sources of the first import.
 - Whether districts get their own row of seals: decided from the counts.
+- Which lines the map can draw, the Line of Control among them, each with its source: decided from the first import.
+- Whether **Verse** opens as the sixth header word: decided when the first import shows which poems and translations
+  are free to use.
+- The faces for Gurmukhi and Devanagari, if the design system names none: chosen by the first work order.
 - The slice below has no harvested picture. The harvest requests for it are sent to the ground-work session.
 
 ## 12. The thin slice
 
 Lahore under the Mughals: the city, the state, one ruler, one monument and one work, written from islam.museum's own
-records where they exist and from single cited pages, without harvested pictures. One text with its margin notes, the
-seals of Lahore, search, the map, the graph, the publisher in plan-only mode and the Worker in the local runtime.
+records where they exist and from single cited pages, without harvested pictures. One text with its margin notes,
+the seals of Lahore, names in Urdu, Persian and Arabic, search, the map, the graph, the publisher in plan-only mode
+and the Worker in the local runtime.
