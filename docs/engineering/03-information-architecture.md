@@ -12,8 +12,8 @@ page.
 ```
 /                                     the first page
 /place/                               Places: the lands, then the places
-/place/<land>/                        a province or territory
-/place/<land>/<age>/                  one age in one land, in full
+/area/<land>/                         a province or territory
+/area/<land>/<age>/                   one age in one land, in full
 /place/<slug>/                        a city, a town, a village, a site
 /place/<slug>/#<age>                  one age at one place: where a seal leads
 /age/                                 Ages: the seals in order, with their events
@@ -62,13 +62,14 @@ A quiet page has no address of its own form. It stands at the address of its rec
 
 ### 1.1 One page for each thing
 
-Three structures of this museum stand for a class or a part of one. Each record has one page. The class address
-answers with a permanent redirect (301). A link inside the museum always uses the final address.
+Three structures of this museum stand for a class or a part of one. Each record has one page. An age and a language
+stand at an address of the museum's own, and their class address answers with a permanent redirect (301). A province
+or territory stands at the address of its class (decision D13). A link inside the museum always uses the final address.
 
 | Class | The museum's structure | Where the page is | What the class address does |
 |---|---|---|---|
 | `period` | an age | `/age/<slug>/` | `/period/<slug>/` redirects to it |
-| `area` | a province or territory | `/place/<land>/` | `/area/<slug>/` redirects to it |
+| `area` | a province or territory | `/area/<slug>/` | it is the page |
 | `topic`, kind `language` | a language, or tongue | `/tongue/<slug>/` | `/topic/<slug>/` redirects to it |
 | `topic`, other kinds | none | `/topic/<slug>/` | it is the page |
 | `work` | none; a verse is a layout | `/work/<slug>/` | it is the page |
@@ -76,7 +77,7 @@ answers with a permanent redirect (301). A link inside the museum always uses th
 | `media` | none | no page | no address |
 
 - A province has two records: the `place` record of the administrative unit and the `area` record that groups the
-  records of the land. They share one page. The `place` record owns the address, and the `area` record gives data
+  records of the land. They share one page. The `area` record owns the address, and the `place` record gives data
   only.
 - A land and a city may have the same name. The city then keeps the plain slug, and the land's slug ends in
   `-territory`.
@@ -115,8 +116,8 @@ answers with a permanent redirect (301). A link inside the museum always uses th
 | 6 | Tongues | `/tongue/` | `tongues` |
 | 7 | Verse | `/verse/` | `verse` |
 | 8 | An age | `/age/<slug>/` | `age` |
-| 9 | A province or territory | `/place/<land>/` | `land` |
-| 10 | An age in a land | `/place/<land>/<age>/` | `land-age` |
+| 9 | A province or territory | `/area/<land>/` | `land` |
+| 10 | An age in a land | `/area/<land>/<age>/` | `land-age` |
 | 11 | A place | `/place/<slug>/` | `place` |
 | 12 | A language | `/tongue/<slug>/` | `tongue` |
 | 13 | A verse | `/work/<slug>/` | `poem` |
@@ -328,7 +329,7 @@ Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan"
 
 ### 2.9 A province or territory
 
-- **Address:** `/place/<land>/`. **For:** a land with its languages, its places and its ages.
+- **Address:** `/area/<land>/`. **For:** a land with its languages, its places and its ages.
 - **Blocks, in order:**
   1. The name, and "In its own tongue", open.
   2. The text.
@@ -337,7 +338,7 @@ Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan"
   4. **The languages of the land.**
   5. **Its divisions and districts,** then its best known towns and villages.
   6. One part for each age with records (`id="<age>"`): the best known records, then "All <n> records of this age
-     here", which leads to `/place/<land>/<age>/`.
+     here", which leads to `/area/<land>/<age>/`.
   7. Margin: dates, facts, the peoples who live there, "On the map".
 - **Data:** `areaView` (`record`, `groups`, `chapters`, `units`), `recordView` of the `place` record, `crossingView`
   for each age, `connections`.
@@ -352,7 +353,7 @@ Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan"
 
 ### 2.10 An age in a land
 
-- **Address:** `/place/<land>/<age>/`. **For:** everything that one land has from one age.
+- **Address:** `/area/<land>/<age>/`. **For:** everything that one land has from one age.
 - **It exists** only when the land has records from this age.
 - **Blocks, in order:** the seal and the title "<age> in <land>"; one line with "<n> records"; the records by class,
   each class with its rows and a link to its further pages; margin: links to the text of the age and of the land.
@@ -551,7 +552,7 @@ This is the page that most visitors look for.
 - **Which pages:** a subject whose frame has the kind A, B or C is quiet: `data-tone="quiet"`, a single thin rule,
   nothing in colour, no seal, no movement. A subject whose frame has only the kinds D, E, F or G has the same blocks
   in the same order, with the museum's usual frame.
-- **It exists only after a second reader has read it** (`content/reviews/<page>.json`). The reader is an AI model
+- **It exists only after a second reader has read it** (its line in `content/reviews/pages.json`). The reader is an AI model
   with no part in writing the page, and the page says so. Until then its name stands elsewhere without a link.
 - **Blocks, in order:**
   1. The title and one plain line: what, where, when.
@@ -728,9 +729,11 @@ scripted part, and the same form without scripts. Their figures are in section 6
 - **The method page** is the page on how this museum was made. It begins: "AI agents built this museum under the
   direction of the founder of islam.museum." It also says that the second reader of a page is an AI model. The
   colophon repeats the first sentence.
-- **The method page** holds the public sentence about names of armed groups, word for word: "This museum does not
-  name armed groups of the modern period that an official list holds. It tells what was done, where, when and to
-  whom." No page has another sentence about it.
+- **The method page** holds the public sentence about names of armed groups, word for word as
+  `05-editorial-frames.md`, section 4, number 7, has it: "This museum names an armed group of the modern period only
+  if it became a government, an army or a legal party, or signed a published agreement with a state, and no official
+  list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom." No
+  page has another sentence about it.
 - **The method page** also states the sentence about the order of the accounts, the closed list of labels, and what
   a caution flag does.
 - **The last note:** the next page of this table, and from the last one the first page of the museum.
@@ -914,7 +917,7 @@ figure that would be zero is written as words: "nothing recorded yet".
 |---|---|---|
 | "<n> records" of the museum | `/about/` | `store.byClass`, without `media` |
 | "<n> records" of an age | `/age/`, `/age/<slug>/` | `store.inChapter`, `ChapterView.total` |
-| "<n> records" of an age in a land | `/place/<land>/`, page type 10 | `store.inCrossing`, `CrossingView.total` |
+| "<n> records" of an age in a land | `/area/<land>/`, page type 10 | `store.inCrossing`, `CrossingView.total` |
 | "<n> places" of a land | `/place/` | `store.inArea`, by class |
 | "<n> records" on a seal of a place | `/place/<slug>/` | the records tied to the place, by `chapter` |
 | "<n> things" | `/object/` | `holdings(store).objects` |

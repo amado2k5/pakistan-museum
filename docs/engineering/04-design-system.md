@@ -183,7 +183,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 ### 3.1 Addresses and words that are this museum's own
 
 - The museum's own structures: `/age/<slug>/`, `/tongue/<slug>/`.
-- A class whose page stands at an own address: `period` at `/age/<slug>/`; `area` at `/place/<slug>/`; `topic:language` at `/tongue/<slug>/`. The class address redirects to it (engine decision E16).
+- A class whose page stands at an own address: `period` at `/age/<slug>/`; `topic:language` at `/tongue/<slug>/`. The class address redirects to it (engine decision E16). A province or territory stays at the address of its class, `/area/<slug>/` (decision D13).
 - Lists by name stand under `/names/`, and the page that ties two records is `/between/`.
 - The header: Places, Ages, People, Things, Tongues. "Verse" joins them when the first import shows poems whose
   texts and translations are free to use. The field in it says "Type a name". The move words: Open the note.
