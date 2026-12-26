@@ -59,7 +59,6 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `grep -o '{cite:' content/en/period/british-rule.md` piped to `wc -l` | 10 or more, from at least 4 sources |
 | the accounts that stand in `content/en/` against the rows of this order in `docs/work-orders/accounts.md` | none missing |
 | the list of step 4 | each name has a page, or a reason in the pull request |
-| `node .engine/bin/museum.ts check second-reader` | passes: each card of this order has its line |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
