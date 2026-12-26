@@ -36,6 +36,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `truckGreen` | `#1E7A3C` | `#5FD08A` |
 | `truckBlue` | `#1D56B3` | `#7FB0FF` |
 | `truckOrange` | `#B85A00` | `#FFC247` |
+| `focus_on_accent` | `#E9E1C2` | `#121110` |
 
 ### 1.1 Contrast
 
@@ -62,6 +63,7 @@ in a style sheet that no surface lists.
 | light | ground2 | visited | `#6A2A5A` | `#E2D9BE` | 7.12 | 4.5 |
 | light | ground2 | focus | `#2C3B8F` | `#E2D9BE` | 7.00 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#2C3B8F` | 9.86 | 4.5 |
+| light | accent | focus | `#E9E1C2` | `#2C3B8F` | 7.52 | 3 |
 | dark | ground | ink | `#EDE6D0` | `#121110` | 15.12 | 4.5 |
 | dark | ground | ink2 | `#B9B29D` | `#121110` | 8.91 | 4.5 |
 | dark | ground | link | `#F0909F` | `#121110` | 8.26 | 4.5 |
@@ -79,6 +81,7 @@ in a style sheet that no surface lists.
 | dark | ground2 | visited | `#D8A6CC` | `#23211E` | 7.83 | 4.5 |
 | dark | ground2 | focus | `#A3B2FF` | `#23211E` | 7.93 | 3 |
 | dark | accent | onAccent | `#161514` | `#A3B2FF` | 9.01 | 4.5 |
+| dark | accent | focus | `#121110` | `#A3B2FF` | 9.31 | 3 |
 
 ## 2. Type
 
@@ -120,10 +123,11 @@ characters that the records use. No page fetches a font from another host.
 
 | Script or language | Face |
 |---|---|
-| Urdu, and verse | Noto Nastaliq Urdu, line height 2.2 |
-| Sindhi, Pashto, Balochi | Lateef |
-| Punjabi in Shahmukhi | Noto Nastaliq Urdu |
+| Urdu | Noto Nastaliq Urdu, line height 2.2 |
+| Persian, and Punjabi in Shahmukhi, where a text is given in Nastaliq | Noto Nastaliq Urdu, line height 2.2 |
+| Arabic, Persian, Sindhi, Pashto and Balochi | Lateef |
 | Punjabi in Gurmukhi | Noto Sans Gurmukhi |
+| Devanagari, where a source gives a name or a text in it | Noto Sans Devanagari |
 | Kashmiri | Noto Nastaliq Urdu if `check fonts` passes it; otherwise Lateef |
 | Kharoshthi | Noto Sans Kharoshthi |
 | Brahmi | Noto Sans Brahmi |
@@ -131,14 +135,38 @@ characters that the records use. No page fetches a font from another host.
 | Greek | Merriweather if `check fonts` passes it; otherwise Noto Serif |
 | Names of South Asia in Latin letters | Merriweather |
 
-These are the faces proposed for each script. The thin slice proves each one in a browser, with a real name from the
-records, and the check `fonts` then holds it for every built page. A script that Unicode does not hold is shown as a
-picture of the object, with its reading as text. Search finds a name with and without its marks; the folds for this
-museum are in `schema/search.json`.
+These faces are chosen from measured coverage of their character maps; joining and shaping are tested in the thin
+slice's browser check. That check uses a real name from the records for each script, and the check `fonts` then
+holds the face for every built page. A script that Unicode does not hold is shown as a picture of the object, with
+its reading as text. Search finds a name with and without its marks; the folds for this museum are in
+`schema/search.json`.
+
+### 2.2 Large screens
+
+Running text (step 0) grows with the width of the screen, and every other size grows with it. The numbers are
+`type.steps` in `site/design.json`.
+
+| Step | Up to 1599 px | From 1600 px | From 1920 px | From 2560 px | From 3840 px |
+|---|---|---|---|---|---|
+| -1 | 14 px | 15 px | 16 px | 21.5 px | 31 px |
+| 0 | 17 px | 18 px | 19 px | 26 px | 37 px |
+| 1 | 20.5 px | 21.5 px | 23 px | 31 px | 44.5 px |
+| 2 | 24.5 px | 26 px | 27.5 px | 37.5 px | 53.5 px |
+| 3 | 29.5 px | 31 px | 33 px | 45 px | 64 px |
+| 4 | 35.5 px | 37.5 px | 39.5 px | 54 px | 76.5 px |
+| 5 | 42.5 px | 45 px | 47.5 px | 64.5 px | 92 px |
+| interface, at the least | 14 px | 15 px | 15.5 px | 21.5 px | 30.5 px |
+
+- A projector that shows 1280 × 720 gets the same layout as a laptop, with the body size one step up: 18 px, the
+  size from 1600 px. The style sheet knows it by a page area of exactly 1280 by 720 px, so a window of exactly that
+  size gets it too.
+- The columns are set in `rem` and grow with the text, so a line keeps its number of letters.
 
 ## 3. Shape and space
 
-- The text block stands in a double rule: 1 px, a 3 px gap, 1 px, in crimson.
+- The text block stands in a double rule: 1 px, a 3 px gap, 1 px, in crimson. No other of the eight museums has a
+  double rule.
+- The notes are closed until the visitor opens them, at every width, so that a teacher can reveal them one by one.
 - Controls have square corners and the same double rule.
 - A seal is a square of 56 px with the sign of its age.
 - Verse is set as verse: each half-line on its own line, centred on the gap between the halves.
@@ -149,14 +177,20 @@ museum are in `schema/search.json`.
 - Texture: a double rule around the text block: 1 px, a 3 px gap, 1 px. Textures are drawn in CSS or SVG by the
   build. No texture is a photograph, and none lies behind text.
 - Layout: text and margin. Text column 38 rem at most. Margin: commentary on both sides from 1280 px up, on one
-  side from 768 px, under its paragraph on phones.
+  side from 768 px, under its paragraph on phones; the notes are closed at every width until the visitor opens them.
 
 ### 3.1 Addresses and words that are this museum's own
 
 - The museum's own structures: `/age/<slug>/`, `/tongue/<slug>/`.
 - A class whose page stands at an own address: `period` at `/age/<slug>/`; `area` at `/place/<slug>/`; `topic:language` at `/tongue/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/names/`, and the page that ties two records is `/between/`.
-- The header: Places, Ages, People, Things, Tongues, Verse. The field in it says "Type a name". The move words: Open the note.
+- The header: Places, Ages, People, Things, Tongues. "Verse" joins them when the first import shows poems whose
+  texts and translations are free to use. The field in it says "Type a name". The move words: Open the note.
+- The caption that says where a thing is kept: "Kept at <holder>, <city>". It never has "From here." before it.
+- The footer has this museum's own words: "About Naqsh", "Sources and licences", "Open data".
+- The page on how this museum was made has the title "How the pages are written" and stands at `/about/method/`.
+- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
+  shows its note.
 
 ## 4. Motion
 
@@ -177,19 +211,23 @@ museum are in `schema/search.json`.
 | Phone, on its side (740 × 360, 844 × 390) | The text on the left (62 %), the open note on the right. |
 | Tablet (768 to 1024) | The margin stands on one side (the outer side in the reading direction). |
 | Laptop (1280 to 1440) | Margins on both sides: "In its own tongue" on the inner side, commentary on the outer side. |
+| Projector (1280 × 720) | The same layout as the laptop, with the body size one step up: 18 px. |
+| Wide screen (1600) | As the laptop, base size 18 px. |
 | Large screen (1920) | As the laptop, the text block 38 rem, each margin 20 rem, base size 19 px. |
-| TV and projector (2560, 3840) | Base size 27 px and 38 px. Notes are open; "Open the note" is not needed. |
+| TV and projector (2560, 3840) | Base size 26 px and 37 px. The notes are closed here too; "Open the note" is the first stop of the remote after the heading. |
 
-- Checked sizes: 320 × 568, 360 × 740, 390 × 844, 430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768,
-  1280 × 720, 1366 × 768, 1440 × 900, 1920 × 1080, 2560 × 1440, 3840 × 2160.
-- From 2560 px up the base size grows, because such a screen is read from across a room. Nothing depends on a
-  pointer: every control can be reached and used with the keys of a keyboard or a remote, in the order of the page.
+- This design is drawn for these sizes, and the thin slice tests it at them: 320 × 568, 360 × 740, 390 × 844,
+  430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768, 1280 × 720, 1366 × 768, 1440 × 900, 1600 × 900,
+  1920 × 1080, 2560 × 1440, 3840 × 2160.
+- From 1600 px up the base size grows by the steps of section 2.2, because a large screen is read from further away.
+- Nothing depends on a pointer: every control can be reached and used with the keys of a keyboard or a remote,
+  in the order of the page.
 - A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
 
 ## 6. Controls and states
 
 - The focus ring is 3 px in the `focus` colour, 2 px away from the control, on every control and link. It is never
-  removed.
+  removed. On a block of the `accent` colour it takes `focus_on_accent`. It has 3 to 1 on every ground (section 1.1).
 - A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows.
 - A part that a script fills has three designed states: an answer, an empty answer, and the service away. The words
   of each are in `03-information-architecture.md`. In the third state the page gives a plain link that does the
