@@ -1,0 +1,14 @@
+{
+ "about": "The choices of single pages that are fixed in the museum's own data and not by the day: the tension cards that stand on a page, and the ways on from the first page.",
+ "cards": {
+  "monument/shrine-of-data-ganj-bakhsh": ["the-year-ali-al-hujwiri-died"]
+ },
+ "home": {
+  "last": ["period/the-mughals-and-the-rulers-of-sindh", "area/punjab", "story/a-walk-through-mughal-lahore"]
+ },
+ "between": [
+  ["person/akbar", "monument/lahore-fort"],
+  ["person/shah-jahan", "place/lahore"],
+  ["object/portrait-of-raja-jagat-singh-of-nurpur", "person/jahangir"]
+ ]
+}

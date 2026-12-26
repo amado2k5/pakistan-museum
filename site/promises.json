@@ -1,0 +1,10 @@
+{
+ "v": 1,
+ "about": "What Naqsh promises its visitors, for the smoke test. It has no atlas of tiles and shows no picture yet. The map and the page of ties read one file each beside the names index.",
+ "families": { "place": "/place/", "age": "/age/", "person": "/person/", "monument": "/monument/", "object": "/object/", "story": "/story/" },
+ "search": ["/search/index.json", "/search/guides.json", "/search/map.json", "/search/between.json"],
+ "atlas": false,
+ "media": false,
+ "texts": { "index": "/search/text/index.json", "word": "fort" },
+ "graph": { "record": "person/akbar" }
+}

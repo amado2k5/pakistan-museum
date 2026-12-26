@@ -1,0 +1,209 @@
+/* Naqsh: the leaf (the name, the ruled text and its margin), the notes, the seals, the rows, and the pages with a script.
+   Every colour is a token of tokens.css. */
+
+/* The head line: what the page belongs to. */
+.headline { margin: 0 0 8px; font-size: var(--step-small); }
+.headline ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; }
+.headline li { max-width: none; display: flex; align-items: center; }
+.headline li + li::before { content: "·"; padding: 0 8px 0 4px; color: var(--ink2); }
+.headline a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; min-width: 24px; }
+.headline .seal { width: 32px; height: 32px; }
+
+/* The leaf. On a phone it is one column, in the order of the file: the name, its tongues, the text, the outer margin,
+   the page's own blocks, the inner margin. */
+.leaf { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; max-width: 38rem; margin: 0 auto; }
+.leaf > * { min-width: 0; }
+.leaf-name { display: block; }
+.leaf-name .kind { margin: 0 0 4px; display: flex; align-items: center; gap: 8px; }
+.leaf-name .under { margin: 4px 0 0; color: var(--ink2); }
+.leaf-name .own-name { color: var(--ink); font-size: var(--step-2); }
+.leaf-home h1 { font-size: var(--step-5); }
+
+/* The text block stands in a double rule: 1 px, a gap of 3 px, 1 px, in crimson. */
+.text { margin: 4px; padding: 16px; border: 1px solid var(--link); outline: 1px solid var(--link); outline-offset: 3px; }
+.text > :first-child, .text > section > :first-child, .m-account > h2 { margin-top: 0; }
+.text > :last-child { margin-bottom: 0; }
+.lede { font-size: var(--step-1); line-height: 1.5; }
+.m-account > h2 { font-size: var(--step-1); }
+.m-written { color: var(--ink2); border-top: 1px solid var(--rule); padding-top: 8px; margin-top: 16px; }
+.m-cite a { padding: 0 2px; }
+.more > :first-child { margin-top: 0; }
+
+/* The margin: the commentary, on its own ground. */
+.margin { background: var(--ground2); padding: 16px; font-size: var(--step-small); }
+.margin > :last-child, .block > :last-child { margin-bottom: 0; }
+.block + .block { margin-top: 24px; }
+.block h2, .tongue-list summary { font-size: var(--step-small); margin: 0 0 8px; color: var(--ink2); }
+.tongue-list summary { color: var(--ink); margin: 0; }
+.tongue { padding-block: 4px; }
+.tongue-list dl, .facts { margin: 0; }
+.tongue-list div, .facts div { padding: 4px 0; border-top: 1px solid var(--ink2); }
+.tongue-list dt, .facts dt { color: var(--ink2); }
+.tongue-list dd, .facts dd { margin: 0; }
+.plain-list { list-style: none; padding: 0; }
+.plain-list li { padding: 4px 0; }
+.margin a, .rows a, .plain-list a, .lands a, .last-note a, .pager a, .letters a, .choices a, .story-parts a, .class-links a { display: inline-block; min-height: 24px; min-width: 24px; }
+
+/* A marked word, its note beside it, and the notes at the foot. The mark of an open note is indigo. */
+.marked { text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 4px; color: inherit; }
+.marked:visited { color: inherit; }
+.marked[aria-expanded="true"] { text-decoration-style: solid; text-decoration-color: var(--accent); }
+.open-note { background: var(--ground2); border: 1px solid var(--ink2); border-inline-start: 4px solid var(--accent); padding: 12px 16px; margin: 8px 0 16px; font-size: var(--step-small); animation: unfold var(--open-note); }
+.open-note p { margin: 0 0 8px; }
+@keyframes unfold { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+.notes, .sources, .last-note { max-width: 38rem; margin: 32px auto 0; }
+.notes ol, .sources ol { padding-inline-start: 24px; }
+.notes li, .sources li { margin-bottom: 8px; }
+.note-word { font-weight: var(--heading-weight); }
+.note-source { color: var(--ink2); }
+.back { font-size: var(--step-small); display: inline-block; min-height: 24px; }
+.sources { font-size: var(--step-small); border-top: 1px solid var(--rule); padding-top: 16px; }
+.sources h2, .notes h2, .last-note h2 { font-size: var(--step-1); margin-top: 0; }
+.sources h3 { font-size: 1rem; }
+
+/* The last note: one to three ways on. */
+.last-note { border-top: 1px solid var(--link); padding-top: 16px; }
+.last-note ul { list-style: none; padding: 0; margin: 0; }
+.last-note li { padding: 4px 0; }
+.last-note a { font-weight: var(--heading-weight); min-height: 44px; display: inline-flex; align-items: center; }
+.way-out p { margin: 0; }
+
+/* A seal: the sign of an age, a square of 56 px in indigo. Its name always stands beside it in words. */
+.seal { flex: none; width: 56px; height: 56px; vertical-align: middle; }
+.seal-ground { fill: var(--accent); }
+.seal-sign { fill: none; stroke: var(--on-accent); stroke-width: 1.25; stroke-linecap: square; }
+.seal-empty .seal-ground { fill: none; stroke: var(--ink2); stroke-width: 1; stroke-dasharray: 2 2; }
+.seal-empty .seal-sign { stroke: var(--ink2); }
+.seals { list-style: none; padding: 0; margin: 0; }
+.seals li { display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 12px; align-items: center; padding: 8px 0; max-width: none; }
+.seals li > a { display: contents; }
+.seals .seal { grid-row: 1 / span 3; }
+.seals .seal-name { font-weight: var(--heading-weight); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.seals li > .seal-name { text-decoration: none; }
+.seals .meta { grid-column: 2; }
+.age-part h2, .group h3:has(.seal), .story-part .meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.story-ages { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.story-ages .seal, .story-part .seal { width: 32px; height: 32px; }
+
+/* Rows of records. */
+.rows { list-style: none; padding: 0; margin: 0 0 16px; }
+.rows li { padding: 8px 0; border-top: 1px solid var(--rule); max-width: none; }
+.rows .desc { display: block; color: var(--ink2); }
+.rows .plain { font-weight: var(--heading-weight); }
+.rows > li > a:first-child { font-weight: var(--heading-weight); }
+.lands { list-style: none; padding: 0; margin: 0; }
+.lands li { padding: 4px 0; }
+.land-blocks { list-style: none; padding: 0; margin: 0; }
+.land-blocks > li { max-width: none; border-top: 1px solid var(--link); padding: 8px 0 16px; }
+.land-blocks h2 { font-size: var(--step-1); margin-top: 8px; }
+.group, .age-part { margin: 0 0 32px; }
+.pager ul, .letters ul, .choices ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+.pager li, .letters li, .choices li { max-width: none; }
+.pager a, .letters a, .choices a, .story-parts a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+.pager a[aria-current="page"] { font-weight: var(--heading-weight); text-decoration: underline double; }
+.choices > ul { display: block; }
+.choices > ul > li { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; }
+.choice-by { font-size: var(--step-small); color: var(--ink2); }
+.story-parts ol { margin: 0 0 16px; }
+
+/* Forms inside a page. */
+.lookup-own { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 16px 0 8px; }
+.lookup-own label { flex: 1 0 100%; }
+.lookup-own input[type="search"] { flex: 1 1 12rem; }
+.between-form { display: block; }
+.between-form p { margin: 0 0 8px; }
+.between-form label { display: block; }
+
+/* A story: the same leaf, and around its text the four colours of truck painting as drawn lines. They set no text. */
+.leaf-story .text { margin: 16px; box-shadow: 0 0 0 7px var(--ground), 0 0 0 9px var(--truck-red), 0 0 0 11px var(--truck-green), 0 0 0 13px var(--truck-blue), 0 0 0 15px var(--truck-orange); }
+.story-part { border-top: 1px solid var(--rule); margin-top: 24px; padding-top: 8px; }
+.story-part h2 { margin-top: 8px; }
+
+/* A page with several accounts: each stands under its label, with equal room, its sources directly under it. */
+.accounts { background: var(--ground2); padding: 16px; font-size: var(--step-small); }
+.accounts > h2 { font-size: var(--step-1); margin-top: 0; }
+.account { border-top: 1px solid var(--ink2); padding-top: 12px; margin-top: 16px; }
+.account h3 { font-size: 1rem; margin: 0 0 8px; }
+.account-sources { color: var(--ink2); }
+.order { font-style: italic; }
+.cards { margin: 0 0 32px; }
+.card { border: 1px solid var(--rule); padding: 16px; margin: 0 0 16px; }
+.card h3 { margin-top: 0; }
+.card h4 { margin: 16px 0 8px; }
+.readings { list-style: none; padding: 0; margin: 0; }
+.readings li { border-top: 1px solid var(--rule); padding-top: 8px; margin-top: 8px; max-width: none; }
+.readings .label { font-weight: var(--heading-weight); margin-bottom: 4px; }
+.readings p { margin: 0 0 4px; }
+
+/* The quiet page: one thin rule, and nothing in colour, the links included. */
+[data-tone="quiet"] .text { border-color: var(--rule); outline: none; }
+[data-tone="quiet"] a, [data-tone="quiet"] a:visited { color: inherit; }
+
+/* The parts that a script fills. Each keeps its room from the first paint, so that nothing jumps when the answer comes. */
+.status { margin: 0 0 8px; font-weight: var(--heading-weight); }
+.status:empty { display: none; }
+html[data-asked][data-js]:not([data-broken]) .answers { min-height: 100vh; }
+.answers mark { background: none; color: inherit; text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--accent); font-weight: var(--heading-weight); }
+.answers h2 { font-size: var(--step-1); }
+.map-frame { border: 1px solid var(--link); outline: 1px solid var(--link); outline-offset: 3px; margin: 4px 4px 24px; padding: 12px; min-height: 34rem; }
+.map-frame svg { display: block; width: 100%; height: auto; max-height: 26rem; }
+.map-line { stroke: var(--rule); stroke-width: 1; fill: none; }
+.map-edge { stroke: var(--ink2); stroke-width: 2; fill: none; }
+.map-words { fill: var(--ink2); font-size: 22px; }
+.map-mark { fill: var(--accent); stroke: var(--ground); stroke-width: 2; }
+.map-mark-rough { fill: var(--ground); stroke: var(--accent); stroke-width: 3; }
+.map-number { fill: var(--on-accent); font-size: 22px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+.map-mark-rough + .map-number { fill: var(--ink); }
+.map-legend { margin: 12px 0 0; padding-inline-start: 32px; font-size: var(--step-small); }
+.map-legend li { padding: 2px 0; }
+.ties { border: 1px solid var(--rule); padding: 12px 16px; margin: 0 0 24px; min-height: 16rem; }
+.tie { list-style: none; padding: 0; margin: 0 0 8px; }
+.tie li { padding: 4px 0; max-width: none; }
+.tie li + li { border-inline-start: 4px solid var(--accent); padding-inline-start: 12px; margin-inline-start: 8px; }
+.tie-words { display: block; color: var(--ink2); font-size: var(--step-small); }
+
+/* A tablet: the margin on one side. The rows are those of the text column; each margin block stands beside the part that
+   it follows in the file (the grid places them so by itself). */
+@media (min-width: 768px), (orientation: landscape) and (min-width: 560px) and (max-height: 480px) {
+  .leaf { max-width: 62rem; grid-template-columns: minmax(0, 38rem) minmax(12rem, 18rem); justify-content: center; align-items: start; }
+  .leaf > * { grid-column: 1; }
+  .leaf > .outer, .leaf > .inner { grid-column: 2; }
+  .leaf:not(:has(> .outer, > .inner)) { grid-template-columns: minmax(0, 38rem); }
+  .notes, .sources, .last-note { max-width: 62rem; }
+  .notes > *, .sources > *, .last-note > * { max-width: 38rem; }
+  h1 { font-size: var(--step-4); }
+  .leaf-home h1 { font-size: var(--step-5); }
+  /* A note opens beside its word, in the margin. The script sets where. */
+  .leaf { position: relative; }
+  .open-note.beside { position: absolute; z-index: 1; margin: 0; }
+}
+/* A phone on its side: the text on the left (62 %), the margin on the right. */
+@media (orientation: landscape) and (min-width: 560px) and (max-height: 480px) {
+  .leaf { grid-template-columns: minmax(0, 62fr) minmax(0, 38fr); }
+  .leaf:not(:has(> .outer, > .inner)) { grid-template-columns: minmax(0, 1fr); }
+  h1, .leaf-home h1 { font-size: var(--step-3); }
+  /* The screen is low: the name of the page must begin in its upper half, so the seal beside the kind is the small one. */
+  .leaf-name .kind .seal { width: 32px; height: 32px; }
+  .headline { margin-bottom: 0; }
+  .site-head { padding-block: 0; }
+}
+
+/* A laptop and wider: a margin on both sides. "In its own tongue" and the facts stand on the inner side, the commentary on
+   the outer side. The last row takes what a long margin needs, so that the text and what follows it stay together. */
+@media (min-width: 1280px) and (min-height: 481px) {
+  .leaf, .leaf:not(:has(> .outer, > .inner)) { max-width: 84rem; grid-template-columns: minmax(12rem, 20rem) minmax(0, 38rem) minmax(12rem, 20rem); grid-template-rows: auto auto 1fr; column-gap: 24px; }
+  .leaf > * { grid-column: 2; }
+  .leaf > .leaf-name { grid-row: 1; }
+  .leaf > .text { grid-row: 2; }
+  .leaf > .more { grid-row: 3; }
+  .leaf:not(:has(> .text)) > .more { grid-row: 2 / span 2; }
+  .leaf > .tongue { grid-column: 1; grid-row: 1; align-self: end; }
+  .leaf > .tongue:has(details[open]) { grid-row: 1 / span 2; align-self: start; }
+  .leaf > .inner { grid-column: 1; grid-row: 2 / span 2; }
+  .leaf > .tongue:has(details[open]) ~ .inner { grid-row: 3; }
+  .leaf > .outer { grid-column: 3; grid-row: 2 / span 2; }
+  .notes, .sources, .last-note { max-width: 38rem; }
+  /* The accounts of a framed page: down the inner margin, then the outer one, each with the same width. */
+  .leaf-framed > .accounts-first { grid-column: 1; grid-row: 2 / span 2; }
+  .leaf-framed > .accounts-second { grid-column: 3; grid-row: 2 / span 2; }
+}
