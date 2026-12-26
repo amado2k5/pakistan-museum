@@ -67,7 +67,7 @@ The closed list for `schema/perspectives.json`:
 - A person attacked by militants is named where published sources name them, and the page tells their work first.
 - A source whose title or address names a listed organisation is not cited.
 
-## 4. Sentences that the founder sees before phase B writes
+## 4. The sentences that phase B writes, as the founder decided them
 
 These are the forms. The figures and their sources are filled in from cited documents.
 
@@ -86,10 +86,11 @@ These are the forms. The figures and their sources are filled in from cited docu
    Pakistan in <year> (UN refugee agency)."
 6. "Armed Baloch groups have attacked soldiers, workers and travellers. Families report <number> people taken by
    state forces; the commission of inquiry counts <number> cases (<documents>)."
-7. "This museum does not name armed groups of the modern period that an official list holds. It tells what was
-   done, where, when and to whom."
+7. "This museum names an armed group of the modern period only if it became a government, an army or a
+   legal party, or signed a published agreement with a state, and no official list of terrorist organisations
+   holds it. For every other group it tells what was done, where, when and to whom."
 
-No question is open for the founder here beyond the two already asked.
+The founder saw these forms on 26 December 2026 and kept them. No question is open here.
 
 ## 5. Tension cards
 
@@ -126,7 +127,7 @@ One finished page for each kind, each read by a second reader before it is merge
 |---|---|
 | A | The crossing of the Punjab in 1947 |
 | B | The Line of Control |
-| C | The Army Public School, Peshawar, 16 December 2014, after the founder has seen the sentences of section 4 |
+| C | The Army Public School, Peshawar, 16 December 2014, in the sentences of section 4 |
 | D | The Kalash |
 | E | The birthplace of Guru Nanak at Nankana Sahib |
 | F | The shrine of Data Ganj Bakhsh at Lahore, which the thin slice needs |
