@@ -1,0 +1,123 @@
+# Naqsh: decisions
+
+The decisions of the museum of Pakistan, each with what was decided, why, and how to reverse it. The shared engine's
+decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own decisions
+below these, with the next number.
+
+All decisions below are of 26 December 2026.
+
+## D1 · The idea: Naqsh
+
+**Decided.** A ruled page with its commentary in the margin: the text in the middle, the voices around it, as
+manuscripts and lithographs are set. The header says Places, Ages, People, Things, Tongues, Verse. The move words
+are Open the note.
+
+**Why.** Naqsh is the drawn and written mark. The pages of this land's manuscripts and lithographs are ruled, with
+the commentary in the margin; the museum sets its voices in the margin in the same way, each in its own tongue.
+Egypt's museum is entered through a timeline and a room, and Morocco's through its own; a third museum of the same
+build would be one site in another colour.
+
+**To reverse.** The idea cannot be changed without a new concept, journeys and architecture. Change `01-concept.md`
+first.
+
+## D2 · One page for each thing
+
+**Decided.** The classes that stand at this museum's own addresses: `period` at `/age/<slug>/`; `area` at
+`/place/<slug>/`; `topic:language` at `/tongue/<slug>/`. The class address answers with a permanent redirect. Every
+other class keeps `/<class>/<slug>/`.
+
+**Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
+the class address.
+
+**To reverse.** Remove the class from `standsFor` in `site/museum.ts` and from `site/design.json`; the engine then
+writes the redirects the other way.
+
+## D3 · Words and addresses that are this museum's own
+
+**Decided.** Lists by name stand under `/names/`, the page that ties two records is `/between/`, and the field in
+the header says "Type a name". The field says "Type a name"; the concept's first wording, "Find a place", is
+Turkey's. A province stands at `/place/<slug>/` beside the towns, as the concept says, and a language at
+`/tongue/<slug>/`.
+
+**Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
+two museums share makes them one site.
+
+**To reverse.** Change the word in `03-information-architecture.md` and in `site/design.json`, and add a row to the
+redirect table for an address that was published.
+
+## D4 · Typefaces
+
+**Decided.** Reading: Merriweather. Interface: Merriweather. Arabic script: Noto Nastaliq Urdu, Lateef. The reading
+face sets every name.
+
+**Why.** Merriweather keeps its shape when small, as a lithographed page does, and sets the commentary as well. Urdu
+is written in Nastaliq; Lateef was drawn for Sindhi and holds Pashto and Balochi. The choice rests on measured
+coverage (`docs/engineering/notes/font-lab.md` in the engine), and no sister uses these faces in these roles.
+
+**To reverse.** Change the face in `site/design.json`, run the lab's script for it, and let `check fonts` read the
+built pages.
+
+## D5 · Colour
+
+**Decided.** Light ground `#E9E1C2`, dark ground `#121110`; links `#981B33` and `#F0909F`. After the comparison the
+paper ground was made a little darker (`#E9E1C2`) and the lamp black a little blacker (`#121110`), away from
+Indonesia, Iraq and Turkey. Four truck-painting colours for the frame of a story page were added and measured at 3
+to 1.
+
+**Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
+`04-design-system.md`. The colours are those of materials of this land, named in the concept.
+
+**To reverse.** Change the value in `site/design.json`; the contrast check and the comparison with the sisters must
+pass again.
+
+## D6 · Motion
+
+**Decided.** The museum has one movement: a note unfolds under or beside its paragraph (180 ms). Nothing else moves,
+and with reduced motion nothing moves.
+
+**Why.** A movement here says how the museum is travelled. More movement would be decoration, and would cost
+visitors on slow devices.
+
+**To reverse.** Remove the movement from `site/design.json`; every page already works without it.
+
+## D7 · The quiet page
+
+**Decided.** The frame is one thin rule in `rule`; nothing is in colour, the links included (text of the page's
+colour with a line under it). The middle holds only dated facts and counted figures. Every account stands in the
+margin, each with equal room; on a phone they follow the middle, in the frame's order. No seal, no truck colours, no
+picture as decoration. What the sources agree on comes first, then the accounts in the order of the frames.
+
+**Why.** Painful history is not a place for the museum's ornament. The order with the agreed facts first is the
+editorial method's (section 4).
+
+**To reverse.** Not to be reversed without the founder.
+
+## D8 · Names of armed parties
+
+**Decided.** Kashmir is told as labelled perspectives (Pakistani, Indian, Kashmiri, academic, United Nations), and
+every map carries the note that the final status has not been agreed. Armed groups are "militants" or "an armed
+group"; "armed Baloch groups" are not named.
+
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
+put to the founder stays out until he answers.
+
+**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+
+## D9 · Plain words in titles
+
+**Decided.** The frames' row on Sindh is titled "Sindh in 711 and 712". Without scripts the notes stand at the foot
+of the page.
+
+**Why.** The editorial method (section 5) leaves words that carry a judgment to those who use them, also in the
+title of an age or of a page.
+
+**To reverse.** Not to be reversed; a title may change to another plain wording.
+
+## D10 · Pictures of human remains
+
+**Decided.** A picture of human remains stands behind a notice with a blurred preview, as the engine provides, and
+is never a preview card.
+
+**Why.** The founder's rule for all museums.
+
+**To reverse.** Not to be reversed without the founder.
