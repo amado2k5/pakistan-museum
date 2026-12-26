@@ -11,7 +11,8 @@ lithographs are set.
 
 ## 1. Colour
 
-- Lithograph paper and lamp black (light theme); lamp black with paper-coloured ink (dark theme).
+- Lithograph paper and lamp black (light theme); lamp black with paper-coloured ink (dark theme). The margin of
+  the dark theme is lamp black with a cast of madder (`ground2`).
 - Madder crimson (`link`) is the colour of the rules and of the links. Indigo (`accent`) is the second colour:
   seals, the focus ring and the mark of the open note.
 - The four colours of truck painting (`truck…`) appear in one place: the frame of a story page. They never set
@@ -23,7 +24,7 @@ choice is kept on the visitor's device and sent nowhere.
 | Token | Light | Dark |
 |---|---|---|
 | `ground` | `#E9E1C2` | `#121110` |
-| `ground2` | `#E2D9BE` | `#23211E` |
+| `ground2` | `#E2D9BE` | `#2A1E20` |
 | `ink` | `#151413` | `#EDE6D0` |
 | `ink2` | `#4B4740` | `#B9B29D` |
 | `rule` | `#7D7662` | `#7F7866` |
@@ -75,11 +76,11 @@ in a style sheet that no surface lists.
 | dark | ground | truckBlue | `#7FB0FF` | `#121110` | 8.58 | 3 |
 | dark | ground | truckOrange | `#FFC247` | `#121110` | 11.73 | 3 |
 | dark | ground | accent | `#A3B2FF` | `#121110` | 9.31 | 3 |
-| dark | ground2 | ink | `#EDE6D0` | `#23211E` | 12.87 | 4.5 |
-| dark | ground2 | ink2 | `#B9B29D` | `#23211E` | 7.58 | 4.5 |
-| dark | ground2 | link | `#F0909F` | `#23211E` | 7.03 | 4.5 |
-| dark | ground2 | visited | `#D8A6CC` | `#23211E` | 7.83 | 4.5 |
-| dark | ground2 | focus | `#A3B2FF` | `#23211E` | 7.93 | 3 |
+| dark | ground2 | ink | `#EDE6D0` | `#2A1E20` | 12.90 | 4.5 |
+| dark | ground2 | ink2 | `#B9B29D` | `#2A1E20` | 7.60 | 4.5 |
+| dark | ground2 | link | `#F0909F` | `#2A1E20` | 7.05 | 4.5 |
+| dark | ground2 | visited | `#D8A6CC` | `#2A1E20` | 7.85 | 4.5 |
+| dark | ground2 | focus | `#A3B2FF` | `#2A1E20` | 7.95 | 3 |
 | dark | accent | onAccent | `#161514` | `#A3B2FF` | 9.01 | 4.5 |
 | dark | accent | focus | `#121110` | `#A3B2FF` | 9.31 | 3 |
 
