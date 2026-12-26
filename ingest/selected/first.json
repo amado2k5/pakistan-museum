@@ -1,0 +1,861 @@
+{
+ "v": 1,
+ "about": "The first chosen records of Naqsh: Lahore under the Mughal emperors. Each record rests on one page of an open source that was fetched alone and is named in ingest/own-manifest.jsonl. The names in other scripts, the years and the positions were read from those files by a program; the sentences are the museum's own.",
+ "by": "Claude Fable 5.2 (Anthropic), for the founder of islam.museum",
+ "model": "claude-fable-5-2",
+ "records": [
+  {
+   "id": "place/lahore",
+   "kind": "city",
+   "label": "Lahore",
+   "names": [
+    {
+     "t": "لاہور",
+     "lang": "ur"
+    },
+    {
+     "t": "لاهور",
+     "lang": "fa"
+    },
+    {
+     "t": "لاهور",
+     "lang": "ar"
+    },
+    {
+     "t": "لہور",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਲਾਹੌਰ",
+     "lang": "pa"
+    },
+    {
+     "t": "لاهور",
+     "lang": "sd"
+    },
+    {
+     "t": "لاهور",
+     "lang": "ps"
+    }
+   ],
+   "desc": "A city of the Punjab, on the list of capitals of the Mughal Empire.",
+   "geo": [
+    31.549722,
+    74.343611
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "in_area",
+     "area/punjab"
+    ],
+    [
+     "capital_of",
+     "state/mughal-empire"
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q11739",
+     "line": "wikidata/Q11739.json"
+    }
+   },
+   "imp": 1,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": [
+      "wikidata/Q11739.json",
+      "wikidata/Q33296.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "state/mughal-empire",
+   "kind": "empire",
+   "label": "Mughal Empire",
+   "names": [
+    {
+     "t": "مغلیہ سلطنت",
+     "lang": "ur"
+    },
+    {
+     "t": "امپراتوری گورکانی",
+     "lang": "fa"
+    },
+    {
+     "t": "سلطنة مغول الهند",
+     "lang": "ar"
+    },
+    {
+     "t": "مغلیا سلطنت",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਮੁਗਲ ਸਾਮਰਾਜ",
+     "lang": "pa"
+    },
+    {
+     "t": "مغل سلطنت",
+     "lang": "sd"
+    },
+    {
+     "t": "د مغولو پاچايي",
+     "lang": "ps"
+    }
+   ],
+   "desc": "The empire of the Mughal emperors, who held court at Lahore among other cities.",
+   "start": {
+    "y": 1526
+   },
+   "end": {
+    "y": 1857
+   },
+   "rel": [
+    [
+     "in_period",
+     "period/the-mughals-and-the-rulers-of-sindh"
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q33296",
+     "line": "wikidata/Q33296.json"
+    }
+   },
+   "imp": 1,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q33296.json"
+    }
+   ]
+  },
+  {
+   "id": "person/akbar",
+   "kind": "person",
+   "label": "Akbar",
+   "names": [
+    {
+     "t": "اکبر",
+     "lang": "ur"
+    },
+    {
+     "t": "اکبر کبیر",
+     "lang": "fa"
+    },
+    {
+     "t": "جلال الدين أكبر",
+     "lang": "ar"
+    },
+    {
+     "t": "اکبر",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਅਕਬਰ",
+     "lang": "pa"
+    },
+    {
+     "t": "جلال الدين اڪبر",
+     "lang": "sd"
+    },
+    {
+     "t": "جلال الدين محمد اکبر",
+     "lang": "ps"
+    }
+   ],
+   "desc": "The third Mughal emperor. He had the wall of the fort of Lahore built.",
+   "start": {
+    "y": 1542
+   },
+   "end": {
+    "y": 1605
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/mughal-empire",
+     {
+      "from": 1556,
+      "to": 1605
+     }
+    ],
+    [
+     "in_period",
+     "period/the-mughals-and-the-rulers-of-sindh"
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q8597",
+     "line": "wikidata/Q8597.json"
+    }
+   },
+   "imp": 2,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q8597.json"
+    }
+   ]
+  },
+  {
+   "id": "person/jahangir",
+   "kind": "person",
+   "label": "Jahangir",
+   "names": [
+    {
+     "t": "نورالدین جہانگیر",
+     "lang": "ur"
+    },
+    {
+     "t": "جهانگیرشاه",
+     "lang": "fa"
+    },
+    {
+     "t": "نور الدين جهانكير",
+     "lang": "ar"
+    },
+    {
+     "t": "جہانگیر",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਜਹਾਂਗੀਰ",
+     "lang": "pa"
+    },
+    {
+     "t": "نورالدین جهانګیر",
+     "lang": "ps"
+    }
+   ],
+   "desc": "The fourth Mughal emperor, a son of Akbar. He lies buried at Lahore.",
+   "start": {
+    "y": 1569
+   },
+   "end": {
+    "y": 1627
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/mughal-empire",
+     {
+      "from": 1605,
+      "to": 1627
+     }
+    ],
+    [
+     "child_of",
+     "person/akbar"
+    ],
+    [
+     "buried_in",
+     "monument/tomb-of-jahangir"
+    ],
+    [
+     "in_period",
+     "period/the-mughals-and-the-rulers-of-sindh"
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q83653",
+     "line": "wikidata/Q83653.json"
+    }
+   },
+   "imp": 2,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": [
+      "wikidata/Q83653.json",
+      "wikidata/Q1678536.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "person/shah-jahan",
+   "kind": "person",
+   "label": "Shah Jahan",
+   "names": [
+    {
+     "t": "شہاب الدین شاہ جہاں اول",
+     "lang": "ur"
+    },
+    {
+     "t": "شاه جهان",
+     "lang": "fa"
+    },
+    {
+     "t": "شهاب الدين شاهجهان",
+     "lang": "ar"
+    },
+    {
+     "t": "شاہجہان",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਸ਼ਾਹ ਜਹਾਨ",
+     "lang": "pa"
+    },
+    {
+     "t": "شاهجهان",
+     "lang": "sd"
+    },
+    {
+     "t": "شاه جهان",
+     "lang": "ps"
+    }
+   ],
+   "desc": "The fifth Mughal emperor, a son of Jahangir. He was born in the fort of Lahore and had the Shalamar Gardens laid out there.",
+   "start": {
+    "y": 1592
+   },
+   "end": {
+    "y": 1666
+   },
+   "rel": [
+    [
+     "ruler_of",
+     "state/mughal-empire",
+     {
+      "from": 1628,
+      "to": 1658
+     }
+    ],
+    [
+     "child_of",
+     "person/jahangir"
+    ],
+    [
+     "born_in",
+     "monument/lahore-fort"
+    ],
+    [
+     "in_period",
+     "period/the-mughals-and-the-rulers-of-sindh"
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q83672",
+     "line": "wikidata/Q83672.json"
+    }
+   },
+   "imp": 2,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": [
+      "wikidata/Q83672.json",
+      "wikidata/Q613720.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monument/lahore-fort",
+   "kind": "fortress",
+   "label": "Lahore Fort",
+   "names": [
+    {
+     "t": "قلعۂ لاہور",
+     "lang": "ur"
+    },
+    {
+     "t": "قلعه لاهور",
+     "lang": "fa"
+    },
+    {
+     "t": "حصن لاهور",
+     "lang": "ar"
+    },
+    {
+     "t": "شاہی قلعہ",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਸ਼ਾਹੀ ਕਿਲਾ",
+     "lang": "pa"
+    },
+    {
+     "t": "قلعو لاهور",
+     "lang": "sd"
+    },
+    {
+     "t": "لاهور کلا",
+     "lang": "ps"
+    }
+   ],
+   "desc": "The fort of Lahore. The emperor Akbar had its wall built, and Shah Jahan was born inside it.",
+   "geo": [
+    31.590278,
+    74.309722
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "located_in",
+     "place/lahore"
+    ],
+    [
+     "commissioned_by",
+     "person/akbar"
+    ],
+    [
+     "in_period",
+     "period/the-mughals-and-the-rulers-of-sindh"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "the part that Akbar commissioned",
+     "v": "wall"
+    },
+    {
+     "k": "part of a UNESCO World Heritage Site since",
+     "v": 1981
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q613720",
+     "line": "wikidata/Q613720.json"
+    }
+   },
+   "imp": 1,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": [
+      "wikidata/Q613720.json",
+      "wikidata/Q42948.json",
+      "wikidata/Q43113623.json",
+      "wikidata/Q83672.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monument/shalamar-gardens",
+   "kind": "garden",
+   "label": "Shalamar Gardens",
+   "names": [
+    {
+     "t": "شالامار باغ لاہور",
+     "lang": "ur"
+    },
+    {
+     "t": "باغ شالیمار",
+     "lang": "fa"
+    },
+    {
+     "t": "حدائق شاليمار",
+     "lang": "ar"
+    },
+    {
+     "t": "شالامار باغ",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਸ਼ਾਲਾਮਾਰ ਬਾਘ",
+     "lang": "pa"
+    },
+    {
+     "t": "شالامار باغ، لاهور",
+     "lang": "sd"
+    }
+   ],
+   "desc": "A garden at Lahore that the emperor Shah Jahan had laid out; the source dates it to 1642.",
+   "start": {
+    "y": 1642
+   },
+   "geo": [
+    31.585833,
+    74.381944
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "located_in",
+     "place/lahore"
+    ],
+    [
+     "commissioned_by",
+     "person/shah-jahan"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "part of a UNESCO World Heritage Site since",
+     "v": 1981
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q499527",
+     "line": "wikidata/Q499527.json"
+    }
+   },
+   "imp": 2,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": [
+      "wikidata/Q499527.json",
+      "wikidata/Q43113623.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monument/tomb-of-jahangir",
+   "kind": "mausoleum",
+   "label": "Tomb of Jahangir",
+   "names": [
+    {
+     "t": "مقبرہ جہانگیر",
+     "lang": "ur"
+    },
+    {
+     "t": "آرامگاه جهانگیر",
+     "lang": "fa"
+    },
+    {
+     "t": "مقبرة جهانكير",
+     "lang": "ar"
+    },
+    {
+     "t": "مقبرہ جہانگیر",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਜਹਾਂਗੀਰ ਦਾ ਮਕਬਰਾ",
+     "lang": "pa"
+    },
+    {
+     "t": "جھانگير جو مقبرو",
+     "lang": "sd"
+    }
+   ],
+   "desc": "The mausoleum at Lahore in which the emperor Jahangir lies buried; the source dates it to 1637.",
+   "start": {
+    "y": 1637
+   },
+   "geo": [
+    31.6225,
+    74.303056
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "located_in",
+     "place/lahore"
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1678536",
+     "line": "wikidata/Q1678536.json"
+    }
+   },
+   "imp": 2,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": [
+      "wikidata/Q1678536.json",
+      "wikidata/Q83653.json"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monument/wazir-khan-mosque",
+   "kind": "mosque",
+   "label": "Wazir Khan Mosque",
+   "names": [
+    {
+     "t": "مسجد وزیر خان",
+     "lang": "ur"
+    },
+    {
+     "t": "مسجد وزیر خان",
+     "lang": "fa"
+    },
+    {
+     "t": "مسجد وزير خان",
+     "lang": "ar"
+    },
+    {
+     "t": "مسجد وزیر خان",
+     "lang": "pnb"
+    },
+    {
+     "t": "ਵਜ਼ੀਰ ਖਾਨ ਮਸਜਿਦ",
+     "lang": "pa"
+    },
+    {
+     "t": "وزير خان مسجد",
+     "lang": "sd"
+    },
+    {
+     "t": "د وزیر خان جومات",
+     "lang": "ps"
+    }
+   ],
+   "desc": "A mosque inside old Lahore; the source dates it to 3 December 1641.",
+   "start": {
+    "y": 1641,
+    "m": 12,
+    "d": 3,
+    "p": "day"
+   },
+   "geo": [
+    31.583056,
+    74.323333
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "located_in",
+     "place/lahore"
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q2352054",
+     "line": "wikidata/Q2352054.json"
+    }
+   },
+   "imp": 2,
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q2352054.json"
+    }
+   ]
+  },
+  {
+   "id": "monument/shrine-of-data-ganj-bakhsh",
+   "kind": "shrine",
+   "label": "Shrine of Data Ganj Bakhsh",
+   "names": [
+    {
+     "t": "داتا دربار",
+     "lang": "ur",
+     "s": 0
+    },
+    {
+     "t": "داتا دربار",
+     "lang": "fa",
+     "s": 0
+    },
+    {
+     "t": "داتا دربار",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "ਦਾਤਾ ਦਰਬਾਰ",
+     "lang": "pa",
+     "s": 0
+    }
+   ],
+   "desc": "The shrine at Lahore over the grave of Ali al-Hujwiri, whom its visitors call Data Ganj Bakhsh.",
+   "geo": [
+    31.579,
+    74.3047
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "located_in",
+     "place/lahore",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q3399894",
+     "line": "wikidata/Q3399894.json"
+    }
+   },
+   "imp": 2,
+   "x": {
+    "frame": "shrine-of-data-ganj-bakhsh",
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q3399894.json"
+    },
+    {
+     "id": "source/nicholson-kashf-al-mahjub-1911",
+     "loc": "pp. xvii to xix",
+     "line": "archive/kashfalmahjub00usmauoft_djvu.txt"
+    }
+   ]
+  },
+  {
+   "id": "topic/urdu",
+   "kind": "language",
+   "label": "Urdu",
+   "names": [
+    {
+     "t": "اردو",
+     "lang": "ur"
+    },
+    {
+     "t": "اردو",
+     "lang": "pnb"
+    },
+    {
+     "t": "اردو",
+     "lang": "sd"
+    },
+    {
+     "t": "اوردو ژبه",
+     "lang": "ps"
+    },
+    {
+     "t": "زبان اردو",
+     "lang": "fa"
+    },
+    {
+     "t": "الأردية",
+     "lang": "ar"
+    },
+    {
+     "t": "ਉਰਦੂ",
+     "lang": "pa"
+    }
+   ],
+   "desc": "A language of Pakistan. This museum sets it in the Nastaliq hand.",
+   "tie": "Wikidata names Pakistan among the countries of this language.",
+   "facts": [
+    {
+     "k": "ISO 639-1",
+     "v": "ur"
+    },
+    {
+     "k": "ISO 639-3",
+     "v": "urd"
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1617",
+     "line": "wikidata/Q1617.json"
+    }
+   },
+   "imp": 1,
+   "x": {
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q1617.json"
+    }
+   ]
+  },
+  {
+   "id": "object/portrait-of-raja-jagat-singh-of-nurpur",
+   "kind": "painting",
+   "label": "Portrait of Raja Jagat Singh of Nurpur",
+   "desc": "A small portrait on paper from the court of the emperor Jahangir. Its holder says that it was possibly made at Lahore, probably in 1619.",
+   "start": {
+    "y": 1619,
+    "p": "circa",
+    "note": "probably 1619"
+   },
+   "rel": [
+    [
+     "made_in",
+     "place/lahore",
+     {
+      "cert": "possibly"
+     }
+    ],
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ],
+    [
+     "in_reign_of",
+     "person/jahangir"
+    ],
+    [
+     "in_period",
+     "period/the-mughals-and-the-rulers-of-sindh"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "2013.324"
+    },
+    {
+     "k": "material",
+     "v": "Gum tempera and gold on paper"
+    },
+    {
+     "k": "size",
+     "v": "Painting only: 19.1 x 11.6 cm (7 1/2 x 4 9/16 in.); Page: 41 x 32.7 cm (16 1/8 x 12 7/8 in.)"
+    },
+    {
+     "k": "maker, as the holder gives it",
+     "v": "attributed to Bichitr (Indian, active c. 1615–50)"
+    },
+    {
+     "k": "culture, as the holder gives it",
+     "v": "Mughal India, Court of Jahangir (reigned 1605 - 27), possibly Lahore"
+    },
+    {
+     "k": "inscription",
+     "v": "ascription in lower right corner: amal - i bandieh dargah Bichitr"
+    },
+    {
+     "k": "provenance, as the holder states it",
+     "v": "Private collection, 1930–2005"
+    },
+    {
+     "k": "provenance, as the holder states it",
+     "v": "Catherine Glynn Benkaim and Barbara Timmer, Beverly Hills, CA, sold to the Cleveland Museum of Art"
+    },
+    {
+     "k": "provenance, as the holder states it",
+     "v": "The Cleveland Museum of Art, Cleveland, OH"
+    },
+    {
+     "k": "credit line",
+     "v": "Gift in honor of Madeline Neves Clapp; Gift of Mrs. Henry White Cannon by exchange; Bequest of Louise T. Cooper; Leonard C. Hanna Jr. Fund; From the Catherine and Ralph Benkaim Collection"
+    }
+   ],
+   "imp": 2,
+   "src": [
+    {
+     "id": "source/cleveland-museum-of-art",
+     "line": "cleveland/170834.json",
+     "loc": "2013.324",
+     "url": "https://clevelandart.org/art/2013.324"
+    }
+   ]
+  }
+ ]
+}
