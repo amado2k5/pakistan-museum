@@ -36,9 +36,10 @@ writes the redirects the other way.
 
 **Decided.** Lists by name stand under `/names/`, the page that ties two records is `/between/`, and the field in
 the header says "Type a name". The caption that says where a thing is kept: "Kept at <holder>, <city>". The field
-says "Type a name"; the concept's first wording, "Find a place", is Turkey's. A province stands at `/place/<slug>/`
-beside the towns, as the concept says, and a language at `/tongue/<slug>/`. The header has five words. "Verse"
-becomes the sixth word when the first import shows poems whose texts and translations are free to use.
+says "Type a name"; the concept's first wording, "Find a place", is another museum's. A province stands at
+`/place/<slug>/` beside the towns, as the concept says, and a language at `/tongue/<slug>/`. The header has five
+words. "Verse" becomes the sixth word when the first import shows poems whose texts and translations are free to
+use.
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
 two museums share makes them one site.
@@ -61,8 +62,8 @@ built pages.
 
 ## D5 · Colour
 
-**Decided.** Light ground `#E9E1C2`, dark ground `#121110`; links `#981B33` and `#F0909F`. After the comparison the
-paper ground was made a little darker (`#E9E1C2`) and the lamp black a little blacker (`#121110`), away from
+**Decided.** Light ground `#E4DEC2`, dark ground `#1D1B18`; links `#981B33` and `#F0909F`. After the comparison the
+paper ground was made a little darker (`#E4DEC2`) and the lamp black is a soft black (`#1D1B18`), away from
 Indonesia, Iraq and Turkey. Four truck-painting colours for the frame of a story page were added and measured at 3
 to 1.
 
@@ -135,13 +136,16 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
 
-## D12 · The second ground
+## D12 · Grounds that are this museum's own
 
-**Decided.** In the dark theme the second ground is lamp black with a cast of madder, `#2A1E20`. It was `#23211E`.
+**Decided.** The paper ground is `#E4DEC2` with `#D9D3B8` as its second ground; the lamp black is `#1D1B18` with a
+second ground that has a cast of madder, `#2A1E20`. They were `#E9E1C2`, `#E2D9BE`, `#121110` and `#23211E`: the
+paper stood near Sudan's straw, and the black near the dark ground of Egypt's museum.
 
-**Why.** The check of the eight designs against each other (`fingerprint`) measured the second grounds for the first
-time. Three museums had nearly the same one in the light theme, and two pairs in the dark theme. Each second ground
-now comes from a material of its own museum, and every colour on it still meets AA.
+**Why.** The check of the designs against each other (`fingerprint`) now measures grounds and second grounds of the
+eight museums and of Egypt and Morocco with one measure (CIEDE2000), and no two of the same role may stand nearer
+than 3.5. The values that stood nearer were moved, each inside its own material. Every colour on them still meets
+AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.

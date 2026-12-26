@@ -23,8 +23,8 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#E9E1C2` | `#121110` |
-| `ground2` | `#E2D9BE` | `#2A1E20` |
+| `ground` | `#E4DEC2` | `#1D1B18` |
+| `ground2` | `#D9D3B8` | `#2A1E20` |
 | `ink` | `#151413` | `#EDE6D0` |
 | `ink2` | `#4B4740` | `#B9B29D` |
 | `rule` | `#7D7662` | `#7F7866` |
@@ -37,7 +37,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `truckGreen` | `#1E7A3C` | `#5FD08A` |
 | `truckBlue` | `#1D56B3` | `#7FB0FF` |
 | `truckOrange` | `#B85A00` | `#FFC247` |
-| `focus_on_accent` | `#E9E1C2` | `#121110` |
+| `focus_on_accent` | `#E4DEC2` | `#1D1B18` |
 
 ### 1.1 Contrast
 
@@ -47,42 +47,42 @@ in a style sheet that no surface lists.
 
 | Theme | Surface | Colour | Value | On | Ratio | Needs |
 |---|---|---|---|---|---|---|
-| light | ground | ink | `#151413` | `#E9E1C2` | 14.03 | 4.5 |
-| light | ground | ink2 | `#4B4740` | `#E9E1C2` | 7.04 | 4.5 |
-| light | ground | link | `#981B33` | `#E9E1C2` | 6.31 | 4.5 |
-| light | ground | visited | `#6A2A5A` | `#E9E1C2` | 7.66 | 4.5 |
-| light | ground | rule | `#7D7662` | `#E9E1C2` | 3.45 | 3 |
-| light | ground | focus | `#2C3B8F` | `#E9E1C2` | 7.52 | 3 |
-| light | ground | truckRed | `#C2261C` | `#E9E1C2` | 4.46 | 3 |
-| light | ground | truckGreen | `#1E7A3C` | `#E9E1C2` | 4.10 | 3 |
-| light | ground | truckBlue | `#1D56B3` | `#E9E1C2` | 5.28 | 3 |
-| light | ground | truckOrange | `#B85A00` | `#E9E1C2` | 3.56 | 3 |
-| light | ground | accent | `#2C3B8F` | `#E9E1C2` | 7.52 | 3 |
-| light | ground2 | ink | `#151413` | `#E2D9BE` | 13.06 | 4.5 |
-| light | ground2 | ink2 | `#4B4740` | `#E2D9BE` | 6.55 | 4.5 |
-| light | ground2 | link | `#981B33` | `#E2D9BE` | 5.87 | 4.5 |
-| light | ground2 | visited | `#6A2A5A` | `#E2D9BE` | 7.12 | 4.5 |
-| light | ground2 | focus | `#2C3B8F` | `#E2D9BE` | 7.00 | 3 |
+| light | ground | ink | `#151413` | `#E4DEC2` | 13.60 | 4.5 |
+| light | ground | ink2 | `#4B4740` | `#E4DEC2` | 6.83 | 4.5 |
+| light | ground | link | `#981B33` | `#E4DEC2` | 6.11 | 4.5 |
+| light | ground | visited | `#6A2A5A` | `#E4DEC2` | 7.42 | 4.5 |
+| light | ground | rule | `#7D7662` | `#E4DEC2` | 3.35 | 3 |
+| light | ground | focus | `#2C3B8F` | `#E4DEC2` | 7.29 | 3 |
+| light | ground | truckRed | `#C2261C` | `#E4DEC2` | 4.33 | 3 |
+| light | ground | truckGreen | `#1E7A3C` | `#E4DEC2` | 3.98 | 3 |
+| light | ground | truckBlue | `#1D56B3` | `#E4DEC2` | 5.12 | 3 |
+| light | ground | truckOrange | `#B85A00` | `#E4DEC2` | 3.45 | 3 |
+| light | ground | accent | `#2C3B8F` | `#E4DEC2` | 7.29 | 3 |
+| light | ground2 | ink | `#151413` | `#D9D3B8` | 12.23 | 4.5 |
+| light | ground2 | ink2 | `#4B4740` | `#D9D3B8` | 6.14 | 4.5 |
+| light | ground2 | link | `#981B33` | `#D9D3B8` | 5.50 | 4.5 |
+| light | ground2 | visited | `#6A2A5A` | `#D9D3B8` | 6.67 | 4.5 |
+| light | ground2 | focus | `#2C3B8F` | `#D9D3B8` | 6.56 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#2C3B8F` | 9.86 | 4.5 |
-| light | accent | focus | `#E9E1C2` | `#2C3B8F` | 7.52 | 3 |
-| dark | ground | ink | `#EDE6D0` | `#121110` | 15.12 | 4.5 |
-| dark | ground | ink2 | `#B9B29D` | `#121110` | 8.91 | 4.5 |
-| dark | ground | link | `#F0909F` | `#121110` | 8.26 | 4.5 |
-| dark | ground | visited | `#D8A6CC` | `#121110` | 9.20 | 4.5 |
-| dark | ground | rule | `#7F7866` | `#121110` | 4.29 | 3 |
-| dark | ground | focus | `#A3B2FF` | `#121110` | 9.31 | 3 |
-| dark | ground | truckRed | `#FF7A6B` | `#121110` | 7.41 | 3 |
-| dark | ground | truckGreen | `#5FD08A` | `#121110` | 9.77 | 3 |
-| dark | ground | truckBlue | `#7FB0FF` | `#121110` | 8.58 | 3 |
-| dark | ground | truckOrange | `#FFC247` | `#121110` | 11.73 | 3 |
-| dark | ground | accent | `#A3B2FF` | `#121110` | 9.31 | 3 |
+| light | accent | focus | `#E4DEC2` | `#2C3B8F` | 7.29 | 3 |
+| dark | ground | ink | `#EDE6D0` | `#1D1B18` | 13.77 | 4.5 |
+| dark | ground | ink2 | `#B9B29D` | `#1D1B18` | 8.11 | 4.5 |
+| dark | ground | link | `#F0909F` | `#1D1B18` | 7.52 | 4.5 |
+| dark | ground | visited | `#D8A6CC` | `#1D1B18` | 8.38 | 4.5 |
+| dark | ground | rule | `#7F7866` | `#1D1B18` | 3.91 | 3 |
+| dark | ground | focus | `#A3B2FF` | `#1D1B18` | 8.48 | 3 |
+| dark | ground | truckRed | `#FF7A6B` | `#1D1B18` | 6.75 | 3 |
+| dark | ground | truckGreen | `#5FD08A` | `#1D1B18` | 8.90 | 3 |
+| dark | ground | truckBlue | `#7FB0FF` | `#1D1B18` | 7.82 | 3 |
+| dark | ground | truckOrange | `#FFC247` | `#1D1B18` | 10.69 | 3 |
+| dark | ground | accent | `#A3B2FF` | `#1D1B18` | 8.48 | 3 |
 | dark | ground2 | ink | `#EDE6D0` | `#2A1E20` | 12.90 | 4.5 |
 | dark | ground2 | ink2 | `#B9B29D` | `#2A1E20` | 7.60 | 4.5 |
 | dark | ground2 | link | `#F0909F` | `#2A1E20` | 7.05 | 4.5 |
 | dark | ground2 | visited | `#D8A6CC` | `#2A1E20` | 7.85 | 4.5 |
 | dark | ground2 | focus | `#A3B2FF` | `#2A1E20` | 7.95 | 3 |
 | dark | accent | onAccent | `#161514` | `#A3B2FF` | 9.01 | 4.5 |
-| dark | accent | focus | `#121110` | `#A3B2FF` | 9.31 | 3 |
+| dark | accent | focus | `#1D1B18` | `#A3B2FF` | 8.48 | 3 |
 
 ## 2. Type
 
