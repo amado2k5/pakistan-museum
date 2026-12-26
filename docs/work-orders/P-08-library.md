@@ -6,7 +6,7 @@
 | Needs | P-01; E-10; E-11 |
 | May run beside | P-02 to P-07, in its own files |
 | Model | Sonnet |
-| Size | Measured on 26 December 2026: `zenodo` 48 paths, `huggingface` and `mendeley` 6, 27 articles with a link only, 3 files of `archive-org` to read and cite. 191 books are chosen and queued (`sources-raw/ia-candidates.tsv`, one line each) |
+| Size | Measured on 26 December 2026: `zenodo` 48 paths, `huggingface` and `mendeley` 6, 26 articles with a link only, 3 files of `archive-org` to read and cite. 191 books are chosen and queued (`sources-raw/ia-candidates.tsv`, one line each) |
 | Second reader | no |
 
 ## Goal
@@ -21,14 +21,14 @@ Every book, article and inscription that a page cites has its own page: title, a
 
 ## Inputs
 
-- Manifest sources: `zenodo` (29 `cc0`, 19 `cc-by`), `huggingface` 3, `mendeley` 3 (`cc-by`), the 14 hosts of articles (27, `unknown`), `archive-org` 3 (`read-only`), `gov.uk`, `legislation.gov.uk` (`ogl`), `icj.org`, `ielrc.org`, `internationalwaterlaw.org` (`read-only`).
+- Manifest sources: `zenodo` (29 `cc0`, 19 `cc-by`), `huggingface` 3, `mendeley` 3 (`cc-by`), the 13 hosts of articles (26, `unknown`), `archive-org` 3 (`read-only`), `gov.uk`, `legislation.gov.uk` (`ogl`), `icj.org`, `ielrc.org`, `internationalwaterlaw.org` (`read-only`).
 - Record classes: `source`, `work`. Example of a source with a book, `data/source/schema-00.jsonl`: `source/nicholson-kashf-al-mahjub-1911`. The slice has no example of `work`: see the engine's `fixture/data/work/test-00.jsonl`.
 - Not to be touched: the six sources of the slice.
 
 ## Steps
 
 1. Read the state. Count the lines of `archive-org`.
-2. Write `ingest/library.json`: `v` 1; `off` []; `datasets`: the `source_id` prefixes of the Zenodo items that are articles; `works`: {}. Write `ingest/article-titles.jsonl` with one row for each of the 27 articles: title, authors, journal, year, address, licence, each read on the article's own page.
+2. Write `ingest/library.json`: `v` 1; `off` []; `datasets`: the `source_id` prefixes of the Zenodo items that are articles; `works`: {}. Write `ingest/article-titles.jsonl` with one row for each of the 26 articles: title, authors, journal, year, address, licence, each read on the article's own page.
 3. Write `ingest/inscriptions.json` with the defaults, and `off` for every collection of another country. Pakistan's inscriptions come as articles and books: Konow 1929 `in.ernet.dli.2015.32007`, Majumdar 1924 `in.gov.ignca.3066`, Hultzsch 1925, the Taxila papers of Zenodo 2485119, 1530350 and 1615836, Rapson 1780603, Cope 16210042, Fleet 3508478, the seal of Shah Kas 20678176.
 4. Add the steps `library` and `inscriptions` after the routes. Plan, import.
 5. For each book that a content order names, look that its title page and its page index are there. What is missing goes into one request to `ground-work`: the item, and the pages that are cited.

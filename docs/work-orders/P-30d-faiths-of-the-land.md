@@ -1,0 +1,97 @@
+# P-30d · Christian, Parsi, Ahmadi, Twelver Shi'i and Ismaili
+
+| | |
+|---|---|
+| Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
+| Needs | P-09 |
+| May run beside | every other order of group B; it touches only the files of its own groups |
+| Model | Opus; both readers Opus |
+| Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (20 communities) |
+| Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+Each community of this order has its page under the name that it uses for itself, with its own account first and the academic view beside it at the same size. A member of the community finds a page that was written with their sources and not about them from outside.
+
+## Read
+
+- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, section 2.20.
+- `docs/engineering/03-information-architecture.md`, section 2.21; `docs/engineering/02-journeys.md`, section 2.7.
+
+## Inputs
+
+- **The frame of this order:**
+
+1. **The row “Each people and faith of the land”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: D.
+   - The agreed core is taken from: each community's own published sources.
+   - Perspectives, in this order: The community's own account first; Academic consensus beside it.
+   - The museum's own words: the name the community uses for itself.
+   - Left to those who use them: names given by others; "kafir" for the Kalash; "untouchable"; "tribal" as a rank.
+
+- **Sources of the communities themselves, and beside them:** Christian: Sarwar 2021 on the sung Punjabi Psalms, `https://www.mdpi.com/2077-1444/12/12/1116` (CC BY 4.0); Imad-ud-din's life by himself, `ldpd_10987304_000`. Parsi: Karaka 1884, `historyofparsisi01karauoft`; Dhalla 1914, `zoroastriantheol00dhaluoft`, by the high priest of the Parsis of Karachi. Ahmadi: the Review of Religions 1902, `in.ernet.dli.2015.219408`; The Teachings of Islam 1910, `in.ernet.dli.2015.215977`; for the position of the state, the second amendment of 1974 and the ordinance of 1984 as the Pakistan Code prints them, `https://pakistancode.gov.pk/english/index.php`, and the court judgments. Ismaili: Visram 2025 on the ginans, `https://doi.org/10.1515/opth-2025-0045` (CC BY 4.0 by its record; check the page); Khoja Vruttant 1892, `bk593`, in Gujarati. Twelver Shi'i: none in the harvest.
+- **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
+- Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that P-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`.
+
+## Steps
+
+1. Branch `wo/P-30d-faiths-of-the-land` from `main`. Look in `data/group/` for each community. If P-04 made the record, its id stands. If not, write it by hand, with the slug below.
+2. **The pages:**
+
+   | Label in section 1 of the frames | Slug, when the record is made by hand | Q number in the harvest |
+   |---|---|---|
+   | Christian | `christians-of-pakistan` | Q630063, “Christianity in Pakistan” |
+   | Parsi | `parsis-of-pakistan` | none found |
+   | Ahmadi | `the-ahmadiyya-community` | Q4695651, “Ahmadiyya in Pakistan” |
+   | Twelver Shi'i | `twelver-shiis-of-pakistan` | none found |
+   | Ismaili | `ismailis-of-pakistan` | none found |
+
+   The Ahmadi page follows a second row of the frames, for its part D:
+
+   **The row “The Ahmadis”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+      - Kind: D and F.
+      - The agreed core is taken from: The second amendment of 1974; the ordinance of 1984; court judgments.
+      - Perspectives, in this order: On the page about the community (D): Ahmadi account in the community's own words; Academic consensus; Official position of Pakistan. On the question on which Muslims differ (F): Sunni sources first; Academic consensus; Ahmadi account.
+      - The museum's own words: "the Ahmadiyya community"; "the constitution of Pakistan has classed Ahmadis as non-Muslims since 1974".
+      - Left to those who use them: "Qadiani" and "Mirzai", which the law and some writers use and the community rejects; "sect"; "heretic".
+
+3. **The frame of each page:** `kind` D; `order` with the community's account first; `labels`: `<Community>'s own account`, then `Academic consensus` or `Academic debate`; the row of the Ahmadi page asks for a third label, `Official position of Pakistan`, for which the engine's order `strand` has no place: that page waits for the answer to question 1 of this folder's README, written in the row's order, on its own branch, and is not given to the readers before; `left_to_others`: the names given by others; `way_out`: a place where the community lives, or its language.
+4. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; “Academic consensus” beside it; the names that others gave, with who used them; the way out.
+5. **When no source of the community's own is in the harvest or on an open page,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book by a member with a free text. Send what is missing to `ground-work`. The list “People” then says “Its page is not written yet.”
+6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- The title is the name that the community uses for itself, with the source that shows it.
+- No sentence says what a community “really” is, believes or comes from. The verbs are “says”, “tells”, “keeps”.
+- A census of 1901 or 1911 gives a number; its ranks and judgments of castes and tribes are not repeated.
+- Living members are not named as examples, unless they have a record of their own.
+- No total of a community is printed without its counter and its year; where two differ, both stand.
+- The Ahmadi page is this order's page of kind D. The question on which Muslims differ is kind F and belongs to P-54c. The two pages link to each other.
+- “Qadiani” and “Mirzai” stand only under “Left to those who use them”, with who uses them. No address, file name, label or alt text holds them.
+- The sentence of the row stands on the Ahmadi page to the letter: “the constitution of Pakistan has classed Ahmadis as non-Muslims since 1974”. It is cited to the amendment.
+- The order of the communities in lists is A to Z. No page counts or compares sects.
+- The Bible of the mission societies is a source for a language, not for what a community says of itself.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- an account of the Ahmadi community's own calls for the title of a prophet: give it as the community's own words, under its label, in quotation, and ask if the check stops it;
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `ls content/en/group/` | 5 texts of this order, or fewer with one line each in `docs/work-orders/QUESTIONS.md` |
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
+| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
+| `/person/` in the built site | lists the communities from A to Z; one without a page says “Its page is not written yet.” |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: a table by community: record made by whom, own source, academic source, answers of the readers, or why it waits.

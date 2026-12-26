@@ -6,7 +6,7 @@
 | Needs | P-04; E-13 |
 | May run beside | P-08, in its own files |
 | Model | Sonnet |
-| Size | Measured on 26 December 2026: `met` 401 records and 400 pictures, `walters` 265 records; `smithsonian` 1 line. Expected and not here yet, from `sources-raw/open-museums-pakistan.md`: Cleveland 85, Penn more than 308, Chicago 58, Minneapolis 48, Wellcome 121; the Rijksmuseum was not tried. Records estimated: 500 to 1,000 |
+| Size | Measured on 26 December 2026: `met` 401 records and 400 pictures, `walters` 265 records, `aic` 57, `smithsonian` 3, `penn-museum` 1 file. Expected in all, from `sources-raw/open-museums-pakistan.md`: Cleveland 85, Penn more than 308, Chicago 58, Minneapolis 48, Wellcome 121; the Rijksmuseum was not tried. Records estimated: 500 to 1,000 |
 | Second reader | yes: 100 objects chosen as every n-th, each against its holder's page; every sentence about where an object came from |
 
 ## Goal
@@ -21,7 +21,7 @@ The things of this land that stand in open collections abroad have their page, f
 
 ## Inputs
 
-- Manifest sources: `met` (`metadata` 401, `image` 400), `walters` (`metadata` 265, `dump` 2), `smithsonian` 1, all `cc0`; and Cleveland, Penn, Chicago, Minneapolis and Wellcome when they have lines.
+- Manifest sources: `met` (`metadata` 401, `image` 400), `walters` (`metadata` 265, `dump` 2), `aic` 57, `smithsonian` 3, all `cc0`; `penn-museum` 1 (`cc-by`); and Cleveland, Minneapolis and Wellcome when they have lines.
 - Record classes: `object`, `media`, `holder`. Example, `data/object/selected-first-00.jsonl`: `object/portrait-of-raja-jagat-singh-of-nurpur`, with `["made_in","place/lahore",{"cert":"possibly"}]`, `["held_by","holder/cleveland-museum-of-art"]` and the facts of its provenance. The slice has no example of `media`: see the engine's `fixture/data/media/test-00.jsonl`.
 - Not to be touched: the object of the slice.
 

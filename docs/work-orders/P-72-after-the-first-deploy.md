@@ -1,0 +1,54 @@
+# P-72 · After the founder's first deploy
+
+| | |
+|---|---|
+| Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
+| Needs | P-71; the founder's first deploy to production |
+| May run beside | P-81 |
+| Model | Sonnet |
+| Size | one deploy; a second one of at most 50 changed files |
+| Second reader | no |
+
+## Goal
+
+The open museum is looked at with the eyes of a visitor, and a small second deploy proves that a change costs few writes.
+
+## Read
+
+- The engine's `docs/runbook.md`, steps 9 and 10, “When a run fails” and “R2 writes are shared”.
+
+## Inputs
+
+- The run of the founder's deploy on GitHub, read only; `https://pakistan.islam.museum/`; `docs/work-orders/launch.md`.
+- Record classes: none is changed. Files that this order writes: one small, true repair in the museum, and `docs/work-orders/launch.md`.
+
+## Steps
+
+1. Read the log of the deploy and the result of the smoke test. Copy the numbers of files and writes into `docs/work-orders/launch.md`.
+2. Look at the site as step 9 of the runbook lists it: the first page, one page of each type, the map, the field with a name in Urdu, a quiet page, a wrong address, the preview card.
+3. Compare ten pages with the build: the same text and the same stamp.
+4. Prepare a small second change that is worth making, for example ten repaired accounts. Predict the number of writes from the build's list of changed files, and write the number down **before** the founder runs it.
+5. After the founder ran it: compare. A difference of more than 10% gets a cause, or an issue in the engine.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- The founder starts both deploys. This order starts none.
+- If the smoke test failed: stop, and write to the founder with the log's own words and the runbook's step.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- a page shows something that must not be public: tell the founder at once, by the page's address, without repeating what it shows;
+
+## Done when
+
+| Command | Result |
+|---|---|
+| the smoke test in the log | passed, quoted from the log |
+| the list of step 2 | each page looked at on two screens |
+| predicted against real writes | within 10%, or a cause |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: both numbers of writes.
