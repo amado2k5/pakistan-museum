@@ -24,7 +24,7 @@ Four rulers and moments that divide their readers are told by the earliest books
 - **The frames of this order:**
 
 1. **The row “Sindh in 711 and 712; Mahmud of Ghazni; Aurangzeb; Ranjit Singh”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
-   - Kind: A and E.
+   - Kind: E and A.
    - The agreed core is taken from: the early chronicles, each with its date and distance from the events.
    - Perspectives, in this order: Sunni sources first; Academic consensus or debate; Sindhi, Hindu and Sikh accounts; Official position of Pakistan as its textbooks give it.
    - The museum's own words: conquered, taxed, built, destroyed, endowed.
