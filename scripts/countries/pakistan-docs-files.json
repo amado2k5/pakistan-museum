@@ -1,0 +1,23 @@
+[
+[
+"pa-x",
+"pakistan-corpus",
+"https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=109&export=corpus",
+"modern/treaties/pa-x/pakistan-corpus.csv",
+"read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+],
+[
+"pa-x",
+"pakistan-data",
+"https://www.peaceagreements.org/agreements/search-results/?search_type=basic&countries=109&export=data",
+"modern/treaties/pa-x/pakistan-data.csv",
+"read and cite only: CC BY-NC-SA 4.0, PA-X Peace Agreements Database, University of Edinburgh (its own export)"
+],
+[
+"constitute",
+"Pakistan_2018",
+"https://www.constituteproject.org/constitution/Pakistan_2018",
+"modern/law/constitute/Pakistan_2018.html",
+"read and cite only: Constitute Project, terms of its site; the constitution itself is an official text"
+]
+]
