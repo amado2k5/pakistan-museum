@@ -1,6 +1,6 @@
 # The state of the orders
 
-One line for each order. States: `open`, `taken` (by whom, since which day), `in review` (pull request), `merged` (pull request, day), `waits` (for what).
+One line for each order. States, as in the engine's README: `open`, `taken` (by whom, since which day), `in review` (pull request), `merged` (pull request, day), `blocked` (the question, by its row in `QUESTIONS.md`).
 The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |
@@ -14,6 +14,7 @@ The last column holds the numbers of “Hand back” in one line.
 | P-07 | open | | |
 | P-08 | open | | |
 | P-09 | open | | |
+| P-09a | open | | |
 | P-10 | open | | |
 | P-11 | open | | |
 | P-12 | open | | |

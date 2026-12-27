@@ -5,7 +5,7 @@
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-08; P-31 |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; the reader Opus |
+| Model | Opus; the reader Sonnet, another agent |
 | Size | the number of rows of `docs/work-orders/free-verse.md`, which P-08 makes. Four pairs of books are known today, in `research-A.md`, “Text and translation pairs”; estimated: 25 to 60 poems and songs |
 | Second reader | yes: every poem against both printed pages, letter by letter |
 
@@ -24,7 +24,7 @@ A visitor reads a verse of Balochi, Pashto, Punjabi, Sindhi or Persian in its ow
 - The pairs: **Balochi**, Dames 1907, texts `in.ernet.dli.2015.70178`, English `popularpoetryofb01dameuoft`; **Pashto**, Raverty, texts 1860 `india.history.resource.70970`, English 1862 `selectionsfrompo00raverich`, and Biddulph 1890 `afghanpoetryofse00khwu`; **Punjabi**, Temple, `in.ernet.dli.2015.54803`, `in.ernet.dli.2015.459269`, `dli.csl.7750`, in Latin letters with English; **Sindhi**, Trumpp's Risalo of 1866, `the-diwan-of-abd-ul-latif-shah-known-by-the-name-of-shaha-jo-risalo`, with Gidvani 1922, `shahabdullatif00gidv`; **Persian**, Masʿud Saʿd Salman in Browne, Zenodo 1690350 and 2043609 (held, `cc0`). A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example** of a row of the list: `{"id":"work/<slug>","kind":"poem","label":"<first words in English>","names":[{"t":"<first line in its script>","lang":"bal","s":0}],"rel":[["written_by","person/<poet>",{"s":0}]],"src":[{"id":"source/<book of the text>","loc":"p. 12"},{"id":"source/<book of the translation>","loc":"p. 9"}]}`.
 - Record class: `work`, kinds `poem` and `song`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/work/test-00.jsonl`.
-- **Files that this order writes:** `ingest/selected/verse.json` and its step; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `content/en/work/<slug>.md`; the template and the data of `/verse/`; `site/museum.ts` for the header word.
+- **Files that this order writes:** `ingest/selected/verse.json` and its step; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `content/en/work/<slug>.md`; the template and the data of `/verse/`; `site/museum.ts` for the header word; for a source that has no record yet, its row in `schema/sources.json`, with `data/source/`, `ingest/stamps.json` and `ingest/state.json` by `museum ingest base` (“A new source” of this folder's README).
 
 ## Steps
 
@@ -54,9 +54,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `cat data/work/*.jsonl` piped to `grep -c -e '"kind":"poem"' -e '"kind":"song"'` | 10 or more, in at least two languages; else the page stays closed |
+| `python3 -I docs/work-orders/proof.py made work ingest/selected-verse kind=poem,song` | 10 or more, in at least two languages; else the page stays closed |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-32-reader.md 10` | one row for each poem, 0 open |
-| `for f in content/en/work/*.md; do s=$(basename $f .md); if ! test -f dist/work/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py built verse`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
 | `ls dist/verse/index.html` and `grep -c 'href="/verse/"' dist/index.html` | the file and 1 or more; or neither the file nor a link |
 | “The proof of a content order” of this folder's README | all rows |
 

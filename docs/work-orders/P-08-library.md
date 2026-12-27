@@ -24,6 +24,7 @@ Every book, article and inscription that a page cites has its own page: title, a
 - Manifest sources: `zenodo` (29 `cc0`, 19 `cc-by`), `huggingface` 3, `mendeley` 3 (`cc-by`), the 13 hosts of articles (26, `unknown`), `archive-org` 3 (`read-only`), `gov.uk`, `legislation.gov.uk` (`ogl`), `icj.org`, `ielrc.org`, `internationalwaterlaw.org` (`read-only`).
 - Record classes: `source`, `work`. Example of a source with a book, `data/source/schema-00.jsonl`: `source/nicholson-kashf-al-mahjub-1911`. The slice has no example of `work`: see the engine's `fixture/data/work/test-00.jsonl`.
 - Not to be touched: the six sources of the slice.
+- **Files that this order writes:** `ingest/library.json`; `ingest/article-titles.jsonl`; `ingest/inscriptions.json`; `ingest/order.json`; `docs/work-orders/books-by-order.md`; `docs/work-orders/free-verse.md`; `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json`, `site/addresses.lock` and the records and reports that the import changes.
 
 ## Steps
 
@@ -54,9 +55,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/source/*.jsonl` | 24 in `schema-00.jsonl`, and in the files of the library one record for each distinct work of the inputs; the plan's number and this one are the same |
+| `python3 -I docs/work-orders/proof.py made source ingest/library` | one record for each distinct work of the inputs: the plan's number and this one are the same |
 | `grep -c '^## P-' docs/work-orders/books-by-order.md` | 41: one part for each order from P-10 to P-55; a part without a source names the request |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/free-verse.md` | 0 open: each row has a poem, a language, two sources, and last their pages; or the file says in words that there is none |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

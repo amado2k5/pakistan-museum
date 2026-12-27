@@ -5,7 +5,7 @@
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09; P-08; P-06; P-60 for the credits of the maps |
 | May run beside | every other order of group B; no other order writes `content/en/pages/` |
-| Model | Opus; the reader Opus |
+| Model | Opus; the reader Sonnet, another agent |
 | Size | 9 texts in `content/en/pages/`, counted with `ls content/en/pages` |
 | Second reader | yes: every claim against a count or a file, every credit against its licence |
 
@@ -53,6 +53,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `for p in about about/method about/sources about/licences about/cite about/data about/access about/privacy about/colophon; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing |
+| `node .engine/tools/deploy/smoke.mjs --files-only`, after the build | passes: every address and file that `site/promises.json` names is there |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-64-reader.md 1` | every sentence that claims something, 0 open |
 | `npm run check:built` | every `data-claim` equals its count |
 | `tr -s ' \n' '  ' < content/en/pages/method.md` piped to `grep -c 'This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom.'` | 1 |

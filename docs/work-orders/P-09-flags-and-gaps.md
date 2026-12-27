@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-03; P-04; P-05; P-06; P-07; P-08; the engine from `2bf1a25` on, with `museum flags:lock` |
-| May run beside | nothing: it reads every record |
+| Needs | P-03; P-04; P-05; P-06; P-07; P-08 |
+| May run beside | P-09a, which touches no record; nothing else, because it reads every record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 15,000 to 50,000 after P-04. The slice has 27 records in ten classes |
 | Second reader | yes: every record that is flagged never shown, human remains, modern dead or contested, and a sample of 200 that were not flagged |
@@ -22,7 +22,7 @@ Every record carries the flags that protect it, before anybody writes about it. 
 ## Inputs
 
 - `data/`, `ingest/reports/`, `schema/flags.lock.json`, `contested` of `ingest/places.json` and `ingest/wikidata.json`, `schema/living.json`, and the six lists of `index/must-not-miss/`.
-- Files to write: `docs/work-orders/accounts.md`, `ingest/reports/missing.json`, `docs/work-orders/missing.md`.
+- **Files that this order writes:** `docs/work-orders/accounts.md`, `ingest/reports/missing.json`, `docs/work-orders/missing.md`.
 - Example of a record that carries a frame: `monument/shrine-of-data-ganj-bakhsh` in `data/monument/selected-first-00.jsonl`, with its frame in `schema/perspectives.json`.
 
 ## Steps
@@ -33,7 +33,7 @@ Every record carries the flags that protect it, before anybody writes about it. 
 4. Read 200 records that have no flag, chosen as every n-th over all classes, and look for a prophet, a Companion, remains, the modern dead, a tie to a blocked organisation, and a living private person.
 5. Every picture that waits gets its look, and the import and the packing run again.
 6. Write `docs/work-orders/accounts.md` as “How the accounts are shared out” says: one table with the columns record (the id between backticks), label, class, age, land, importance, order. The order is the last column, and nothing else stands in it: the proof of each later order reads it. One order for each record. A record of two ages goes to the age of its beginning, a record of two lands to the first in the fixed order.
-7. Write `docs/work-orders/missing.md` from `ingest/reports/missing.json`: for each class, how many records have no date, place, picture, licence or second source; for each age and each land, how many records there are; which rows of `index/must-not-miss/` have no record, and why. Send it to `ground-work` as one request. **What the orders name and the harvest lacks** was asked for on 26 December 2026. Six files and ten items came; “What the ground work saved on request” of this folder's README names them. Ask again, unless they have come since, for these:
+7. Write `docs/work-orders/missing.md` from `ingest/reports/missing.json`: for each class, how many records have no date, place, picture, licence or second source; for each age and each land, how many records there are; which **states, places, buildings and works** of `index/must-not-miss/` have no record, and why; the persons and the events without one are one number together, without a reason. Send it to `ground-work` as one request. **What the orders name and the harvest lacks** was asked for on 26 December 2026. Six files and ten items came; “What the ground work saved on request” of this folder's README names them. Ask again, unless they have come since, for these:
    - al-Baladhuri, The Origins of the Islamic State, part II, translated by Murgotten, 1924, `originsofislamic02albauoft` (P-07, P-18, P-54b).
    - The data of the Hindu Kush Areal Typology, `https://hindukush.clld.org/`, CC BY 4.0 (P-53).
    Do not ask again for the five works that the README lists as “link and record only”: a person saves them by hand or nobody does.
@@ -43,7 +43,7 @@ Every record carries the flags that protect it, before anybody writes about it. 
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
-- A protective flag is never removed by whoever gains from its removal. A second, independent reader decides, with a line in the review file.
+- No protective flag is taken out, `contested` neither (“A flag stays” of this folder's README).
 - The reports name no private person and no id of a private list.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
@@ -59,7 +59,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py accounts all` | no record twice, no order that this folder lacks, the number for each order; the records of importance 1 without a row are ages, lands, sources and records under a frame: name any other |
 | `node .engine/bin/museum.ts ingest --on <today>` a second time, then `git status --short` | no new change |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
-| `node .engine/bin/museum.ts private:check` | 0 |
+| `node .engine/bin/museum.ts private:check --on <today>` | 0 |
 
 ## Hand back
 
