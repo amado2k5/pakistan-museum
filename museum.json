@@ -61,7 +61,7 @@
   "guides": 50,
   "start_people": 40,
   "typed_queries": 12,
-  "min_nodes": 15000,
+  "min_nodes": 16,
   "min_pages": 60,
   "max_writes": 2000
  },

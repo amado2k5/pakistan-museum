@@ -416,8 +416,7 @@ The orders P-30a to P-30d and P-50a to P-55 make pages of type 20 (`docs/enginee
 2.20). The pattern, for its form and not for its lengths, is `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its frame in `schema/perspectives.json`, its card
 `content/tensions/the-year-ali-al-hujwiri-died.json` and its two lines in `content/reviews/pages.json`.
 
-1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` only for the kinds A (`modern`,
-   or `islamic` for the row of 711) and E (`ancient` or `islamic`); `labels`: only the accounts that the page has, because the check
+1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` only for the kinds A (`modern`) and E (`ancient`, or `islamic` for the row of 711); `labels`: only the accounts that the page has, because the check
    asks for each label of the frame, in the order of the row; `left_to_others`, `way_out`. Add each label that is new to `labels`; only labels of
    `docs/engineering/05-editorial-frames.md`, section 1.
 2. **The agreed core:** 300 to 600 words of dated facts and counted figures, each figure with who counted it and when,

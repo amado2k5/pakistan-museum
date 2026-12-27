@@ -108,8 +108,8 @@ open names on 26 December 2026; `05-editorial-frames.md` records each one.
 
 ## D9 · Plain words in titles
 
-**Decided.** The frames' row on Sindh is titled "Sindh in 711 and 712: whose story is told". Without scripts the
-notes stand at the foot of the page.
+**Decided.** The page on Sindh is titled "Sindh in 711 and 712"; its tension card is "Sindh in 711 and 712: whose
+story is told". Without scripts the notes stand at the foot of the page.
 
 **Why.** The editorial method (section 5) leaves words that carry a judgment to those who use them, also in the
 title of an age or of a page.
