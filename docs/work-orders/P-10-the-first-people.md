@@ -29,7 +29,7 @@ The page “The first people” at `/age/the-first-people/` tells this age in th
 ## Steps
 
 1. Branch `wo/P-10-the-first-people` from `main`. List the records of the age by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
-2. **The seal:** a struck stone: a drop shape with three facets drawn as lines. One path of plain lines, in `seals` of `site/data/seals.json` under `the-first-people`.
+2. **The seal is there** (order P-01 drew it: a struck stone: a drop shape with three facets drawn as lines): keep it, or improve it. One path of plain lines, in `seals` of `site/data/seals.json` under `the-first-people`.
 3. **The text of the age,** as “An age”, step 3, says. It must tell, each with a source: what the oldest stone tools are and how they were dated, with the doubt that the sources state about Riwat; the camps of the Rohri hills and the flint that was worked there; the caves of Sanghao; the coast; that nothing is known of names, languages or beliefs.
 4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Riwat Q3938071, Sanghao Q17113866. The Soan valley, the Rohri hills and the coast of Sindh have a page where P-02 made one. A place, a state, a monument or a work without a record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several. Persons and events without a record are one number in the pull request, and no more (“Nobody can read here who was left out” of this folder's README).
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
