@@ -205,6 +205,7 @@ madder red. It is the idea of the museum in one drawing.
 - It stands before the name in the header (36 px at the base size), above the words of the footer (44 px), large above
   the name of About, Volunteer and Donate (112 px), in the browser tab, as the touch icon and on the preview card. The
   name stands beside it as text, so its `alt` is empty.
+- On a phone on its side the large one is 5 rem and stands beside the name, so that it adds no height.
 - It is no seal: a seal is the sign of an age. In the header and the footer it stands on quiet pages too, and never in
   the text of such a page.
 - `tools/static.mjs` makes `favicon.svg`, `apple-touch-icon.png` and `share.jpg` from it.

@@ -796,6 +796,7 @@ scripted part, and the same form without scripts. Their figures are in section 6
 | 9 | Volunteer, Shop, Donate (the ways to help) | `/about/volunteer/`, `https://shop.islam.museum/`, `/about/donate/` | |
 
 - **The ways to help** stand after the words, at the other end of their line; on a phone they stand under a thin rule.
+  The Shop is no page of this museum: the link goes to the shop that all the museums of islam.museum share.
 - **When Verse opens.** The header has five words until the first import shows poems whose texts and translations are
   free to use: Places, Ages, People, Things, Tongues. Then Verse becomes the sixth. While it is closed, poems stand
   under Things.
