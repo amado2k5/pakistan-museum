@@ -26,6 +26,22 @@
   ]
  },
  {
+  "id": "Q275918",
+  "en": "Muslim conquests",
+  "ar": "فتوحات إسلامية",
+  "fr": "expansion de l'islam",
+  "desc": "historical process in 7th–8th centuries CE",
+  "sitelinks": 63,
+  "wiki_en": "Early Muslim conquests",
+  "kind": [
+   "Q1361229"
+  ],
+  "coord": {
+   "lat": 34,
+   "lon": 36
+  }
+ },
+ {
   "id": "Q233583",
   "en": "Indo-Pakistani War of 1965",
   "ar": "الحرب الباكستانية الهندية 1965",
@@ -96,6 +112,22 @@
   ]
  },
  {
+  "id": "Q210137",
+  "en": "2005 Kashmir earthquake",
+  "ar": "زلزال كشمير 2005",
+  "fr": "séisme de 2005 au Cachemire",
+  "desc": "earthquake",
+  "sitelinks": 53,
+  "wiki_en": "2005 Kashmir earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 34.4931,
+   "lon": 73.6289
+  }
+ },
+ {
   "id": "Q1922071",
   "en": "Indo-Pakistani War of 1971",
   "ar": "الحرب الباكستانية الهندية 1971",
@@ -164,6 +196,22 @@
   ]
  },
  {
+  "id": "Q18641076",
+  "en": "2014 Peshawar school attack",
+  "ar": "هجوم مدرسة بيشاور 2014",
+  "fr": "massacre de l'école militaire de Peshawar",
+  "desc": "terrorist attack on the Army Public School in the Pakistani city of Peshawar",
+  "sitelinks": 40,
+  "wiki_en": "2014 Peshawar school massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 34.013611111111,
+   "lon": 71.536111111111
+  }
+ },
+ {
   "id": "Q179275",
   "en": "insurgency in Khyber Pakhtunkhwa",
   "ar": "عصيان خيبر بختونخوا",
@@ -204,6 +252,36 @@
   ]
  },
  {
+  "id": "Q333463",
+  "en": "2010 Pakistan flood",
+  "ar": "فيضانات باكستان 2010",
+  "fr": "Inondations de 2010 au Pakistan",
+  "desc": "floods in Pakistan",
+  "sitelinks": 34,
+  "wiki_en": "2010 Pakistan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q21201293",
+  "en": "2015 Hindu Kush earthquake",
+  "ar": "زلزال هندوكوش 2015",
+  "fr": "Séisme de 2015 en Afghanistan",
+  "desc": "earthquake which occurred on 26 October 2015",
+  "sitelinks": 33,
+  "wiki_en": "October 2015 Hindu Kush earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 36.441,
+   "lon": 70.717
+  }
+ },
+ {
   "id": "Q590605",
   "en": "insurgency in Balochistan",
   "ar": "صراع بلوشستان",
@@ -214,6 +292,24 @@
   "kind": [
    "Q180684"
   ]
+ },
+ {
+  "id": "Q112666390",
+  "en": "June 2022 Afghanistan earthquake",
+  "ar": "زلزال أفغانستان يونيو 2022",
+  "fr": "Séisme en Afghanistan en juin 2022",
+  "desc": "earthquake in the Afghanistan-Pakistan border region",
+  "sitelinks": 32,
+  "wiki_en": "June 2022 Afghanistan earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 33.092,
+   "lon": 69.514
+  }
  },
  {
   "id": "Q1585785",
@@ -306,6 +402,24 @@
   }
  },
  {
+  "id": "Q14944216",
+  "en": "2013 Balochistan earthquakes",
+  "ar": "زلازل بلوشستان 2013",
+  "fr": "séisme de 2013 au Pakistan",
+  "desc": "earthquake to the north-northeast of Awaran in Balochistan, Pakistan",
+  "sitelinks": 22,
+  "wiki_en": "2013 Balochistan earthquakes",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 27,
+   "lon": 65.514
+  }
+ },
+ {
   "id": "Q26236680",
   "en": "August 2016 Quetta attacks",
   "ar": "تفجير كويته أغسطس 2016",
@@ -339,6 +453,22 @@
   }
  },
  {
+  "id": "Q517941",
+  "en": "2008 Pakistan earthquake",
+  "ar": "زلزال باكستان 2008",
+  "fr": "séisme de 2008 au Pakistan",
+  "desc": "earthquake",
+  "sitelinks": 19,
+  "wiki_en": "2008 Ziarat earthquakes",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 30.569,
+   "lon": 67.484
+  }
+ },
+ {
   "id": "Q4200795",
   "en": "Indian campaign of Alexander the Great",
   "ar": "الحملة الهندية للإسكندر الأكبر",
@@ -366,6 +496,36 @@
   "coord": {
    "lat": 34.00597222222222,
    "lon": 71.57027777777778
+  }
+ },
+ {
+  "id": "Q2352036",
+  "en": "1999 Pakistani coup d'état",
+  "ar": "الانقلاب الباكستاني عام 1999",
+  "fr": "coup d’État de 1999 au Pakistan",
+  "desc": "Military takeover of the government of Pakistan",
+  "sitelinks": 17,
+  "wiki_en": "1999 Pakistani coup d'état",
+  "kind": [
+   "Q45382"
+  ]
+ },
+ {
+  "id": "Q108822258",
+  "en": "2021 Balochistan earthquake",
+  "ar": "زلزال بلوشستان 2021",
+  "fr": "Séisme au Baloutchistan de magnitude 5,9",
+  "desc": "earthquake 7 October, Pakistan",
+  "sitelinks": 17,
+  "wiki_en": "2021 Balochistan earthquake",
+  "kind": [
+   "Q7944",
+   "Q3839081",
+   "Q8065"
+  ],
+  "coord": {
+   "lat": 30.22,
+   "lon": 68.014
   }
  },
  {
@@ -412,6 +572,20 @@
   ]
  },
  {
+  "id": "Q4087317",
+  "en": "Umayyad campaigns in India",
+  "ar": "الفتح الإسلامي للسند",
+  "fr": "invasion omeyyade en Inde",
+  "desc": "military campaigns of the Arab Umayyad Caliphate in India",
+  "sitelinks": 16,
+  "wiki_en": "Umayyad campaigns in India",
+  "kind": [
+   "Q1361229",
+   "Q104212151",
+   "Q1827102"
+  ]
+ },
+ {
   "id": "Q136762962",
   "en": "2025 Islamabad suicide bombing",
   "ar": "تفجير إسلام آباد الانتحاري 2025",
@@ -440,6 +614,22 @@
   }
  },
  {
+  "id": "Q68512664",
+  "en": "2019 Kashmir earthquake",
+  "ar": "زلزال كشمير 2019",
+  "fr": "Séisme de 2019 au Cachemire",
+  "desc": "earthquake",
+  "sitelinks": 15,
+  "wiki_en": "2019 Kashmir earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 33.106,
+   "lon": 73.766
+  }
+ },
+ {
   "id": "Q1540820",
   "en": "Battle of Aliwal",
   "fr": "bataille d'Aliwal",
@@ -453,6 +643,18 @@
    "lat": 30.9452,
    "lon": 75.6142
   }
+ },
+ {
+  "id": "Q4114551",
+  "en": "1958 Pakistani coup d'état",
+  "ar": "انقلاب 1958 في باكستان",
+  "fr": "coup d'État de 1958 au Pakistan",
+  "desc": "Events surrounding the deposing of Pakistani President Iskander Mirza by Ayub Khan, Pakistani Army Commander-in-Chief",
+  "sitelinks": 14,
+  "wiki_en": "1958 Pakistani military coup",
+  "kind": [
+   "Q45382"
+  ]
  },
  {
   "id": "Q116363102",
@@ -475,6 +677,33 @@
   "wiki_en": "American drone strikes in Pakistan",
   "kind": [
    "Q198"
+  ]
+ },
+ {
+  "id": "Q1348836",
+  "en": "2011 Pakistan earthquake",
+  "ar": "زلزال باكستان 2011",
+  "fr": "séisme de 2011 au Pakistan",
+  "desc": "January 2011 earthquake in Pakistan",
+  "sitelinks": 13,
+  "wiki_en": "2011 Dalbandin earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 28.838,
+   "lon": 63.947
+  }
+ },
+ {
+  "id": "Q4689049",
+  "en": "Afghan–Sikh Wars",
+  "ar": "الحروب الأفغانية السيخية",
+  "desc": "series of wars between the Afghan Durrani Empire and the Sikh Empire",
+  "sitelinks": 13,
+  "wiki_en": "Afghan–Sikh Wars",
+  "kind": [
+   "Q104212151"
   ]
  },
  {
@@ -502,6 +731,22 @@
   "kind": [
    "Q180684"
   ]
+ },
+ {
+  "id": "Q138511765",
+  "en": "2026 attack on the United States consulate in Karachi",
+  "ar": "هجوم القنصلية الأمريكية في كراتشي 2026",
+  "fr": "Attaque de 2026 contre le consulat des États-Unis à Karachi",
+  "desc": "attack in Pakistan",
+  "sitelinks": 13,
+  "wiki_en": "2026 attack on the United States consulate in Karachi",
+  "kind": [
+   "Q124757"
+  ],
+  "coord": {
+   "lat": 24.841,
+   "lon": 67.0098
+  }
  },
  {
   "id": "Q141501925",
@@ -634,6 +879,47 @@
   ]
  },
  {
+  "id": "Q135264642",
+  "en": "2025 Pakistan floods",
+  "ar": "فيضانات باكستان 2025",
+  "desc": "floods in Pakistan",
+  "sitelinks": 11,
+  "wiki_en": "2025 Pakistan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q2614092",
+  "en": "1945 Balochistan earthquake",
+  "ar": "زلزال بلوشستان 1945",
+  "fr": "séisme de 1945 au Baloutchistan",
+  "desc": "natural disaster in Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "1945 Balochistan earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 24.5,
+   "lon": 63
+  }
+ },
+ {
+  "id": "Q4114552",
+  "en": "1977 Pakistani military coup",
+  "ar": "انقلاب 5 يوليو 1977 بباكستان",
+  "fr": "coup d'État du 5 juillet 1977 au Pakistan",
+  "desc": "1977 coup d'etat in Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "1977 Pakistani military coup",
+  "kind": [
+   "Q45382"
+  ]
+ },
+ {
   "id": "Q4871164",
   "en": "Battle of Gujrat",
   "fr": "bataille de Gujrat",
@@ -659,6 +945,17 @@
    "lat": 27.524942,
    "lon": 70.156693
   }
+ },
+ {
+  "id": "Q16001607",
+  "en": "Achaemenid conquest of the Indus Valley",
+  "ar": "فتوحات الإمبراطورية الأخمينية في وادي السند",
+  "desc": "c. 535/518–323 BCE conquest",
+  "sitelinks": 10,
+  "wiki_en": "Achaemenid conquest of the Indus Valley",
+  "kind": [
+   "Q1361229"
+  ]
  },
  {
   "id": "Q121031981",
@@ -709,6 +1006,21 @@
   ]
  },
  {
+  "id": "Q2074627",
+  "en": "Chitral Expedition",
+  "fr": "expédition de Chitrâl",
+  "desc": "1895 British military expedition",
+  "sitelinks": 9,
+  "wiki_en": "Chitral Expedition",
+  "kind": [
+   "Q1384277"
+  ],
+  "coord": {
+   "lat": 35.88333333,
+   "lon": 71.8
+  }
+ },
+ {
   "id": "Q3246392",
   "en": "Battle of Miani",
   "desc": "1843 part of the British conquest of Sindh",
@@ -734,6 +1046,16 @@
   ]
  },
  {
+  "id": "Q4393810",
+  "en": "Pakistani Islamisation programme referendum, 1984",
+  "ar": "استفتاء 1984 في باكستان",
+  "sitelinks": 9,
+  "wiki_en": "1984 Pakistani Islamisation programme referendum",
+  "kind": [
+   "Q43109"
+  ]
+ },
+ {
   "id": "Q4872166",
   "en": "Battle of Rasil",
   "ar": "فتح مكران",
@@ -743,6 +1065,27 @@
   "wiki_en": "Battle of Makran",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q14503653",
+  "en": "2013 Afghanistan–Pakistan floods",
+  "desc": "natural disaster in Pakistan and Afghanistan",
+  "sitelinks": 9,
+  "wiki_en": "2013 Pakistan–Afghanistan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q117146543",
+  "en": "2023 Pakistani protests",
+  "fr": "Manifestations de 2023 au Pakistan",
+  "desc": "opposition to the arrest of Imran Khan",
+  "sitelinks": 9,
+  "wiki_en": "2023 Pakistani protests",
+  "kind": [
+   "Q273120"
   ]
  },
  {
@@ -768,6 +1111,32 @@
   "wiki_en": "Operation Grand Slam",
   "kind": [
    "Q645883"
+  ]
+ },
+ {
+  "id": "Q4372929",
+  "en": "1995 Pakistani coup d'état attempt",
+  "ar": "محاولة انقلاب 1995 في باكستان",
+  "fr": "tentative de coup d'État de 1995 au Pakistan",
+  "desc": "1995 attempted military takeover of government in Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "1995 Pakistani coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q7140651",
+  "en": "1947 Rawalpindi massacres",
+  "ar": "مجازر راولبندي 1947",
+  "fr": "massacres de Rawalpindi de 1947",
+  "desc": "1947 massacres of Sikhs and Hindus in Rawalpindi",
+  "sitelinks": 8,
+  "wiki_en": "Rawalpindi Massacres",
+  "kind": [
+   "Q124757",
+   "Q154278",
+   "Q3199915"
   ]
  },
  {
@@ -845,6 +1214,16 @@
   ]
  },
  {
+  "id": "Q2986415",
+  "en": "2011 Sindh floods",
+  "desc": "floods in Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "2011 Sindh floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q4870720",
   "en": "Battle of Gujranwala",
   "fr": "bataille de Chawinda",
@@ -867,6 +1246,17 @@
   ]
  },
  {
+  "id": "Q7267930",
+  "en": "Qissa Khwani massacre",
+  "fr": "massacre de Qissa Khwani",
+  "desc": "one of the defining moments of the independence movement in British India",
+  "sitelinks": 7,
+  "wiki_en": "Qissa Khwani massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q13530561",
   "en": "2013 Nanga Parbat massacre",
   "fr": "massacre de 2013 au Nanga Parbat",
@@ -882,6 +1272,18 @@
   }
  },
  {
+  "id": "Q17070197",
+  "en": "Sectarian violence In Pakistan",
+  "ar": "مذبحة غلغت 1988",
+  "fr": "massacre de Gilgit de 1988",
+  "desc": "revolt by the Shias of Gilgit Baltistan",
+  "sitelinks": 7,
+  "wiki_en": "1988 Gilgit massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q23043477",
   "en": "Battle of Chach",
   "ar": "معركة تشاش",
@@ -890,6 +1292,18 @@
   "wiki_en": "Battle of Chach",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q65044752",
+  "en": "Therhi Massacre",
+  "ar": "مذبحة ثيرهي",
+  "fr": "massacre de Therhi",
+  "desc": "1963 massacre of Shias in Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Therhi massacre",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -914,6 +1328,21 @@
   "kind": [
    "Q178561"
   ]
+ },
+ {
+  "id": "Q4838015",
+  "en": "Babrra massacre",
+  "fr": "massacre de Babrra",
+  "desc": "1948 mass shooting by police in present-day Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Babrra massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 34.143055555556,
+   "lon": 71.7275
+  }
  },
  {
   "id": "Q4870232",
@@ -962,6 +1391,15 @@
   "sitelinks": 6,
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q7125913",
+  "en": "Pakistani referendum, 2002",
+  "sitelinks": 6,
+  "wiki_en": "2002 Pakistani referendum",
+  "kind": [
+   "Q43109"
   ]
  },
  {
@@ -1115,6 +1553,21 @@
   }
  },
  {
+  "id": "Q2616610",
+  "en": "2009 Karachi floods",
+  "ar": "فيضانات كراتشي 2009",
+  "desc": "natural disaster in Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "2009 Karachi floods",
+  "kind": [
+   "Q8068"
+  ],
+  "coord": {
+   "lat": 24.86,
+   "lon": 67.01
+  }
+ },
+ {
   "id": "Q4090316",
   "en": "Battle of Mirali",
   "fr": "bataille de Mirali",
@@ -1123,6 +1576,26 @@
   "wiki_en": "Battle of Mirali",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q4183484",
+  "en": "Rawalpindi conspiracy",
+  "desc": "1951 attempted military takeover of government in Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Rawalpindi conspiracy",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q4255370",
+  "en": "1953 Lahore riots",
+  "desc": "series of riots against the Qadiyanis",
+  "sitelinks": 5,
+  "wiki_en": "1953 Lahore riots",
+  "kind": [
+   "Q124757"
   ]
  },
  {
@@ -1234,6 +1707,16 @@
   }
  },
  {
+  "id": "Q120496209",
+  "en": "2023 Pakistan floods",
+  "desc": "floods in Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "2023 Pakistan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q122872898",
   "en": "Hangu mosque bombing",
   "ar": "تفجير مسجد هانغو",
@@ -1248,6 +1731,17 @@
    "lat": 33.42638888888889,
    "lon": 70.74027777777778
   }
+ },
+ {
+  "id": "Q137840890",
+  "en": "2026 Gilgit-Baltistan earthquake",
+  "ar": "زلزال كشمير 2026",
+  "desc": "Earthquake",
+  "sitelinks": 5,
+  "wiki_en": "2026 Gilgit-Baltistan earthquake",
+  "kind": [
+   "Q7944"
+  ]
  },
  {
   "id": "Q2866992",
@@ -1302,6 +1796,19 @@
   }
  },
  {
+  "id": "Q4571501",
+  "en": "1964 East Pakistan riots",
+  "ar": "أحداث شغب شرق باكستان عام 1964",
+  "fr": "émeutes de 1964 au Pakistan oriental",
+  "desc": "massacre and ethnic cleansing of Bengali Hindus from East Pakistan in the wake of an alleged theft of what was believed to be the Prophet's hair from the Hazratbal shrine in Jammu and Kashmir in India",
+  "sitelinks": 4,
+  "wiki_en": "1964 East Pakistan riots",
+  "kind": [
+   "Q3199915",
+   "Q154278"
+  ]
+ },
+ {
   "id": "Q4574282",
   "en": "1970s Operation in Balochistan",
   "ar": "الانتفاضة في بلوشسان في السبعينيات",
@@ -1310,6 +1817,30 @@
   "wiki_en": "1970s operation in Balochistan",
   "kind": [
    "Q645883"
+  ]
+ },
+ {
+  "id": "Q4592498",
+  "en": "1997 Harnai earthquake",
+  "desc": "February 1997 earthquake in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "1997 Harnai earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 29.976,
+   "lon": 68.208
+  }
+ },
+ {
+  "id": "Q4617645",
+  "en": "2010 Karachi riots",
+  "desc": "demonstrations after the murder of Pakistani politician Raza Haider",
+  "sitelinks": 4,
+  "wiki_en": "2010 Karachi riots",
+  "kind": [
+   "Q124757"
   ]
  },
  {
@@ -1322,6 +1853,30 @@
   "kind": [
    "Q1190554"
   ]
+ },
+ {
+  "id": "Q6202556",
+  "en": "Jinjira massacre",
+  "fr": "massacre de Jinjira",
+  "sitelinks": 4,
+  "wiki_en": "Jinjira massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q6556541",
+  "en": "1991 Hindu Kush earthquake",
+  "desc": "Earthquake in Afghanistan",
+  "sitelinks": 4,
+  "wiki_en": "1991 Hindu Kush earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 35.993,
+   "lon": 70.423
+  }
  },
  {
   "id": "Q6894255",
@@ -1418,6 +1973,18 @@
    "lat": 33.8993501,
    "lon": 70.0773409
   }
+ },
+ {
+  "id": "Q105085317",
+  "en": "2021 Pakistani protests",
+  "ar": "الاحتجاجات الباكستانية 2020-21",
+  "fr": "Manifestations de 2020-2021 au Pakistan",
+  "desc": "series of protests and strikes in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "2021 Pakistani protests",
+  "kind": [
+   "Q273120"
+  ]
  },
  {
   "id": "Q105561806",
@@ -1529,6 +2096,57 @@
   ]
  },
  {
+  "id": "Q4085725",
+  "en": "2009 Gojra riots",
+  "desc": "series of attacks targeting Christians in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2009 Gojra riots",
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
+  "id": "Q4311395",
+  "en": "2011 Kohistan floods",
+  "desc": "series of flash floods in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2011 Kohistan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q4561538",
+  "en": "1924 Kohat riots",
+  "desc": "Sectarian violence in British India",
+  "sitelinks": 3,
+  "wiki_en": "1924 Kohat riots",
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
+  "id": "Q4575989",
+  "en": "1974 Anti-Ahmadiyya riots",
+  "desc": "riots targeting the Ahmadi community in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "1974 Anti-Ahmadiyya riots",
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
+  "id": "Q4603230",
+  "en": "2004 Quetta Ashura massacre",
+  "fr": "massacre d'Achoura à Quetta en 2004",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2004 Quetta Ashura massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q4614131",
   "en": "2009 Khyber Pass offensive",
   "sitelinks": 3,
@@ -1591,6 +2209,42 @@
   }
  },
  {
+  "id": "Q5681523",
+  "en": "Spin Tangi massacre",
+  "fr": "massacre de Spin Tangi",
+  "desc": "British colonial crime",
+  "sitelinks": 3,
+  "wiki_en": "Spin Tangi massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q6963742",
+  "en": "Nankana massacre",
+  "fr": "massacre de Nankana",
+  "desc": "1921 massacre at the Sikh Gurdwara Janam Asthan (in what is now Pakistan)",
+  "sitelinks": 3,
+  "wiki_en": "Nankana massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 31.45,
+   "lon": 73.70666666666666
+  }
+ },
+ {
+  "id": "Q7097287",
+  "en": "Operation Midnight Jackal",
+  "desc": "Pakistani political scandal",
+  "sitelinks": 3,
+  "wiki_en": "Operation Midnight Jackal",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
   "id": "Q16000940",
   "en": "2014 Larkana temple attack",
   "desc": "attacks targeting a Hindu Temple in Larkana, Pakistan",
@@ -1626,6 +2280,31 @@
   }
  },
  {
+  "id": "Q21853087",
+  "en": "December 2015 Hindu Kush earthquake",
+  "desc": "earthquake",
+  "sitelinks": 3,
+  "wiki_en": "December 2015 Hindu Kush earthquake",
+  "kind": [
+   "Q7944",
+   "Q8065",
+   "Q3839081"
+  ],
+  "coord": {
+   "lat": 36.486,
+   "lon": 71.138
+  }
+ },
+ {
+  "id": "Q23716146",
+  "en": "2016 Khyber Pakhtunkhwa flood",
+  "sitelinks": 3,
+  "wiki_en": "2016 Pakistan flood",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q25302613",
   "en": "Battle of Gujranwala",
   "desc": "1761 battle",
@@ -1652,6 +2331,16 @@
   }
  },
  {
+  "id": "Q43670909",
+  "en": "2017 Tehreek-e-Labaik protest",
+  "desc": "Protest in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2017 Fayzabad protests",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
   "id": "Q48724669",
   "en": "Sikh Occupation of Lahore",
   "desc": "Sikh capture of Lahore, Punjab from the Durrani Empire",
@@ -1659,6 +2348,17 @@
   "wiki_en": "Siege of Lahore (1761)",
   "kind": [
    "Q188055"
+  ]
+ },
+ {
+  "id": "Q56721787",
+  "en": "1978 massacre at Multan Colony Textile Mills",
+  "fr": "massacre de 1978 aux usines textiles de Multan Colony",
+  "desc": "killing of ~200 striking workers in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "1978 massacre at Multan Colony Textile Mills",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -1695,6 +2395,15 @@
   "wiki_en": "2020 Peshawar school bombing",
   "kind": [
    "Q2223653"
+  ]
+ },
+ {
+  "id": "Q110714866",
+  "en": "2022 Karachi protest",
+  "sitelinks": 3,
+  "wiki_en": "2022 Karachi protests",
+  "kind": [
+   "Q273120"
   ]
  },
  {
@@ -1799,6 +2508,27 @@
   ]
  },
  {
+  "id": "Q135841486",
+  "en": "2025 Khyber Pakhtunkhwa flash floods",
+  "desc": "Natural disaster in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2025 Khyber Pakhtunkhwa flash floods",
+  "kind": [
+   "Q8068",
+   "Q860333"
+  ]
+ },
+ {
+  "id": "Q136345985",
+  "en": "2025 India-Pakistan floods",
+  "desc": "flood in Indian sub-continent",
+  "sitelinks": 3,
+  "wiki_en": "2025 India–Pakistan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q136469148",
   "en": "Battle of the Indus",
   "desc": "1027 battle",
@@ -1806,6 +2536,26 @@
   "wiki_en": "Battle of the Indus (1027)",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q136659457",
+  "en": "Khwarazmian conquest of Punjab and Sindh",
+  "desc": "1221–1224 conquest",
+  "sitelinks": 3,
+  "wiki_en": "Khwarazmian conquest of Punjab and Sindh",
+  "kind": [
+   "Q1361229"
+  ]
+ },
+ {
+  "id": "Q140379081",
+  "en": "2026 Azad Kashmir protests",
+  "desc": "ongoing protests in Pakistan-administered Kashmir",
+  "sitelinks": 3,
+  "wiki_en": "2026 Azad Kashmir protests",
+  "kind": [
+   "Q273120"
   ]
  },
  {
@@ -1840,6 +2590,16 @@
   "wiki_en": "Battle of the Ramganga",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q4608723",
+  "en": "2007 Karachi riots",
+  "desc": "political riots",
+  "sitelinks": 2,
+  "wiki_en": "12 May Karachi riots",
+  "kind": [
+   "Q124757"
   ]
  },
  {
@@ -1904,6 +2664,17 @@
   }
  },
  {
+  "id": "Q5439827",
+  "en": "February 2012 Kohistan Shia Massacre",
+  "fr": "février 2012 Massacre chiite du Kohistan",
+  "desc": "instance of sectarian violence in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2012 Kohistan Shia massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q5453350",
   "en": "First Mohmand Campaign",
   "desc": "19th century British military campaign in India (1897-1898)",
@@ -1933,6 +2704,17 @@
   "wiki_en": "Indo-Pakistani air war of 1965",
   "kind": [
    "Q198"
+  ]
+ },
+ {
+  "id": "Q7678427",
+  "en": "Takkar Massacre",
+  "fr": "massacre de Takkar",
+  "desc": "colonial massacre by the British Indian Army",
+  "sitelinks": 2,
+  "wiki_en": "Takkar massacre",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -1997,6 +2779,27 @@
   ]
  },
  {
+  "id": "Q20312815",
+  "en": "1990 Hyderabad, Sindh massacre",
+  "fr": "massacre d'Hyderabad (Sindh) en 1990",
+  "desc": "162 people in Hyderabad in Pakistan in",
+  "sitelinks": 2,
+  "wiki_en": "1988 Latifabad riots",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q23043341",
+  "en": "1972 Language violence in Sindh",
+  "desc": "Etheric language riots in Sindh 1972",
+  "sitelinks": 2,
+  "wiki_en": "1972 Language violence in Sindh",
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
   "id": "Q25302650",
   "en": "Battle of Lahore",
   "desc": "battle fought between Durrani Empire and an alliance of Marathas and Sikhs in 1759",
@@ -2047,6 +2850,17 @@
   "wiki_en": "January 2019 Loralai attack",
   "kind": [
    "Q2223653"
+  ]
+ },
+ {
+  "id": "Q64875943",
+  "en": "2019 Makran massacre",
+  "fr": "massacre de Makran en 2019",
+  "desc": "Massacre perpetrated by baloch separatist",
+  "sitelinks": 2,
+  "wiki_en": "2019 Makran massacre",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -2105,6 +2919,17 @@
   ]
  },
  {
+  "id": "Q108083668",
+  "en": "2021 Islamabad flooding",
+  "ar": "فيضانات إسلام أباد 2021",
+  "desc": "floods in Islamabad, July 2021",
+  "sitelinks": 2,
+  "wiki_en": "2021 Islamabad flooding",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q109975597",
   "en": "Gwadar protest",
   "desc": "protest in Gwadar, Balochistan, Pakistan",
@@ -2112,6 +2937,40 @@
   "wiki_en": "Gwadar protest",
   "kind": [
    "Q175331"
+  ]
+ },
+ {
+  "id": "Q111939706",
+  "en": "2004 Battagram earthquake",
+  "desc": "earthquake in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2004 Battagram earthquake",
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 34.774,
+   "lon": 73.216
+  }
+ },
+ {
+  "id": "Q113471699",
+  "en": "2022 Gilgit-Baltistan floods",
+  "ar": "فيضانات جيلجيت بالتستان 2022",
+  "sitelinks": 2,
+  "wiki_en": "2022 Gilgit-Baltistan floods",
+  "kind": [
+   "Q8068",
+   "Q860333"
+  ]
+ },
+ {
+  "id": "Q113640507",
+  "en": "2022 Dera Ghazi Khan floods",
+  "sitelinks": 2,
+  "wiki_en": "2022 Dera Ghazi Khan floods",
+  "kind": [
+   "Q8068"
   ]
  },
  {
@@ -2137,6 +2996,16 @@
    "lat": 33.819487,
    "lon": 72.689026
   }
+ },
+ {
+  "id": "Q119040941",
+  "en": "May 9 riots",
+  "desc": "2023 series of violent incidents in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "May 9 riots",
+  "kind": [
+   "Q124757"
+  ]
  },
  {
   "id": "Q120727334",
@@ -2185,6 +3054,25 @@
    "lat": 31.732777777777777,
    "lon": 70.33166666666666
   }
+ },
+ {
+  "id": "Q125405019",
+  "en": "1980 Pakistan coup attempt",
+  "desc": "failed coup lead by Tajammul Hussain Malik",
+  "sitelinks": 2,
+  "wiki_en": "1980 Pakistan coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
+ },
+ {
+  "id": "Q125414866",
+  "en": "1973 Pakistan coup attempt",
+  "sitelinks": 2,
+  "wiki_en": "1973 Pakistan coup attempt",
+  "kind": [
+   "Q25906438"
+  ]
  },
  {
   "id": "Q127424906",
@@ -2238,6 +3126,16 @@
   ]
  },
  {
+  "id": "Q136297284",
+  "en": "Ghaznavid conquest of Multan",
+  "desc": "1006–1010 conquest",
+  "sitelinks": 2,
+  "wiki_en": "Ghaznavid conquest of Multan",
+  "kind": [
+   "Q1361229"
+  ]
+ },
+ {
   "id": "Q136458748",
   "en": "Siege of Lahore",
   "fr": "Siège de Lahore (1241)",
@@ -2251,6 +3149,30 @@
    "lat": 31.549722222222226,
    "lon": 74.3436111111111
   }
+ },
+ {
+  "id": "Q136746734",
+  "en": "Conquest of Brahmanabad",
+  "desc": "713 conquest",
+  "sitelinks": 2,
+  "wiki_en": "Conquest of Brahmanabad",
+  "kind": [
+   "Q1361229"
+  ],
+  "coord": {
+   "lat": 25.881111,
+   "lon": 68.776944
+  }
+ },
+ {
+  "id": "Q136746736",
+  "en": "Conquest of Multan",
+  "desc": "714 conquest",
+  "sitelinks": 2,
+  "wiki_en": "Conquest of Multan (714)",
+  "kind": [
+   "Q1361229"
+  ]
  },
  {
   "id": "Q138606112",
@@ -2290,11 +3212,62 @@
   ]
  },
  {
+  "id": "Q65042705",
+  "en": "Sasanian conquest of the Suren Kingdom",
+  "desc": "Iranian civil war in the 230s or 240s",
+  "sitelinks": 2,
+  "wiki_en": "Sasanian conquest of the Suren Kingdom",
+  "kind": [
+   "Q1361229"
+  ]
+ },
+ {
+  "id": "Q131104430",
+  "en": "Hindu Shahi–Saffarid wars",
+  "desc": "870–900 series of wars",
+  "sitelinks": 2,
+  "wiki_en": "Hindu Shahi–Saffarid wars",
+  "kind": [
+   "Q104212151"
+  ]
+ },
+ {
   "id": "Q4614060",
   "en": "2009 Islamabad Frontier Corps post attack",
   "sitelinks": 1,
   "kind": [
    "Q1190554"
+  ]
+ },
+ {
+  "id": "Q4626500",
+  "en": "2012 Pakistan floods",
+  "desc": "natural disaster in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "2012 Pakistan floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q4820590",
+  "en": "August 2012 Mansehra Shia Massacre",
+  "fr": "massacre chiite de Mansehra, août 2012",
+  "desc": "massacre in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "August 2012 Mansehra Shia massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q4838097",
+  "en": "Babur's First Indian Expedition",
+  "desc": "1505 Mughal founder's expedition",
+  "sitelinks": 1,
+  "wiki_en": "Babur's First Indian Expedition",
+  "kind": [
+   "Q1384277"
   ]
  },
  {
@@ -2321,6 +3294,129 @@
   }
  },
  {
+  "id": "Q5884773",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 29.988,
+   "lon": 68.588
+  }
+ },
+ {
+  "id": "Q5890169",
+  "fr": "séisme de 1909 au Baloutchistan",
+  "desc": "earthquake struck Balochistan Province, Pakistan on October 20, 1909",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 30,
+   "lon": 68
+  }
+ },
+ {
+  "id": "Q5927338",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 35.919,
+   "lon": 73.416
+  }
+ },
+ {
+  "id": "Q5937164",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 34.872,
+   "lon": 71.62
+  }
+ },
+ {
+  "id": "Q5942383",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 35.693,
+   "lon": 73.594
+  }
+ },
+ {
+  "id": "Q5942576",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 28.925,
+   "lon": 66.331
+  }
+ },
+ {
+  "id": "Q5943007",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 35.517,
+   "lon": 74.654
+  }
+ },
+ {
+  "id": "Q5943078",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 33.377,
+   "lon": 71.317
+  }
+ },
+ {
+  "id": "Q5943347",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 35.414,
+   "lon": 74.515
+  }
+ },
+ {
+  "id": "Q5943648",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 34.774,
+   "lon": 73.216
+  }
+ },
+ {
+  "id": "Q6533440",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 29.784,
+   "lon": 67.365
+  }
+ },
+ {
   "id": "Q7076932",
   "en": "October 2009 Lahore attacks",
   "desc": "terrorist incident in Pakistan",
@@ -2339,6 +3435,21 @@
   "kind": [
    "Q645883"
   ]
+ },
+ {
+  "id": "Q15983379",
+  "en": "Qasba Aligarh Massacre",
+  "fr": "massacre de Qasba Aligarh",
+  "desc": "ethnic massacre",
+  "sitelinks": 1,
+  "wiki_en": "Qasba Aligarh massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 24.9364,
+   "lon": 67.0149
+  }
  },
  {
   "id": "Q16204206",
@@ -2446,6 +3557,13 @@
   ]
  },
  {
+  "id": "Q25633244",
+  "sitelinks": 1,
+  "kind": [
+   "Q124757"
+  ]
+ },
+ {
   "id": "Q28172746",
   "en": "Poonch Uprising",
   "desc": "Revolt in Azad Kashmir",
@@ -2454,6 +3572,36 @@
   "kind": [
    "Q124734"
   ]
+ },
+ {
+  "id": "Q28172941",
+  "en": "Mirpur Massacre of 1947",
+  "fr": "massacre de Mirpur de 1947",
+  "desc": "killing of thousands of Hindu and Sikh refugees in Mirpur",
+  "sitelinks": 1,
+  "wiki_en": "1947 Mirpur massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 33.15,
+   "lon": 73.73333333333333
+  }
+ },
+ {
+  "id": "Q30323824",
+  "en": "2017 Sargodha shrine massacre",
+  "fr": "massacre du sanctuaire de Sargodha en 2017",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "2017 Sargodha shrine massacre",
+  "kind": [
+   "Q3199915"
+  ],
+  "coord": {
+   "lat": 31.683953,
+   "lon": 72.267105
+  }
  },
  {
   "id": "Q30624001",
@@ -2470,6 +3618,15 @@
   }
  },
  {
+  "id": "Q38587762",
+  "en": "2017 Karachi floods",
+  "sitelinks": 1,
+  "wiki_en": "2017 Karachi floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
   "id": "Q44810796",
   "en": "2017 Peshawar police vehicle attack",
   "sitelinks": 1,
@@ -2479,6 +3636,28 @@
   ]
  },
  {
+  "id": "Q61035737",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 33.869,
+   "lon": 72.887
+  }
+ },
+ {
+  "id": "Q61575807",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 30.178,
+   "lon": 67.117
+  }
+ },
+ {
   "id": "Q64875946",
   "en": "2019 Pearl Continental Hotel attack",
   "desc": "terrorist attack",
@@ -2486,6 +3665,47 @@
   "wiki_en": "2019 Pearl Continental Hotel attack",
   "kind": [
    "Q2223653"
+  ]
+ },
+ {
+  "id": "Q65056829",
+  "en": "2019 Pakistan floods and storms",
+  "desc": "natural disaster in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "2019 Pakistan floods and storms",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q65128932",
+  "sitelinks": 1,
+  "kind": [
+   "Q7944"
+  ],
+  "coord": {
+   "lat": 31.677,
+   "lon": 76.105
+  }
+ },
+ {
+  "id": "Q104853153",
+  "en": "2020 Karachi floods",
+  "desc": "climate Change effect in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "2020 Karachi floods",
+  "kind": [
+   "Q8068"
+  ]
+ },
+ {
+  "id": "Q104876702",
+  "en": "Miranzai Valley Expeditions",
+  "desc": "British military expedition in 1855",
+  "sitelinks": 1,
+  "wiki_en": "Miranzai Valley Expeditions",
+  "kind": [
+   "Q1384277"
   ]
  },
  {
@@ -2509,6 +3729,26 @@
   "wiki_en": "March 2022 Quetta bombing",
   "kind": [
    "Q2223653"
+  ]
+ },
+ {
+  "id": "Q111937085",
+  "en": "PPP long march",
+  "desc": "Pakistani anti-government protest",
+  "sitelinks": 1,
+  "wiki_en": "PPP long march",
+  "kind": [
+   "Q273120"
+  ]
+ },
+ {
+  "id": "Q113158700",
+  "en": "2022 Quetta floods",
+  "desc": "floods in Quetta, Balochistan",
+  "sitelinks": 1,
+  "wiki_en": "2022 Quetta floods",
+  "kind": [
+   "Q8068"
   ]
  },
  {
@@ -2579,6 +3819,17 @@
   }
  },
  {
+  "id": "Q122834976",
+  "en": "Pucca Qila Massacre",
+  "fr": "massacre de Pucca Qila",
+  "desc": "1990 massacre of Muhajirs in Hyderabad",
+  "sitelinks": 1,
+  "wiki_en": "Pucca Qila Operation",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q124166828",
   "en": "Shah Mir–Lohara War",
   "fr": "guerre Shah Mir–Lohara",
@@ -2587,6 +3838,24 @@
   "wiki_en": "Shah Mir–Lohara War",
   "kind": [
    "Q198"
+  ]
+ },
+ {
+  "id": "Q124803347",
+  "en": "1960 Pakistani presidential confidence referendum",
+  "sitelinks": 1,
+  "wiki_en": "1960 Pakistani presidential confidence referendum",
+  "kind": [
+   "Q43109"
+  ]
+ },
+ {
+  "id": "Q125414783",
+  "en": "1984 Pakistan coup attempt",
+  "sitelinks": 1,
+  "wiki_en": "1984 Pakistan coup attempt",
+  "kind": [
+   "Q25906438"
   ]
  },
  {
@@ -2606,6 +3875,16 @@
   "sitelinks": 1,
   "kind": [
    "Q198"
+  ]
+ },
+ {
+  "id": "Q130693863",
+  "en": "Expedition of Chenab",
+  "desc": "326–325 BCE military expedition",
+  "sitelinks": 1,
+  "wiki_en": "Expedition of Chenab",
+  "kind": [
+   "Q1384277"
   ]
  },
  {
@@ -2629,6 +3908,16 @@
   "sitelinks": 1,
   "kind": [
    "Q645883"
+  ]
+ },
+ {
+  "id": "Q135100291",
+  "en": "Ghaznavid–Hindu Shahi Wars",
+  "desc": "977–1026 series of wars fought between the Ghaznavid Empire and the Hindu Shahis",
+  "sitelinks": 1,
+  "wiki_en": "Ghaznavid–Hindu Shahi Wars",
+  "kind": [
+   "Q104212151"
   ]
  },
  {
@@ -2660,6 +3949,28 @@
   ]
  },
  {
+  "id": "Q136400218",
+  "en": "Tirah massacre",
+  "fr": "massacre de Tirah",
+  "desc": "mass shooting in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Tirah massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
+  "id": "Q137785089",
+  "en": "Bukkur Massacre",
+  "fr": "massacre de Boukkur",
+  "desc": "1522 massacre",
+  "sitelinks": 1,
+  "wiki_en": "Bukkur massacre",
+  "kind": [
+   "Q3199915"
+  ]
+ },
+ {
   "id": "Q138606277",
   "en": "Battle of the River Tausi",
   "desc": "1014 battle",
@@ -2667,6 +3978,17 @@
   "wiki_en": "Battle of the River Tausi",
   "kind": [
    "Q178561"
+  ]
+ },
+ {
+  "id": "Q138941205",
+  "en": "1863 Yasin massacre",
+  "fr": "massacre de Yasin en 1863",
+  "desc": "massacre in Gilgit-Baltistan, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "1863 Yasin massacre",
+  "kind": [
+   "Q3199915"
   ]
  },
  {
@@ -2710,6 +4032,16 @@
   ]
  },
  {
+  "id": "Q140754093",
+  "en": "Tibetan wars of al-Ma'mun",
+  "desc": "809–815 series of wars",
+  "sitelinks": 1,
+  "wiki_en": "Tibetan wars of al-Ma'mun",
+  "kind": [
+   "Q104212151"
+  ]
+ },
+ {
   "id": "Q141303555",
   "en": "Soomra Rebellion of Tharri",
   "desc": "c. 1026 rebellion",
@@ -2747,12 +4079,30 @@
   ]
  },
  {
+  "id": "Q115942318",
+  "en": "Miranzai Valley Expedition",
+  "fr": "expédition de la vallée de Miranzai",
+  "desc": "British military expedition in 1891",
+  "sitelinks": 0,
+  "kind": [
+   "Q1384277"
+  ]
+ },
+ {
   "id": "Q124936526",
   "en": "Siege of Lahore",
   "desc": "1800 siege, History of Sikhs",
   "sitelinks": 0,
   "kind": [
    "Q188055"
+  ]
+ },
+ {
+  "id": "Q125881465",
+  "en": "Indo-Greek wars",
+  "sitelinks": 0,
+  "kind": [
+   "Q104212151"
   ]
  },
  {
