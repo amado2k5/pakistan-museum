@@ -10,6 +10,7 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   road <text or list>           the distance in km between one stop and the next, from the positions of the records
   accounts <order>              the rows of docs/work-orders/accounts.md of that order: no text, outside the form (120 to 300 words, 3 citations,
                                 2 sources), or no page in dist/
+  waits                         the framed pages, counted from the tables "Needed and wished" of the orders: pages, in hand, wait
   accounts all                  the whole table: rows by order, records that stand twice, unknown orders, first ranks without a row
   names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one
   shared <order>                the shared subjects that this order makes, by the README's table: record, `own`, and no second record with its number;
@@ -305,6 +306,23 @@ def all_accounts():
     print('without a row, of the first rank:', *sorted(i for i, r in records().items() if r.get('imp') == 1 and i not in ids))
     print(f'{len(listed)} rows; twice: {twice}; unknown order: {unknown}')
     return twice or unknown or not listed
+
+
+def c_waits(_):
+    """In hand: at most one needed account without an opened document, two accounts with one, and on the page of a community its own."""
+    pages = {}
+    for f in sorted(glob.glob('docs/work-orders/P-*.md')):
+        with open(f, encoding='utf-8') as g:
+            for m in re.finditer(r'(?m)^ *\| `([a-z]+/[a-z0-9-]+)` \| `[^`|]+` \| (needed|wished) \| (.*) \|$', g.read()):
+                pages.setdefault((os.path.basename(f).split('-')[1], m[1]), []).append((m[2] == 'needed', not m[3].startswith(('**none known.**', '**known, and not read.**'))))
+    wait = []
+    for (order, page_id), accounts in pages.items():
+        gaps = [n for n, (needed, there) in enumerate(accounts) if needed and not there]
+        if len(gaps) > 1 or sum(there for _, there in accounts) < 2 or (page_id.startswith('group/') and 0 in gaps):
+            wait.append(f'P-{order} {page_id}')
+    print(*wait, sep='\n')
+    print(f'{len(pages)} pages, {len(pages) - len(wait)} in hand, {len(wait)} wait')
+    return not pages
 
 
 def load(path):

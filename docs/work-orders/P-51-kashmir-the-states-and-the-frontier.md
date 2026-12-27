@@ -23,7 +23,7 @@ The status of Jammu and Kashmir, the accession of the princely states and the bo
 
 - **The frames of this order:**
 
-1. **The row “Jammu and Kashmir”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, but for the Line of Control, where decision E30 stands.
+1. **The row “Jammu and Kashmir”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: B.
    - The agreed core is taken from: UN Security Council resolution 47 and those that followed; the ceasefire line of 1949 and the Line of Control of 1972; the Simla Agreement; the boundary agreement of 1963 between China and Pakistan; the reports of the UN human rights office; counts with who counted.
    - Perspectives, in this order: Findings of UN bodies; Academic consensus or debate; Official positions of China, India and Pakistan, in alphabetical order; Kashmiri accounts (there are several).
@@ -53,7 +53,6 @@ The status of Jammu and Kashmir, the accession of the princely states and the bo
   | the Legislative Assembly of Gilgit-Baltistan | no | an elected body: its resolution stands in the core under its own name |
   | the people whom Sahill quotes, 2021 | yes | Pashtuns of both sides of the frontier, by name, with Sahill named |
   | the papers of the four states since 1948 in the table below | no | official positions |
-  | Omrani 2009 | no | the academic view |
   | Chronicles from Kashmir 2020 | yes, for some pages | only for the words that the book gives to a Kashmiri by name |
   | the governments of the two parts of Kashmir | no | administrations |
   | Raisani 2018 | no | it speaks as a scholar |
@@ -84,13 +83,13 @@ The status of Jammu and Kashmir, the accession of the princely states and the bo
   | `topic/the-princely-states-1947-to-1949` | `Official position of Pakistan` | needed | the press note of the foreign ministry of March 1948 on Kharan, Las Bela and Mekran, as Dawn printed it, `https://www.dawn.com/news/1743018` |
   | `topic/the-princely-states-1947-to-1949` | `Official position of India` | needed | Ministry of External Affairs, on Pakistan's political map, with Junagadh, 4 August 2020, `https://www.eoicairo.gov.in/section/news/press-statement-by-mea-on-so-called-political-map-of-pakistan/` |
   | `topic/the-princely-states-1947-to-1949` | `Baloch's own account` | needed | **none known.** Wanted: Mir Ahmad Yar Khan Baluch, Inside Baluchistan, 1975, by the page. Until then the gap sentence |
-  | `topic/the-durand-line` | `Academic consensus` | needed | Omrani, “The Durand Line: History and Problems of the Afghan-Pakistan Border”, Asian Affairs 2009, `https://www.tandfonline.com/doi/full/10.1080/03068370902871508` (not opened by the writer of this order: open and read it first) |
+  | `topic/the-durand-line` | `Academic consensus` | needed | **none known.** Wanted: a scholar on the frontier with a free text. Omrani, “The Durand Line”, Asian Affairs 2009, `https://www.tandfonline.com/doi/full/10.1080/03068370902871508`, did not open on 27 December 2026: the host asks for a bot check, and nobody passes one. Until then the gap sentence |
   | `topic/the-durand-line` | `Official position of Afghanistan` | needed | Prime Minister Shah Mahmud, 8 June 1951, Foreign Relations of the United States 1951 vol. VI part 2, document 346, `https://history.state.gov/historicaldocuments/frus1951v06p2/d346`; the account says “since 2021 no text” |
   | `topic/the-durand-line` | `Official position of Pakistan` | needed | the Foreign Office, 6 May 2013, `https://mofa.gov.pk/press-releases/foreign-offices-response-to-afghan-presidents-recent-press-conference` |
   | `topic/the-durand-line` | `Pashtun's own account` | needed | people of both sides, by name, in Pamir Sahill, Radio Free Europe/Radio Liberty, 17 May 2021, `https://www.rferl.org/a/31258865.html` |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
-  - Goes in: `topic/jammu-and-kashmir`; `topic/the-line-of-control`; `topic/the-princely-states-1947-to-1949` (one gap: `Baloch's own account`); `topic/the-durand-line`.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `topic/jammu-and-kashmir`; `topic/the-line-of-control`; `topic/the-princely-states-1947-to-1949` (one gap: `Baloch's own account`); `topic/the-durand-line` (one gap: `Academic consensus`).
   - Waits: none.
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.

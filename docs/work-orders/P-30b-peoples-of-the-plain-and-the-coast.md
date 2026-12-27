@@ -37,7 +37,7 @@ Each community of this order has its page under the name that it uses for itself
   | Source | Own account | Why, and for what |
   |---|---|---|
   | Qambrani in Dawn 2007 | yes | leads the festival of the Sheedis at Manghopir; Dawn is named as the one who prints it |
-  | Hussain 2019, the study of Hir of 2019, the study of 2020 on a Saraiki province | no | the academic view |
+  | Hussain 2019; Kazmi 2019; Ullah, Khalid and Hassan 2017 | no | the academic view |
   | the songs in Temple | yes | the words of the Punjabi singers, with Temple named as the one who prints them; not for Temple's notes |
   | the Academy of the Punjab in North America | yes | its publisher is Punjabi; name the page and its year |
   | the stories in Skemp 1917 | yes, for some pages | only for a story whose Saraiki teller the book names; not for Skemp's words |
@@ -52,9 +52,9 @@ Each community of this order has its page under the name that it uses for itself
   | Page | Label | Needed or wished | Its document |
   |---|---|---|---|
   | `group/punjabis` | `Punjabi's own account` | needed | the singers in Temple, `in.ernet.dli.2015.54803`; the Academy of the Punjab in North America, `https://apnaorg.com/` |
-  | `group/punjabis` | `Academic consensus` | needed | the study of the retellings of Hir, South Asia Multidisciplinary Academic Journal 2019, `https://journals.openedition.org/samaj/pdf/5294` (not opened by the writer of this order: open and read it first) |
+  | `group/punjabis` | `Academic consensus` | needed | Sara Kazmi, “Radical Re-tellings of Hir”, South Asia Multidisciplinary Academic Journal 2019, `https://journals.openedition.org/samaj/5294` (CC BY-NC-ND 4.0): how the poets Amrita Pritam and Nasreen Anjum Bhatti took up the tale of Hir to speak of 1947, of the state and of women; it carries the language and its poetry, not the whole people |
   | `group/saraikis` | `Saraiki's own account` | needed | the tellers whom Skemp 1917 names, `multanistoriesco00skemuoft` |
-  | `group/saraikis` | `Academic consensus` | needed | the study of the call for a Saraiki province, 2020, `https://zenodo.org/records/4326576` (not opened by the writer of this order: open and read it first) |
+  | `group/saraikis` | `Academic consensus` | needed | Sana Ullah, Ijaz Khalid and Shazia Hassan, “Issue of SaraikiStan: Post 18th Amendment”, Global Social Sciences Review 2017, `https://zenodo.org/records/4326576` (CC BY 4.0): political scientists at Mardan and at the National Defence University: the call for a province of their own grew from a sense of neglect inside Punjab |
   | `group/sindhis` | `Sindhi's own account` | needed | the Sindhi Adabi Board, `https://www.sindhiadabiboard.org/`; Gidvani, `shahabdullatif00gidv` |
   | `group/sindhis` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627` |
   | `group/baloch` | `Baloch's own account` | needed | the ballads in Dames 1907, `popularpoetryofb01dameuoft` |
@@ -62,7 +62,7 @@ Each community of this order has its page under the name that it uses for itself
   | `group/sheedis` | `Sheedi's own account` | needed | Mohammad Yaqoob Qambrani, who leads the community's festival at Manghopir, in “Manghopir urs a living tribute to Sheedi culture”, Dawn, 16 July 2007, `https://www.dawn.com/news/256583/karachi-manghopir-urs-a-living-tribute-to-sheedi-culture` |
   | `group/sheedis` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627`: what it says of the Sheedis |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `group/punjabis`; `group/saraikis`; `group/sindhis`; `group/baloch`; `group/sheedis`.
   - Waits: none.
 

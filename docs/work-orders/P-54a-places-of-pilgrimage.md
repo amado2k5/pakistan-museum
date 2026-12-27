@@ -42,7 +42,6 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
 
   | Source | Own account | Why, and for what |
   |---|---|---|
-  | Schaflechner 2018 | no | the academic view |
   | the Puratan Janam Sakhi | yes | a Sikh book |
   | Macauliffe 1909 | no | an officer from outside; the Sikh texts that he prints count, with Macauliffe named |
   | Bainiwal 2020, Olivieri 2022, Foucher 1905, Cunningham 1871, Cousens 1929, the Archaeological Survey, Epigraphia Indo-Moslemica | no | the academic view |
@@ -59,7 +58,7 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
   | `monument/gurdwara-janam-asthan` | `As Sikh tradition tells it` | needed | the Puratan Janam Sakhi, `puratan-janam-sakhi` |
   | `topic/the-buddha-in-gandhara` | `Academic consensus` | needed | Olivieri 2022; Foucher 1905 |
   | `topic/the-buddha-in-gandhara` | `As Buddhist tradition tells it` | needed | Xuanzang, `siyukibuddhistre01hsuoft`; Faxian, `recordofbuddhist00fahsuoft` |
-  | `monument/hinglaj-mata` | `Academic consensus` | needed | Schaflechner, Hinglaj Devi, 2018, by the open abstracts of its chapters, `https://academic.oup.com/book/5901` (not opened by the writer of this order: open and read it first) |
+  | `monument/hinglaj-mata` | `Academic consensus` | needed | **none known.** Wanted: a scholar on Hinglaj with a free text. Schaflechner, Hinglaj Devi, 2018, `https://academic.oup.com/book/5901`, did not open on 27 December 2026: the host asks for a bot check, and nobody passes one. Until then the gap sentence |
   | `monument/hinglaj-mata` | `As Hindu tradition tells it` | needed | the Hinglaj Puran 1905, `hinglaj-puran_202604` |
   | `monument/katas-raj` | `Academic consensus` | needed | Cunningham 1871, `cu31924023029485`; the reports of the Archaeological Survey |
   | `monument/katas-raj` | `As Hindu tradition tells it` | needed | **none known.** Wanted: a Hindu book or temple trust on Katas Raj. Until then the gap sentence |
@@ -74,11 +73,11 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
   | `monument/shrine-of-baba-farid` | `As Sunni tradition tells it` | wished | **none known.** Wanted: a Sunni book on the saint. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
   | `monument/shrine-of-baba-farid` | `Academic debate` | needed | **none known.** Wanted: a scholar on the shrine with a free text. Until then the gap sentence |
   | `monument/shrine-of-baba-farid` | `As Sufi tradition tells it` | needed | **none known.** Wanted: a book of the Chishti order on the saint, for example the Jawahir-i Faridi. Until then the gap sentence |
-  | `monument/shrine-of-baba-farid` | `As Sikh tradition tells it` | wished | the Puratan Janam Sakhi, where Guru Nanak comes to Pattan, `puratan-janam-sakhi` (not opened by the writer of this order: open and read it first) |
+  | `monument/shrine-of-baba-farid` | `As Sikh tradition tells it` | wished | **none known.** Wanted: the page on Pattan in the Puratan Janam Sakhi, `puratan-janam-sakhi`: the book opens, and nobody has found the page yet. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
-  - Goes in: `monument/gurdwara-janam-asthan`; `topic/the-buddha-in-gandhara`; `monument/hinglaj-mata`.
-  - Waits: `monument/katas-raj` (`As Hindu tradition tells it`); `monument/shrine-of-baha-ud-din-zakariya` (`As Sufi tradition tells it`); `monument/shrine-of-lal-shahbaz-qalandar` (`As Sufi tradition tells it`); `monument/shrine-of-baba-farid` (`Academic debate`, `As Sufi tradition tells it`).
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `monument/gurdwara-janam-asthan`; `topic/the-buddha-in-gandhara`.
+  - Waits: `monument/hinglaj-mata` (`Academic consensus`); `monument/katas-raj` (`As Hindu tradition tells it`); `monument/shrine-of-baha-ud-din-zakariya` (`As Sufi tradition tells it`); `monument/shrine-of-lal-shahbaz-qalandar` (`As Sufi tradition tells it`); `monument/shrine-of-baba-farid` (`Academic debate`, `As Sufi tradition tells it`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `x.frame` in `ingest/selected/fixed.json`; `content/reviews/pages.json`; `site/addresses.lock`; for the records that this order makes, `ingest/selected/places-of-pilgrimage.json` with the step `{ "name": "places-of-pilgrimage", "run": "selected", "stage": "library", "list": "places-of-pilgrimage" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; for a source that has no record yet, its row in `schema/sources.json`, with `data/source/`, `ingest/stamps.json` and `ingest/state.json` by `museum ingest base` (“A new source” of this folder's README).
@@ -109,7 +108,7 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
    "monument/katas-raj": {"frame": "places-of-faith", "kind": "E", "order": "ancient", "labels": ["Academic consensus", "As Hindu tradition tells it"], "left_to_others": ["myth", "really", "proved", "idol"], "way_out": "area/punjab"},
    "monument/shrine-of-baha-ud-din-zakariya": {"frame": "saints-and-their-shrines", "kind": "F", "labels": ["Academic debate", "As Sufi tradition tells it"], "left_to_others": ["myth", "really", "proved", "grave worship"], "way_out": "place/multan"},
    "monument/shrine-of-lal-shahbaz-qalandar": {"frame": "saints-and-their-shrines", "kind": "F", "labels": ["Academic debate", "As Sufi tradition tells it"], "left_to_others": ["myth", "really", "proved", "grave worship"], "way_out": "place/sehwan"},
-   "monument/shrine-of-baba-farid": {"frame": "saints-and-their-shrines", "kind": "F", "labels": ["Academic debate", "As Sufi tradition tells it", "As Sikh tradition tells it"], "left_to_others": ["myth", "really", "proved", "grave worship"], "way_out": "area/punjab"}
+   "monument/shrine-of-baba-farid": {"frame": "saints-and-their-shrines", "kind": "F", "labels": ["Academic debate", "As Sufi tradition tells it"], "left_to_others": ["myth", "really", "proved", "grave worship"], "way_out": "area/punjab"}
    }
    ```
 

@@ -39,7 +39,7 @@ Each community of this order has its page under the name that it uses for itself
   | Fareha Iqtidar Khan 2026 | yes | on a family that came “as Muhajirs”, in the first person |
   | Zareena, Hussain and Siraj in Dawn 2018 | yes | Bengalis of Karachi by the page |
   | Vankwani 2022 | yes | patron-in-chief of the Pakistan Hindu Council; the words of that office, with a note that Dalit Hindus speak for themselves too |
-  | Gazdar and Mallah, “Prisoners of Pakistan”, Hussain 2019 | no | the academic view |
+  | Chattha 2024, Hussain 2019 | no | the academic view |
   | the Puratan Janam Sakhi | yes | a Sikh book |
   | Teja Singh 1922 | yes | a Sikh author on the reform of the gurdwaras |
   | Bainiwal 2020 | no | it speaks as a scholar: the academic view |
@@ -52,9 +52,9 @@ Each community of this order has its page under the name that it uses for itself
   | Page | Label | Needed or wished | Its document |
   |---|---|---|---|
   | `group/muhajirs` | `Muhajir's own account` | needed | Fareha Iqtidar Khan, “The surname does not fit”, Dawn, 11 October 2026, `https://www.dawn.com/news/2035567`: the author's family came “as Muhajirs” in 1951; speakers of the 1947 Partition Archive, `https://www.1947partitionarchive.org/`, and of the Citizens Archive of Pakistan, `https://www.citizensarchive.org/` |
-  | `group/muhajirs` | `Academic consensus` | needed | Gazdar and Mallah, “The Making of a ‘Colony’ in Karachi”, `https://journals.openedition.org/samaj/3248` (not opened by the writer of this order: open and read it first) |
+  | `group/muhajirs` | `Academic consensus` | needed | **none known.** Wanted: a scholar on the Muhajirs with a free text. Gazdar and Mallah, `https://journals.openedition.org/samaj/3248`, was opened and is no such account: it studies a settlement of Karachi where fewer than 5 of 100 people are Muhajirs. Until then the gap sentence |
   | `group/bengalis-of-pakistan` | `Bengali's own account` | needed | Zareena, Baqir Hussain and Shaikh Mohammad Siraj of Karachi, in Mughal and Naqvi, “Bengalis of Karachi demand urgent resolution to identity problem”, Dawn, 16 June 2018, `https://www.dawn.com/news/1414503` |
-  | `group/bengalis-of-pakistan` | `Academic consensus` | needed | “Prisoners of Pakistan”, Modern Asian Studies, `https://www.cambridge.org/core/journals/modern-asian-studies/article/prisoners-of-pakistan-bengali-military-personnel-and-civil-servants-in-pakistan-19711974/A1DD8500DB876D2C3BEC764676E0CF61` (not opened by the writer of this order: open and read it first) |
+  | `group/bengalis-of-pakistan` | `Academic consensus` | needed | Ilyas Chattha, “Prisoners of Pakistan”, Modern Asian Studies 2024, `https://www.cambridge.org/core/journals/modern-asian-studies/article/prisoners-of-pakistan-bengali-military-personnel-and-civil-servants-in-pakistan-19711974/A1DD8500DB876D2C3BEC764676E0CF61` (CC BY 4.0): a historian at Lahore: the state held Bengali soldiers, officials and their families in camps from 1971 to 1974, until they could leave; it does not speak of the Bengalis of Karachi today |
   | `group/biharis` | `Bihari's own account` | needed | the people whom Sultana 2025 quotes, `https://so07.tci-thaijo.org/index.php/DJIIH/article/view/7360` |
   | `group/biharis` | `Academic consensus` | needed | Sultana's own judgment, in the same article |
   | `group/hindus-of-pakistan` | `Hindu's own account` | needed | Ramesh Kumar Vankwani, patron-in-chief of the Pakistan Hindu Council, “Equal opportunities”, The News, 4 March 2022, `https://www.thenews.com.pk/print/938467-equal-opportunities` |
@@ -62,9 +62,9 @@ Each community of this order has its page under the name that it uses for itself
   | `group/sikhs-of-pakistan` | `Sikh's own account` | needed | Teja Singh 1922, `gurdwarareformmo00singrich`; the Puratan Janam Sakhi, `puratan-janam-sakhi` |
   | `group/sikhs-of-pakistan` | `Academic consensus` | needed | Bainiwal 2020, `https://www.mdpi.com/2077-1444/11/11/560` |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
-  - Goes in: `group/muhajirs`; `group/bengalis-of-pakistan`; `group/biharis`; `group/hindus-of-pakistan`; `group/sikhs-of-pakistan`.
-  - Waits: none.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `group/bengalis-of-pakistan`; `group/biharis`; `group/hindus-of-pakistan`; `group/sikhs-of-pakistan`.
+  - Waits: `group/muhajirs` (`Academic consensus`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.

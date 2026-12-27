@@ -4,7 +4,7 @@ This folder holds 61 work orders that turn the thin slice into the whole museum:
 and 5 for the opening and after it (C). Whoever takes an order needs that order, this file, and the documents that the order names, and nothing else.
 
 The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
-its words are used to the letter. Where the frames or `docs/engineering/03-information-architecture.md` say that a map draws a line, decision E30 of the engine stands: no map draws one. An order that begins writes its line in `STATE.md`; a question goes into `QUESTIONS.md`.
+its words are used to the letter. No map draws the Line of Control or any other border line. An order that begins writes its line in `STATE.md`; a question goes into `QUESTIONS.md`.
 
 ## All orders, in the order of work
 
@@ -276,6 +276,19 @@ The check `own-voice` refuses sixteen words in the museum's own voice, also in a
 - **A side's name for an event** is no settled name. It stands inside the account of that side.
 - When a settled name on a page holds a word, `left_to_others` of that page does not repeat the word.
 - An armed group gets no row, and nobody asks for one.
+
+### The framed pages: what is in hand
+
+**56 pages, 40 in hand, 16 wait.** `python3 -I docs/work-orders/proof.py waits` counted this on 27 December 2026 from the tables of labels in P-30a to P-30d and P-50a to P-55.
+In hand means that the text of each document was opened; one that is only known, asked for or queued counts as missing. The count changes with the tables: whoever changes one runs the command and writes the new numbers and the day here.
+
+- P-30c: `group/muhajirs`.
+- P-30d: `group/parsis-of-pakistan`, `group/ismailis-of-pakistan`.
+- P-50b: `event/the-trial-of-zulfikar-ali-bhutto`, `event/karachi-1985-to-2016`, `event/sindh-in-1983-and-1986`.
+- P-54a: `monument/hinglaj-mata`, `monument/katas-raj`, `monument/shrine-of-baha-ud-din-zakariya`, `monument/shrine-of-lal-shahbaz-qalandar`, `monument/shrine-of-baba-farid`.
+- P-54b: `event/sindh-in-711-and-712`, `person/aurangzeb`.
+- P-54c: `topic/deobandi-barelvi-and-ahl-i-hadith`.
+- P-55: `topic/human-remains-from-the-indus-cemeteries`, `topic/relics-of-the-buddha`.
 
 ### Files that several orders write
 

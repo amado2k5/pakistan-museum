@@ -68,7 +68,7 @@ Four rulers and moments that divide their readers are told by the earliest books
   | `person/ranjit-singh` | `Sikh's own account` | needed | Teja Singh 1922, `gurdwarareformmo00singrich`: the passages on Ranjit Singh and the gurdwaras |
   | `person/ranjit-singh` | `Official position of Pakistan` | wished | **none known.** Wanted: a textbook of Pakistan with its year and page. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `person/mahmud-of-ghazni` (one gap: `Hindu's own account`); `person/ranjit-singh` (one gap: `As Sunni tradition tells it`).
   - Waits: `event/sindh-in-711-and-712` (`Academic debate`, `Sindhi's own account`, `Official position of Pakistan`); `person/aurangzeb` (`As Sunni tradition tells it`, `Hindu's own account`).
 

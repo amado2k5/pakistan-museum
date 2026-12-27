@@ -43,7 +43,7 @@ A reader can learn what Muslims of this land differ on, from the books of each s
   | Source | Own account | Why, and for what |
   |---|---|---|
   | Rizvi and Naqvi in Jafri 2023 | yes | for “As Shi'i tradition tells it”, with Jafri named |
-  | Jafri 2023, “Doors to the Imaginal”, the study of Sehwan | no | the academic view |
+  | Jafri 2023, Qadir 2018, Delage 2016 | no | the academic view |
   | al-Hujwiri in Nicholson 1911 | yes | for “As Sufi tradition tells it”, with Nicholson named; not for Nicholson's preface |
   | the Review of Religions 1902, The Teachings of Islam 1910 | yes | published by the Ahmadi community |
   | the constitution, the ordinance, the judgments | no | the law and the courts: the core |
@@ -59,14 +59,14 @@ A reader can learn what Muslims of this land differ on, from the books of each s
   | `topic/deobandi-barelvi-and-ahl-i-hadith` | `As Sunni tradition tells it` | needed | **none known.** Wanted: the founding book of each of the three schools. Until then the gap sentence |
   | `topic/deobandi-barelvi-and-ahl-i-hadith` | `Academic consensus` | needed | **none known.** Wanted: a scholar on the three schools with a free text. Until then the gap sentence |
   | `topic/the-sufi-shrines` | `As Sunni tradition tells it` | needed | **none known.** Wanted: a founding book of a Sunni school on visits to tombs. Until then the gap sentence |
-  | `topic/the-sufi-shrines` | `Academic consensus` | needed | the study of the pilgrimage to Sehwan, `https://journals.openedition.org/com/7863` (not opened by the writer of this order: open and read it first) |
+  | `topic/the-sufi-shrines` | `Academic consensus` | needed | Rémy Delage, “L’espace du pèlerinage comme « territoire circulatoire »”, Les Cahiers d’Outre-Mer 274 (2016), `https://journals.openedition.org/com/7863` (CC BY-NC-ND 4.0), in French: a geographer: who comes to Sehwan, by which roads and for which feasts, and how Shi'is, wandering faqirs and others share the shrine |
   | `topic/the-sufi-shrines` | `As Sufi tradition tells it` | needed | al-Hujwiri in Nicholson 1911, `kashfalmahjub00usmauoft` |
   | `topic/the-sufi-shrines` | `As Shi'i tradition tells it` | wished | **none known.** Wanted: a Shi'i book on visits to tombs. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
   | `topic/the-question-on-the-ahmadis` | `As Sunni tradition tells it` | needed | **none known.** Wanted: a book or a statement of a Sunni school. Until then the gap sentence |
-  | `topic/the-question-on-the-ahmadis` | `Academic consensus` | needed | “Doors to the Imaginal”, Religions 9 (2018) 91, `https://www.mdpi.com/2077-1444/9/4/91` (not opened by the writer of this order: open and read it first) |
+  | `topic/the-question-on-the-ahmadis` | `Academic consensus` | needed | Ali Qadir, “Doors to the Imaginal”, Religions 9 (2018) 91, `https://www.mdpi.com/2077-1444/9/4/91` (CC BY 4.0): a scholar: sets the claims of the founder beside older Persian thought, and tells of the amendment of 1974 |
   | `topic/the-question-on-the-ahmadis` | `Ahmadi's own account` | needed | the Review of Religions 1902, `in.ernet.dli.2015.219408`; The Teachings of Islam 1910, `in.ernet.dli.2015.215977` |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `topic/shii-and-sunni-in-pakistan` (one gap: `As Sunni tradition tells it`); `topic/the-sufi-shrines` (one gap: `As Sunni tradition tells it`); `topic/the-question-on-the-ahmadis` (one gap: `As Sunni tradition tells it`).
   - Waits: `topic/deobandi-barelvi-and-ahl-i-hadith` (`As Sunni tradition tells it`, `Academic consensus`).
 

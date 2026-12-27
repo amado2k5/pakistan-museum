@@ -63,7 +63,7 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
   | `topic/relics-of-the-buddha` | `Official position of Pakistan` | needed | **none known.** Wanted: a paper of Pakistan on the relics. Until then the gap sentence |
   | `topic/relics-of-the-buddha` | `Official position of India` | wished | **none known.** Wanted: a paper of India on the relics. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `event/the-division-of-the-finds-of-mohenjo-daro-in-1947` (one gap: `Official position of India`); `topic/the-sculpture-of-gandhara-abroad`; `object/the-koh-i-noor`.
   - Waits: `topic/human-remains-from-the-indus-cemeteries` (`Official position of Pakistan`); `topic/relics-of-the-buddha` (`Official position of Pakistan`).
 
