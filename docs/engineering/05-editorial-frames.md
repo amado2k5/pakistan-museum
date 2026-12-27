@@ -111,7 +111,7 @@ The founder saw these forms on 26 December 2026 and kept them. No question is op
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|
