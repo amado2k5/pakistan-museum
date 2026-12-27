@@ -240,24 +240,6 @@
   ]
  },
  {
-  "id": "Q402145",
-  "en": "Mataram Sultanate",
-  "ar": "سلطنة ماتارام",
-  "fr": "Sultanat de Mataram",
-  "desc": "former sovereign state in Java",
-  "sitelinks": 29,
-  "wiki_en": "Mataram Sultanate",
-  "kind": [
-   "Q3624078",
-   "Q12759805",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": -7.801388888888889,
-   "lon": 110.36444444444444
-  }
- },
- {
   "id": "Q1456454",
   "en": "Anglo-Afghan Treaty of 1919",
   "ar": "معاهدة راولبندي",
@@ -322,20 +304,6 @@
    "lat": 33.55474665,
    "lon": 70.8869041388889
   }
- },
- {
-  "id": "Q19805959",
-  "en": "Golconda Sultanate",
-  "ar": "سلطنة قلقندة",
-  "fr": "Sultanat de Golconde",
-  "desc": "sultanate which existed in central India from 1518 AD to 1687 AD, ruled by the Quṭb Shāhī dynasty",
-  "sitelinks": 22,
-  "wiki_en": "Golconda Sultanate",
-  "kind": [
-   "Q12759805",
-   "Q417175",
-   "Q3024240"
-  ]
  },
  {
   "id": "Q26236680",
@@ -549,23 +517,6 @@
   "coord": {
    "lat": 33.589444444444446,
    "lon": 71.43111111111111
-  }
- },
- {
-  "id": "Q914031",
-  "en": "Tonk State",
-  "ar": "إمارة تونك",
-  "fr": "État de Tonk",
-  "desc": "Princely state of India",
-  "sitelinks": 12,
-  "wiki_en": "Tonk State",
-  "kind": [
-   "Q1336152",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 26.166666666667,
-   "lon": 75.783333333333
   }
  },
  {

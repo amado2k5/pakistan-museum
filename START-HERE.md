@@ -18,7 +18,7 @@ This is the ground work for the museum of Pakistan: the sources, the lists and t
 **Ready**
 
 - Wikidata: 116,507 items in `index/wikidata/compact.jsonl.gz`.
-- Check lists in `index/must-not-miss/`: 79 states and dynasties (28 with rulers, 4,812 ruler rows), 1,475 people, 1,000 places, 348 buildings and sites, 237 events, 92 works. 55 rows were left out by the hard block.
+- Check lists in `index/must-not-miss/`: 79 states and dynasties (28 with rulers, 4,812 ruler rows), 1,475 people, 1,000 places, 348 buildings and sites, 234 events, 92 works. 55 rows were left out by the hard block.
 - Places: 36,977 in `index/gazetteer/`; 33,411 have coordinates. Only 559 have a name in Arabic script there: take Urdu names from the Wikidata file.
 - Objects: 400 pictures of the Met and 58 of Cleveland, checked. Records of the Walters, Penn, Chicago, Minneapolis, the Rijksmuseum, Wellcome and the Smithsonian.
 - Open data: 22 Zenodo records, recordings and word lists of Balti, Brahui and Pashto, 26 open articles.
