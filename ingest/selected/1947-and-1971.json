@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "about": "The record of order P-50a that the page on the crossing of the Punjab needs.",
+ "by": "Claude Opus 5.6",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "event/the-crossing-of-the-punjab-in-1947",
+   "kind": "migration",
+   "label": "The crossing of the Punjab in 1947",
+   "desc": "The movement of people in both directions across the new border in the Punjab in 1947.",
+   "start": {
+    "y": 1947,
+    "s": 0
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/punjab",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "imp": 2,
+   "flags": [
+    "contested",
+    "below-floor"
+   ],
+   "x": {
+    "frame": "partition-of-1947",
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/kirpal-singh-partition-of-the-punjab",
+     "loc": "chapter VIII"
+    },
+    {
+     "id": "source/talbot-legacies-of-the-partition-2019",
+     "loc": "page 8"
+    }
+   ]
+  }
+ ]
+}

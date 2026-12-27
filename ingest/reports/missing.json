@@ -10,6 +10,22 @@
    "no_licence": 0,
    "no_second_source": 7
   },
+  "event": {
+   "records": 3,
+   "no_date": 0,
+   "no_place": 0,
+   "no_picture": 3,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "group": {
+   "records": 1,
+   "no_date": 1,
+   "no_place": 1,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
   "holder": {
    "records": 1,
    "no_date": 1,
@@ -19,10 +35,10 @@
    "no_second_source": 1
   },
   "monument": {
-   "records": 5,
-   "no_date": 2,
+   "records": 6,
+   "no_date": 3,
    "no_place": 0,
-   "no_picture": 5,
+   "no_picture": 6,
    "no_licence": 0,
    "no_second_source": 3
   },
@@ -51,20 +67,20 @@
    "no_second_source": 3
   },
   "place": {
-   "records": 1,
-   "no_date": 1,
+   "records": 5,
+   "no_date": 5,
    "no_place": 0,
-   "no_picture": 1,
+   "no_picture": 5,
    "no_licence": 0,
    "no_second_source": 0
   },
   "source": {
-   "records": 6,
-   "no_date": 6,
-   "no_place": 6,
-   "no_picture": 6,
+   "records": 33,
+   "no_date": 33,
+   "no_place": 33,
+   "no_picture": 33,
    "no_licence": 0,
-   "no_second_source": 6
+   "no_second_source": 33
   },
   "state": {
    "records": 1,
@@ -75,10 +91,10 @@
    "no_second_source": 1
   },
   "topic": {
-   "records": 1,
-   "no_date": 1,
-   "no_place": 1,
-   "no_picture": 1,
+   "records": 2,
+   "no_date": 2,
+   "no_place": 2,
+   "no_picture": 2,
    "no_licence": 0,
    "no_second_source": 1
   }

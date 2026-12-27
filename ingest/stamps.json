@@ -4,13 +4,43 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "dcd565605e8b431af429dd4b707376c99d26d5467993c698298b980b9fb35b04",
+   "inputs": "82366bc3f5e23b4c9561065d947997c0a94784c987d30879acd758c551af9af4",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "2b88d524055b4c8d26e340c4f1d040b1ea36e8b6e2305de65fb96a47fff6b23d",
-   "after": "20eb782ca70af8b676a00e441f878fe6ac1ed81408c7370764b6df7e9b0ebeca"
+   "inputs": "1714c7e4a6d8643001c6d2bc7df103ddd2d16afe24938f5c56b4d89a43c4c0e4",
+   "after": "c502ba18ad69bfdd995316e9144d4633b495508ff45cd5d8e9e18f6d4a9d4097"
+  },
+  {
+   "name": "collections-and-remains",
+   "inputs": "87f77aa83f11f3b1c322ec98f4a333beaba4ba6882672730805721f12eaf4ed6",
+   "after": "1f19684b06edfb78bdf5cb3c9f625dae260fe1de745ee2f5d734bf86dc61d183"
+  },
+  {
+   "name": "places-of-pilgrimage",
+   "inputs": "162638bd5fcd16f29b3842c8e1528de8b7838ce54615ab9191c64e3f4040e9f9",
+   "after": "b9a063f70555da6c02a6163e20de81ca2cb68b272d55bfec6438c18324416d89"
+  },
+  {
+   "name": "kashmir-the-states-and-the-frontier",
+   "inputs": "d95696ef917e44e8dbb1fb81e3f1de4f7e76e7a48b215a5b5efd70b3f809df74",
+   "after": "551cd053dc48e7c11966e63230f8569775d6c1a6fee45acbcf6d910f4ec38b18"
+  },
+  {
+   "name": "1947-and-1971",
+   "inputs": "97c2b9a950ea9da68308996d34098e11980476ec76b1a4d91dd5b479fdbfadd2",
+   "after": "320b15a038deeb2a636ef0ee9a8eee49f59725333ca96b0e796682e324310182"
+  },
+  {
+   "name": "communities",
+   "inputs": "31d1e95fd79243b9e555da2cf4270d92722fbfd0c04851c44376b3426a966ff1",
+   "after": "02b660870df5fec8c2bad0799a829ec5c30f60ee975bc5617c87cc69a5a2b65f"
+  },
+  {
+   "name": "wars-and-attacks-since-1979",
+   "inputs": "5e30d358d084c18cb1947bd9bc3e71d0545b57f2ff8454e2525a9de82b0684bd",
+   "after": "2794fc365fdb26a9233082b0ad7efa6c6e90e54ba54a1e543c8a9caf858fac30"
   }
  ]
 }

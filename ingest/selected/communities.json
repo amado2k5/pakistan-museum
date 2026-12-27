@@ -1,0 +1,76 @@
+{
+ "v": 1,
+ "about": "The records of order P-30a that the page on the Kalash needs: the people, and the town of Chitral.",
+ "by": "Claude Opus 5.6",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "place/chitral",
+   "kind": "town",
+   "label": "Chitral",
+   "desc": "A town in the north of Khyber Pakhtunkhwa.",
+   "geo": [
+    35.851111,
+    71.788889
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "in_area",
+     "area/khyber-pakhtunkhwa",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "imp": 2,
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q12126543",
+     "url": "https://www.wikidata.org/wiki/Q12126543"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Chitral, revision 1389212063",
+     "url": "https://en.wikipedia.org/w/index.php?title=Chitral&oldid=1389212063"
+    }
+   ]
+  },
+  {
+   "id": "group/kalash",
+   "kind": "people",
+   "label": "The Kalash",
+   "desc": "A people of three valleys of Chitral, with a language and a faith of their own.",
+   "tie": "The Kalash live in valleys of Chitral.",
+   "imp": 2,
+   "flags": [
+    "below-floor"
+   ],
+   "x": {
+    "frame": "peoples-and-faiths",
+    "s": {
+     "desc": 1,
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/choudhry-kalasha-2017",
+     "loc": "pages 1 to 3"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Kalash people, revision 1392987199",
+     "url": "https://en.wikipedia.org/w/index.php?title=Kalash_people&oldid=1392987199"
+    }
+   ]
+  }
+ ]
+}

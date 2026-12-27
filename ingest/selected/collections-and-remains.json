@@ -1,0 +1,88 @@
+{
+ "v": 1,
+ "about": "The records of order P-55 that the page on the division of the finds of Mohenjo-daro needs: its event, and the site.",
+ "by": "Claude Opus 5.6",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "place/mohenjo-daro",
+   "kind": "site",
+   "label": "Mohenjo-daro",
+   "desc": "An archaeological site in Sindh, one of the largest settlements of the Indus civilisation.",
+   "geo": [
+    27.329167,
+    68.138889
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "in_area",
+     "area/sindh",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "imp": 2,
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q5725",
+     "url": "https://www.wikidata.org/wiki/Q5725"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Mohenjo-daro, revision 1393114429",
+     "url": "https://en.wikipedia.org/w/index.php?title=Mohenjo-daro&oldid=1393114429"
+    }
+   ]
+  },
+  {
+   "id": "event/the-division-of-the-finds-of-mohenjo-daro-in-1947",
+   "kind": "event",
+   "label": "The division of the finds of Mohenjo-daro in 1947",
+   "desc": "How India and Pakistan argued over the finds of Mohenjo-daro after 1947, and where the best known of them are now.",
+   "start": {
+    "y": 1947,
+    "s": 0
+   },
+   "rel": [
+    [
+     "related_to",
+     "place/mohenjo-daro",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "imp": 2,
+   "flags": [
+    "contested",
+    "below-floor"
+   ],
+   "x": {
+    "frame": "taken-and-divided",
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/india-pakistan-agreements-1948",
+     "loc": "pages 73 to 85"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Dancing Girl (prehistoric sculpture), revision 1376424422",
+     "url": "https://en.wikipedia.org/w/index.php?title=Dancing_Girl_(prehistoric_sculpture)&oldid=1376424422"
+    }
+   ]
+  }
+ ]
+}
