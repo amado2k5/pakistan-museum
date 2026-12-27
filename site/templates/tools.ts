@@ -14,11 +14,11 @@ import { capital, kindLabel } from '#engine/site/lib/labels.ts';
 import { dataFiles, dataTermsLine, licenceName, textLicence } from '#engine/site/lib/licence.ts';
 import { origin } from '#engine/site/lib/meta.ts';
 import { Notes, prose, splitFront, writtenLine } from '#engine/site/lib/prose.ts';
-import { byImportance, type R, type Store } from '#engine/site/lib/store.ts';
+import type { R, Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { classLinks, namesTitle } from './lists.ts';
-import { claim, classWord, kashmirNote, link, rows } from './parts.ts';
-import { CLASS_INDEX, CLASS_ORDER, PAGES, slugOf } from './records.ts';
+import { claim, classWord, kashmirNote, link, rowItem, rows } from './parts.ts';
+import { CLASS_INDEX, CLASS_ORDER, MAP_ROWS, onMap, PAGES, slugOf } from './records.ts';
 import { block, DESIGN, lastNote, leaf, lookup, page, PARTS, type Link } from './shell.ts';
 
 /** The words that a script of a page shows: they stand in the page, in an attribute of the part that the script fills. */
@@ -43,7 +43,7 @@ export function mapPage(ctx: Ctx): void {
   const { store } = ctx;
   const on = [...(store.byClass.get('place') ?? []), ...(store.byClass.get('monument') ?? [])].filter((r) => r.geo && hasPage(store, r));
   const doubtful = on.filter((r) => r.flags?.includes('doubtful-position'));
-  const drawn = on.filter((r) => !doubtful.includes(r)).sort(byImportance);
+  const drawn = onMap(store);
   ctx.out.write('search/map.json', JSON.stringify({ v: 1, frame: config().map.frame, points: drawn.map((r) => ({
     id: r.id, u: r.url, n: r.label, k: kindLabel(store, r), la: r.geo![0], lo: r.geo![1], ...(r.flags?.includes('rough-position') || r.geop === 'centroid' ? { r: 1 } : {}),
     ...(r.area ? { a: slugOf(r.area) } : {}), ...(r.chapter ? { c: slugOf(r.chapter) } : {}), kd: r.kind,
@@ -61,7 +61,7 @@ export function mapPage(ctx: Ctx): void {
       h`<div id="map" class="map-frame needs-script" data-fills="map" data-words="${said}"><p id="map-status" class="status" role="status">${t('map.loading')}</p></div><p class="no-script">${t('map.noscript')}</p>`,
       h`<section class="group" id="map-list"><h2>${t('map.list')}</h2>${store.areas.map((a) => {
         const list = drawn.filter((r) => r.area === a.id);
-        return h`<h3><a href="${addressOf(a.id)}">${a.label}</a></h3>${list.length ? h`${rows(store, list.slice(0, 8))}${list.length > 8 ? h`<p><a href="${addressOf(a.id)}">${t('group.all', classWord('place', true))}</a></p>` : ''}` : h`<p class="small">${t('map.land.none')}</p>`}`;
+        return h`<h3><a href="${addressOf(a.id)}">${a.label}</a></h3>${list.length ? h`<ul class="rows">${list.slice(0, MAP_ROWS).map((r) => rowItem(rowOf(store, r), '', r.id))}</ul>${list.length > MAP_ROWS ? h`<p><a href="${addressOf(a.id)}">${t('group.all', classWord('place', true))}</a></p>` : ''}` : h`<p class="small">${t('map.land.none')}</p>`}`;
       })}${doubtful.length ? h`<h3>${t('map.doubtful')}</h3>${rows(store, doubtful)}` : ''}</section>`,
     ],
     after: [lastNote([{ href: '/place/', text: DESIGN.header[0]!, says: t('last.places') }, { href: CLASS_INDEX.place!, text: namesTitle('place'), says: t('last.names') }])],

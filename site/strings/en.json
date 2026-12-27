@@ -152,7 +152,7 @@
  "find.noscript": "The answers need a script, and it is off in this browser. The names from A to Z below hold every record.",
  "map.title": "Map",
  "map.desc": "Where the places and monuments of the museum are, with the same places in a list.",
- "map.text": "The marks show the places and monuments whose position a source gives. The map draws no border line yet: the lines wait for their sources.",
+ "map.text": "The marks show the places and monuments whose position a source gives. The map draws no border line.",
  "map.skip": "Go past the map to the list",
  "map.choices": "Choices for the map",
  "map.all": "Everything",

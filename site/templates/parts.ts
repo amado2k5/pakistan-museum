@@ -38,9 +38,9 @@ export function countsByClass(list: readonly R[], order: readonly string[], name
 }
 
 /** One record as a row: its name, its name in its own script, its kind, its years and what tells it apart. */
-export function rowItem(row: Row, more?: Raw | string): Raw {
+export function rowItem(row: Row, more?: Raw | string, id = ''): Raw {
   const meta = [row.kind, row.where, row.when, row.doubt].filter(Boolean).join(' · ');
-  return h`<li>${row.url ? h`<a href="${row.url}">${row.label}</a>` : h`<span class="plain">${row.label}</span>`}${row.names.slice(0, 1).map((n) => h` ${name(n.text, n.lang)}`)}${meta ? h` <span class="meta">${meta}</span>` : ''}${row.desc ? h` <span class="desc">${row.desc}</span>` : ''}${more ? h` <span class="meta">${more}</span>` : ''}</li>`;
+  return h`<li${id ? h` id="${id}"` : ''}>${row.url ? h`<a href="${row.url}">${row.label}</a>` : h`<span class="plain">${row.label}</span>`}${row.names.slice(0, 1).map((n) => h` ${name(n.text, n.lang)}`)}${meta ? h` <span class="meta">${meta}</span>` : ''}${row.desc ? h` <span class="desc">${row.desc}</span>` : ''}${more ? h` <span class="meta">${more}</span>` : ''}</li>`;
 }
 export const rows = (store: Store, list: readonly R[], o: RowOpts = {}): Raw | '' => (list.length ? h`<ul class="rows">${list.map((r) => rowItem(rowOf(store, r, o)))}</ul>` : '');
 export const link = (store: Store, r: R): Raw => (hasPage(store, r) ? h`<a href="${r.url}">${r.label}</a>` : h`${r.label}`);

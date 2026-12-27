@@ -190,8 +190,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The caption that says where a thing is kept: "Kept at <holder>, <city>". It never has "From here." before it.
 - The footer has this museum's own words: "About Naqsh", "Sources and licences", "Open data".
 - The page on how this museum was made has the title "How the pages are written" and stands at `/about/method/`.
-- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
-  shows its note.
+- No map draws a border line (decision E30 of the engine). Every map carries its note.
 
 ## 4. Motion
 

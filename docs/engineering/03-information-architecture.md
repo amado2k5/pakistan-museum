@@ -568,9 +568,10 @@ This is the page that most visitors look for.
   frame's order: down the left side, then down the right side. The sentence stands above them. In the file the order
   is that of the list. On a phone the accounts follow the core.
 - **Community pages** (kind D): the accounts begin with the community's own, as the frame says.
-- **Status of land** (kind B): the core gives the status as the frame words it. A map draws the Line of Control as
-  the UN draws it and carries the Kashmir note. The page on Jammu and Kashmir tells all three parts, the part that
-  China administers included, and its official positions are those of China, India and Pakistan, in that order.
+- **Status of land** (kind B): the core gives the status as the frame words it. No map draws the Line of Control or
+  any other border line (decision E30 of the engine). Every map carries the Kashmir note. The page on Jammu and
+  Kashmir tells all three parts, the part that China administers included, and its official positions are those of
+  China, India and Pakistan, in that order.
 - **The war of 1971** (kind A): the Bengali accounts come after the official positions, the Hindu Bengali account
   among them, and then the Bihari account. Each has its own label and equal space.
 - **The title of the page on Sindh** is "Sindh in 711 and 712". Its tension card is "Sindh in 711 and 712: whose story
@@ -654,7 +655,7 @@ This is the page that most visitors look for.
 
 ### 2.24 The map
 
-- **Address:** `/map/`, and `/map/?id=<class>/<slug>` for one record. **For:** where the places and monuments are.
+- **Address:** `/map/`, and `/map/#<class>/<slug>` for one record. **For:** where the places and monuments are.
 - **Blocks, in order:**
   1. One line, and the Kashmir note, before the drawing.
   2. A link "Go past the map to the list".
@@ -671,13 +672,16 @@ This is the page that most visitors look for.
   rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
   cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
   of `ingest/maps.json` names.
-- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `?id=<class>/<slug>`.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<class>/<slug>`. The row of
+  the record in the list behind the map has that id, so the link holds without scripts. A record without a row there
+  links to `/map/`.
 - **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
   date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `geo`, `geop`, `flags` (`rough-position`, `doubtful-position`), `area`, `chapter`.
 - **How it is drawn:** the whole country fits the first view. No land is a centre: every land has the same line and
-  the same ground. The Line of Control is drawn as the UN draws it. On the still map a rough position has an open
-  mark. The moving map holds only sure positions. A doubtful one is on neither, and the list names it.
+  the same ground. No map draws the Line of Control or any other border line (decision E30 of the engine). On the
+  still map a rough position has an open mark. The moving map holds only sure positions. A doubtful one is on neither,
+  and the list names it.
 - **The states of `map`:**
 
 | State | The exact words |
@@ -951,7 +955,6 @@ A holder whose country no source states is not counted as abroad. The page says 
 | Which languages get a page at the start, and which scripts each needs | 6, 12, and the names on all record pages |
 | The exact ages and their names | 3, 8, 10, and every row of seals |
 | Whether districts get their own row of seals | 11, for a place that is a district |
-| Which lines there are, the Line of Control among them, each with its source; until then the map draws none and shows its note | 24 |
 | Whether Verse opens as the sixth header word | 7, 13, and the header |
 | The faces for Gurmukhi and Devanagari, if none is named | 12, and the names on all record pages |
 | The thin slice has no harvested picture | 1, 8, 11, 14, 15: each must be complete without a picture |
