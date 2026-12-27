@@ -1,0 +1,2849 @@
+[
+ {
+  "id": "Q129053",
+  "en": "partition of India",
+  "ar": "تقسيم الهند",
+  "fr": "partition des Indes",
+  "desc": "1947 Partition of British India",
+  "sitelinks": 83,
+  "wiki_en": "Partition of India",
+  "kind": [
+   "Q8465",
+   "Q518554",
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q371394",
+  "en": "Bangladesh Liberation War",
+  "ar": "حرب الاستقلال البنغلاديشية",
+  "fr": "guerre de libération du Bangladesh",
+  "desc": "conflict that led to the independence of the majority-Bengali country",
+  "sitelinks": 67,
+  "wiki_en": "Bangladesh Liberation War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q233583",
+  "en": "Indo-Pakistani War of 1965",
+  "ar": "الحرب الباكستانية الهندية 1965",
+  "fr": "deuxième guerre indo-pakistanaise",
+  "desc": "1965 war over Kashmir",
+  "sitelinks": 60,
+  "wiki_en": "India–Pakistan war of 1965",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q1413732",
+  "en": "Kashmir conflict",
+  "ar": "نزاع كشمير",
+  "fr": "conflit du Cachemire",
+  "desc": "Territoral dispute in South Asia",
+  "sitelinks": 60,
+  "wiki_en": "Kashmir conflict",
+  "kind": [
+   "Q198"
+  ],
+  "coord": {
+   "lat": 34.0333,
+   "lon": 74.6667
+  }
+ },
+ {
+  "id": "Q208855",
+  "en": "Jallianwala Bagh massacre",
+  "ar": "مذبحة أمريتسار",
+  "fr": "massacre d'Amritsar",
+  "desc": "British Indian Army troops fire their rifles into crowd of unarmed Indian civilians (1919)",
+  "sitelinks": 60,
+  "wiki_en": "Jallianwala Bagh massacre",
+  "kind": [
+   "Q750215",
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 31.620555555555555,
+   "lon": 74.88055555555556
+  }
+ },
+ {
+  "id": "Q887684",
+  "en": "Muslim conquest of Persia",
+  "ar": "الفتح الإسلامي لفارس",
+  "fr": "conquête musulmane de la Perse",
+  "desc": "historical event (633–651) during which the Rashidun caliphate conquered the Sasanian empire",
+  "sitelinks": 57,
+  "wiki_en": "Muslim conquest of Persia",
+  "kind": [
+   "Q198",
+   "Q1361229"
+  ]
+ },
+ {
+  "id": "Q404517",
+  "en": "Kargil War",
+  "ar": "حرب الكارجيل",
+  "fr": "conflit de Kargil",
+  "desc": "1999 conflict between India and Pakistan",
+  "sitelinks": 54,
+  "wiki_en": "Kargil War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q1922071",
+  "en": "Indo-Pakistani War of 1971",
+  "ar": "الحرب الباكستانية الهندية 1971",
+  "fr": "troisième guerre indo-pakistanaise",
+  "desc": "1971 war between India and Pakistan along Bengladesh Liberation War",
+  "sitelinks": 51,
+  "wiki_en": "India–Pakistan war of 1971",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q213074",
+  "en": "Battle of the Hydaspes",
+  "ar": "معركة هيداسبس",
+  "fr": "bataille de l'Hydaspe",
+  "desc": "battle fought by Alexander the Great in 326 BCE against King Porus of the Paurava kingdom on the banks of the Hydaspes River (Jhelum River) in the Punjab near Bhera",
+  "sitelinks": 50,
+  "wiki_en": "Battle of the Hydaspes",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.827777777778,
+   "lon": 73.638888888889
+  }
+ },
+ {
+  "id": "Q652285",
+  "en": "Indo-Pakistani War of 1947–1948",
+  "ar": "الحرب الباكستانية الهندية 1947",
+  "fr": "première guerre indo-pakistanaise",
+  "desc": "1947–1948 war between India and Pakistam",
+  "sitelinks": 50,
+  "wiki_en": "India–Pakistan war of 1947–1948",
+  "kind": [
+   "Q198"
+  ],
+  "coord": {
+   "lat": 34.5,
+   "lon": 76
+  }
+ },
+ {
+  "id": "Q3119132",
+  "en": "Indo-Pakistani wars and conflicts",
+  "ar": "الحروب الباكستانية الهندية",
+  "fr": "guerre indo-pakistanaise",
+  "desc": "wars between India and Pakistan",
+  "sitelinks": 47,
+  "wiki_en": "India–Pakistan wars and conflicts",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q138414208",
+  "en": "2026 Afghanistan–Pakistan War",
+  "ar": "الصراع الأفغاني الباكستاني عام 2026",
+  "fr": "conflit de 2026 entre l'Afghanistan et le Pakistan",
+  "desc": "ongoing armed conflict in South Asia",
+  "sitelinks": 43,
+  "wiki_en": "2026 Afghanistan–Pakistan war",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q179275",
+  "en": "insurgency in Khyber Pakhtunkhwa",
+  "ar": "عصيان خيبر بختونخوا",
+  "fr": "conflit armé du Nord-Ouest du Pakistan",
+  "desc": "armed conflict involving Pakistan and armed militant groups",
+  "sitelinks": 39,
+  "wiki_en": "Insurgency in Khyber Pakhtunkhwa",
+  "kind": [
+   "Q198"
+  ],
+  "coord": {
+   "lat": 33,
+   "lon": 70.17
+  }
+ },
+ {
+  "id": "Q1259237",
+  "en": "Third Anglo-Afghan War",
+  "ar": "الحرب الإنجليزية الأفغانية الثالثة",
+  "fr": "troisième guerre anglo-afghane",
+  "desc": "1919 war between the British Empire (India) and the Emirate of Afghanistan",
+  "sitelinks": 38,
+  "wiki_en": "Third Anglo-Afghan War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q582584",
+  "en": "First Anglo-Sikh War",
+  "ar": "حرب السيخ الأولى",
+  "fr": "première guerre anglo-sikhe",
+  "desc": "conflict between the Sikh Empire and the British East India Company",
+  "sitelinks": 36,
+  "wiki_en": "First Anglo-Sikh War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q590605",
+  "en": "insurgency in Balochistan",
+  "ar": "صراع بلوشستان",
+  "fr": "guerres baloutches",
+  "desc": "separatist insurgency being waged against the governments of Iran and Pakistan",
+  "sitelinks": 32,
+  "wiki_en": "Insurgency in Balochistan",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q1585785",
+  "en": "Operation Cyclone",
+  "ar": "عملية سايكلون",
+  "fr": "Programme afghan",
+  "desc": "1979 to 1989 CIA programme",
+  "sitelinks": 31,
+  "wiki_en": "Operation Cyclone",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q243590",
+  "en": "Second Anglo-Sikh war",
+  "ar": "حرب السيخ الثانية",
+  "fr": "seconde guerre anglo-sikhe",
+  "desc": "1848-1849 war in the Pubjab",
+  "sitelinks": 30,
+  "wiki_en": "Second Anglo-Sikh War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q402145",
+  "en": "Mataram Sultanate",
+  "ar": "سلطنة ماتارام",
+  "fr": "Sultanat de Mataram",
+  "desc": "former sovereign state in Java",
+  "sitelinks": 29,
+  "wiki_en": "Mataram Sultanate",
+  "kind": [
+   "Q3624078",
+   "Q12759805",
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": -7.801388888888889,
+   "lon": 110.36444444444444
+  }
+ },
+ {
+  "id": "Q1456454",
+  "en": "Anglo-Afghan Treaty of 1919",
+  "ar": "معاهدة راولبندي",
+  "fr": "traité de Rawalpindi",
+  "desc": "peace treaty of the 1919 Anglo-Afghan War",
+  "sitelinks": 28,
+  "wiki_en": "Anglo-Afghan Treaty of 1919",
+  "kind": [
+   "Q131569"
+  ],
+  "coord": {
+   "lat": 33.6,
+   "lon": 73.1
+  }
+ },
+ {
+  "id": "Q61896704",
+  "en": "2019 India–Pakistan border skirmishes",
+  "ar": "النزاع الباكستاني الهندي 2019",
+  "fr": "conflit indo-pakistanais de 2019",
+  "desc": "series of armed clashes between India and Pakistan in the disputed Kashmir region",
+  "sitelinks": 27,
+  "wiki_en": "2019 India–Pakistan border skirmishes",
+  "kind": [
+   "Q1227249",
+   "Q350604"
+  ],
+  "coord": {
+   "lat": 34.46333333,
+   "lon": 73.31888889
+  }
+ },
+ {
+  "id": "Q2000527",
+  "en": "Siachen conflict",
+  "ar": "نزاع سياشن",
+  "fr": "Guerre du Siachen",
+  "desc": "1984–2003 intermittent conflict between India, Pakistan",
+  "sitelinks": 26,
+  "wiki_en": "Siachen conflict",
+  "kind": [
+   "Q350604"
+  ],
+  "coord": {
+   "lat": 35.46722222,
+   "lon": 77.05
+  }
+ },
+ {
+  "id": "Q383067",
+  "en": "Battle of Saragarhi",
+  "ar": "معركة ساراغارهي",
+  "fr": "bataille de Saragarhi",
+  "desc": "1897 battle in British India",
+  "sitelinks": 25,
+  "wiki_en": "Battle of Saragarhi",
+  "kind": [
+   "Q178561",
+   "Q3817498"
+  ],
+  "coord": {
+   "lat": 33.55474665,
+   "lon": 70.8869041388889
+  }
+ },
+ {
+  "id": "Q19805959",
+  "en": "Golconda Sultanate",
+  "ar": "سلطنة قلقندة",
+  "fr": "Sultanat de Golconde",
+  "desc": "sultanate which existed in central India from 1518 AD to 1687 AD, ruled by the Quṭb Shāhī dynasty",
+  "sitelinks": 22,
+  "wiki_en": "Golconda Sultanate",
+  "kind": [
+   "Q12759805",
+   "Q417175",
+   "Q3024240"
+  ]
+ },
+ {
+  "id": "Q26236680",
+  "en": "August 2016 Quetta attacks",
+  "ar": "تفجير كويته أغسطس 2016",
+  "fr": "attentat du 8 août 2016 à Quetta",
+  "desc": "2016 terror attack in Quetta, Pakistan",
+  "sitelinks": 22,
+  "wiki_en": "August 2016 Quetta attacks",
+  "kind": [
+   "Q2223653",
+   "Q891854"
+  ],
+  "coord": {
+   "lat": 30.36,
+   "lon": 67.02
+  }
+ },
+ {
+  "id": "Q3269760",
+  "en": "Battle of Indus",
+  "ar": "معركة السند",
+  "fr": "bataille de l'Indus",
+  "desc": "battle fought at the Indust river between Khwarazm and the Mongols (1221 AD)",
+  "sitelinks": 21,
+  "wiki_en": "Battle of the Indus",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.77,
+   "lon": 72.18
+  }
+ },
+ {
+  "id": "Q4200795",
+  "en": "Indian campaign of Alexander the Great",
+  "ar": "الحملة الهندية للإسكندر الأكبر",
+  "fr": "campagne indienne d’Alexandre le Grand",
+  "desc": "military campaign conducted by Alexander the Great into the northwestern Indian subcontinent",
+  "sitelinks": 18,
+  "wiki_en": "Indian campaign of Alexander the Great",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q111088408",
+  "en": "2022 Peshawar mosque bombing",
+  "ar": "هجوم مسجد بيشاور 2022",
+  "fr": "attentat de Kocha Risaldar",
+  "desc": "terrorist attack in Pakistan",
+  "sitelinks": 18,
+  "wiki_en": "2022 Peshawar mosque attack",
+  "kind": [
+   "terrorism in Pakistan",
+   "Q2223653",
+   "Q117247713"
+  ],
+  "coord": {
+   "lat": 34.00597222222222,
+   "lon": 71.57027777777778
+  }
+ },
+ {
+  "id": "Q138025426",
+  "en": "2026 Islamabad suicide bombing",
+  "ar": "تفجير انتحاري في إسلام آباد عام 2026",
+  "fr": "Attentat du 6 février 2026 à Islamabad",
+  "desc": "2026 Islamist terrorist attack in Islamabad, Pakistan",
+  "sitelinks": 17,
+  "wiki_en": "2026 Islamabad mosque bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 34.07601666666667,
+   "lon": 73.25668333333333
+  }
+ },
+ {
+  "id": "Q64879",
+  "en": "Siege of Malakand",
+  "fr": "siège de Malakand",
+  "desc": "1897 siege of a British garrison by Afghan tribesmen",
+  "sitelinks": 16,
+  "wiki_en": "Siege of Malakand",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 34.50000001,
+   "lon": 71.75000001
+  }
+ },
+ {
+  "id": "Q2985554",
+  "en": "Operation Searchlight",
+  "ar": "عملية مناورة",
+  "fr": "opération Searchlight",
+  "desc": "Pakistani military operation in the 1971 Bangladesh Liberation War",
+  "sitelinks": 16,
+  "wiki_en": "Operation Searchlight",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q136762962",
+  "en": "2025 Islamabad suicide bombing",
+  "ar": "تفجير إسلام آباد الانتحاري 2025",
+  "fr": "Attentat du 11 novembre 2025 à Islamabad",
+  "desc": "suicide bombing in Islamabad, Pakistan",
+  "sitelinks": 16,
+  "wiki_en": "2025 Islamabad suicide bombing",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q17148921",
+  "en": "2014 Jinnah International Airport attack",
+  "ar": "هجوم مطار جناح الدولي 2014",
+  "fr": "attaque de l'aéroport international Jinnah",
+  "desc": "Attack on jinnah international Airport",
+  "sitelinks": 15,
+  "wiki_en": "2014 Jinnah International Airport attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 24.90666667,
+   "lon": 67.16083333
+  }
+ },
+ {
+  "id": "Q1540820",
+  "en": "Battle of Aliwal",
+  "fr": "bataille d'Aliwal",
+  "desc": "1846 battle",
+  "sitelinks": 15,
+  "wiki_en": "Battle of Aliwal",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.9452,
+   "lon": 75.6142
+  }
+ },
+ {
+  "id": "Q116363102",
+  "en": "2023 Quran burnings in Sweden",
+  "ar": "إحراق القرآن الكريم في السويد",
+  "desc": "burning of Quran in Stockholm, Sweden",
+  "sitelinks": 14,
+  "wiki_en": "2023 Quran burnings in Sweden",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q1260080",
+  "en": "drone strikes in Pakistan",
+  "ar": "ضربات الطائرات بدون طيار في باكستان",
+  "fr": "attaques aériennes américaines au Pakistan",
+  "desc": "United States drone strikes in Pakistan between 2004 and 2018",
+  "sitelinks": 13,
+  "wiki_en": "American drone strikes in Pakistan",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q4872019",
+  "en": "Battle of Peshawar",
+  "ar": "معركة بيشاور",
+  "desc": "1001 Ghaznavid–Hindu Shahi battle",
+  "sitelinks": 13,
+  "wiki_en": "Battle of Peshawar (1001)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.01444444444444,
+   "lon": 71.5675
+  }
+ },
+ {
+  "id": "Q137988475",
+  "en": "January–February 2026 Balochistan attacks",
+  "ar": "هجمات بلوشستان 2026",
+  "desc": "coordinated militant attacks and subsequent counter‑operations in Balochistan in 2026",
+  "sitelinks": 13,
+  "wiki_en": "January–February 2026 Balochistan attacks",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q141501925",
+  "en": "2026 Kohat attack",
+  "ar": "هجوم كوهات ٢٠٢٦",
+  "fr": "Attentat du 18 septembre 2026 à Kohat",
+  "desc": "attack on a police complex in Kohat, Pakistan",
+  "sitelinks": 12,
+  "wiki_en": "2026 Kohat attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.589444444444446,
+   "lon": 71.43111111111111
+  }
+ },
+ {
+  "id": "Q914031",
+  "en": "Tonk State",
+  "ar": "إمارة تونك",
+  "fr": "État de Tonk",
+  "desc": "Princely state of India",
+  "sitelinks": 12,
+  "wiki_en": "Tonk State",
+  "kind": [
+   "Q1336152",
+   "Q3024240"
+  ],
+  "coord": {
+   "lat": 26.166666666667,
+   "lon": 75.783333333333
+  }
+ },
+ {
+  "id": "Q2623909",
+  "en": "Operation Trident",
+  "fr": "opération Trident",
+  "desc": "offensive military operation launched by India against Pakistan during Indo-Pakistani war of 1971",
+  "sitelinks": 11,
+  "wiki_en": "Operation Trident (1971)",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q3445917",
+  "en": "Operation Meghdoot",
+  "desc": "1984 Indian military operation to capture Siachen Glacier",
+  "sitelinks": 11,
+  "wiki_en": "Operation Meghdoot",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 35.41666667,
+   "lon": 76.91666667
+  }
+ },
+ {
+  "id": "Q3491398",
+  "en": "Arab–Israeli Wars",
+  "desc": "series of armed conflicts between Israel and the Arab states",
+  "sitelinks": 11,
+  "wiki_en": "Arab–Israeli wars",
+  "kind": [
+   "Q104212151",
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q4870727",
+  "en": "Battle of Chillianwala",
+  "fr": "bataille de Chillianwala",
+  "desc": "1849 battle of the Second Anglo-Sikh War",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Chillianwala",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4871308",
+  "en": "Battle of Jamrud",
+  "fr": "bataille de Jamrud",
+  "desc": "1837 battle of the Afghan–Sikh Wars",
+  "sitelinks": 11,
+  "wiki_en": "Battle of Jamrud",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 34.0034,
+   "lon": 71.3786
+  }
+ },
+ {
+  "id": "Q6744162",
+  "en": "Mallian Campaign",
+  "ar": "حملة مالاي (مالافاس)",
+  "fr": "campagne de Mallian",
+  "desc": "military campaign conducted by Alexander the Great from November 326 to February 325 BCE against the Malli of the eastern Punjab",
+  "sitelinks": 11,
+  "wiki_en": "Mallian campaign",
+  "kind": [
+   "Q198",
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 30.7,
+   "lon": 72.3
+  }
+ },
+ {
+  "id": "Q7447941",
+  "en": "Seleucid–Mauryan War",
+  "ar": "الحرب السلوقية–الماورية",
+  "fr": "guerre entre Séleucos et Chandragupta Maurya",
+  "desc": "war",
+  "sitelinks": 11,
+  "wiki_en": "Seleucid–Mauryan War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q18378977",
+  "en": "Campaigns of Nader Shah",
+  "ar": "حملات نادر شاه",
+  "fr": "campagnes de Nader Shah",
+  "desc": "military campaigns of Iranian general and king Nader Shah",
+  "sitelinks": 11,
+  "wiki_en": "Campaigns of Nader Shah",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q96745476",
+  "en": "2020 Pakistan Stock Exchange attack",
+  "fr": "attaque de la Bourse de Karachi",
+  "desc": "terrorist attack in Karachi, Pakistan on 29 June 2020",
+  "sitelinks": 11,
+  "wiki_en": "Pakistan Stock Exchange attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q4871164",
+  "en": "Battle of Gujrat",
+  "fr": "bataille de Gujrat",
+  "desc": "1849 battle of the Anglo-Sikh War",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Gujrat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4871598",
+  "en": "Battle of Longewala",
+  "fr": "bataille de Longewala",
+  "desc": "major skirmish in 1971 Indo-Pakistani War",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Longewala",
+  "kind": [
+   "Q178561",
+   "Q40890151"
+  ],
+  "coord": {
+   "lat": 27.524942,
+   "lon": 70.156693
+  }
+ },
+ {
+  "id": "Q121031981",
+  "en": "2023 Khar bombing",
+  "fr": "attentat du 30 juillet 2023 à Khar",
+  "desc": "suicide bombing in Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "2023 Khar bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q116222",
+  "en": "Battle of Ferozeshah",
+  "fr": "bataille de Ferozeshah",
+  "desc": "1845 battle",
+  "sitelinks": 10,
+  "wiki_en": "Battle of Ferozeshah",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 30.8833,
+   "lon": 74.7833
+  }
+ },
+ {
+  "id": "Q632741",
+  "en": "Operation Rah-e-Nijat",
+  "fr": "opération Rah-e-Nijat",
+  "desc": "2009 military operation",
+  "sitelinks": 9,
+  "wiki_en": "Operation Rah-e-Nijat",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q1129079",
+  "en": "Hunza–Nagar Campaign",
+  "ar": "حملة هنزه وناجار",
+  "desc": "military campaign in 1891",
+  "sitelinks": 9,
+  "wiki_en": "Hunza–Nagar Campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q3246392",
+  "en": "Battle of Miani",
+  "desc": "1843 part of the British conquest of Sindh",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Miani",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 28.366666666666667,
+   "lon": 69.71666666666667
+  }
+ },
+ {
+  "id": "Q3533435",
+  "en": "Operation Python",
+  "fr": "opération Python",
+  "desc": "offensive operation launched by the Indian Navy during 1971 Indo-Pakistani War",
+  "sitelinks": 9,
+  "wiki_en": "Operation Python",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q4872166",
+  "en": "Battle of Rasil",
+  "ar": "فتح مكران",
+  "fr": "bataille de Rasil",
+  "desc": "rashidun caliphate battle",
+  "sitelinks": 9,
+  "wiki_en": "Battle of Makran",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2912473",
+  "en": "January 2013 Pakistan bombings",
+  "fr": "attentats de Quetta (2013)",
+  "desc": "2013 terror attacks in Quetta, Balochistan, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "January 2013 Pakistan bombings",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 30.1381,
+   "lon": 67.0153
+  }
+ },
+ {
+  "id": "Q4335259",
+  "en": "Operation Grand Slam",
+  "desc": "1965 Pakistani military operation at Indian Administered Kashmir during the 2nd Indo-Pakistani war",
+  "sitelinks": 8,
+  "wiki_en": "Operation Grand Slam",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q18124347",
+  "en": "Battle of Khyber Pass",
+  "desc": "1738 battle",
+  "sitelinks": 8,
+  "wiki_en": "Battle of Khyber Pass (1738)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q27554442",
+  "en": "2016 Quetta police station attack",
+  "fr": "attaque de l'école de police de Quetta en 2016",
+  "desc": "2016 terrorist attack in Quetta, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "2016 Quetta police training college attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 30.36,
+   "lon": 67.02
+  }
+ },
+ {
+  "id": "Q124450799",
+  "en": "2024 Balochistan bombings",
+  "desc": "Bombings in Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "February 2024 Balochistan bombings",
+  "kind": [
+   "Q2223653",
+   "Q891854"
+  ]
+ },
+ {
+  "id": "Q137441847",
+  "en": "Ali's Eastern Campaigns",
+  "ar": "حملات علي بن أبي طالب في خراسان والهند",
+  "desc": "658–661 military campaigns",
+  "sitelinks": 8,
+  "wiki_en": "Ali's Eastern Campaigns",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q1761867",
+  "en": "Battle of Ramnagar",
+  "fr": "bataille de Ramnagar",
+  "desc": "1848 battle of the Second Anglo-Sikh War in northwestern India",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Ramnagar",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.31666667,
+   "lon": 73.83333333
+  }
+ },
+ {
+  "id": "Q1945485",
+  "en": "Battle of Bajaur",
+  "ar": "معركة باجور",
+  "fr": "bataille de Bajaur",
+  "desc": "2008 military offensive in the Bajaur region of Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Bajaur",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4870720",
+  "en": "Battle of Gujranwala",
+  "fr": "bataille de Chawinda",
+  "desc": "major battle in the Indo-Pakistani War of 1965",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Chawinda",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4872006",
+  "en": "Battle of Peiwar Kotal",
+  "fr": "bataille de Peiwar Kotal",
+  "desc": "1878 battle of the Second Anglo-Afghan War",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Peiwar Kotal",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q13530561",
+  "en": "2013 Nanga Parbat massacre",
+  "fr": "massacre de 2013 au Nanga Parbat",
+  "desc": "terrorist attack in Pakistan on June 22, 2013",
+  "sitelinks": 7,
+  "wiki_en": "2013 Nanga Parbat massacre",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 35.455,
+   "lon": 73.9497
+  }
+ },
+ {
+  "id": "Q23043477",
+  "en": "Battle of Chach",
+  "ar": "معركة تشاش",
+  "desc": "1009 battle fought at the banks of the Indus",
+  "sitelinks": 7,
+  "wiki_en": "Battle of Chach",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2082118",
+  "en": "Orakzai and Kurram offensive",
+  "ar": "هجوم أوركزاي وكرم",
+  "fr": "offensive d'Orakzai et de Kurram de 2010-2011",
+  "desc": "2010 Pakistani military operation",
+  "sitelinks": 6,
+  "wiki_en": "Orakzai and Kurram offensive",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q3041128",
+  "en": "First Battle of Swat",
+  "fr": "première bataille de Swat",
+  "desc": null,
+  "sitelinks": 6,
+  "wiki_en": "First Battle of Swat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4870232",
+  "en": "Battle of Ahmed Khel",
+  "desc": "1880 battle of the Second Anglo-Afghan War",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Ahmed Khel",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4870422",
+  "en": "February 2013 Quetta bombing",
+  "fr": "attentat du marché de Quetta",
+  "desc": "2013 bombing of a market in Quetta, Balochistan, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "February 2013 Quetta bombing",
+  "kind": [
+   "Q1190554"
+  ],
+  "coord": {
+   "lat": 30.174166666666668,
+   "lon": 66.9636111111111
+  }
+ },
+ {
+  "id": "Q4870594",
+  "en": "Battle of Burki",
+  "desc": "battle of the Indo-Pakistani War of 1965",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Barki",
+  "kind": [
+   "Q178561",
+   "Q842332"
+  ],
+  "coord": {
+   "lat": 31.4771,
+   "lon": 74.5125
+  }
+ },
+ {
+  "id": "Q4872020",
+  "en": "Battle of Peshawar",
+  "desc": "1758 battle between Maratha and Durrani Empires",
+  "sitelinks": 6,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q17025641",
+  "en": "Tirah Campaign",
+  "fr": "expédition de Tirah",
+  "desc": "1897–98 frontier campaign in British India",
+  "sitelinks": 6,
+  "wiki_en": "Tirah campaign",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q22948432",
+  "en": "Nader's Sindh Expedition",
+  "desc": "1740 battle",
+  "sitelinks": 6,
+  "wiki_en": "Nader Shah's Sindh expedition",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q24963774",
+  "en": "Battle of Ravi",
+  "ar": "معركة رافي",
+  "desc": "1306 battle in India",
+  "sitelinks": 6,
+  "wiki_en": "Mongol invasion of India (1306)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q25652686",
+  "en": "Battle of Hyderabad",
+  "fr": "bataille de Hyderabad",
+  "desc": "1843 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Hyderabad",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 25.379166666666666,
+   "lon": 68.36833333333333
+  }
+ },
+ {
+  "id": "Q27813457",
+  "en": "Gwadar Purchase",
+  "ar": "شراء جوادر",
+  "desc": "1958 Acquisition of Gwadar by Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Gwadar Purchase",
+  "kind": [
+   "Q1190554",
+   "Q25929224"
+  ]
+ },
+ {
+  "id": "Q30553720",
+  "en": "June 2017 Pakistan bombings",
+  "ar": "تفجيرات باكستان (يونيو 2017)",
+  "fr": "attentats du 23 juin 2017 au Pakistan",
+  "desc": "23 June 2017, a series of terrorist attacks took place in Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "June 2017 Pakistan attacks",
+  "kind": [
+   "Q81672",
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q104660785",
+  "en": "Machh attack",
+  "ar": "هجوم ماتش",
+  "fr": "attaque de Machh",
+  "desc": "terrorist attack in Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "2021 Machh attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q106588608",
+  "en": "2021 Serena Hotel Quetta bombing",
+  "ar": "تفجير فندق سيرينا كويته 2021",
+  "fr": "attentat de l'hôtel Serena de Quetta",
+  "desc": "terrorist attack in Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "April 2021 Quetta Serena Hotel bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q122382759",
+  "en": "Battle of Aror",
+  "ar": "معركة الراور",
+  "desc": "8th century battle between Umayyads and Brahmin dynasty of Sindh",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Aror",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 27.65,
+   "lon": 68.9833
+  }
+ },
+ {
+  "id": "Q134424034",
+  "en": "Operation Bunyanun Marsoos",
+  "desc": "2025 military operation",
+  "sitelinks": 6,
+  "wiki_en": "Operation Bunyanun Marsoos",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7510123",
+  "en": "Siege of Kabul",
+  "fr": "siège de Kaboul",
+  "desc": "1504 part of campaigns of Babur",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Kabul (1504)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 34.532777777,
+   "lon": 69.165833333
+  }
+ },
+ {
+  "id": "Q1037873",
+  "en": "2009 Lahore police academy attacks",
+  "desc": "2009 terrorist attack in Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "2009 Lahore police academy attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 31.5919,
+   "lon": 74.446
+  }
+ },
+ {
+  "id": "Q4090316",
+  "en": "Battle of Mirali",
+  "fr": "bataille de Mirali",
+  "desc": "2007 military engagement in Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Battle of Mirali",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4601759",
+  "en": "2003 Quetta mosque bombing",
+  "ar": "تفجير مسجد كويتا 2003",
+  "fr": "attentat de la mosquée de Quetta",
+  "desc": "terrorist incident in Quetta, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "2003 Quetta mosque bombing",
+  "kind": [
+   "Q1190554"
+  ],
+  "coord": {
+   "lat": 30.36,
+   "lon": 67.02
+  }
+ },
+ {
+  "id": "Q4872021",
+  "en": "Battle of Peshawar",
+  "fr": "bataille de Peshawar",
+  "desc": "1834 battle between Sikh and Durrani Empires",
+  "sitelinks": 5,
+  "wiki_en": "Capture of Peshawar (1834)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q7510255",
+  "en": "Siege of Multan",
+  "fr": "siège de Multan",
+  "desc": "1848 siege during the Second Anglo-Sikh War",
+  "sitelinks": 5,
+  "wiki_en": "Siege of Multan (1848–1849)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 30.2,
+   "lon": 71.416666666667
+  }
+ },
+ {
+  "id": "Q13471645",
+  "en": "2013 Quaid-e-Azam Residency attack",
+  "desc": "terrorist attack on Quaid residency in Ziarat, Balochistan",
+  "sitelinks": 5,
+  "wiki_en": "Quaid-e-Azam Residency attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 30.3807,
+   "lon": 67.7292
+  }
+ },
+ {
+  "id": "Q19562959",
+  "en": "Mongol invasion of India",
+  "desc": "1297–1298 Mongol military expedition in India",
+  "sitelinks": 5,
+  "wiki_en": "Mongol invasion of India (1297–1298)",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q63124622",
+  "en": "April 2019 Quetta attack",
+  "ar": "هجوم كويته أبريل 2019",
+  "fr": "attentat de Quetta (2019)",
+  "desc": "terrorist attack in Quetta, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "2019 Quetta bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 30.36,
+   "lon": 67.02
+  }
+ },
+ {
+  "id": "Q114024839",
+  "en": "Ghurid campaigns in India",
+  "ar": "حملات الغوريين في الهند",
+  "desc": "campaigns of Muhammad of Ghor in India",
+  "sitelinks": 5,
+  "wiki_en": "Ghurid campaigns in India",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q120496147",
+  "en": "Siege of Debal",
+  "fr": "siège de Debal",
+  "desc": "battle between Umayyads and Hindus of Sindh",
+  "sitelinks": 5,
+  "wiki_en": "Siege of Debal",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 24.860000000000003,
+   "lon": 67.01
+  }
+ },
+ {
+  "id": "Q122872898",
+  "en": "Hangu mosque bombing",
+  "ar": "تفجير مسجد هانغو",
+  "fr": "attentat de la mosquée d'Hangu",
+  "desc": "2023 mass murder in Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Hangu mosque bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.42638888888889,
+   "lon": 70.74027777777778
+  }
+ },
+ {
+  "id": "Q2866992",
+  "en": "Operation Janbaz",
+  "fr": "Assaut du quartier général de l'armée pakistanaise de 2009",
+  "desc": "2009 Pakistani military operation",
+  "sitelinks": 4,
+  "wiki_en": "Operation Janbaz",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q3326612",
+  "en": "Lawyers' Movement",
+  "fr": "Mouvement des avocats",
+  "desc": "2007 popular mass protest movement by Pakistani lawyers in response to the suspension of the Pakistani Chief Justice Iftikhar Muhammad Chaudhry",
+  "sitelinks": 4,
+  "wiki_en": "Lawyers' Movement",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q4456256",
+  "en": "September 2010 Quetta bombing",
+  "fr": "attentat de Quetta (2010)",
+  "desc": "2010 bombing in Quetta, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "September 2010 Quetta bombing",
+  "kind": [
+   "Q1190554"
+  ],
+  "coord": {
+   "lat": 30.36,
+   "lon": 67.02
+  }
+ },
+ {
+  "id": "Q4456272",
+  "en": "2008 Charsadda bombing",
+  "fr": "attentat du 9 février 2008 à Charsadda",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "2008 Charsadda bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 34.14,
+   "lon": 71.73
+  }
+ },
+ {
+  "id": "Q4574282",
+  "en": "1970s Operation in Balochistan",
+  "ar": "الانتفاضة في بلوشسان في السبعينيات",
+  "desc": "Conflict between Pakistani forces and Baloch separatists",
+  "sitelinks": 4,
+  "wiki_en": "1970s operation in Balochistan",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q5938554",
+  "en": "Human rights violations in Balochistan",
+  "ar": "انتهاكات حقوق الإنسان في بلوشستان",
+  "desc": "organized abuse of fundamental human rights in Balochistan, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Human rights abuses in Balochistan",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q6894255",
+  "en": "Mohmand Agency attack",
+  "desc": "2010 suicide-bombing attack in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Mohmand Agency bombing",
+  "kind": [
+   "Q1190554"
+  ],
+  "coord": {
+   "lat": 34.5,
+   "lon": 71.333333
+  }
+ },
+ {
+  "id": "Q7195930",
+  "en": "Pink's War",
+  "ar": "حرب بينك",
+  "fr": "Guerre de Pink",
+  "desc": "armed confrontation between the British Royal Air Force and Mahsud tribesmen",
+  "sitelinks": 4,
+  "wiki_en": "Pink's War",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q7976950",
+  "en": "Waziristan campaign (1936–1939)",
+  "desc": "British military campaign in Asia",
+  "sitelinks": 4,
+  "wiki_en": "Waziristan campaign (1936–1939)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q17003927",
+  "en": "Muharram in Kashmir",
+  "ar": "محرم في كشمير",
+  "desc": "Religious period of mourning for Shia Muslims in Kashmir",
+  "sitelinks": 4,
+  "wiki_en": "Muharram in Kashmir",
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q19562964",
+  "en": "Battle of Sind",
+  "desc": "1290s campaign in India",
+  "sitelinks": 4,
+  "wiki_en": "Mongol invasion of Sindh",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 26.4234157,
+   "lon": 67.8629399
+  }
+ },
+ {
+  "id": "Q21244905",
+  "en": "Battle of Sialkot",
+  "desc": "1761 battle",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Sialkot (1761)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q25302666",
+  "en": "Battle of Lahore",
+  "desc": "1752 battle",
+  "sitelinks": 4,
+  "wiki_en": "Battle of Lahore (1752)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q28465617",
+  "en": "2017 Parachinar bombing",
+  "fr": "attentat de Parachinar",
+  "desc": "terrorist incident in Parachinar, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "January 2017 Parachinar bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.8993501,
+   "lon": 70.0773409
+  }
+ },
+ {
+  "id": "Q105561806",
+  "en": "Safia Bibi rape case",
+  "desc": "1980s rape case in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Safia Bibi rape case",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q109122307",
+  "en": "October 2021 Tehreek-e-Labbaik Pakistan protests",
+  "ar": "احتجاجات حركة لبيك باكستان أكتوبر 2021",
+  "fr": "Manifestations du Tehreek-e-Labbaik Pakistan",
+  "desc": "Tehreek-e-Labbaik Pakistan protests in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "October 2021 Tehreek-e-Labbaik Pakistan protests",
+  "kind": [
+   "Q175331",
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q110701518",
+  "en": "2022 Kech district attack",
+  "ar": "هجوم منطقة كيش 2022",
+  "fr": "attaque du district de Kech",
+  "desc": "Mass shooting in Balochistan, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "2022 Kech District attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q123739063",
+  "en": "Siege of Multan",
+  "desc": "14th century battle in Multan, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Siege of Multan (1398)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q132830196",
+  "en": "2025 Darul Uloom Haqqania bombing",
+  "ar": "تفجير دار العلوم الحقانية 2025",
+  "fr": "Attentat du Dar ul-Ulum Haqqaniya de 2025",
+  "desc": "terrorist attack in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "2025 Darul Uloom Haqqania bombing",
+  "kind": [
+   "Q2223653",
+   "Q217327"
+  ]
+ },
+ {
+  "id": "Q137762833",
+  "en": "Umayyad campaigns in Qiqan",
+  "desc": "661–711 military campaigns",
+  "sitelinks": 4,
+  "wiki_en": "Umayyad campaigns in Qiqan",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q121283170",
+  "en": "Durrani Campaign to Khorasan",
+  "desc": "1754–1755 Durrani campaign to Khorasan",
+  "sitelinks": 4,
+  "wiki_en": "Durrani Campaign to Khorasan (1754–1755)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q542401",
+  "en": "Angoor Ada raid",
+  "desc": "2008 conflict",
+  "sitelinks": 3,
+  "wiki_en": "Angoor Adda raid",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q646753",
+  "en": "2008 Lal Masjid bombing",
+  "ar": "تفجير المسجد الأحمر 2008",
+  "desc": "terrorist attack in Islamabad",
+  "sitelinks": 3,
+  "wiki_en": "2008 Lal Masjid bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q3633991",
+  "en": "July and August 2011 Karachi target killings",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "July and August 2011 Karachi targeted killings",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q4614131",
+  "en": "2009 Khyber Pass offensive",
+  "sitelinks": 3,
+  "wiki_en": "2009 Khyber Pass offensive",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 34.0931,
+   "lon": 71.1458
+  }
+ },
+ {
+  "id": "Q4626065",
+  "en": "2012 Lyari operation",
+  "desc": "anti-crime crackdown in Lyari, Karachi (Pakistan)",
+  "sitelinks": 3,
+  "wiki_en": "Operation Lyari",
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q4818015",
+  "en": "Attack on the Egyptian Embassy in Pakistan",
+  "ar": "هجوم السفارة المصرية في باكستان",
+  "desc": "1995 militant attack in Islamabad, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Attack on the Egyptian Embassy in Pakistan",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q4870391",
+  "en": "Bajaur massacre",
+  "fr": "bataille de Bajaur",
+  "desc": "1519 mass-killing of tribal inhabitants in Bajaur, modern-day Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Bajaur massacre",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5168559",
+  "en": "Cophen Campaign",
+  "ar": "حملة كوبهن",
+  "fr": "campagne de Cophen",
+  "desc": "campaign conducted by Alexander the Great between May 327 BCE to March 326 BCE in the modern-day Swat valley of Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Cophen campaign",
+  "kind": [
+   "Q198",
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 35.2,
+   "lon": 72.483333
+  }
+ },
+ {
+  "id": "Q16000940",
+  "en": "2014 Larkana temple attack",
+  "desc": "attacks targeting a Hindu Temple in Larkana, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2014 Larkana temple attack",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q16821444",
+  "en": "2013 Parachinar attack",
+  "ar": "تفجير باراتشينار 2013",
+  "desc": "2013 bombing attack in Parachinar, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2013 Parachinar bombing",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q21263964",
+  "en": "2015 Jacobabad bombing",
+  "desc": "terrorist attack in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2015 Jacobabad bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 28.27694444,
+   "lon": 68.45138889
+  }
+ },
+ {
+  "id": "Q25302613",
+  "en": "Battle of Gujranwala",
+  "desc": "1761 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Gujranwala (1761)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q27628085",
+  "en": "Battle of Jhelum - Indian Mutiny",
+  "fr": "bataille de Jhelum",
+  "desc": "part of the Indian Rebellion of 1857",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Jhelum (1857)",
+  "kind": [
+   "Q178561",
+   "Q124734"
+  ],
+  "coord": {
+   "lat": 32.942499999999995,
+   "lon": 73.72555555555556
+  }
+ },
+ {
+  "id": "Q48724669",
+  "en": "Sikh Occupation of Lahore",
+  "desc": "Sikh capture of Lahore, Punjab from the Durrani Empire",
+  "sitelinks": 3,
+  "wiki_en": "Siege of Lahore (1761)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q59138562",
+  "en": "2018 Orakzai bombing",
+  "desc": "Terrorist attack in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2018 Orakzai bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.74555556,
+   "lon": 70.95972222
+  }
+ },
+ {
+  "id": "Q59647500",
+  "en": "Protocol on Visits to Religious Shrines 1974",
+  "desc": "1974 bilateral agreement between India and Pakistan facilitating Indian and Pakistani nationals to visit certain religious shrines in both countries",
+  "sitelinks": 3,
+  "wiki_en": "Protocol on Visits to Religious Shrines 1974",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q100928539",
+  "en": "2020 Peshawar school bombing",
+  "ar": "تفجير مدرسة بيشاور 2020",
+  "fr": "attentat de l'école de Peshawar de 2020",
+  "desc": "2020 Pakistan terrorist attack",
+  "sitelinks": 3,
+  "wiki_en": "2020 Peshawar school bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q114232321",
+  "en": "Siege of Lahore",
+  "desc": "1186 Ghurid conquest of Lahore",
+  "sitelinks": 3,
+  "wiki_en": "Siege of Lahore (1186)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 31.549722222222226,
+   "lon": 74.3436111111111
+  }
+ },
+ {
+  "id": "Q115789341",
+  "en": "2022 Bannu counterterrorism centre attack and siege",
+  "ar": "هجوم وحصار مركز مكافحة الإرهاب في بانو 2022",
+  "fr": "Attaque et siège du centre antiterroriste de Bannu de 2022",
+  "desc": "islamist attack and special forces counter-siege in Khyber Pakhtunkhwa",
+  "sitelinks": 3,
+  "wiki_en": "2022 Bannu counterterrorism centre attack and siege",
+  "kind": [
+   "Q180684"
+  ],
+  "coord": {
+   "lat": 32.99791666666667,
+   "lon": 70.60005555555556
+  }
+ },
+ {
+  "id": "Q116997550",
+  "en": "Bolan suicide blast",
+  "fr": "attentat du 6 mars 2023 à Kachhi",
+  "desc": "2023 terror attack in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "2023 Bolan suicide bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q119909750",
+  "en": "2023 India-Pakistan border skirmishes",
+  "desc": "firing",
+  "sitelinks": 3,
+  "wiki_en": "2023 India–Pakistan border skirmishes",
+  "kind": [
+   "Q180684",
+   "Q997267"
+  ]
+ },
+ {
+  "id": "Q127257738",
+  "en": "Afghan-Maratha War",
+  "fr": "guerre afghano-marathe",
+  "desc": "18th-century conflict between Afghans and Maratha–Sikh alliance",
+  "sitelinks": 3,
+  "wiki_en": "Afghan–Maratha War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q131535002",
+  "en": "First Battle of Makli",
+  "desc": "military conflict in Sindh",
+  "sitelinks": 3,
+  "wiki_en": "First Battle of Makli",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 24.76,
+   "lon": 67.902
+  }
+ },
+ {
+  "id": "Q131535033",
+  "en": "Second Battle of Makli",
+  "desc": "1789 battle",
+  "sitelinks": 3,
+  "wiki_en": "Second Battle of Makli",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 24.76,
+   "lon": 67.902
+  }
+ },
+ {
+  "id": "Q131564123",
+  "en": "Siege of Aornos",
+  "fr": "siège d'Aornos",
+  "desc": "326 BCE siege",
+  "sitelinks": 3,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q136469148",
+  "en": "Battle of the Indus",
+  "desc": "1027 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of the Indus (1027)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q140615379",
+  "en": "Battle of Gerelo",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Gerelo",
+  "kind": [
+   "Q180684"
+  ],
+  "coord": {
+   "lat": 27.435277777777777,
+   "lon": 68.0761111111111
+  }
+ },
+ {
+  "id": "Q12440974",
+  "en": "Battle of Basantar",
+  "fr": "bataille de Basantar",
+  "desc": "battle of the Indo-Pakistani War of 1971",
+  "sitelinks": 3,
+  "wiki_en": "Battle of Basantar",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q138658382",
+  "en": "Battle of the Ramganga",
+  "desc": "1020 battle",
+  "sitelinks": 3,
+  "wiki_en": "Battle of the Ramganga",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4611270",
+  "en": "2008 Indo-Pakistani standoff",
+  "desc": "standoff between India and Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2008 India–Pakistan standoff",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q4614248",
+  "en": "2009 Makeen airstrike",
+  "desc": "2009 drone attack in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2009 Makin airstrike",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q4621797",
+  "en": "2011 Mastung bus shooting",
+  "fr": "embuscade de Mastung",
+  "desc": "21st-century mass murder in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2011 Mastung bus shooting",
+  "kind": [
+   "Q1190554"
+  ],
+  "coord": {
+   "lat": 29.408737,
+   "lon": 67.189449
+  }
+ },
+ {
+  "id": "Q4875121",
+  "en": "Bazar Valley Campaign",
+  "ar": "حملة وادي بازار",
+  "desc": "battle in British India",
+  "sitelinks": 2,
+  "wiki_en": "Bazar Valley campaign",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q5248994",
+  "en": "December 2009 Lahore attacks",
+  "ar": "هجمات لاهور 2009",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "December 2009 Lahore attacks",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 31.5201,
+   "lon": 74.2916
+  }
+ },
+ {
+  "id": "Q5453350",
+  "en": "First Mohmand Campaign",
+  "desc": "19th century British military campaign in India (1897-1898)",
+  "sitelinks": 2,
+  "wiki_en": "Mohmand campaign of 1897–1898",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q5938063",
+  "en": "human rights abuses in Sindh",
+  "desc": "aspect of politics and organized crime in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Human rights abuses in Sindh",
+  "kind": [
+   "Q1190554",
+   "Q74817647"
+  ]
+ },
+ {
+  "id": "Q6025537",
+  "en": "Indo-Pakistani Air War of 1965",
+  "fr": "guerre aérienne indo-pakistanaise de 1965",
+  "desc": "armed conflict between India and Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Indo-Pakistani air war of 1965",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q7976949",
+  "en": "Waziristan campaign",
+  "fr": "campagne du Waziristan",
+  "desc": "operations conducted by the British and Indian Armies in Waziristan in 1919–20",
+  "sitelinks": 2,
+  "wiki_en": "Waziristan campaign (1919–1920)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q11892360",
+  "en": "Siege of Sangala",
+  "fr": "siège de Sangala",
+  "sitelinks": 2,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q14533957",
+  "en": "August 2013 Karachi bombing",
+  "desc": "terrorist Attack in Karachi",
+  "sitelinks": 2,
+  "wiki_en": "August 2013 Karachi bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q16211460",
+  "en": "June 2013 Quetta attacks",
+  "desc": "Series of bombings in Quetta, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "June 2013 Quetta attacks",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q16933797",
+  "en": "Second Mohmand Campaign",
+  "fr": "campagne de Mohmand",
+  "desc": "Anglo-Afghan conflict in the North West Frontier",
+  "sitelinks": 2,
+  "wiki_en": "Mohmand campaign of 1935",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q18711631",
+  "en": "Operation Khyber-1",
+  "desc": "2014 Pakistani military operation",
+  "sitelinks": 2,
+  "wiki_en": "Operation Khyber",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q25302650",
+  "en": "Battle of Lahore",
+  "desc": "battle fought between Durrani Empire and an alliance of Marathas and Sikhs in 1759",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q29034438",
+  "en": "2017 Charsadda suicide bombing",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2017 Charsadda suicide bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q44810806",
+  "en": "2017 Peshawar Agriculture Directorate attack",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2017 Peshawar Agriculture Directorate attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 34.03361111111111,
+   "lon": 71.79472222222222
+  }
+ },
+ {
+  "id": "Q61752720",
+  "en": "February 2019 Balochistan attacks",
+  "desc": "Terrorist incidents",
+  "sitelinks": 2,
+  "wiki_en": "February 2019 Balochistan attacks",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q63204691",
+  "en": "2019 Loralai attack",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "January 2019 Loralai attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q72770770",
+  "en": "2019 Azadi march",
+  "desc": "2019 protest march against Pakistan government",
+  "sitelinks": 2,
+  "wiki_en": "2019 Azadi march",
+  "kind": [
+   "Q273120",
+   "Q175331",
+   "Q898830"
+  ]
+ },
+ {
+  "id": "Q85744958",
+  "en": "Bajaur Campaign",
+  "desc": "1960–1961 conflict between Afghanistan and Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Bajaur Campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q85852418",
+  "en": "Waziristan campaign",
+  "ar": "حملة وزيرستان (1921–1924)",
+  "desc": "British military campaign (1921-1924)",
+  "sitelinks": 2,
+  "wiki_en": "Waziristan campaign (1921–1924)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q105274565",
+  "en": "April 2007 Charsadda bombing",
+  "fr": "attentat du 28 avril 2007 à Charsadda",
+  "desc": "2007 suicide attack in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "April 2007 Charsadda bombing",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q106521684",
+  "en": "2005 Islamabad bombing",
+  "ar": "تفجير إسلام أباد 2005",
+  "desc": "Terror attack in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2005 Islamabad bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q109975597",
+  "en": "Gwadar protest",
+  "desc": "protest in Gwadar, Balochistan, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Gwadar protest",
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q116055611",
+  "en": "2022 Islamabad suicide attack",
+  "ar": "هجوم إسلام آباد الانتحاري 2022",
+  "sitelinks": 2,
+  "wiki_en": "2022 Islamabad suicide attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q118313075",
+  "en": "Battle of Hasan Abdal",
+  "desc": "battle of Hasan Abdal in 1813, Sikh Empire vs Afghans",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Hasan Abdal (1813)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.819487,
+   "lon": 72.689026
+  }
+ },
+ {
+  "id": "Q120727334",
+  "en": "2015 Pakistan blackout",
+  "desc": "power outage in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2015 Pakistan blackout",
+  "kind": [
+   "Q828827",
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q121537391",
+  "en": "Battle of Qandabil",
+  "ar": "معركة قندابيل",
+  "sitelinks": 2,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q123398990",
+  "en": "Mianwali air base attack",
+  "desc": "2023 Islamist assault in Punjab, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Mianwali air base attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 32.56305555555555,
+   "lon": 71.57083333333333
+  }
+ },
+ {
+  "id": "Q124008465",
+  "en": "Daraban police station attack",
+  "desc": "2023 terrorist mass murder in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Daraban police station attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 31.732777777777777,
+   "lon": 70.33166666666666
+  }
+ },
+ {
+  "id": "Q127424906",
+  "en": "1997 Storming of the Supreme Court of Pakistan",
+  "desc": "political Event in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "1997 Storming of the Supreme Court of Pakistan",
+  "kind": [
+   "Q13418847"
+  ]
+ },
+ {
+  "id": "Q130546422",
+  "en": "2024 Lahore PGC rape",
+  "fr": "Manifestation contre le viol au lycée du Pendjab en 2024",
+  "desc": "crime in Lahore, Pakistan in 2024",
+  "sitelinks": 2,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q130994471",
+  "en": "Demetrius I's invasion of India",
+  "desc": "186 BCE invasion",
+  "sitelinks": 2,
+  "wiki_en": "Demetrius I's invasion of India",
+  "kind": [
+   "Q467011"
+  ]
+ },
+ {
+  "id": "Q132644971",
+  "en": "2024–2025 PTI–government negotiations",
+  "desc": "political Event in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "2024–2025 PTI–government negotiations",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q134717185",
+  "en": "Killing of Sana Yousaf",
+  "desc": "2025 murder of Pakistani social media influencer",
+  "sitelinks": 2,
+  "wiki_en": "Murder of Sana Yousaf",
+  "kind": [
+   "Q1190554",
+   "Q149086"
+  ]
+ },
+ {
+  "id": "Q136458748",
+  "en": "Siege of Lahore",
+  "fr": "Siège de Lahore (1241)",
+  "desc": "1241 siege during the Mongol invasions of India",
+  "sitelinks": 2,
+  "wiki_en": "Siege of Lahore (1241)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 31.549722222222226,
+   "lon": 74.3436111111111
+  }
+ },
+ {
+  "id": "Q138606112",
+  "en": "Battle of Nandana",
+  "desc": "1014 battle",
+  "sitelinks": 2,
+  "wiki_en": "Battle of Nandana",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 32.728014,
+   "lon": 73.235893
+  }
+ },
+ {
+  "id": "Q142308114",
+  "en": "Operation Close Door",
+  "sitelinks": 2,
+  "wiki_en": "Operation Close Door",
+  "kind": [
+   "Q645883"
+  ],
+  "coord": {
+   "lat": 26.261944444444445,
+   "lon": 88.75166666666667
+  }
+ },
+ {
+  "id": "Q142396493",
+  "en": "Reko Diq Mine attack",
+  "desc": "attack",
+  "sitelinks": 2,
+  "wiki_en": "2026 Reko Diq mine attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q4614060",
+  "en": "2009 Islamabad Frontier Corps post attack",
+  "sitelinks": 1,
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q4870362",
+  "en": "Battle of Attock",
+  "desc": "1758 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4871007",
+  "en": "Battle of Fatehpur",
+  "desc": "military conflict in Sindh, Pakistan (1799)",
+  "sitelinks": 1,
+  "wiki_en": "Second Battle of Thatta",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 24.746111111111112,
+   "lon": 67.92444444444445
+  }
+ },
+ {
+  "id": "Q7076932",
+  "en": "October 2009 Lahore attacks",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "October 2009 Lahore attacks",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q7097728",
+  "en": "Operation Zalzala",
+  "desc": "Pakistani Military Operation",
+  "sitelinks": 1,
+  "wiki_en": "Operation Zalzala",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q16204206",
+  "en": "Operation Sirat-e-Mustaqeem",
+  "ar": "عملية الصراط المستقيم",
+  "sitelinks": 1,
+  "wiki_en": "Operation Sirat-e-Mustaqeem",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q16258121",
+  "en": "Operation Cactus-Lilly",
+  "desc": "India launched Operation Cactus to defend Maldivian Government against a coup attempt",
+  "sitelinks": 1,
+  "wiki_en": "Operation Cactus-Lilly",
+  "kind": [
+   "Q45382",
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q16258292",
+  "en": "Siege of Skardu",
+  "fr": "siège de Skardu",
+  "desc": "siege during the First Kashmir War of 1947",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Skardu",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 35.3,
+   "lon": 75.616666666
+  }
+ },
+ {
+  "id": "Q16826263",
+  "en": "August, 2013 Islamabad Hostage Drama",
+  "sitelinks": 1,
+  "wiki_en": "2013 Islamabad hostage crisis",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q17513564",
+  "en": "2014 Gujranwala attacks",
+  "sitelinks": 1,
+  "wiki_en": "2014 Gujranwala attacks",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q17984815",
+  "en": "2014 Quetta Airbase attack",
+  "desc": "militant attack on Pakistan Air Force bases in Quetta, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "2014 Quetta Airbase attack",
+  "kind": [
+   "Q180684"
+  ],
+  "coord": {
+   "lat": 30.183333333333334,
+   "lon": 67
+  }
+ },
+ {
+  "id": "Q19543028",
+  "sitelinks": 1,
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q21244907",
+  "en": "Battle of Sialkot",
+  "desc": "1763 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Sialkot (1763)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q21964305",
+  "en": "death of Aftab Alam",
+  "sitelinks": 1,
+  "wiki_en": "Death of Aftab Alam",
+  "kind": [
+   "Q1190554",
+   "Q20127274"
+  ]
+ },
+ {
+  "id": "Q25038782",
+  "en": "Quaid-e-Azam Inter Provincial Youth Games",
+  "desc": "cricket tournament",
+  "sitelinks": 1,
+  "wiki_en": "Quaid-e-Azam Inter Provincial Youth Games",
+  "kind": [
+   "Q1656682"
+  ]
+ },
+ {
+  "id": "Q28172746",
+  "en": "Poonch Uprising",
+  "desc": "Revolt in Azad Kashmir",
+  "sitelinks": 1,
+  "wiki_en": "1955 Poonch uprising",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q30624001",
+  "en": "January 2007 Dera Ismail Khan suicide bombing",
+  "desc": "terrorist incident in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "January 2007 Dera Ismail Khan suicide bombing",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 31.5,
+   "lon": 70.7
+  }
+ },
+ {
+  "id": "Q44810796",
+  "en": "2017 Peshawar police vehicle attack",
+  "sitelinks": 1,
+  "wiki_en": "2017 Peshawar police vehicle attack",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q64875946",
+  "en": "2019 Pearl Continental Hotel attack",
+  "desc": "terrorist attack",
+  "sitelinks": 1,
+  "wiki_en": "2019 Pearl Continental Hotel attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q108913515",
+  "en": "2012 Peshawar Airport attack",
+  "sitelinks": 1,
+  "wiki_en": "2012 Peshawar Airport attack",
+  "kind": [
+   "Q2223653"
+  ],
+  "coord": {
+   "lat": 33.99388888888889,
+   "lon": 71.51472222222222
+  }
+ },
+ {
+  "id": "Q111913213",
+  "en": "2022 Quetta bombing",
+  "desc": "IED attack in Balochistan, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "March 2022 Quetta bombing",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q117768785",
+  "en": "2023 Yar Hussain grenade attack",
+  "desc": "2023 attack in Bazar, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "2023 Yar Hussain grenade attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q118366916",
+  "en": "2023 Muslim Bagh attack",
+  "desc": "attack",
+  "sitelinks": 1,
+  "wiki_en": "2023 Muslim Bagh attack",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q118904764",
+  "en": "Battle of Jhelum",
+  "desc": "1206 khokhar rebellion against Muhammad Ghori",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Jhelum (1206)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q119442502",
+  "en": "Siege of Mankera",
+  "desc": "(1821–1822)",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Mankera (1821–1822)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q121133266",
+  "en": "Mughal War of Succession",
+  "ar": "حرب الخلافة المغولية",
+  "fr": "guerre de succession moghole",
+  "desc": "war between the four sons of Shah Jahan (1658–1659)",
+  "sitelinks": 1,
+  "wiki_en": "Mughal war of succession (1658–1659)",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q122181963",
+  "en": "Jaranwala church arsons",
+  "desc": "2023 church arsons in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Jaranwala church arsons",
+  "kind": [
+   "Q1190554",
+   "Q327541"
+  ],
+  "coord": {
+   "lat": 31.3391218,
+   "lon": 73.4206887
+  }
+ },
+ {
+  "id": "Q124166828",
+  "en": "Shah Mir–Lohara War",
+  "fr": "guerre Shah Mir–Lohara",
+  "desc": "war in 14th century Kashmir",
+  "sitelinks": 1,
+  "wiki_en": "Shah Mir–Lohara War",
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q127699355",
+  "en": "Battle on the Sindhu River",
+  "desc": "war in Ancient India",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q128116870",
+  "en": "Mughal—Safavid conflict",
+  "fr": "conflit moghol-safavide",
+  "desc": "1540—1605 war",
+  "sitelinks": 1,
+  "kind": [
+   "Q198"
+  ]
+ },
+ {
+  "id": "Q133877767",
+  "en": "Siege of Mirpur",
+  "desc": "1947 siege",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Mirpur",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 33.1834,
+   "lon": 73.7837
+  }
+ },
+ {
+  "id": "Q134476124",
+  "en": "Operation Herof 2.0",
+  "desc": "2025 military operation",
+  "sitelinks": 1,
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q135741976",
+  "en": "2025 Tirah Valley firing",
+  "desc": "protest and deadly shooting in Tirah Valley, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "2025 Tirah Valley shooting",
+  "kind": [
+   "Q1190554"
+  ]
+ },
+ {
+  "id": "Q136332982",
+  "en": "Siege of Multan",
+  "desc": "1222 or 1224 siege",
+  "sitelinks": 1,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q136332996",
+  "en": "Battle of Ucha",
+  "desc": "1222 or 1223 battle",
+  "sitelinks": 1,
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q138606277",
+  "en": "Battle of the River Tausi",
+  "desc": "1014 battle",
+  "sitelinks": 1,
+  "wiki_en": "Battle of the River Tausi",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139760725",
+  "en": "Siege of Sodhra",
+  "desc": "1790 siege between Sukerchakia and Bhangi misls",
+  "sitelinks": 1,
+  "wiki_en": "Siege of Sodhra",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q139916063",
+  "en": "Battle of Dodah",
+  "desc": "Afghan tribal warfare battle in 1680",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Dodah",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139916068",
+  "en": "Battle of Gumbat",
+  "desc": "Afghan tribal warfare battle in 1675",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Gumbat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q139916073",
+  "en": "Battle of Kohat",
+  "desc": "Afghan tribal warfare battle in 1674",
+  "sitelinks": 1,
+  "wiki_en": "Battle of Kohat",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q141303555",
+  "en": "Soomra Rebellion of Tharri",
+  "desc": "c. 1026 rebellion",
+  "sitelinks": 1,
+  "wiki_en": "Soomra Rebellion of Tharri",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q141312826",
+  "en": "1980 Islamabad Zakat Siege",
+  "sitelinks": 1,
+  "kind": [
+   "Q175331"
+  ]
+ },
+ {
+  "id": "Q130564623",
+  "en": "Kanishka's Central Asian campaign",
+  "desc": "2nd-century military campaigns",
+  "sitelinks": 1,
+  "wiki_en": "Kanishka's Central Asian campaign",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q98073290",
+  "en": "2020 Chaman border clash",
+  "fr": "Affrontement du poste-frontière de Chaman",
+  "sitelinks": 0,
+  "kind": [
+   "Q180684"
+  ]
+ },
+ {
+  "id": "Q124936526",
+  "en": "Siege of Lahore",
+  "desc": "1800 siege, History of Sikhs",
+  "sitelinks": 0,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q134455822",
+  "en": "Siege of Rohtas",
+  "fr": "siège du fort de Rohtas",
+  "sitelinks": 0,
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q135287688",
+  "en": "Siege of Lahore",
+  "desc": "1043 siege",
+  "sitelinks": 0,
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 31.416666666666668,
+   "lon": 74.33333333333333
+  }
+ },
+ {
+  "id": "Q139007927",
+  "en": "2026 Easter Procession attack",
+  "fr": "attentat de la Procession de Pâques au Pakistan en 2026",
+  "desc": "terrorist attack in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q2223653",
+   "Q18711682"
+  ]
+ },
+ {
+  "id": "Q118255738",
+  "en": "Battle of Michni",
+  "desc": "battle fought 1836 by the Sikh forces and the Afghan's of Michni",
+  "sitelinks": 0,
+  "kind": [
+   "Q178561"
+  ]
+ }
+]

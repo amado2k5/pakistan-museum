@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "Q42534",
+  "en": "Indus Valley Civilization",
+  "ar": "حضارة وادي السند",
+  "fr": "civilisation de la vallée de l'Indus",
+  "desc": "Bronze Age civilisation in South Asia",
+  "sitelinks": 120,
+  "wiki_en": "Indus Valley Civilisation",
+  "kind": [
+   "Q465299",
+   "Q28171280"
+  ],
+  "from": -3000,
+  "to": -1800,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q112980583",
+  "en": "Gandhāra",
+  "fr": "Gandhāra",
+  "desc": "ancient kingdom in South Asia",
+  "sitelinks": 10,
+  "wiki_en": "Gandhāra Kingdom",
+  "kind": [
+   "Q1250464",
+   "Q417175",
+   "Q3024240"
+  ],
+  "from": -1200,
+  "to": -535,
+  "capital": [
+   "Taxila"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q62943",
+  "en": "Maurya empire",
+  "ar": "الإمبراطورية الماورية",
+  "fr": "Empire Maurya",
+  "desc": "ancient Indian empire (322–184 BCE)",
+  "sitelinks": 96,
+  "wiki_en": "Maurya Empire",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -322,
+  "to": -185,
+  "capital": [
+   "Q389755",
+   "Patna"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q240123",
+  "en": "Indo-Scythians",
+  "ar": "الهنود الإصقوثيون",
+  "fr": "Indo-Scythes",
+  "desc": "former country",
+  "sitelinks": 49,
+  "wiki_en": "Indo-Scythian Kingdom",
+  "kind": [
+   "Q3024240",
+   "Q41710"
+  ],
+  "from": -200,
+  "to": 400,
+  "capital": [
+   "Sigal"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1255614",
+  "en": "Indo-Parthian kingdom",
+  "ar": "المملكة الهندو بارثية",
+  "fr": "Royaume indo-parthe",
+  "desc": "historic kingdom (AD 19-226)",
+  "sitelinks": 40,
+  "wiki_en": "Indo-Parthian kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -19,
+  "to": 226,
+  "capital": [
+   "Taxila"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q25979",
+  "en": "Kushan Empire",
+  "ar": "الإمبراطورية الكوشانية",
+  "fr": "Empire kouchan",
+  "desc": "empire in Central and South Asia (30–375 AD)",
+  "sitelinks": 90,
+  "wiki_en": "Kushan Empire",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "from": 30,
+  "to": 375,
+  "capital": [
+   "Q814388"
+  ],
+  "rulers_found": 5
+ },
+ {
+  "id": "Q21050766",
+  "en": "Alchon Huns",
+  "ar": "هان الخون",
+  "fr": "Alkhon",
+  "desc": "Huns in South Asia in the 5-6th century CE",
+  "sitelinks": 20,
+  "wiki_en": "Alchon Huns",
+  "kind": [
+   "Q19953632",
+   "Q3024240",
+   "Q133311"
+  ],
+  "from": 380,
+  "to": 560,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q110442770",
+  "en": "Taank Kingdom",
+  "desc": "early medieval kingdom in Punjab",
+  "sitelinks": 5,
+  "wiki_en": "Taank Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 700,
+  "to": 1000,
+  "capital": [
+   "Sagala"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4955540",
+  "en": "Hindu Shahis",
+  "ar": "سلاطين الهندوس",
+  "desc": "former dynasty in Pakistan and Afghanistan",
+  "sitelinks": 21,
+  "wiki_en": "Hindu Shahis",
+  "kind": [
+   "Q164950"
+  ],
+  "from": 850,
+  "to": 1026,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q249578",
+  "en": "Ghaznavid Empire",
+  "ar": "الدولة الغزنوية",
+  "fr": "Empire ghaznévide",
+  "desc": "former country",
+  "sitelinks": 45,
+  "wiki_en": "Ghaznavid Empire",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "from": 962,
+  "to": 1187,
+  "capital": [
+   "Ghazni"
+  ],
+  "rulers_found": 5
+ },
+ {
+  "id": "Q199443",
+  "en": "Ghurid dynasty",
+  "ar": "غوريون",
+  "fr": "Ghorides",
+  "desc": "late 8th-century–1215 Iranian dynasty from Ghor, modern Afghanistan",
+  "sitelinks": 53,
+  "wiki_en": "Ghurid dynasty",
+  "kind": [
+   "Q164950",
+   "Q18608788"
+  ],
+  "from": 1011,
+  "to": 1215,
+  "capital": [
+   "Q7856199"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q229411",
+  "en": "Delhi Sultanate",
+  "ar": "سلطنة دلهي",
+  "fr": "Sultanat de Delhi",
+  "desc": "1206–1526 empire in the Indian subcontinent",
+  "sitelinks": 80,
+  "wiki_en": "Delhi Sultanate",
+  "kind": [
+   "Q12759805",
+   "Q3024240",
+   "Q48349",
+   "Q4204060"
+  ],
+  "from": 1206,
+  "to": 1526,
+  "capital": [
+   "Delhi",
+   "Lahore",
+   "Budaun"
+  ],
+  "rulers_found": 7
+ },
+ {
+  "id": "Q27260",
+  "en": "Samma dynasty",
+  "ar": "إمبراطورية سما",
+  "fr": "dynastie Samma",
+  "desc": "former 15th century dynasty of Sindh in Pakistan",
+  "sitelinks": 14,
+  "wiki_en": "Samma dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1335,
+  "to": 1520,
+  "capital": [
+   "Thatta"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q484195",
+  "en": "Timurid Empire",
+  "ar": "الدولة التيمورية",
+  "fr": "Empire timouride",
+  "desc": "Central Asian Persianate Turco-Mongol empire (1370–1507)",
+  "sitelinks": 83,
+  "wiki_en": "Timurid Empire",
+  "kind": [
+   "Q48349",
+   "Q3024240"
+  ],
+  "from": 1370,
+  "to": 1507,
+  "capital": [
+   "Q5753",
+   "Q45313"
+  ],
+  "rulers_found": 7
+ },
+ {
+  "id": "Q11709",
+  "en": "Lodi dynasty",
+  "ar": "لودهيون",
+  "fr": "dynastie des Lodi",
+  "desc": "Afghan dynasty ruling the Delhi Sultanate in northern India (1451–1526)",
+  "sitelinks": 43,
+  "wiki_en": "Lodi dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": 1451,
+  "to": 1526,
+  "capital": [
+   "Delhi"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q33296",
+  "en": "Mughal Empire",
+  "ar": "سلطنة مغول الهند",
+  "fr": "Empire moghol",
+  "desc": "great Turkic descent empire ruling India (1526–1857)",
+  "sitelinks": 125,
+  "wiki_en": "Mughal Empire",
+  "kind": [
+   "Q48349",
+   "Q7275",
+   "Q3024240"
+  ],
+  "from": 1526,
+  "to": 1857,
+  "capital": [
+   "Agra",
+   "Fatehpur Sikri",
+   "Old Delhi",
+   "Lahore"
+  ],
+  "rulers_found": 14
+ },
+ {
+  "id": "Q14957246",
+  "en": "Hunza State",
+  "ar": "إمارة هنزه",
+  "fr": "Hunza",
+  "desc": "princely state of the British Raj",
+  "sitelinks": 21,
+  "wiki_en": "Hunza (princely state)",
+  "kind": [
+   "Q1336152",
+   "Q3024240"
+  ],
+  "from": 1600,
+  "to": 1974,
+  "capital": [
+   "Karimabad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q139948",
+  "en": "Khanate of Kalat",
+  "ar": "خانات کلات",
+  "fr": "Royaume de Kalat",
+  "desc": "state in Balochistan",
+  "sitelinks": 26,
+  "wiki_en": "Khanate of Kalat",
+  "kind": [
+   "Q1336152",
+   "Q3024240"
+  ],
+  "from": 1638,
+  "to": 1955,
+  "capital": [
+   "Kalat"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q800236",
+  "en": "Bahawalpur State",
+  "ar": "مملكة بهاولبور",
+  "fr": "État de Bahawalpur",
+  "desc": "princely state of the British Raj",
+  "sitelinks": 23,
+  "wiki_en": "Bahawalpur (princely state)",
+  "kind": [
+   "Q1336152",
+   "Q3024240"
+  ],
+  "from": 1690,
+  "to": 1955,
+  "capital": [
+   "Bahawalpur"
+  ],
+  "rulers_found": 12
+ },
+ {
+  "id": "Q2989491",
+  "en": "Kharan State",
+  "fr": "État de Kharan (princely state)",
+  "desc": "princely state of British Raj",
+  "sitelinks": 16,
+  "wiki_en": "Kharan (princely state)",
+  "kind": [
+   "Q1336152",
+   "Q3024240"
+  ],
+  "from": 1697,
+  "to": 1955,
+  "capital": [
+   "Kharan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2989469",
+  "en": "Makran",
+  "fr": "Makran",
+  "desc": "princely state (18th century–1955)",
+  "sitelinks": 14,
+  "wiki_en": "Makran (princely state)",
+  "kind": [
+   "Q3024240",
+   "Q1336152"
+  ],
+  "from": 1701,
+  "to": 1955,
+  "capital": [
+   "Turbat"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6352367",
+  "en": "Kalhora dynasty",
+  "ar": "أسرة كلهورا",
+  "desc": "Sunni Muslim dynasty in the region of Sindh, Sindhi Abbasi family",
+  "sitelinks": 13,
+  "wiki_en": "Kalhora dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1701,
+  "to": 1782,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q627449",
+  "en": "Hotak dynasty",
+  "ar": "الدولة الهوتكية",
+  "fr": "Hotaki",
+  "desc": "Afghan monarchy of the Ghilji Pashtuns (1709–1738)",
+  "sitelinks": 41,
+  "wiki_en": "Hotak dynasty",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1709,
+  "to": 1738,
+  "capital": [
+   "Kandahar"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q83572",
+  "en": "Sikh Empire",
+  "ar": "إمبراطورية السيخ",
+  "fr": "Empire sikh",
+  "desc": "empire on the Indian subcontinent (1799–1849)",
+  "sitelinks": 59,
+  "wiki_en": "Sikh Empire",
+  "kind": [
+   "Q48349"
+  ],
+  "from": 1733,
+  "to": 1849,
+  "capital": [
+   "Lahore",
+   "Gujranwala"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1806438",
+  "en": "Las Bela State",
+  "fr": "Las Bela",
+  "desc": "princely state of British India in present-day Pakistan (until 1955)",
+  "sitelinks": 16,
+  "wiki_en": "Lasbela (princely state)",
+  "kind": [
+   "Q1336152",
+   "Q3024240"
+  ],
+  "from": 1742,
+  "to": 1955,
+  "capital": [
+   "Bela"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q467627",
+  "en": "Durrani Empire",
+  "ar": "الدولة الدرانية",
+  "fr": "Empire Durrani",
+  "desc": "1747–1823 Afghan empire founded by Ahmad Shah Durrani",
+  "sitelinks": 58,
+  "wiki_en": "Durrani Empire",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1747,
+  "to": 1826,
+  "capital": [
+   "Kandahar",
+   "Kabul",
+   "Kabul"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q19569014",
+  "en": "Talpur dynasty",
+  "ar": "سلالة تالبور",
+  "desc": "dynasty that ruled Sindh (1783–1843)",
+  "sitelinks": 10,
+  "wiki_en": "Talpur dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": 1783,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q129286",
+  "en": "British Raj",
+  "ar": "الراج البريطاني",
+  "fr": "Raj britannique",
+  "desc": "British colonial rule on the Indian subcontinent (1858–1947)",
+  "sitelinks": 109,
+  "wiki_en": "British Raj",
+  "kind": [
+   "Q133156",
+   "Q3024240",
+   "Q1351282"
+  ],
+  "from": 1858,
+  "to": 1947,
+  "capital": [
+   "Kolkata",
+   "New Delhi"
+  ],
+  "rulers_found": 25
+ },
+ {
+  "id": "Q843",
+  "en": "Pakistan",
+  "ar": "باكستان",
+  "fr": "Pakistan",
+  "zgh": "ⴱⴰⴽⵉⵙⵜⴰⵏ",
+  "desc": "sovereign state in South Asia",
+  "sitelinks": 358,
+  "wiki_en": "Pakistan",
+  "kind": [
+   "Q3624078",
+   "Q6256"
+  ],
+  "from": 1947,
+  "capital": [
+   "Islamabad",
+   "Rawalpindi"
+  ],
+  "rulers_found": 4829
+ },
+ {
+  "id": "Q2006542",
+  "en": "Dominion of Pakistan",
+  "ar": "دومينيون باكستان",
+  "fr": "dominion du Pakistan",
+  "desc": "period of Pakistani history between 1947 to 1956",
+  "sitelinks": 42,
+  "wiki_en": "Dominion of Pakistan",
+  "kind": [
+   "Q223832",
+   "Q3024240"
+  ],
+  "from": 1947,
+  "to": 1956,
+  "capital": [
+   "Karachi"
+  ],
+  "rulers_found": 7
+ },
+ {
+  "id": "Q2342822",
+  "en": "West Pakistan",
+  "ar": "غرب باكستان",
+  "fr": "Pakistan occidental",
+  "desc": "Western Wing of Pakistan between 1947–1970",
+  "sitelinks": 39,
+  "wiki_en": "West Pakistan",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1955,
+  "to": 1970,
+  "capital": [
+   "Rawalpindi",
+   "Islamabad",
+   "Karachi"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q389161",
+  "en": "Swat District",
+  "ar": "سوات",
+  "fr": "district de Swat",
+  "desc": "district in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 44,
+  "wiki_en": "Swat District",
+  "kind": [
+   "district of Pakistan",
+   "Q28171280"
+  ],
+  "from": 1969,
+  "capital": [
+   "Saidu Sharif"
+  ],
+  "rulers_found": 87
+ },
+ {
+  "id": "Q607240",
+  "en": "SANGAT Mengal",
+  "desc": "## Sangat Mengal'''Sangat Mengal''' is a Wikipedia editor and digital content creator from Nushki. He is interested in online editing, social media content, and sharing information through digital platforms.He contributes to Wikipedia by improvin",
+  "sitelinks": 3,
+  "wiki_en": "Mengal",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1238481",
+  "en": "Domki",
+  "desc": "a Baloch tribe in Balochistan",
+  "sitelinks": 5,
+  "wiki_en": "Dombki",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2910509",
+  "en": "Tarkhan dynasty",
+  "ar": "سلالة ترخان",
+  "desc": "Muslim dynasty in Sindh",
+  "sitelinks": 13,
+  "wiki_en": "Tarkhan dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3042057",
+  "en": "Soomra dynasty",
+  "ar": "سلالة سومرا",
+  "fr": "Dynastie des Sumra",
+  "desc": "rajput Muslim dynasty in Sindh",
+  "sitelinks": 13,
+  "wiki_en": "Soomra dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3918472",
+  "en": "Marwat",
+  "desc": "Pashtun tribe",
+  "sitelinks": 5,
+  "wiki_en": "Marwat",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4700382",
+  "en": "Akazai",
+  "fr": "Akazai",
+  "desc": "Pashtun tribe",
+  "sitelinks": 4,
+  "wiki_en": "Akazai",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4789547",
+  "en": "Arghun Dynasty",
+  "ar": "سلالة أرغون",
+  "fr": "dynastie Arghoun",
+  "desc": "medieval Turco-Mongol dynasty",
+  "sitelinks": 15,
+  "wiki_en": "Arghun dynasty",
+  "kind": [
+   "Q164950",
+   "Q4835091"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q4875096",
+  "en": "Bazai",
+  "desc": "Pashtun tribe",
+  "sitelinks": 1,
+  "wiki_en": "Bazai",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4895847",
+  "en": "Huna people",
+  "ar": "شعب الهونا",
+  "desc": "group of Xionite and/or Hephthalite tribes who, entered India in the 5th or 6th century",
+  "sitelinks": 19,
+  "wiki_en": "Huna people",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4996109",
+  "en": "Buledi",
+  "fr": "Buledi",
+  "desc": "Baluch tribe",
+  "sitelinks": 2,
+  "wiki_en": "Buledi",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5222559",
+  "en": "Dareshak",
+  "desc": "Pakistani Baloch tribe",
+  "sitelinks": 1,
+  "wiki_en": "Dareshak",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5636647",
+  "en": "Habbari dynasty",
+  "ar": "الإمارة الهبارية",
+  "fr": "Dynastie des Hibbârîdes",
+  "desc": "9th century Muslim dynasty in Sindh",
+  "sitelinks": 7,
+  "wiki_en": "Habbari Emirate",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q5659780",
+  "en": "Harni",
+  "fr": "Harni",
+  "desc": "Punjabi tribe",
+  "sitelinks": 1,
+  "wiki_en": "Harni",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5679385",
+  "en": "Hasni",
+  "fr": "Hasni",
+  "desc": "people who live mainly in the Balochistan region",
+  "sitelinks": 0,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6125163",
+  "en": "Jakhro",
+  "fr": "Jakhro",
+  "desc": "Sindhi tribe",
+  "sitelinks": 1,
+  "wiki_en": "Jakhro",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6190736",
+  "en": "Jhabel",
+  "fr": "Jhabel",
+  "desc": "Pakistani tribe",
+  "sitelinks": 1,
+  "wiki_en": "Jhabel",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6312509",
+  "en": "Junejo",
+  "desc": "tribe based in Pakistan and North-Western India",
+  "sitelinks": 1,
+  "wiki_en": "Junejo",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6347292",
+  "en": "Kahut",
+  "fr": "Kahut",
+  "desc": "Tribe in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Kahut",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6354379",
+  "en": "Kalpar",
+  "ar": "كالبار",
+  "fr": "Kalpar",
+  "desc": "Baluch tribe",
+  "sitelinks": 0,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6398974",
+  "en": "Khagga",
+  "fr": "Khagga",
+  "desc": "Tribe in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Khagga",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6667958",
+  "en": "Lohani",
+  "fr": "Lohani",
+  "desc": "Pashtun tribe",
+  "sitelinks": 2,
+  "wiki_en": "Lohani",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6671213",
+  "en": "Abaro",
+  "fr": "Abaro",
+  "desc": "tribe in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6705704",
+  "en": "bazanjo",
+  "fr": "bazanjo",
+  "desc": "Baloch tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6753611",
+  "en": "Dhani",
+  "fr": "Dhani",
+  "desc": "Baloch tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6772793",
+  "en": "Marrar",
+  "fr": "Marrar",
+  "desc": "Tribe in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Marrar",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6809883",
+  "en": "Mehsud",
+  "ar": "محسود",
+  "desc": "Pashtun tribe",
+  "sitelinks": 6,
+  "wiki_en": "Mahsud",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6873072",
+  "en": "Mirdadzai",
+  "desc": "pashtun tribe",
+  "sitelinks": 0,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7079796",
+  "en": "Ogahi",
+  "fr": "Ogahi",
+  "desc": "Tribe in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Ogahi",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7399657",
+  "en": "Sahiti",
+  "fr": "Sahiti",
+  "desc": "Tribe in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Sahiti (Lohana)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7959941",
+  "en": "Waiha",
+  "fr": "Waiha",
+  "desc": "Rajput tribe",
+  "sitelinks": 1,
+  "wiki_en": "Waiha",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13138937",
+  "desc": "tribe in Punjab",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13139195",
+  "en": "Deol",
+  "fr": "Deol",
+  "desc": "clan of Jatts",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q21076338",
+  "sitelinks": 1,
+  "kind": [
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q28223512",
+  "en": "Isakhel",
+  "desc": "ethnic group",
+  "sitelinks": 2,
+  "wiki_en": "Isa Khel (sub-tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q55634867",
+  "en": "Tehsil Municipal Administration",
+  "desc": "type of administrative organization in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q1307214"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q104840776",
+  "en": "Burfat",
+  "desc": "tribe in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Burfat",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q110608382",
+  "en": "Langah Sultanate",
+  "ar": "سلطنة لنكاه",
+  "desc": "sultanate in Punjab, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Langah Sultanate",
+  "kind": [
+   "Q12759805"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q124038610",
+  "en": "Khayro zehi",
+  "desc": "tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q125565157",
+  "en": "Sindh Sultanate",
+  "desc": "medieval Kingdom of Sindh (1351–1593)",
+  "sitelinks": 1,
+  "kind": [
+   "Q12759805"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q127512705",
+  "en": "Tanai",
+  "desc": "Pashtun tribe in Asia",
+  "sitelinks": 1,
+  "wiki_en": "Tanai",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q127977028",
+  "en": "Wadhela",
+  "desc": "tribe in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Wadhela (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q136456693",
+  "en": "Sangur",
+  "desc": "tribe of the Jadgal people that is scattered from the Iranian Makran to Lasbela in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Sangur",
+  "kind": [
+   "Q41710",
+   "Q4430245",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q142293426",
+  "en": "Walyani tribe",
+  "desc": "historic tribe across Rajasthan, South-Central Punjab, and Sindh",
+  "sitelinks": 0,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q294861",
+  "en": "Mian Family of Baghbanpura",
+  "fr": "famille Mian",
+  "desc": "prominent family of the Mughal Empire, British India, then Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Mian family of Baghbanpura",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q7423770",
+  "en": "Sardars of Vahali",
+  "sitelinks": 1,
+  "wiki_en": "Sardars of Vahali",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q55648014",
+  "en": "Khan squash family",
+  "desc": "family",
+  "sitelinks": 1,
+  "wiki_en": "Khan squash family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q139624730",
+  "en": "Bugvi family",
+  "desc": "Pakistani Punjabi scholarly family from Bhera",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ }
+]
