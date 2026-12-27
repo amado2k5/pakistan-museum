@@ -1,0 +1,13 @@
+# HDX datasets for Pakistan (26 Dec 2026): "<dataset name> <folder or path> [formats or -] [file-name regex]".
+# Found and read by the research of 26 Dec 2026 (sources-raw/research-B.json). hdx.py accepts open licences only.
+# Outlines: every outline of Kashmir is one source's drawing, shown with its source and date, never a ruling.
+cod-ab-pak places/hdx/cod-ab-pak geojson,xlsx
+hotosm_pak_populated_places places/hdx/hotosm-populated-places geojson,html
+hotosm_pak_cultural_places places/hdx/hotosm-cultural-places geojson,html
+hotosm_pak_railways places/hdx/hotosm-railways geojson,html
+pakistan-languages datasets/hdx/clear-pakistan-languages
+pakistan-settlement-catchment-areas places/hdx/settlement-catchment-areas
+pakistan-subnational-population-and-housing-data-tables modern/population/us-census-pak
+hydroatlas-pak land/hydroatlas-pak geopackage,pdf
+eos-rs-pakistan-floods-aug-2022 modern/disasters/eos-floods-2022
+# Listed only: cod-ps-pak ("humanitarian use only")

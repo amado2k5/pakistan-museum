@@ -1,0 +1,531 @@
+{
+ "country": "pakistan",
+ "note": "Settings for the Pakistan harvest (26 December 2026). Scope (founder, 26 Dec 2026): today's borders in every era, from the Soanian stone tools and Mehrgarh, through the Indus cities, Gandhara, the coming of Islam to Sindh, Multan, the sultanates of Sindh and Lahore under the Mughals, the Sikh Empire, the princely states and British rule, to today; with the areas Pakistan administers. Painful modern history (1947, 1971, Kashmir, Balochistan) as labelled perspectives from UN, academic and official sources, each community's view labelled, no verdict, under the hard block (listed organisations never named). Kashmir is always disputed, described by who administers what. English prose first.",
+ "wikidata": {
+  "country": "Q843",
+  "civilisations": [
+   "Q42534",
+   "Q213651",
+   "Q215643",
+   "Q240123",
+   "Q4955540",
+   "Q83572",
+   "Q5636647",
+   "Q110442854",
+   "Q3042057",
+   "Q4789547",
+   "Q2910509",
+   "Q110608382",
+   "Q6352367",
+   "Q19569014",
+   "Q2841472",
+   "Q3246273",
+   "Q125565157",
+   "Q7522091",
+   "Q16880532"
+  ],
+  "extra_areas": [
+   "Q200130",
+   "Q200697"
+  ],
+  "religions": [],
+  "states_query": "states (subclass of Q3024240 historical country) whose capital lies in Q843",
+  "states_exclude": [
+   "Q33296",
+   "Q229411",
+   "Q18608788"
+  ],
+  "positions": [
+   "Q735575",
+   "Q473984",
+   "Q2462163",
+   "Q1837955",
+   "Q3694864",
+   "Q3695530",
+   "Q5096852",
+   "Q3695002",
+   "Q3695540"
+  ],
+  "subjects": [
+   "Q129053",
+   "Q371394",
+   "Q242148",
+   "Q5725",
+   "Q185562",
+   "Q156093",
+   "Q2995537",
+   "Q2625916",
+   "Q1017084",
+   "Q1008014",
+   "Q1161266",
+   "Q58635",
+   "Q33997",
+   "Q33902",
+   "Q33049",
+   "Q33202",
+   "Q216286",
+   "Q1353320",
+   "Q938216",
+   "Q33416",
+   "Q382273",
+   "Q32991",
+   "Q2733487",
+   "Q1396312",
+   "Q3351571",
+   "Q11739",
+   "Q27212",
+   "Q155043",
+   "Q330872",
+   "Q613720",
+   "Q155188",
+   "Q512410",
+   "Q7847180",
+   "Q104218192",
+   "Q5469"
+  ],
+  "place_name": "Pakistan"
+ },
+ "pleiades_bbox": [
+  60.8,
+  23.5,
+  77.9,
+  37.2
+ ],
+ "gazetteer": {
+  "wikidata_country": "Q843",
+  "note": "GeoNames' dump host is closed by robots.txt; OpenStreetMap names come from the world file cut on this drive. No boundary is a ruling: every outline of Kashmir carries its source and date.",
+  "local_lang": "ur",
+  "osm": "~/.cache/gaz/pk-places.osm.pbf",
+  "osm_outline": "~/.cache/gaz/pk-border.geojson",
+  "osm_note": "place=* nodes of osm/extracts/pakistan.osm.pbf inside relation 307573 (Pakistan as OpenStreetMap drew it on 21 December 2026, with the lands it administers in Kashmir): one source, one date, no ruling. The two files are made with osmium tags-filter and getid."
+ },
+ "position_states": {
+  "Q735575": "Q843",
+  "Q473984": "Q843",
+  "Q2462163": "Q2006542",
+  "Q1837955": "Q843",
+  "Q3694864": "Q843",
+  "Q3695530": "Q843",
+  "Q5096852": "Q843",
+  "Q3695002": "Q843",
+  "Q3695540": "Q843"
+ },
+ "land": {
+  "note": "states: their citizens, works and participants count as the land's; also_states: kept in the state list only (empires whose centre lay elsewhere, East Pakistan told as history up to 1971, British India); not_land_countries: neighbours inside the box.",
+  "states": [
+   "Q843",
+   "Q2006542",
+   "Q2342822",
+   "Q200130",
+   "Q200697",
+   "Q42534",
+   "Q213651",
+   "Q112980583",
+   "Q215643",
+   "Q240123",
+   "Q1255614",
+   "Q4955540",
+   "Q5636647",
+   "Q110442854",
+   "Q3042057",
+   "Q27260",
+   "Q125565157",
+   "Q4789547",
+   "Q2910509",
+   "Q110608382",
+   "Q6352367",
+   "Q19569014",
+   "Q139948",
+   "Q800236",
+   "Q3249587",
+   "Q3246260",
+   "Q11317232",
+   "Q14957246",
+   "Q372426",
+   "Q3243592",
+   "Q2841472",
+   "Q3246273",
+   "Q28172756",
+   "Q2989491",
+   "Q1806438",
+   "Q2989469",
+   "Q83572",
+   "Q7522091",
+   "Q16880532",
+   "Q110442770"
+  ],
+  "also_states": [
+   "Q842931",
+   "Q2629708",
+   "Q2571484",
+   "Q129286",
+   "Q33296",
+   "Q467627",
+   "Q229411",
+   "Q249578",
+   "Q18608788",
+   "Q199443",
+   "Q373650",
+   "Q11709",
+   "Q18127487",
+   "Q389688",
+   "Q62943",
+   "Q25979",
+   "Q26996",
+   "Q21050766",
+   "Q8575586",
+   "Q45310",
+   "Q11057724"
+  ],
+  "not_land_countries": [
+   "Q668",
+   "Q889",
+   "Q794",
+   "Q148",
+   "Q863",
+   "Q902"
+  ],
+  "bbox": [
+   60.8,
+   23.5,
+   77.9,
+   37.2
+  ],
+  "drop": [
+   "Q19805959",
+   "Q402145",
+   "Q914031",
+   "Q902"
+  ],
+  "also_items": [
+   "Q5066072",
+   "Q5673407",
+   "Q108319384",
+   "Q6814654",
+   "Q25550025",
+   "Q657968", "Q116298669"
+  ]
+ },
+ "museum_filters": {
+  "met_search": [
+   {
+    "q": "Pakistan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Gandhara",
+    "hasImages": "true"
+   },
+   {
+    "q": "Indus Valley",
+    "hasImages": "true"
+   },
+   {
+    "q": "Harappa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mohenjo-daro",
+    "hasImages": "true"
+   },
+   {
+    "q": "Lahore",
+    "hasImages": "true"
+   },
+   {
+    "q": "Peshawar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Swat",
+    "hasImages": "true"
+   },
+   {
+    "q": "Taxila",
+    "hasImages": "true"
+   },
+   {
+    "q": "Multan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sindh",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sind",
+    "hasImages": "true"
+   },
+   {
+    "q": "Thatta",
+    "hasImages": "true"
+   },
+   {
+    "q": "Karachi",
+    "hasImages": "true"
+   },
+   {
+    "q": "Chitral",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hunza",
+    "hasImages": "true"
+   },
+   {
+    "q": "Gilgit",
+    "hasImages": "true"
+   },
+   {
+    "q": "Quetta",
+    "hasImages": "true"
+   },
+   {
+    "q": "Baluchistan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Baluch",
+    "hasImages": "true"
+   },
+   {
+    "q": "Punjab",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ranjit Singh",
+    "hasImages": "true"
+   },
+   {
+    "q": "Khyber",
+    "hasImages": "true"
+   },
+   {
+    "q": "Sialkot",
+    "hasImages": "true"
+   },
+   {
+    "q": "Rawalpindi",
+    "hasImages": "true"
+   },
+   {
+    "q": "Pathan",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Pakistan",
+    "q": "*"
+   },
+   {
+    "geoLocation": "Gandhara",
+    "q": "*"
+   },
+   {
+    "geoLocation": "Lahore",
+    "q": "*"
+   },
+   {
+    "geoLocation": "Punjab",
+    "q": "*"
+   },
+   {
+    "geoLocation": "Swat Valley",
+    "q": "*"
+   }
+  ],
+  "cleveland_search": [
+   "Pakistan",
+   "Gandhara",
+   "Gandharan",
+   "Indus Valley",
+   "Harappa",
+   "Mohenjo-daro",
+   "Lahore",
+   "Peshawar",
+   "Swat",
+   "Taxila",
+   "Multan",
+   "Sindh",
+   "Sind",
+   "Thatta",
+   "Karachi",
+   "Chitral",
+   "Hunza",
+   "Quetta",
+   "Baluchistan",
+   "Baluch",
+   "Punjab",
+   "Sikh",
+   "Ranjit Singh",
+   "Pashtun",
+   "Kashmir",
+   "phulkari",
+   "ajrak"
+  ],
+  "culture_words": [
+   "pakistan",
+   "gandhar",
+   "gandahar",
+   "punjab",
+   "panjab",
+   "sindh",
+   "scinde",
+   "baluch",
+   "baloch",
+   "beluch",
+   "kashmir",
+   "lahore",
+   "peshawar",
+   "swat",
+   "taxila",
+   "sirkap",
+   "multan",
+   "mooltan",
+   "thatta",
+   "karachi",
+   "hyderabad",
+   "chitral",
+   "hunza",
+   "gilgit",
+   "baltistan",
+   "skardu",
+   "quetta",
+   "kalat",
+   "zhob",
+   "mehrgarh",
+   "harapp",
+   "mohenjo",
+   "chanhu",
+   "indus valley",
+   "indus region",
+   "indus civili",
+   "kot-diji",
+   "kot diji",
+   "amri",
+   "kulli",
+   "pathan",
+   "pashtun",
+   "pushtun",
+   "afridi",
+   "kalash",
+   "sialkot",
+   "rawalpindi",
+   "chiniot",
+   "khyber",
+   "waziristan",
+   "northwest frontier",
+   "north-west frontier",
+   "kushan",
+   "mughal",
+   "indo-greek",
+   "indo-scythian",
+   "indo-parthian"
+  ],
+  "text_words": [
+   "pakistan\\w*",
+   "gandh[aā]r\\w*",
+   "punjab\\w*",
+   "panjab\\w*",
+   "sindh\\w*",
+   "sind",
+   "scinde",
+   "bal[uo]u?ch\\w*",
+   "beluch\\w*",
+   "kashmir\\w*",
+   "lahore\\w*",
+   "peshawa?u?r",
+   "swat",
+   "taxila",
+   "sirkap",
+   "mult[aā]n\\w*",
+   "mooltan",
+   "thatta",
+   "tatta",
+   "karachi",
+   "kurrachee",
+   "hyderabad",
+   "chitral\\w*",
+   "hunza\\w*",
+   "gilgit\\w*",
+   "baltistan",
+   "skardu",
+   "quetta",
+   "kalat",
+   "khelat",
+   "zhob",
+   "mehrgarh",
+   "harapp\\w*",
+   "mohenjo\\w*",
+   "chanhu\\w*",
+   "indus",
+   "kot[- ]diji\\w*",
+   "amri",
+   "kulli",
+   "pathans?",
+   "pashtuns?",
+   "pushtuns?",
+   "pakhtuns?",
+   "afridis?",
+   "waziri\\w*",
+   "kalash\\w*",
+   "sialkot",
+   "rawalpindi",
+   "chiniot",
+   "khyber",
+   "north-?\\s?west(?:ern)?[- ]frontier",
+   "bahawalpur",
+   "faisalabad",
+   "lyallpur",
+   "sukkur",
+   "khairpur",
+   "larkana",
+   "gwadar",
+   "las bela",
+   "makran",
+   "karakoram",
+   "k2",
+   "nanga parbat",
+   "muzaffarabad",
+   "ranjit singh",
+   "jinnah",
+   "iqbal",
+   "islamabad",
+   "murree",
+   "khewra",
+   "mansehra",
+   "abbottabad",
+   "bannu",
+   "kohat",
+   "mardan",
+   "charsadda"
+  ],
+  "wellcome_queries": [
+   "pakistan",
+   "lahore",
+   "karachi",
+   "peshawar",
+   "punjab",
+   "sind",
+   "sindh",
+   "baluchistan",
+   "quetta",
+   "kashmir",
+   "gilgit",
+   "chitral",
+   "khyber",
+   "north-west frontier",
+   "gandhara",
+   "taxila",
+   "multan",
+   "rawalpindi",
+   "sialkot",
+   "swat",
+   "hyderabad sind",
+   "pathan",
+   "indus",
+   "murree",
+   "ranjit singh"
+  ],
+  "note_open_museums": "26 Dec 2026, Pakistan museums helper, in the shape of indonesia.json: 31 Met searches (v1.1; plus the ids found offline in Egypt's CC0 copy of MetObjects.csv, pakistan-museums.json met_ids_files), 27 Cleveland terms, 25 Wellcome terms, the Walters and Penn word sieves (culture_words) and the Smithsonian sieve (text_words). Phulkari and ajrak are search words only. Every record must then pass pakistan-match.json."
+ }
+}

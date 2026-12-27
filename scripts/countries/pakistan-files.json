@@ -1,0 +1,93 @@
+[
+ [
+  "geoboundaries",
+  "PAK-ADM1",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM1/geoBoundaries-PAK-ADM1.geojson",
+  "places/admin-divisions/geoBoundaries-PAK-ADM1.geojson",
+  "Public domain (geoBoundaries metadata, boundaryLicense)"
+ ],
+ [
+  "geoboundaries",
+  "PAK-ADM2",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM2/geoBoundaries-PAK-ADM2.geojson",
+  "places/admin-divisions/geoBoundaries-PAK-ADM2.geojson",
+  "Public domain (geoBoundaries metadata, boundaryLicense); source given as Wikipedia: districts made after 2019 are missing"
+ ],
+ [
+  "geoboundaries",
+  "PAK-ADM3",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM3/geoBoundaries-PAK-ADM3.geojson",
+  "places/admin-divisions/geoBoundaries-PAK-ADM3.geojson",
+  "Open Data Commons Open Database License 1.0 (geoBoundaries metadata, boundaryLicense); share-alike"
+ ],
+ [
+  "archive-org",
+  "QasimiyaMss/07",
+  "https://archive.org/download/QasimiyaMss/07.pdf",
+  "texts/manuscripts/qasimiyya/07.pdf",
+  "Public Domain Mark 1.0 is the uploader's claim, not checked: read and cite only until the founder decides"
+ ],
+ [
+  "archive-org",
+  "QasimiyaMss/13",
+  "https://archive.org/download/QasimiyaMss/13.pdf",
+  "texts/manuscripts/qasimiyya/13.pdf",
+  "Public Domain Mark 1.0 is the uploader's claim, not checked: read and cite only until the founder decides"
+ ],
+ [
+  "archive-org",
+  "QasimiyaMss/18",
+  "https://archive.org/download/QasimiyaMss/18.pdf",
+  "texts/manuscripts/qasimiyya/18.pdf",
+  "Public Domain Mark 1.0 is the uploader's claim, not checked: read and cite only until the founder decides"
+ ],
+ [
+  "legislation.gov.uk",
+  "Geo6/10-11/30",
+  "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/pdfs/ukpga_19470030_en.pdf",
+  "modern/law/indian-independence-act-1947.pdf",
+  "Open Government Licence v3.0"
+ ],
+ [
+  "na.gov.pk",
+  "1549886415_632",
+  "https://na.gov.pk/uploads/documents/1549886415_632.pdf",
+  "modern/law/constitution-of-pakistan-na.pdf",
+  "Official law text; the site says all rights reserved: read and cite only"
+ ],
+ [
+  "ielrc.org",
+  "e6004",
+  "https://www.ielrc.org/content/e6004.pdf",
+  "modern/treaties/indus-waters-treaty-1960-ielrc.pdf",
+  "Treaty text; the site's licence was not seen: read and cite only"
+ ],
+ [
+  "internationalwaterlaw.org",
+  "IndusWatersTreaty1960",
+  "https://www.internationalwaterlaw.org/documents/regionaldocs/IndusWatersTreaty1960.pdf",
+  "modern/treaties/indus-waters-treaty-1960-iwl.pdf",
+  "Treaty text; the site's licence was not seen: read and cite only"
+ ],
+ [
+  "icj.org",
+  "events-east-pakistan-1971",
+  "https://www.icj.org/wp-content/uploads/1972/06/Bangladesh-events-East-Pakistan-1971-thematic-report-1972-eng.pdf",
+  "modern/1971/icj-events-in-east-pakistan-1971.pdf",
+  "All rights reserved (International Commission of Jurists): read and cite only"
+ ],
+ [
+  "ut-austin-pcl",
+  "kashmir_disputed_2003",
+  "https://maps.lib.utexas.edu/maps/middle_east_and_asia/kashmir_disputed_2003.jpg",
+  "maps/kashmir/kashmir_disputed_2003.jpg",
+  "Public domain (US government work)"
+ ],
+ [
+  "gov.uk",
+  "pakistan-toponymic-factfile",
+  "https://assets.publishing.service.gov.uk/media/650bf4cb27d43b0014375a60/Pakistan_Toponymic_Factfile.pdf",
+  "places/names/pakistan-toponymic-factfile.pdf",
+  "Open Government Licence v3.0"
+ ]
+]
