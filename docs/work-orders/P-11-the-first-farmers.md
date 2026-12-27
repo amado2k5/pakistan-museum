@@ -29,7 +29,7 @@ The page “The first farmers” at `/age/the-first-farmers/` tells this age in 
 ## Steps
 
 1. Branch `wo/P-11-the-first-farmers` from `main`. List the records of the age by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
-2. **The seal:** an ear of barley: one stem and three pairs of grains. One path of plain lines, in `seals` of `site/data/seals.json` under `the-first-farmers`.
+2. **The seal is there** (order P-01 drew it: an ear of barley: one stem and three pairs of grains): keep it, or improve it. One path of plain lines, in `seals` of `site/data/seals.json` under `the-first-farmers`.
 3. **The text of the age,** as “An age”, step 3, says. It must tell, each with a source: barley, wheat, cattle and goats at Mehrgarh; mud-brick houses and stores; the first pots, with the time before them; the small clay figures; the towns with walls at Rehman Dheri and Kot Diji; how the graves of Mehrgarh are told: in words alone.
 4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Mehrgarh Q242148, Kili Ghul Mohammad Q107547379, Amri Q477620, Kot Diji Q1017084, Rehman Dheri Q4393874, Nausharo Q2039702. Nal (Sohr Damb) where P-02 made it. A place, a state, a monument or a work without a record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several. Persons and events without a record are one number in the pull request, and no more (“Nobody can read here who was left out” of this folder's README).
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.

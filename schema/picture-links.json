@@ -1,0 +1,12 @@
+{
+ "about": "The pictures of this museum that are set by hand: what is not to be used, what leads a page, what is added, and the records that have none, each with its reason.",
+ "not": [],
+ "lead": [],
+ "add": [],
+ "none": [
+  {
+   "id": "monument/lahore-fort",
+   "why": "No picture is imported yet; order P-06 brings the pictures."
+  }
+ ]
+}

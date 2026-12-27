@@ -29,7 +29,7 @@ The page “After the cities” at `/age/after-the-cities/` tells this age in th
 ## Steps
 
 1. Branch `wo/P-13-after-the-cities` from `main`. List the records of the age by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
-2. **The seal:** a plain jar with two bands. One path of plain lines, in `seals` of `site/data/seals.json` under `after-the-cities`.
+2. **The seal is there** (order P-01 drew it: a plain jar with two bands): keep it, or improve it. One path of plain lines, in `seals` of `site/data/seals.json` under `after-the-cities`.
 3. **The text of the age,** as “An age”, step 3, says. It must tell, each with a source: what went on after the cities: villages, new crops, the horse and iron at Pirak; the graves of Swat, in words; the rivers that the Rigveda names, as the text's own geography; Gandhara and Taxila as first known names; the grammarian Panini, with what is and what is not known of where he lived.
 4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Pirak Q4363252, Jhukar Q52084093, Gandhara (the early kingdom) Q112980583, Pushkalavati Q625407, Panini Q189725, the Rigvedic rivers Q3478959. Cemetery H is a part of Harappa's page. A place, a state, a monument or a work without a record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several. Persons and events without a record are one number in the pull request, and no more (“Nobody can read here who was left out” of this folder's README).
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.

@@ -200,3 +200,21 @@ belong to islam.museum, and the page says that the money serves the whole family
 `site/templates/tools.ts` and out of `content/en/pages/`, and `site/static/emblem.svg` out of the site; draw the older
 icons again from the commit before this one. Both addresses then need a row in the redirect table, because they were
 published.
+
+## D17 · The base lists (order P-01)
+
+The fifteen ages with their years stand in `schema/periods.json`, the fifteen holders in `schema/holders.json`, and the
+sources in `schema/sources.json`; the step `base` of the import makes their records. Each year has the note of the
+source that gives it. The cut into ages is the museum's own.
+
+- The limits before 711 print with “c.”: they are conventions of archaeology and of coins. 1001 to 1026 and 1843 to 1849
+  lie in two ages; a year alone goes to the shorter one.
+- The museum has one id for one source: `source/cleveland-museum-of-art` is now `source/cleveland`
+  (`schema/former.json` leads the old address to the new one).
+- `schema/caution.json` leaves nobody out by a word: its three patterns match nothing.
+- A community without a page ends its row with “Its page is not written yet.” (`rowItem`, `site/templates/parts.ts`).
+- Lahore Fort alone has the first rank among monuments (`schema/first-rank.json`); it has no picture yet, and
+  `schema/picture-links.json` says why.
+
+**To reverse.** The lists are data: change the row and run the import again. A published address keeps its row in
+`schema/former.json`.

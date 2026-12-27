@@ -173,6 +173,30 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - Verse is set as verse: each half-line on its own line, centred on the gap between the halves.
 - No text is rotated.
 
+### The sign of each age
+
+The signs stand in `site/data/seals.json`: lines of 1.25 units on a square of 24, on the tile of the accent colour. Each is a drawing of the museum,
+copied from no object, and differs from the others in outline alone. The third column says what a sign recalls; no source was opened for it here, and the
+order of the age checks it with the sources of its text.
+
+| Age | What it shows | What it recalls |
+|---|---|---|
+| `the-first-people` | a struck stone, a drop with three facets | the stone tools of the first age; no tool of a collection is copied |
+| `the-first-farmers` | an ear of barley: a stem and three pairs of grains | the barley that the farmers of Mehrgarh grew |
+| `the-indus-cities` | six blocks between two streets one way and one the other | the street plan of cities such as Mohenjo-daro; no sign and no animal of a seal of theirs |
+| `after-the-cities` | a plain jar with two bands | the pottery of the villages of that age; no vessel is copied |
+| `persian-provinces-and-alexander` | a column on two steps with a plain capital | the columns of Persian and Greek building; no column found in this land is claimed |
+| `mauryas-indo-greeks-scythians-and-parthians` | a standing rock with three strokes that are no letters | the rocks with the edicts of Ashoka, as at Shahbaz Garhi and Mansehra |
+| `the-kushans-and-gandhara` | a stupa: a square base, a half circle, a mast and its parasol | the stupas of Gandhara, as a building |
+| `huns-shahis-and-the-kings-of-sindh` | a tower in five steps on a terrace | the stepped towers of the temples of the Shahi age |
+| `arab-sindh-and-multan` | the plan of a square court with two rows of pillars and its entrance | the plan of a congregational mosque with a court, as excavated at Banbhore |
+| `ghaznavids-and-ghurids` | an eight-pointed star of two squares | a star of brick and tile ornament |
+| `the-sultanates` | a dome on an eight-sided drum with sloping walls | the eight-sided tombs of Multan |
+| `the-mughals-and-the-rulers-of-sindh` | the plan of a garden in four parts | the gardens of the Mughal age (drawn with the thin slice) |
+| `durranis-sikhs-and-the-khans-of-kalat` | a gate between two round towers | the gates of the forts of that age; no fort is copied |
+| `british-rule` | a railway bridge: a deck, three piers and one row of triangles | the girder bridges of the railways, as over the Indus at Attock |
+| `pakistan` | seven equal squares in a square | the seven lands: none in the middle and none larger |
+
 - Corners: controls 0 px, panels 0 px, figures 0 px.
 - Space is counted in steps of 4 px: 4, 8, 12, 16, 24, 32, 48, 64, 96.
 - Texture: a double rule around the text block: 1 px, a 3 px gap, 1 px. Textures are drawn in CSS or SVG by the
