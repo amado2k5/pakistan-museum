@@ -1,0 +1,189 @@
+{
+ "note": "The Pakistan test for the open-museum harvest (scripts/openmuseum.py country_match), written 26 December 2026 by the Pakistan museums helper from indonesia-match.json. Scope: today's Pakistan with Azad Kashmir and Gilgit-Baltistan as administered areas, every era. Tiers: place (the country, West Pakistan, its provinces' cities, sites, valleys, forts and rulers; an object labelled India but made in one of these places counts); culture and region (Gandhara, Sindh, Baluchistan/Baluch, Pashtun/Pathan, Mughal, Harappan and Indus, Punjab, Kashmir, British India, North-West India, Makran, Karakoram, Indus River: shared with India, Afghanistan, Iran and Bangladesh, so they stand only when a Pakistani place is named or no foreign place is); depicts (a Pakistani place or ruler in the title); title-culture (a shared word in the title only; withdrawn when the maker or place is elsewhere). 'India' beside Gandhara, Sindh or Baluchistan is the old label and is not read as a foreign place; beside Punjab, Kashmir, Mughal or Harappan it is. Foreign places (foreign_country, foreign_place) are read in the culture field and the title too, because Cleveland, the Met and the Walters write the place there. A bare 'Pakistan' beside a named Afghan site (Hadda, Bamiyan, Begram...) is withdrawn (country_word, voided_by). Srinagar, Jammu and Ladakh are not in scope. Kushan, Indo-Greek, Ghaznavid and the like with no place at all are withdrawn. Mughal, Kushan and the like with no place in the fields ask the holder's description (ask_text): a Pakistani place there keeps the record, a foreign one withdraws it. False friends scrubbed first: Lahore in Virginia, the ship Quetta, SWAT teams and fly swats, Attock Oil and the like, Sahiwal cattle, Shah-i Mardan, Kalat Sherqat and Kalat-i Nadiri, East Pakistan and the cities of today's Bangladesh; Jhelum beside Srinagar, Islamabad beside Anantnag, Ranjit Singh of Bharatpur. Hyderabad counts only with Sindh; Dir, Swat, Uch, Nal, Amri, Attock, Kasur only as place names in their own case; Bela, Hala, Kot alone never. Withdrawn records are listed with their reason in withdrawn-not-pakistan.jsonl for a later reading.",
+ "strong": [
+  [
+   "\\bpakistan\\w*|پاکستان|باكستان|پاکستانی",
+   "i"
+  ],
+  [
+   "\\b(?:lahore\\w*|lahori|lahaur|l[aā]hawr|rawal ?pindi|rawulpindi|multan(?:i|is)?|mooltan|m[uū]lt[aā]n|faisalabad|lyallpur|sialkot\\w*|sealkote|gujranwala|goojranwala|gujrat[\\s,|(/]+(?:punjab|pakistan)|bahawalpur|bahawulpore|bhawalpur|sargodha|shahpur district|jhelum|jhang|chiniot\\w*|sheikhupura|hiran minar|nankana sahib|kartarpur corridor|dera ghazi khan|dera gazi khan|dera ismail khan|derajat|mianwali|murree|khewra|katas ?raj|ketas|kallar kahar|chakwal|hasan ?abdal|manikyala|manikiala|rohtas fort|taxila|takshashila|takṣaśilā|bhir mound|sirkap|sirsukh|jaulian|jaulia[nñ]|mohra moradu|dharmarajika|kalawan, |jandial|harappa|harapa|jalilpur|ganweriwala|cholistan|derawar|uch[cC]?h? sharif|soan(?:ian)?(?: valley| culture| river)?|sahiwal|montgomery[\\s,|(/]+(?:district[\\s,|(/]+)?(?:punjab|west pakistan|india)|muzaffargarh|wazirabad[\\s,|(/]+punjab|islamabad|badshahi|wazir khan|shalimar gardens?[\\s,|(/]+lahore)\\b|لاہور|لاهور|ملتان|سیالکوٹ|راولپنڈی",
+   "i"
+  ],
+  [
+   "\\b(?:karachi|kurrachee|kurachee|karatschi|thatta|thattha|tatta(?=[\\s,|(/]+(?:sind|sindh|india|pakistan))|hyderabad[\\s,|(/]*(?:in )?(?:sindh?|scinde|west pakistan)|(?:sindh?|scinde)[\\s,|(/:]+hyderabad|larkana|sukkur|sukkar|rohri|khairpur|kot[- ]?diji|shikarpur[\\s,|(/]+sindh?|jacobabad|sehwan(?: sharif)?|bh?ambh?ore|banbh?ore|bhanbh?ore|debal[\\s,|(/]+sindh?|brahmanabad|mansur[ae]h?[\\s,|(/]+sindh?|tharparkar|umarkot|umerkot|makli|ranikot|lake manchar|manchhar|nagar ?parkar|nasarpur|mirpur ?khas|kahu[- ]?jo[- ]?daro|talpurs?|kalhoras?|mo[eh]+n?[- ]?jo[- ]?dh?aro|moenjodaro|mohenjodaro|mohenjo|chanhu[- ]?dh?aro|chanhudaro|jhukar|lakhan-?jo-?daro|ghazi shah|balakot)\\b|کراچی|سندھ|موہن",
+   "i"
+  ],
+  [
+   "\\b(?:peshawar|peshawur|peschawar|pishawar|peshaw[aā]r|swat (?:valley|district|river|state|kohistan|relief|region|area|museum)|vale of swat|buner|chitral(?:i|is)?|mardan|charsadd?a|pushkalavati|shahbaz[- ]?garhi|sahri[- ]?bahlol|sahr-i-bahlol|sari bahlol|takh?t[- ]i[- ]bah[iy]|takht-e-bahi|takht-i-bhai|jamal ?garhi|jamalgarhi|butkara|udegram|barikot|bir-?kot[- ]?ghwandai|saidu(?: sharif)?|mingora|loriyan(?:[- ]?tangai)?|lori[aā]n[- ]?tangai|ranigat|thareli|mekha[- ]?sanda|shah-?ji-?ki-?dheri|panr|shnaisha|aligrama|gogdara|ghaligai|timargarha|timargara|balambat|bajaur|malakand|kohat|bannu|kurram(?: valley| agency)?|waziristan|tochi valley|mohmand agency|orakzai agency|khyber|khaibar(?: pass)?|landi ?kotal|jamrud|ali masjid|parachinar|abb?ott?abad|mansehra|hazara (?:district|division)|north[- ]?west(?:ern)?[- ]?frontier[\\s,|(]+(?:provinces?|providence|prov|tribal|tribes|agenc\\w+|districts?|of (?:british )?(?:india|pakistan)|india|pakistan|peshawar|1[89]\\d\\d)|n\\.?w\\.?f\\.?p\\.?|kalash (?:people|valleys?|kafirs?|wom[ae]n|tribe|culture)|kalasha (?:people|valleys?|wom[ae]n)|bumburet|gandhara grave|zarif karuna|nowshera[\\s,|(/]+(?:peshawar|pakistan|north)|rehman dheri|rahman dheri|sheri khan tarakai|gomal(?: valley| plain)?)\\b|پشاور|سوات",
+   "i"
+  ],
+  [
+   "\\bSwat\\b(?=\\s*[,?;|)(]|\\s*$)|\\bDir\\b(?=\\s*(?:District|State|Kohistan|Valley|Museum|, (?:Pakistan|North|Khyber|Gandh)))|\\b(?:Upper|Lower) Dir\\b",
+   ""
+  ],
+  [
+   "\\b(?:quetta|kal[aā]t(?!-|[ -](?:i|el|es|al|ed|er|sim\\w*|sher\\w*|jarmo|ben|beni|bani|ghilz\\w*|nadir\\w*)\\b)(?=\\s*[,?;|)(]|\\s*$| state| khanate| district| division)|khan(?:ate)? of (?:kal[aā]t|khelat|kelat)|khelat|mehrgarh|nausharo|pirak|gwadar|las ?bela|zhob|loralai|periano ghundai|rana ghundai|damb sadaat|kili gul muhammad|kile gul mohammad|kechi beg|togau|sohr damb|nindowari|kulli(?: culture| ware| damb|-mehi)|miri qalat|shahi[- ]tump|sutkagen[- ]?dor|sotka[- ]?koh|hingol|hinglaj|chagai|bolan pass|khuzdar|pishin|jhalawan|sarawan(?=[\\s,|(/]+(?:baluch|baloch|pakistan)))\\b|کوئٹہ|بلوچستان",
+   "i"
+  ],
+  [
+   "\\b(?:gilgit\\w*|baltistan|balti(?=[\\s,|(/]+(?:people|baltistan|pakistan))|skardu|hunza\\w*|baltit|altit|baltoro|hispar|nanga parbat|godwin[- ]austen|karakoram highway|chilas|shigar|khaplu|astor valley|naltar|yasin valley|shatial|muzaffarabad|azad (?:jammu (?:and|&) )?kashmir|rawalakot|neelum valley|sharada peeth)\\b|گلگت|بلتستان",
+   "i"
+  ],
+  [
+   "\\b(?:mah?ara[jd]ah? ranjit singh|mah?ara[jd]ah? runjee?t sing\\w*|runjee?t singh?|(?:sikh|lahore) durbar|lahore darbar|mah?ara[jd]ah? (?:sher|kharak|kharrack|duleep|dalip|dhuleep) singh|duleep singh|muhammad ali jinnah|mohammed ali jinnah|quaid-?[ie]-?azam|(?:allama|muhammad|mohammad) iqbal|liaquat ali khan|(?:benazir|zulfikar ali) bhutto|fatima jinnah|faiz ahmad faiz|faiz ahmed faiz|bulleh shah|baba bulh?e shah|waris shah|shah abdul latif(?: bhittai)?|shah jo risalo|lal shahbaz qalandar|data ganj bakhsh|data darbar)\\b",
+   "i"
+  ]
+ ],
+ "place_only": [
+  [
+   "(?!x)x",
+   "i"
+  ]
+ ],
+ "place_exact": [],
+ "place_exact_case": [
+  "Swat",
+  "Dir",
+  "Uch",
+  "Uchh",
+  "Ucch",
+  "Kasur",
+  "Okara",
+  "Attock",
+  "Amri",
+  "Nal",
+  "Kulli",
+  "Mehi",
+  "Sibi",
+  "Bhera",
+  "Jamrud",
+  "Kalash",
+  "Kalasha",
+  "Kalat",
+  "Kelat",
+  "Khushab",
+  "Yasin",
+  "Punial",
+  "Vehari",
+  "Khanewal",
+  "Thano Bula Khan",
+  "Dadu",
+  "Badin",
+  "Sanghar",
+  "Thar Parkar",
+  "Tando Allahyar",
+  "Tando Muhammad Khan",
+  "Kharan",
+  "Turbat",
+  "Panjgur",
+  "Mastung",
+  "Haripur",
+  "Hangu",
+  "Swabi",
+  "Bhimber",
+  "Kotli",
+  "K2"
+ ],
+ "soft_place": [],
+ "culture": [
+  [
+   "\\b(?:gandh[aā]r\\w*|gandahara|gandharan?|sindh(?:i|is)?|scinde|sindhian|bal[uo]u?[cg]h(?:i|is|istan|ist[aā]n|es)?|beluch(?:i|istan)?|beloochee?|beloochistan|bel[uo]utsch\\w*|beludsch\\w*|baloutch\\w*|british baluchistan|pashtuns?|pushtuns?|pakhtuns?|pukhtuns?|pashto|pathans?|afridis?|waziris?|mahsuds?|yusufza[iy]|khattaks?|mughal|mughul|moghul|mogul|harappan|kot[- ]?dijian|indus (?:valley|civili[sz]ation|region|culture|seal|script)|punjabi|panjabi|kashmiri|sikh (?:empire|kingdom|court|period)|kushana?|kus[hḥ][aā][nṇ]a?|indo-?(?:greek|scythian|parthian|sasanian|sassanian|bactrian)|ghaznavids?|ghurids?|hindu shahis?|turk[iı]? shahis?|langah|arghun dynasty|samma|soomra)\\b",
+   "i"
+  ],
+  [
+   "\\bSind\\b(?=\\s*[,?;|)(.]|\\s*$| \\w)|(?:^|\\| )Indus(?= \\||$)",
+   ""
+  ]
+ ],
+ "region_only": [
+  [
+   "\\b(?:punjab|panjab|punjaub|penjab|pendjab|pandschab|pundjab|kashmir|cashmere(?= valley| region)|kaschmir|cachemire(?=,| \\||$)|british india|north-?\\s?west(?:ern)? (?:india|provinces of india|indian subcontinent)|india, north-?west|makr[aā]n|mekran|karakora?u?m(?: range| mountains)?|hindu ?kush|indus(?: river| basin| plain| delta)?|thar desert|potwar|pothohar)\\b",
+   "i"
+  ]
+ ],
+ "region_in_culture": true,
+ "foreign_strip": "\\bbritish india\\b|\\bnorth-?\\s?west(?:ern)? (?:india|indian subcontinent)\\b|\\bindia, north-?west\\b|\\bindian (?:subcontinent|ocean|plate)\\b|\\bsouth asian? (?:and|&) (?:himalayan|indian) art\\b",
+ "foreign_country": "\\b(?:indian?|indien|indisch\\w*|inde|indies|afghan\\w*|iran\\w*|persian?|bangladesh\\w*|nepal\\w*|tibet\\w*|bhutan\\w*|china|chinese|xinjiang|khotan|sri lanka\\w*|ceylon|burm\\w*|myanmar|uzbek\\w*|tajik\\w*|turkmen\\w*|turkestan|kazakh\\w*|mongolia\\w*|iraq\\w*|turkey|turkish|oman\\w*|bahrain|nigeria)\\b",
+ "foreign_place": "\\b(?:hadda|haḍḍa|bam[iy]+an|b[aā]miy[aā]n|begram|bagram|kabul|kaboul|jalalabad|nangarhar|laghman|fondukistan|kapisa|kapiśa|surkh kotal|ai[- ]khan(?:o?um|um)|balkh|kandahar|qandahar|ghazni|herat|nuristan\\w*|kafiristan|tepe shotor|tapa shotor|shotorak|tapa sardar|mes aynak|badakhshan|helmand|mundigak|paktia|paktika|srinagar|jammu|ladakh\\w*|leh|zanskar|kargil|akhnur|harwan|baramull?a|pahalgam|gulmarg|dal lake|anantnag|pandrethan|avantipura|amritsar|ludhiana|jalandhar|jullundur|patiala|chandigarh|gurdaspur|hoshiarpur|ferozepore|firozpur|haryana|hisar|hissar|himachal\\w*|punjab hills?|pahari|kangra|guler|basohli|chamba|mankot|nurpur|jasrota|bilaspur|sirmur|mandi(?! bah)|kulu|kullu|simla|shimla|(?:new )?delhi|agra|fatehpur|lucknow|awadh|avadh|oudh|allahabad|benares|banaras|varanasi|kanpur|cawnpore|rampur, india|mathura|muttra|sarnath|uttar pradesh|united provinces|bihar|patna|madhya pradesh|gwalior|ujjain|sanchi|rajasthan\\w*|rajputana|rajput|jaipur|jodhpur|bikaner|udaipur|mewar|marwar|kota|bundi|kishangarh|jaisalmer|bharatpur|alwar|barmer|gujarat\\w*|kutch|kachchh|cutch|saurashtra|kathiawar|ahmedabad|ahmadabad|surat|lothal|dholavira|kalibangan|rakhigarhi|bombay|mumbai|maharashtra|goa|deccan\\w*|hyderabad(?![\\s,|(/]*(?:in )?(?:sind|sindh|west pakistan|pakistan)\\b)|telangana|bijapur|golconda|golkonda|bidar|aurangabad|madras|chennai|tamil\\w*|mysore|karnataka|kerala|andhra|calcutta|kolkata|bengal\\w*|murshidabad|orissa|odisha|assam\\w*|dhaka|dacca|chittagong|sylhet|east pakistan|sistan|seistan|khor[ao]san|khur[aā]s[aā]n|kerman|zahedan|turbat-i|mashhad|meshed)\\b",
+ "country_word": "^(?:west )?pakistan\\w*$",
+ "voided_by": "\\b(?:hadda|haḍḍa|bam[iy]+an|b[aā]miy[aā]n|begram|bagram|jalalabad|nangarhar|fondukistan|surkh kotal|ai[- ]khan(?:o?um|um)|tepe shotor|tapa shotor|shotorak|mes aynak|kabul)\\b",
+ "needs_place": ".",
+ "needs_own_place": "^(?:kush|kuṣ|indo-?|ghaznavid|ghurid|hindu shahi|turk)",
+ "ask_text": "^(?:mughal|mughul|moghul|mogul|kush|kuṣ|indo-?|ghaznavid|ghurid|hindu shahi|turk)",
+ "period_only": "(?!x)x",
+ "period_keep": "(?!x)x",
+ "period_firm": "(?!x)x",
+ "period_reason": "period-elsewhere",
+ "style_reason": "shared-word-in-title-made-elsewhere",
+ "withhold_depictions": true,
+ "title_culture": [
+  [
+   "\\b(?:gandh[aā]r\\w*|sindh(?:i|is)?|scinde|bal[uo]u?ch(?:i|is|istan)?|beloochistan|beluchistan|pashtuns?|pushtuns?|pathans?|afridis?|waziris?|harappan|indus (?:valley|river|civili[sz]ation)|punjab(?:i|is)?|panjab(?:i|is)?|punjaub|kashmir(?:i|is)?|north-?\\s?west(?:ern)? india|sikh empire|sikh wars?|sohni (?:and )?(?:mahiwal|mahinwal)|h(?:ee|i)r (?:and |va |o )?ranj\\w+|karakoram)\\b",
+   "i"
+  ]
+ ],
+ "scrub": [
+  [
+   "\\blahore,? (?:virginia|va\\.?|orange county)\\b|\\b(?:r\\.?m\\.?s\\.?|s\\.?s\\.?|steamship|steamer|ship|wreck of the|barque) quetta\\b",
+   "i"
+  ],
+  [
+   "\\bfly[- ]?swat\\w*|\\bswat(?:[- ]?teams?| officers?| police| unit| vehicles?| gear| helmet)\\b|\\bspecial weapons and tactics\\b|\\bS\\.W\\.A\\.T\\.?",
+   "i"
+  ],
+  [
+   "\\blahor[ei] (?:gate|darwaza)\\b(?! ?,? ?(?:lahore|pakistan))|\\bkashmiri? gate\\b",
+   "i"
+  ],
+  [
+   "\\battock (?:oil|petroleum|refinery|cement)\\b|\\bsahiwal (?:cattle|cows?|bulls?|breed)\\b|\\bkhyber pass (?:road|hotel|restaurant|pub|inn|cafe)\\b|\\bup the khyber\\b",
+   "i"
+  ],
+  [
+   "\\bsh[aā]h-?[ie]?[- ]mard[aā]n\\b|\\bqal[']?at\\b|\\bkal[']?at (?:sher\\w*|sim\\w*|el|al|es|ben\\w*|jarmo)\\b|\\bkalat-i[- ]\\w+",
+   "i"
+  ],
+  [
+   "\\b(?:east|former east) pakistan\\b|\\bislamabad,? (?:kashmir|anantnag|bengal)\\b|\\bjhelum\\b(?=[^|]{0,40}\\bsrinagar)|\\bsrinagar[^|]{0,40}\\bjhelum\\b",
+   "i"
+  ],
+  [
+   "\\b(?:ranjit|runjee?t) singh?,? (?:of|raja of|maharaja of|the ruler of) bh?aratpur\\b",
+   "i"
+  ]
+ ],
+ "scrub_if": [
+  [
+   "\\b(?:north(?:-?west)?(?:ern)? )?indian?\\b(?! ocean)",
+   "\\bgandh?[aā]h?a?r\\w*|\\bsindh(?:i)?\\b|\\bscinde\\b|\\bsind(?=\\s*(?:[,;|)(.]|$|\\(|now|province|district|or |and ))|\\bbal[uo]u?chist[aā]n\\b|\\bbeluchistan\\b|\\bbeloochistan\\b"
+  ],
+  [
+   "\\b(?<!west )pakistan\\b",
+   "\\b(?:east pakistan|east bengal|dacca|dhaka|chittagong|sylhet|khulna|rajshahi|comilla|mymensingh|barisal)\\b"
+  ],
+  [
+   "\\bjhelum\\b",
+   "\\b(?:srinagar|anantnag|baramull?a|vale of kashmir|kashmir valley|india[, |(]+kashmir|kashmir[, |(]+india)\\b"
+  ],
+  [
+   "\\bislamabad\\b",
+   "\\b(?:srinagar|anantnag|kashmir|mughal|mogul|aurangzeb|rupee|mohur|chittagong)\\b(?![^|]*pakistan)"
+  ],
+  [
+   "\\b(?:mah?ara[jd]ah? )?ranjit singh\\b",
+   "\\bbh?aratpur\\b"
+  ],
+  [
+   "\\bbalakot\\b",
+   "\\b(?:kutch|kachchh|gujarat)\\b"
+  ],
+  [
+   "\\bmardan\\b",
+   "\\b(?:iran|iranian|persian?|malay\\w*|indonesia\\w*)\\b"
+  ]
+ ],
+ "scrub_if_all_fields": true,
+ "scrub_if_context": "fields",
+ "elsewhere_strip": "^\\s*(?:(?:probably|possibly|perhaps|likely)\\s+)?(?:from|at|in|near|of|said to come from|said to have come from|allegedly from|purportedly from)\\s+|^\\s*(?:probably|possibly|perhaps|likely)\\s+|\\bmodern\\b|\\bancient\\b|\\bpresent-day\\b|\\btoday\\b|\\bpeoples?\\b|\\bartist\\b|\\bisland\\b|\\bregion\\b|\\bprovince\\b|\\bclan\\b|\\bdistrict\\b|\\bdivision\\b|\\bvalley\\b|\\btribes?\\b|\\bagency\\b|\\bancient\\b|\\bkingdom of\\b|\\bnow\\b|\\buncertain\\b|\\barea\\b|\\btehsil\\b",
+ "vague": "^\\s*(?:the |eastern |east |western |west |north(?:ern)? |south(?:ern)? |central |greater |upper |lower |ancient |inland )*(?:asia|south asia|southern asia|south asian?|central asia|indian subcontinent|subcontinent|himalayas?|unknown|uncertain|unspecified|not recorded|no place|(?:buddhist )?(?:temple|stupa|monastery)|probably|possibly|attributed to|made in|found|excavated|islamic world|islamic lands|islamic|muslim|buddhist|buddhism|hindu|sikh|world|international|silk road|frontier|border|valley|river|region|province|state|city|town|village|kingdom|modern|early|late|mature|or|and|asian|earth|eastern hemisphere|eurasia|near east|middle east|former british colony)\\s*$"
+}
