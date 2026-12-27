@@ -454,6 +454,98 @@
     ]
    ],
    "terms": "No licence is printed; read for facts, cited and linked"
+  },
+  {
+   "id": "source/icj-military-courts-pakistan-2019",
+   "kind": "document",
+   "label": "Military Injustice in Pakistan (2019)",
+   "desc": "A briefing paper of January 2019 on the trial of civilians by military courts, by a body of judges and lawyers.",
+   "lic": "read-only",
+   "url": "https://www.icj.org/wp-content/uploads/2019/01/Pakistan-military-courts-Advocacy-Analysis-brief-2018-ENG.pdf",
+   "publisher": "International Commission of Jurists",
+   "facts": [
+    [
+     "year",
+     2019
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/ahmad-qayum-military-courts-2021",
+   "kind": "article",
+   "label": "Civilians Trials in Military Courts in Pakistan (2021)",
+   "desc": "An article in the Pakistan Journal of Criminology, volume 13. The museum has read its abstract.",
+   "lic": "read-only",
+   "url": "https://www.pjcriminology.com/publications/civilians-trials-in-military-courts-in-pakistany-the-international-fair-trial-standards-on-military-justice-a-critical-analysis/",
+   "publisher": "Pakistan Journal of Criminology",
+   "facts": [
+    [
+     "author",
+     "Ahmad and Qayum"
+    ],
+    [
+     "year",
+     2021
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/hassan-military-courts-2018",
+   "kind": "article",
+   "label": "Military Courts and Public Opinion in Pakistan (2018)",
+   "desc": "An article in Strategic Studies, volume 38, number 3, pages 86 to 103. The museum has read its abstract.",
+   "lic": "read-only",
+   "url": "https://www.jstor.org/stable/48539386",
+   "publisher": "Institute of Strategic Studies Islamabad",
+   "facts": [
+    [
+     "author",
+     "Bilal Hassan, M Sheharyar Khan and Shahzad Hussain"
+    ],
+    [
+     "year",
+     2018
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/khan-military-courts-2025",
+   "kind": "article",
+   "label": "From Reaction to Rationality (2025)",
+   "desc": "An article on what people in Pakistan think of the military courts, in Theory & Event, volume 28, number 4. The museum has read pages 78 and 85.",
+   "lic": "read-only",
+   "url": "https://theoryandevent.org/wp-content/uploads/16-TE-28-4.pdf",
+   "publisher": "Theory & Event",
+   "facts": [
+    [
+     "author",
+     "Khan, Iqbal and Khan"
+    ],
+    [
+     "year",
+     2025
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/ohchr-kashmir-2019",
+   "kind": "web-page",
+   "label": "Statement of the UN human rights office on Kashmir (2019)",
+   "desc": "The statement on the second report of the office on both parts of Kashmir, with its counts of people killed in 2018.",
+   "lic": "read-only",
+   "url": "https://www.ohchr.org/en/press-releases/2019/07/no-steps-taken-india-or-pakistan-improve-human-rights-situation-kashmir-un",
+   "publisher": "Office of the United Nations High Commissioner for Human Rights",
+   "facts": [
+    [
+     "year",
+     2019
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked"
   }
  ]
 }

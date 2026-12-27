@@ -15,7 +15,8 @@
   "Sikh's own account",
   "Kalash's own account",
   "Finding of the judicial commission on the Army Public School",
-  "Official position of China"
+  "Official position of China",
+  "Official position of Bangladesh"
  ],
  "frames": {
   "monument/shrine-of-data-ganj-bakhsh": {
@@ -126,6 +127,7 @@
    "kind": "C",
    "labels": [
     "Finding of the judicial commission on the Army Public School",
+    "Academic debate",
     "Official position of Pakistan"
    ],
    "left_to_others": [

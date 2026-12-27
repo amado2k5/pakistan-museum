@@ -1,12 +1,12 @@
 {"v":1,"cites":[
 {"s":"source/dawn-mohenjo-daro-interview-2016","loc":"","hash":"4c8f353e4a94eece","status":"unverifiable-by-index"},
-{"s":"source/dawn-mohenjo-daro-interview-2016","loc":"","hash":"e94ad3e38e00e4d7","status":"unverifiable-by-index"},
-{"s":"source/dawn-mohenjo-daro-petition-2016","loc":"","hash":"f99244ef6c5d2db4","status":"unverifiable-by-index"},
+{"s":"source/dawn-mohenjo-daro-interview-2016","loc":"","hash":"6ff3bb431b5fa36f","status":"unverifiable-by-index"},
+{"s":"source/dawn-mohenjo-daro-petition-2016","loc":"","hash":"78f2e063cfc03c32","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 6","hash":"8812c7b103547073","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 74","hash":"047218c286e0bd68","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 74","hash":"1443732adfb4c542","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 74","hash":"99625adfe9e07aae","status":"unverifiable-by-index"},
-{"s":"source/india-pakistan-agreements-1948","loc":"page 75","hash":"04a6d5b80fc0b5e9","status":"unverifiable-by-index"},
+{"s":"source/india-pakistan-agreements-1948","loc":"page 75","hash":"eefd69d8d07ef264","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 75","hash":"f1438d206e4baa17","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 75","hash":"fec8991506a2094e","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 76","hash":"99b58ab7da0aa42d","status":"unverifiable-by-index"},
@@ -17,6 +17,7 @@
 {"s":"source/india-pakistan-agreements-1948","loc":"page 78","hash":"d46dd4cb2832f661","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 80, annexure I","hash":"397bd7708d0f7d43","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 82, annexure III","hash":"691b1576d93c6618","status":"unverifiable-by-index"},
+{"s":"source/india-pakistan-agreements-1948","loc":"page 82, annexure III","hash":"d245a0fd869cb8f9","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"page 83, annexure IV","hash":"34d494642c81e3df","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"pages 74 and 78","hash":"3b3c2bbf4ba39f82","status":"unverifiable-by-index"},
 {"s":"source/india-pakistan-agreements-1948","loc":"pages 74 to 78","hash":"a3eab3ec1560d989","status":"unverifiable-by-index"},
@@ -29,6 +30,6 @@
 {"s":"source/wikipedia-en","loc":"the article Dancing Girl (prehistoric sculpture), revision 1376424422","hash":"a19716e9e0db9150","status":"unverifiable-by-index"},
 {"s":"source/wikipedia-en","loc":"the article Dancing Girl (prehistoric sculpture), revision 1376424422, which cites Singh, pages 111 and 112","hash":"688c2a3215390fd8","status":"unverifiable-by-index"},
 {"s":"source/wikipedia-en","loc":"the article Mohenjo-daro, revision 1393114429","hash":"ee24e164fa6b0c94","status":"unverifiable-by-index"},
-{"s":"source/wikipedia-en","loc":"the article Priest-King (sculpture), revision 1389252142","hash":"89bc9fa608d1aa15","status":"unverifiable-by-index"},
-{"s":"source/wikipedia-en","loc":"the article Priest-King (sculpture), revision 1389252142","hash":"b7939d60d65af299","status":"unverifiable-by-index"}
+{"s":"source/wikipedia-en","loc":"the article Priest-King (sculpture), revision 1389252142","hash":"b7939d60d65af299","status":"unverifiable-by-index"},
+{"s":"source/wikipedia-en","loc":"the article Priest-King (sculpture), revision 1389252142","hash":"d0d59a636718fa0a","status":"unverifiable-by-index"}
 ]}
