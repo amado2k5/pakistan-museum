@@ -1,0 +1,1 @@
+The museum has its own emblem on every page and in the browser tab, an address for letters (pakistan@islam.museum), a page Volunteer that names what the museum still lacks, a page Donate with the ways to give, and links to Volunteer, Shop and Donate in the header and the footer of every page.

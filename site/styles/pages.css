@@ -15,6 +15,9 @@
 .leaf { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; max-width: 38rem; margin: 0 auto; }
 .leaf > * { min-width: 0; }
 .leaf-name { display: block; }
+/* About, Volunteer and Donate: the emblem large above the name, and the address for letters in the margin. */
+.emblem-large { display: block; width: 6.5882rem; height: 6.5882rem; margin-bottom: 16px; }
+.mail { font-weight: var(--heading-weight); overflow-wrap: anywhere; }
 .leaf-name .kind { margin: 0 0 4px; display: flex; align-items: center; gap: 8px; }
 .leaf-name .under { margin: 4px 0 0; color: var(--ink2); }
 .leaf-name .own-name { color: var(--ink); font-size: var(--step-2); }
@@ -192,6 +195,13 @@ html[data-asked][data-js]:not([data-broken]) .answers { min-height: 100vh; }
   .leaf-name .kind .seal { width: 32px; height: 32px; }
   .headline { margin-bottom: 0; }
   .site-head { padding-block: 0; }
+  /* The ways to help share the one line of the header, and the emblem stands beside the name: neither takes height. */
+  .site-head, .site-head nav { flex-wrap: nowrap; gap: 0 8px; }
+  .site-head nav { order: 0; flex: 1 1 auto; }
+  .site-head ul { flex-wrap: nowrap; gap: 0; }
+  .site-head nav a, .lookup-link { padding: 0 4px; white-space: nowrap; }
+  .leaf-name:has(> .emblem-large) { display: flow-root; }
+  .emblem-large { float: inline-end; width: 5rem; height: 5rem; margin: 0 0 8px 16px; }
 }
 
 /* A laptop and wider: a margin on both sides. "In its own tongue" and the facts stand on the inner side, the commentary on

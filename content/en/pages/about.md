@@ -1,6 +1,7 @@
 ---
 by: Claude Fable 5.2
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
 Naqsh is the museum of Pakistan in the family of islam.museum. In the plan of this museum the word stands for an imprint, a pattern, a mark that stays.
 
@@ -17,3 +18,7 @@ Each age has a seal: a small square sign drawn from plain lines for this museum.
 ## A museum that is beginning
 
 The museum opens with a small number of records, each fact with its source. A part that has nothing yet says so in words.
+
+## A margin for your notes
+
+Many readers write in the margins of their books. If you have a question, a comment or a concern, or would like to work with the museum, write to [pakistan@islam.museum](mailto:pakistan@islam.museum). The page [Volunteer](/about/volunteer/) says what is missing, and the page [Donate](/about/donate/) lists the ways to give.

@@ -25,7 +25,9 @@
   "map": "/map/",
   "between": "/between/",
   "about": "/about/",
-  "method": "/about/method/"
+  "method": "/about/method/",
+  "volunteer": "/about/volunteer/",
+  "donate": "/about/donate/"
  },
  "also": [
   "/person/akbar/",

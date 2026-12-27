@@ -46,6 +46,8 @@ page.
 /map/                                 the map
 /between/                             how two records are tied
 /about/                               About Naqsh
+/about/volunteer/                     Volunteer
+/about/donate/                        Donate
 /about/method/                        how the pages are written
 /about/sources/                       sources and licences
 /about/licences/                      the licence of each kind of thing
@@ -133,7 +135,7 @@ or territory stands at the address of its class (decision D13). A link inside th
 | 23 | The name field | `/search/` | `find` |
 | 24 | The map | `/map/` | `map` |
 | 25 | Between two names | `/between/` | `between` |
-| 26 | The pages about the museum | `/about/…` | `about` |
+| 26 | The pages about the museum | `/about/…` | `about`, `volunteer`, `donate` |
 | 27 | A wrong address | `/404.html` | `notfound` |
 
 There are 27 page types. Types 7 and 13 wait: they open when the first import shows poems whose texts and translations
@@ -725,24 +727,34 @@ This is the page that most visitors look for.
 
 ### 2.26 The pages about the museum
 
-All have the page family `about`, the text card, the title "<page> · Naqsh", a description from the strings, no
+All have the page family `about` (Volunteer and Donate have their own, so that the browser check looks at each), the text card, the title "<page> · Naqsh", a description from the strings, no
 scripted part, and the same form without scripts. Their figures are in section 6.
 
 | Page | Address | Its blocks, in order |
 |---|---|---|
-| About Naqsh | `/about/` | what naqsh means; the text and the margin; what the museum holds; its pages |
+| About Naqsh | `/about/` | the emblem; what naqsh means; the text and the margin; the address for letters; the ways to help; what the museum holds; its pages |
+| Volunteer | `/about/volunteer/` | what a visitor can send; every note needs its source; what the museum lacks today |
+| Donate | `/about/donate/` | who receives the money; what a gift does not buy; the payment; the seven ways to give |
 | How the pages are written | `/about/method/` | who built it, records, sources, labels, order, second reader, names, corrections |
 | Sources and licences | `/about/sources/` | the collections of data, each with its licence; the kinds of source |
 | Licences | `/about/licences/` | texts, data, pictures, typefaces, each with its licence |
 | How to cite | `/about/cite/` | the form of a citation; a page, a note, a thing; an example from Lahore |
 | Open data | `/about/data/` | the files, their terms and credits; the repository |
 | Accessibility | `/about/access/` | what works; what is known not to work; how to report a fault |
-| Privacy | `/about/privacy/` | no cookies, no account; what the host adds; what `/between/` sends |
+| Privacy | `/about/privacy/` | no cookies, no account; what the host adds; what `/between/` sends; letters; the links to the shop and the ways to give |
 | Colophon | `/about/colophon/` | who made the museum, its typefaces, its engine, the source of its idea |
 
 - **Data:** `store.byClass` for `source`, `dataTermsLine`, `textLicence`, `licenceName`, `holdings`, `family`,
   `repositoryUrl`, `/data/index.json`.
 - **Fields:** `kind`, `lic` and `page` of each source.
+- **The address for letters** is `pakistan@islam.museum`: for questions, comments, concerns, outreach and
+  volunteering. On About, Volunteer and Donate it stands in the outer margin, beside the text, and the list of the
+  pages stands in the inner margin. Privacy, "How the pages are written" and Accessibility name it too.
+- **The volunteer page** reads what is missing from the records: the records of each province or territory in the fixed
+  order, the pages with no name in their own script, the tongues with no page, and the pictures. A part goes when its
+  gap is closed. The note on Jammu and Kashmir stands in its margin, because the list names its lands.
+- **The donate page** has the seven ways that islam.museum lists at `https://islam.museum/en/support/`, from
+  `site/templates/give.ts`. It says that the money serves the whole family.
 - **The method page** is the page on how this museum was made. It begins: "AI agents built this museum under the
   direction of the founder of islam.museum." It also says that the second reader of a page is an AI model. The
   colophon repeats the first sentence.
@@ -773,7 +785,7 @@ scripted part, and the same form without scripts. Their figures are in section 6
 
 | Order | Word | Address | What its page gathers |
 |---|---|---|---|
-| 1 | Naqsh (the name) | `/` | the first page |
+| 1 | the emblem and Naqsh (the name), one link | `/` | the first page |
 | 2 | Places | `/place/` | `area`, `place`, `monument`, `route` |
 | 3 | Ages | `/age/` | `period`, `state`, `event` |
 | 4 | People | `/person/` | `person`, `group` |
@@ -781,7 +793,10 @@ scripted part, and the same form without scripts. Their figures are in section 6
 | 6 | Tongues | `/tongue/` | `topic` of the kinds `language` and `script` |
 | 7 | Verse, when it opens | `/verse/` | `work` of the kinds `poem` and `song` |
 | 8 | Type a name (field), Look it up (button) | `/search/` | every record |
+| 9 | Volunteer, Shop, Donate (the ways to help) | `/about/volunteer/`, `https://shop.islam.museum/`, `/about/donate/` | |
 
+- **The ways to help** stand after the words, at the other end of their line; on a phone they stand under a thin rule.
+  The Shop is no page of this museum: the link goes to the shop that all the museums of islam.museum share.
 - **When Verse opens.** The header has five words until the first import shows poems whose texts and translations are
   free to use: Places, Ages, People, Things, Tongues. Then Verse becomes the sixth. While it is closed, poems stand
   under Things.
@@ -799,8 +814,11 @@ scripted part, and the same form without scripts. Their figures are in section 6
 | 1 | About Naqsh | `/about/` |
 | 2 | Sources and licences | `/about/sources/` |
 | 3 | Open data | `/about/data/` |
+| 4 | Volunteer | `/about/volunteer/` |
+| 5 | Shop | `https://shop.islam.museum/` |
+| 6 | Donate | `/about/donate/` |
 
-Under the words: the theme switch; the place for a language switch (section 3.6); and the links to islam.museum and
+The emblem stands above the words. Under the words: the theme switch; the place for a language switch (section 3.6); and the links to islam.museum and
 to the sister museums that are live, read with `family()`.
 
 ### 3.3 The move words

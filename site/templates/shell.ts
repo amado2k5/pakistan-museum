@@ -27,6 +27,25 @@ export const LOOK = {
 export const PARTS: readonly (readonly [word: string, url: string])[] = DESIGN.header.map((word, i) => [word, ['/place/', '/age/', '/person/', '/object/', '/tongue/'][i]!] as const);
 const FOOT: readonly (readonly [word: string, url: string])[] = DESIGN.words.footer.map((word, i) => [word, ['/about/', '/about/sources/', '/about/data/'][i]!] as const);
 
+/** The address for letters to the museum: questions, comments, concerns, outreach and volunteering. */
+export const EMAIL = `${config().country.slug}@islam.museum`;
+export const mailLink = (): Raw => h`<a class="mail" href="mailto:${EMAIL}">${EMAIL}</a>`;
+
+/** The ways to help that stand on every page, after the words of the header and in the footer. */
+export const HELP = [
+  { key: 'volunteer', href: '/about/volunteer/' },
+  { key: 'shop', href: 'https://shop.islam.museum/' },
+  { key: 'donate', href: '/about/donate/' },
+] as const;
+const outside = (href: string): Raw | '' => (href.startsWith('/') ? '' : raw(' rel="external"'));
+/** `url` marks the page itself in the header; the footer is the same on every page and marks nothing. */
+const helpLinks = (url?: string): Raw[] => HELP.map((x) => h`<li><a href="${x.href}"${outside(x.href)}${x.href === url ? raw(' aria-current="page"') : ''}>${t(`help.${x.key}`)}</a></li>`);
+/** The ways to help as rows, each with one line about it. */
+export const helpRows = (keys: readonly (typeof HELP)[number]['key'][]): Raw => h`<ul class="rows">${HELP.filter((x) => keys.includes(x.key)).map((x) => h`<li><a href="${x.href}"${outside(x.href)}>${t(`help.${x.key}`)}</a> <span class="desc">${t(`help.${x.key}.desc`)}</span></li>`)}</ul>`;
+
+/** The emblem of the museum. The name of the museum always stands beside it as text, so it is decoration and has no words of its own. */
+export const emblem = (size: number, cls = 'emblem', late = false): Raw => h`<img class="${cls}" src="/emblem.svg" alt="" width="${size}" height="${size}"${late ? raw(' loading="lazy"') : ''}>`;
+
 export type Link = { href: string; text: string | Raw; says?: string };
 export type PageOpts = HeadOpts & { scripts?: readonly string[] };
 
@@ -41,14 +60,14 @@ ${head(LOOK, { early: ['/assets/theme.js'], ...o })}
 </head>
 <body>
 <a class="skip" href="#main">${t('site.skip')}</a>
-<header class="site-head"><a class="site-name" href="/" aria-label="${t('site.home', title)}">${title}</a>
-<nav aria-label="${t('nav.label')}"><ul>${PARTS.map(([word, href]) => h`<li><a href="${href}"${o.url === href ? raw(' aria-current="page"') : ''}>${word}</a></li>`)}</ul></nav>
+<header class="site-head"><a class="site-name" href="/" aria-label="${t('site.home', title)}">${emblem(36)}<span>${title}</span></a>
+<nav aria-label="${t('nav.label')}"><ul>${PARTS.map(([word, href]) => h`<li><a href="${href}"${o.url === href ? raw(' aria-current="page"') : ''}>${word}</a></li>`)}</ul><ul class="help">${helpLinks(o.url)}</ul></nav>
 <form class="lookup" action="/search/" role="search" aria-label="${DESIGN.field}" data-lookup><label for="lookup-field">${DESIGN.field}</label> <input id="lookup-field" type="search" autocomplete="off" spellcheck="false"> <button type="submit">${t('find.button')}</button></form>
 <a class="lookup-link" href="/search/">${DESIGN.field}</a></header>
 <main id="main" tabindex="-1">
 ${body}
 </main>
-<footer class="site-foot"><nav aria-label="${t('foot.museum')}"><ul>${FOOT.map(([word, href]) => h`<li><a href="${href}">${word}</a></li>`)}</ul></nav>
+<footer class="site-foot">${emblem(44, 'emblem', true)}<nav aria-label="${t('foot.museum')}"><ul>${FOOT.map(([word, href]) => h`<li><a href="${href}">${word}</a></li>`)}${helpLinks()}</ul></nav>
 <div class="themes" role="group" aria-label="${t('switch.theme')}" data-themes><button type="button" data-theme-to="">${t('switch.theme.device')}</button><button type="button" data-theme-to="light">${config().themes.light}</button><button type="button" data-theme-to="dark">${config().themes.dark}</button></div>
 <nav aria-label="${t('foot.family')}"><ul><li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></nav>
 <p class="foot-line">${t('foot.line', textLicence(), dataTermsLine(store))}</p></footer>
@@ -78,6 +97,8 @@ export type Leaf = {
   /** The kind in small letters, above the name. */
   kind?: string | Raw;
   title: string | Raw;
+  /** The emblem of the museum, large above the name: on About, Volunteer and Donate. */
+  emblem?: boolean;
   /** What stands directly under the name: the dates, the keeper of a thing. */
   under?: (Raw | string)[];
   /** "In its own tongue": it stands under the name on a phone and in the inner margin on a wide screen. */
@@ -107,7 +128,7 @@ export function leaf(o: Leaf): Raw {
   const [inner, outer, more] = [some(o.inner), some(o.outer), some(o.more)];
   const under = (o.under ?? []).filter((u) => u !== '' && (typeof u === 'string' || u.s !== ''));
   return h`${headLine(o.where ?? [])}<article class="leaf${o.form ? ` leaf-${o.form}` : ''}"${o.tone ? raw(` data-tone="${o.tone}"`) : ''}>
-<div class="leaf-name">${o.kind ? h`<p class="kind">${o.kind}</p>` : ''}<h1>${o.title}</h1>${under.map((u) => h`<p class="under">${u}</p>`)}</div>
+<div class="leaf-name">${o.emblem ? emblem(112, 'emblem-large') : ''}${o.kind ? h`<p class="kind">${o.kind}</p>` : ''}<h1>${o.title}</h1>${under.map((u) => h`<p class="under">${u}</p>`)}</div>
 ${o.tongue ? h`<aside class="margin tongue" aria-label="${t('tongue.title')}">${o.tongue}</aside>` : ''}
 ${o.text ? h`<div class="text">${o.text}</div>` : ''}
 ${outer.length ? h`<aside class="margin outer" aria-label="${t('margin.outer')}">${outer}</aside>` : ''}
