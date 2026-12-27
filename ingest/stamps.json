@@ -4,43 +4,43 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "cf7df31f99adcdd4d4ac8fb4be0db4b47b2c97f5d4e500933dd617ea13bdf48d",
+   "inputs": "9c367d06c30a9775c36b3351582b22d941f8670803ad30686e81820a81d4a00f",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "3aed788346a405537dcfd2dacf441342be8f31e549e5024e5ca8b51385ca2a97",
-   "after": "8b52f4b3e930fa88073b1df47e66435e6fd69a2219dcc380041461bacf081329"
+   "inputs": "ae8378a875a6b2501711ee0c3d8dced3d7139e2947bfc7ba45a6c9ba35bb4145",
+   "after": "fc3bb4f71950ef9882aed8cd145e7aba489b7ba8a03dc90c0c55ca857a7036cf"
   },
   {
    "name": "collections-and-remains",
-   "inputs": "e8f26ae0a7624a065454bc887ad30870a0173ee0d776210780f4567fce0edeec",
-   "after": "748123507453a49d93b8587c23886774bb90823361e6e4d5582637ef5391e988"
+   "inputs": "eb9ca4383fb04de9c4190101b0c122c6d84dd7b037d66b80800c793f5ae8d1a7",
+   "after": "8a4f48addafbe843cfd5898224c4c1b4ea36e9844a398ce6ab72042d3f22c08a"
   },
   {
    "name": "places-of-pilgrimage",
-   "inputs": "eb34ae25daea5769b9af7e2b2ba8a6580cb15da58e43aec8e75403869e9bfcb1",
-   "after": "470a1319e74bd763597ce61466800fd985946afe5d7e64520a6b6fdbca2a3902"
+   "inputs": "6a33eb34fbffe3ddcc6df653f7f37b8f066fb743cf4557230cef608aae6102d2",
+   "after": "0556ccc0e26bf68a01c41fb524a0d9e20656482e4f4bd00151c6553af4c3513d"
   },
   {
    "name": "kashmir-the-states-and-the-frontier",
-   "inputs": "cc81aa231e3066934deba3a96f531bd48d7d27d7040519a74691ff5851305209",
-   "after": "60734c64254d215aca80c5586b3618863b49785ec12afd9bcd8aba8a26c316f3"
+   "inputs": "fabe9c18362f66ff2a230948cab05b5e471458a69ec62ddd1b0edab9f7b6d743",
+   "after": "e1d58eaa9ca2975309dcf9d7ac7b07af25872afea04ee5d6e66cd2e26ef28972"
   },
   {
    "name": "1947-and-1971",
-   "inputs": "48aa1a3e5b578a4c72c7a83fa9954b31c69e0cc00df465b224a12f894069db8d",
-   "after": "e2df5e447e26e8b23db039b78d47e562a1a962eeec72536aa7c20d865e4aa05e"
+   "inputs": "bd4f351f2739f42ef59590cf624213fb3bd2be1aac7ff79abed7cd32cd06bf15",
+   "after": "193f6b21a4586475f1f016e6bd4ccc1e8e843408d1f5813e640906c37238269e"
   },
   {
    "name": "communities",
-   "inputs": "17eb988c64f45bfe68d0154dd635c42709657c226f74d17a780a7a5ad6cea5ef",
-   "after": "e0284d01b8f9c51ed602493393fe6db9ae1173802005d65ea37b3e24a17680d9"
+   "inputs": "83cdca422ca661b699cab76873c43c212586765b5d053b55c51d1a2f44700f84",
+   "after": "2d6e7faa6d164d60fdca4b5bef988e96fdd2bdcbbd6ce6f349d182fcc98635bc"
   },
   {
    "name": "wars-and-attacks-since-1979",
-   "inputs": "acd9289743fe1b1481bd324e370d8d12c6489267c5105bcd696607f80ae17e80",
-   "after": "9a0f804ae1aa3fde66596727b4316d0eb37a330921c355452c91385d68225dbe"
+   "inputs": "b4578e493e7cdce46ef1a0aacadb1d54d1b8e96857347822a96e64117277c9b8",
+   "after": "02d2ebb069e7e0dc8b9f7422ec141060e45a7470f41e7d4a18faa0ee5803156f"
   }
  ]
 }

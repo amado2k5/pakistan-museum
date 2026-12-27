@@ -4,19 +4,19 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 23 files, 4601 lines, 2464 different paths
+- 23 files, 4954 lines, 2465 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
-- 2 paths wait: their file is not finished
-- 2462 paths are left to import
+- 1 paths wait: their file is not finished
+- 2464 paths are left to import
 - 2 lines cannot be read
 
 ## Waiting
 
-- the file has another size: 2, such as `datasets/zenodo/of-the-early-history-of-sindh-from-the-chuch-namuh-and-other/_record.json`, `index/must-not-miss/events-top-800.json`
+- the file has another size: 1, such as `datasets/zenodo/of-the-early-history-of-sindh-from-the-chuch-namuh-and-other/_record.json`
 
 ## Lines that cannot be read, by the reason
 
-- local_path leaves the raw folder: 2, such as `/Volumes/LaCie/country-museums/osm/extracts/pakistan.osm.pbf (harvest_manifest-osm.jsonl, line 1)`, `/Volumes/LaCie/country-museums/osm/extracts/pakistan.osm.pbf (harvest_manifest.classified.jsonl, line 1223)`
+- local_path leaves the raw folder: 2, such as `/Volumes/LaCie/country-museums/osm/extracts/pakistan.osm.pbf (harvest_manifest-osm.jsonl, line 1)`, `/Volumes/LaCie/country-museums/osm/extracts/pakistan.osm.pbf (harvest_manifest.classified.jsonl, line 1571)`
 
 ## Not copied, by the class of the ground work
 

@@ -1,5 +1,5 @@
 {"v":1,"cites":[
-{"s":"source/cleveland","loc":"2013.324","hash":"90da4e298278a965","status":"source-missing"},
+{"s":"source/cleveland","loc":"2013.324","hash":"90da4e298278a965","status":"unverifiable-by-index"},
 {"s":"source/wikidata","loc":"Q2352054","hash":"51e8bbed34416596","status":"unverifiable-by-index"},
 {"s":"source/wikidata","loc":"Q33296","hash":"11d8473ebf5b073c","status":"unverifiable-by-index"},
 {"s":"source/wikidata","loc":"Q499527","hash":"a4020a809931e70b","status":"unverifiable-by-index"},
