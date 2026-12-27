@@ -186,6 +186,12 @@ and for links to Volunteer, Shop and Donate on every page. The header shows the 
 `site/design.json` is unchanged: the five words of the header are still the parts of the museum. The older sign, a
 block of text with marks in its margin, is gone from `site/data/seals.json`.
 
+**The drawing.** ChatGPT drew the emblem, as the founder asked. It answered in text, the lines of an SVG file, and that
+text was written into the file as it came. The lead of the build, an AI agent, sent remarks back after the first
+round and chose the drawing after the second. Round one had a sheet with
+a cut corner and a short block of text; round two has the whole page with a tall block of text and a larger seal, and
+it is the drawing in use. It has nothing of the emblem of islam.museum.
+
 **Why.** A visitor must be able to recognise the museum, to write to it and to help it from any page. The gaps on the
 Volunteer page are read from the records, so the page stays true while the museum is being filled. The ways to give
 belong to islam.museum, and the page says that the money serves the whole family.

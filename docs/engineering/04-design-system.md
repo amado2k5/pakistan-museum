@@ -195,6 +195,11 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 ### 3.2 The emblem
 
+**What it shows.** A page on an indigo tile: a tall block of text, two short notes in its margin, and one square seal in
+madder red. It is the idea of the museum in one drawing.
+
+**Who drew it.** ChatGPT, in two rounds; the lead of the build chose the drawing (decision D16).
+
 - One drawing, `site/static/emblem.svg`, on a tile of its own, so that it serves both themes. No tool and no style
   changes it.
 - It stands before the name in the header (36 px at the base size), above the words of the footer (44 px), large above
