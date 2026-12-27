@@ -3,7 +3,13 @@
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
   "schema": "base",
-  "selected-first": "first-records"
+  "selected-1947-and-1971": "1947-and-1971",
+  "selected-collections-and-remains": "collections-and-remains",
+  "selected-communities": "communities",
+  "selected-first": "first-records",
+  "selected-kashmir-the-states-and-the-frontier": "kashmir-the-states-and-the-frontier",
+  "selected-places-of-pilgrimage": "places-of-pilgrimage",
+  "selected-wars-and-attacks-since-1979": "wars-and-attacks-since-1979"
  },
  "heirs": {},
  "open": {}

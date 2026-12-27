@@ -20,7 +20,7 @@ They also told of troubles. The office for identity cards had no entry for their
 
 The four authors of 2017 asked what helps the Kalash to live well in hard conditions. Their answer has five parts, and faith, festivals and pride in who they are run through them. They conclude that the people they met were strong and hopeful, though poor health care, few schools and pressure to change their faith weigh on them. They name the limits of their work too: it is small, and it comes from one valley {cite:choudhry-kalasha-2017 pages 7 to 12}.
 
-Halfdan Siiger worked in Chitral in 1948 and asked about the gods. The dehar, or shaman, is a person set apart by a calling, who must keep pure. Spirits speak to the people through the dehar, in a trance or in dreams, when it pleases them, and not when the dehar wishes {cite:siiger-kalash-1967 pages 74, 77 and 78}. Siiger counted about three thousand Kalash, and thought that they would soon lose their faith {cite:siiger-kalash-1967 page 69}. The study of 2017 still found it alive {cite:choudhry-kalasha-2017 page 8}.
+Halfdan Siiger worked in Chitral in 1948 and asked about the gods. The dehar, or shaman, is a person set apart by a calling, who must keep pure. Spirits speak to the people through the dehar, in a trance or in dreams, when it pleases them, and not when the dehar wishes {cite:siiger-kalash-1967 pages 74, 77 and 78}. Siiger wrote of about three thousand Kalash, and thought that they would probably soon lose their faith {cite:siiger-kalash-1967 page 69}. The study of 2017 still found it alive {cite:choudhry-kalasha-2017 page 8}.
 
 Siiger's title calls them “Kafirs”, a name that others gave them {cite:siiger-kalash-1967 page 69}.
 

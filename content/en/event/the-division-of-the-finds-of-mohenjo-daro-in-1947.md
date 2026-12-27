@@ -16,7 +16,7 @@ The question is still remembered through the Dancing Girl. In October 2016 a law
 
 :: view Academic debate
 
-How the matter ended is told in more than one way. Kavita Singh, a historian of art, wrote on it in 2015. The museum knows this work only through an article of Wikipedia. By that article the two states agreed to share some 12,000 objects equally, and the beads of some necklaces and girdles were parted into two heaps. Pakistan asked for the Priest-King and received it, and India kept the Dancing Girl {cite:wikipedia-en the article Dancing Girl (prehistoric sculpture), revision 1376424422, which cites Singh, pages 111 and 112}.
+How the matter ended is told in more than one way. Kavita Singh wrote on it in 2015. The museum knows this work only through an article of Wikipedia. By that article the two states agreed to share some 12,000 objects equally, and the beads of some necklaces and girdles were parted into two heaps. Pakistan asked for the Priest-King and received it, and India kept the Dancing Girl {cite:wikipedia-en the article Dancing Girl (prehistoric sculpture), revision 1376424422, which cites Singh, pages 111 and 112}.
 
 Another article of Wikipedia gives a later date. It says that the Priest-King came to Pakistan only after the Simla Agreement of 1972 {cite:wikipedia-en the article Priest-King (sculpture), revision 1389252142}.
 
