@@ -50,9 +50,6 @@
    "desc": "A people of three valleys of Chitral, with a language and a faith of their own.",
    "tie": "The Kalash live in valleys of Chitral.",
    "imp": 2,
-   "flags": [
-    "below-floor"
-   ],
    "x": {
     "frame": "peoples-and-faiths",
     "s": {

@@ -50,27 +50,27 @@ Four rulers and moments that divide their readers are told by the earliest books
   |---|---|---|---|
   | `event/sindh-in-711-and-712` | `As Sunni tradition tells it` | needed | al-Baladhuri, `originsofislamic02albauoft`; the Chachnama, `in.ernet.dli.2015.285133` |
   | `event/sindh-in-711-and-712` | `Academic debate` | needed | **none known.** Wanted: a scholar with an open text: the article “Čač-nāma” of the Encyclopaedia Iranica refuses our programs. Until then the gap sentence |
-  | `event/sindh-in-711-and-712` | `Sindhi's own account` | needed | **none known.** Wanted: a Sindhi author on Dahir and Aror, for example G. M. Syed, whose words we have not read. Until then the gap sentence |
-  | `event/sindh-in-711-and-712` | `Hindu's own account` | wished | **none known.** Wanted: a Hindu author on 711. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
+  | `event/sindh-in-711-and-712` | `The Sindhi community's own account` | needed | **none known.** Wanted: a Sindhi author on Dahir and Aror, for example G. M. Syed, whose words we have not read. Until then the gap sentence |
+  | `event/sindh-in-711-and-712` | `The Hindu community's own account` | wished | **none known.** Wanted: a Hindu author on 711. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
   | `event/sindh-in-711-and-712` | `Official position of Pakistan` | needed | **none known.** Wanted: a textbook of Pakistan with its year and page. Until then the gap sentence |
   | `person/mahmud-of-ghazni` | `As Sunni tradition tells it` | needed | Juzjani, `in.ernet.dli.2015.23988` |
   | `person/mahmud-of-ghazni` | `Academic debate` | needed | al-Biruni in Sachau, `alberunisindiaac01biru` |
-  | `person/mahmud-of-ghazni` | `Hindu's own account` | needed | **none known.** Wanted: a Hindu author on the raids. Until then the gap sentence |
+  | `person/mahmud-of-ghazni` | `The Hindu community's own account` | needed | **none known.** Wanted: a Hindu author on the raids. Until then the gap sentence |
   | `person/mahmud-of-ghazni` | `Official position of Pakistan` | wished | **none known.** Wanted: a textbook of Pakistan with its year and page. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
   | `person/aurangzeb` | `As Sunni tradition tells it` | needed | **none known.** Wanted: a chronicle of the reign: a later volume of Elliot and Dowson. Until then the gap sentence |
   | `person/aurangzeb` | `Academic debate` | needed | Latif 1891, `in.ernet.dli.2015.34649` |
-  | `person/aurangzeb` | `Hindu's own account` | needed | **none known.** Wanted: a Hindu author on the reign. Until then the gap sentence |
-  | `person/aurangzeb` | `Sikh's own account` | needed | the Sikh texts on Guru Tegh Bahadur in Macauliffe 1909, `thesikhreligion01macauoft` |
+  | `person/aurangzeb` | `The Hindu community's own account` | needed | **none known.** Wanted: a Hindu author on the reign. Until then the gap sentence |
+  | `person/aurangzeb` | `The Sikh community's own account` | needed | the Sikh texts on Guru Tegh Bahadur in Macauliffe 1909, `thesikhreligion01macauoft` |
   | `person/aurangzeb` | `Official position of Pakistan` | wished | **none known.** Wanted: a textbook of Pakistan with its year and page. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
   | `person/ranjit-singh` | `As Sunni tradition tells it` | needed | **none known.** Wanted: a Muslim chronicle or author of Lahore on the reign. Until then the gap sentence |
   | `person/ranjit-singh` | `Academic debate` | needed | Latif 1891; Ahmed 2024, `https://journals.umt.edu.pk/index.php/JAABE/article/view/4206` |
-  | `person/ranjit-singh` | `Hindu's own account` | wished | **none known.** Wanted: a Hindu author on the reign. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
-  | `person/ranjit-singh` | `Sikh's own account` | needed | Teja Singh 1922, `gurdwarareformmo00singrich`: the passages on Ranjit Singh and the gurdwaras |
+  | `person/ranjit-singh` | `The Hindu community's own account` | wished | **none known.** Wanted: a Hindu author on the reign. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
+  | `person/ranjit-singh` | `The Sikh community's own account` | needed | Teja Singh 1922, `gurdwarareformmo00singrich`: the passages on Ranjit Singh and the gurdwaras |
   | `person/ranjit-singh` | `Official position of Pakistan` | wished | **none known.** Wanted: a textbook of Pakistan with its year and page. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
 
   **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
-  - Goes in: `person/mahmud-of-ghazni` (one gap: `Hindu's own account`); `person/ranjit-singh` (one gap: `As Sunni tradition tells it`).
-  - Waits: `event/sindh-in-711-and-712` (`Academic debate`, `Sindhi's own account`, `Official position of Pakistan`); `person/aurangzeb` (`As Sunni tradition tells it`, `Hindu's own account`).
+  - Goes in: `person/mahmud-of-ghazni` (one gap: `The Hindu community's own account`); `person/ranjit-singh` (one gap: `As Sunni tradition tells it`).
+  - Waits: `event/sindh-in-711-and-712` (`Academic debate`, `The Sindhi community's own account`, `Official position of Pakistan`); `person/aurangzeb` (`As Sunni tradition tells it`, `The Hindu community's own account`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `x.frame` in `ingest/selected/fixed.json`; `ingest/frames.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`; for the records that this order makes, `ingest/selected/rulers-whose-memory-is-divided.json` with the step `{ "name": "rulers-whose-memory-is-divided", "run": "selected", "stage": "library", "list": "rulers-whose-memory-is-divided" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; for a source that has no record yet, its row in `schema/sources.json`, with `data/source/`, `ingest/stamps.json` and `ingest/state.json` by `museum ingest base` (“A new source” of this folder's README).
@@ -92,10 +92,10 @@ Four rulers and moments that divide their readers are told by the earliest books
 
    ```json
    {
-   "event/sindh-in-711-and-712": {"frame": "sindh-711-and-divided-memories", "kind": "E", "order": "islamic", "labels": ["As Sunni tradition tells it", "Academic debate", "Sindhi's own account", "Official position of Pakistan"], "left_to_others": ["first Pakistani", "invader", "liberator", "idol-breaker"], "way_out": "monument/grand-mosque-banbhore"},
-   "person/mahmud-of-ghazni": {"frame": "sindh-711-and-divided-memories", "kind": "E", "order": "islamic", "labels": ["As Sunni tradition tells it", "Academic debate", "Hindu's own account"], "left_to_others": ["first Pakistani", "invader", "liberator", "idol-breaker"], "way_out": "period/ghaznavids-and-ghurids"},
-   "person/aurangzeb": {"frame": "sindh-711-and-divided-memories", "kind": "E", "order": "islamic", "labels": ["As Sunni tradition tells it", "Academic debate", "Hindu's own account", "Sikh's own account"], "left_to_others": ["first Pakistani", "invader", "liberator", "idol-breaker"], "way_out": "monument/badshahi-mosque"},
-   "person/ranjit-singh": {"frame": "sindh-711-and-divided-memories", "kind": "E", "order": "islamic", "labels": ["As Sunni tradition tells it", "Academic debate", "Sikh's own account"], "left_to_others": ["first Pakistani", "invader", "liberator", "idol-breaker"], "way_out": "monument/samadhi-of-ranjit-singh"}
+   "event/sindh-in-711-and-712": {"frame": "sindh-711-and-divided-memories", "kind": "E", "order": "islamic", "labels": ["As Sunni tradition tells it", "Academic debate", "The Sindhi community's own account", "Official position of Pakistan"], "left_to_others": ["first Pakistani", "invader", "liberator", "idol-breaker"], "way_out": "monument/grand-mosque-banbhore"},
+   "person/mahmud-of-ghazni": {"frame": "sindh-711-and-divided-memories", "kind": "E", "order": "islamic", "labels": ["As Sunni tradition tells it", "Academic debate", "The Hindu community's own account"], "left_to_others": ["first Pakistani", "invader", "liberator", "idol-breaker"], "way_out": "period/ghaznavids-and-ghurids"},
+   "person/aurangzeb": {"frame": "sindh-711-and-divided-memories", "kind": "E", "order": "islamic", "labels": ["As Sunni tradition tells it", "Academic debate", "The Hindu community's own account", "The Sikh community's own account"], "left_to_others": ["first Pakistani", "invader", "liberator", "idol-breaker"], "way_out": "monument/badshahi-mosque"},
+   "person/ranjit-singh": {"frame": "sindh-711-and-divided-memories", "kind": "E", "order": "islamic", "labels": ["As Sunni tradition tells it", "Academic debate", "The Sikh community's own account"], "left_to_others": ["first Pakistani", "invader", "liberator", "idol-breaker"], "way_out": "monument/samadhi-of-ranjit-singh"}
    }
    ```
 
@@ -104,8 +104,8 @@ Four rulers and moments that divide their readers are told by the earliest books
 
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
-   | `sindh-in-711-and-712.json`, “Sindh in 711 and 712: whose story is told” | the early chronicles, in `agreed`; `Academic debate`; `Sindhi's own account`; `Official position of Pakistan` as its textbooks give it | the event and `period/arab-sindh-and-multan` |
-   | `was-ranjit-singhs-kingdom-tolerant.json`, “Was Ranjit Singh's kingdom tolerant” | the Persian chronicles of Lahore, in `agreed`; `Academic debate`; `Sikh's own account` | `person/ranjit-singh` |
+   | `sindh-in-711-and-712.json`, “Sindh in 711 and 712: whose story is told” | the early chronicles, in `agreed`; `Academic debate`; `The Sindhi community's own account`; `Official position of Pakistan` as its textbooks give it | the event and `period/arab-sindh-and-multan` |
+   | `was-ranjit-singhs-kingdom-tolerant.json`, “Was Ranjit Singh's kingdom tolerant” | the Persian chronicles of Lahore, in `agreed`; `Academic debate`; `The Sikh community's own account` | `person/ranjit-singh` |
 
 6. **Which pages go in.** Count for each page the needed accounts without a source. None or one, and two accounts or more with a source: the page goes in, and the one gap has its sentence. Two or more: the page waits as “A framed page”, step 4, says, and leaves nothing half done: `below-floor` and `contested` stay; no frame, no text, no `x.frame`, no `x.tensions`, no row in `ingest/frames.json` and no card is committed; one row in `docs/work-orders/QUESTIONS.md` holds the id of the page with its class and names the source that is wanted. The other pages are merged without it. A card of several pages goes in with the first of them, with the readings that have a source.
 7. Reader A and reader B for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json` in the form of “A framed page”, step 10. In the same commit take `below-floor` out of the `flags` of each record whose page is read; `contested` stays. Import, build and `addresses:lock`.

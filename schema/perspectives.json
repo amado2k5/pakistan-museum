@@ -9,13 +9,14 @@
   "Official position of India",
   "As Sikh tradition tells it",
   "Finding of the UN Security Council",
-  "Kashmiri's own account",
-  "Punjabi's own account",
-  "Hindu's own account",
-  "Sikh's own account",
-  "Kalash's own account",
+  "The Kashmiri community's own account",
+  "The Punjabi community's own account",
+  "The Hindu community's own account",
+  "The Sikh community's own account",
+  "The Kalash community's own account",
   "Finding of the judicial commission on the Army Public School",
-  "Official position of China"
+  "Official position of China",
+  "Official position of Bangladesh"
  ],
  "frames": {
   "monument/shrine-of-data-ganj-bakhsh": {
@@ -74,7 +75,7 @@
     "Academic debate",
     "Official position of India",
     "Official position of Pakistan",
-    "Kashmiri's own account"
+    "The Kashmiri community's own account"
    ],
    "left_to_others": [
     "occupied",
@@ -95,9 +96,9 @@
     "Academic debate",
     "Official position of India",
     "Official position of Pakistan",
-    "Punjabi's own account",
-    "Hindu's own account",
-    "Sikh's own account"
+    "The Punjabi community's own account",
+    "The Hindu community's own account",
+    "The Sikh community's own account"
    ],
    "left_to_others": [
     "riots",
@@ -112,7 +113,7 @@
    "frame": "peoples-and-faiths",
    "kind": "D",
    "labels": [
-    "Kalash's own account",
+    "The Kalash community's own account",
     "Academic debate"
    ],
    "left_to_others": [
@@ -126,6 +127,7 @@
    "kind": "C",
    "labels": [
     "Finding of the judicial commission on the Army Public School",
+    "Academic debate",
     "Official position of Pakistan"
    ],
    "left_to_others": [

@@ -2,28 +2,43 @@
  "by": "Claude Opus 5.6",
  "written": "2026-12-26",
  "question": "How many died in 1947, and how many in 1971?",
- "agreed": "Very many people were killed in 1947, on both sides of the new border and most of them in the Punjab. No office counted them all at the time.",
- "open": "The counts of 1947 differ widely, and some are for a part of the land only. The museum has read no source on the dead of 1971 yet, so this card gives no number for that year.",
+ "agreed": "Very many people were killed in 1947, on both sides of the new border: Muslims, Hindus and Sikhs. Very many were killed again in 1971, in the war after which East Pakistan became Bangladesh. No office counted them all at the time.",
+ "open": "The counts differ widely, and some are for a part of the land or for one community only. For 1971 the museum has read the counts only in one article of Wikipedia, and not the reports and studies themselves.",
  "readings": [
   {
    "label": "Academic debate",
-   "says": "Ian Talbot wrote in 2019 that the estimates for the whole Partition run from a quarter of a million to two million, and that the exact number will never be known.",
+   "says": "Ian Talbot wrote in 2019 that the estimates for the whole Partition of 1947 run from a quarter of a million to two million, and that the exact number will never be known.",
    "sources": [
     "source/talbot-legacies-of-the-partition-2019"
    ]
   },
   {
    "label": "Academic debate",
-   "says": "Kirpal Singh wrote that the actual number cannot be found. Singh lists the counts of others: G. D. Khosla, 200,000 to 250,000 Hindus and Sikhs; Ian Stephens, 500,000; Michael Edwardes, 600,000; Penderel Moon, near 200,000 in all. Singh holds the counts of officers who were there, such as Moon, to be more reliable. The museum knows these four only through Singh.",
+   "says": "Kirpal Singh wrote that the actual number of 1947 cannot be found. Singh gives a “popular estimate” of about half a million, and lists other counts: G. D. Khosla, 200,000 to 250,000 Hindus and Sikhs, with the belief that as many Muslims were killed; Ian Stephens, 500,000; Michael Edwardes, 600,000; Penderel Moon, near 200,000 in all. Singh trusts officers who were there, such as Moon, more. The museum knows these four only through Singh.",
    "sources": [
     "source/kirpal-singh-partition-of-the-punjab"
    ]
   },
   {
-   "label": "Official position of Pakistan",
-   "says": "By Kirpal Singh, the paper “First Year of Pakistan” of Pakistan's government gives half a million people killed. The museum has not read that paper itself.",
+   "label": "Academic debate",
+   "says": "On 1971, independent researchers give about 300,000 to 500,000 dead. A study in the British Medical Journal in 2008 gives 125,000 to 505,000. Sarmila Bose gives 50,000 to 100,000, and other scholars criticised this strongly. These counts stand in the article of Wikipedia “Bangladesh genocide”, revision 1393277112, which calls the killing of Bengalis a genocide. By it, Pakistani soldiers and local militias on Pakistan's side killed the Bengalis, and Bengali militias and mobs killed between 1,000 and 150,000 Biharis.",
    "sources": [
-    "source/kirpal-singh-partition-of-the-punjab"
+    "source/wikipedia-en"
+   ]
+  },
+  {
+   "label": "Official position of Bangladesh",
+   "says": "The authorities of Bangladesh give up to three million people killed in 1971. The museum has this count from that article of Wikipedia, revision 1393277112.",
+   "sources": [
+    "source/wikipedia-en"
+   ]
+  },
+  {
+   "label": "Official position of Pakistan",
+   "says": "On 1947, by Kirpal Singh, the government paper “First Year of Pakistan” gives half a million people killed. On 1971, the commission of inquiry that Pakistan appointed gave 26,000 civilians killed, the lowest count in that article of Wikipedia, revision 1393277112. The museum has read neither the paper nor the report of the commission itself.",
+   "sources": [
+    "source/kirpal-singh-partition-of-the-punjab",
+    "source/wikipedia-en"
    ]
   }
  ]

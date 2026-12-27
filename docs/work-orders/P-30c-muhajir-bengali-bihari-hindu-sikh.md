@@ -49,20 +49,20 @@ Each community of this order has its page under the name that it uses for itself
 
   | Page | Label | Needed or wished | Its document |
   |---|---|---|---|
-  | `group/muhajirs` | `Muhajir's own account` | needed | **none known.** Wanted: a Muhajir author, or a speaker of the two archives (`https://www.1947partitionarchive.org/`, `https://www.citizensarchive.org/`) who uses the word of themself. The page of 11 October 2026, `https://www.dawn.com/news/2035567`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
+  | `group/muhajirs` | `The Muhajir community's own account` | needed | **none known.** Wanted: a Muhajir author, or a speaker of the two archives (`https://www.1947partitionarchive.org/`, `https://www.citizensarchive.org/`) who uses the word of themself. The page of 11 October 2026, `https://www.dawn.com/news/2035567`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `group/muhajirs` | `Academic consensus` | needed | **none known.** Wanted: a scholar on the Muhajirs with a free text. Gazdar and Mallah, `https://journals.openedition.org/samaj/3248`, was opened and is no such account: it studies a settlement of Karachi where fewer than 5 of 100 people are Muhajirs. Until then the gap sentence |
-  | `group/bengalis-of-pakistan` | `Bengali's own account` | needed | **none known.** Wanted: Bengalis of Karachi by name, or a body of theirs. The page of 16 June 2018, `https://www.dawn.com/news/1414503`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
+  | `group/bengalis-of-pakistan` | `The Bengali community's own account` | needed | **none known.** Wanted: Bengalis of Karachi by name, or a body of theirs. The page of 16 June 2018, `https://www.dawn.com/news/1414503`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `group/bengalis-of-pakistan` | `Academic consensus` | needed | Ilyas Chattha, “Prisoners of Pakistan”, Modern Asian Studies 2024, `https://www.cambridge.org/core/journals/modern-asian-studies/article/prisoners-of-pakistan-bengali-military-personnel-and-civil-servants-in-pakistan-19711974/A1DD8500DB876D2C3BEC764676E0CF61` (CC BY 4.0): a historian at Lahore: the state held Bengali soldiers, officials and their families in camps from 1971 to 1974, until they could leave; it does not speak of the Bengalis of Karachi today |
-  | `group/biharis` | `Bihari's own account` | needed | the people whom Sultana 2025 quotes, `https://so07.tci-thaijo.org/index.php/DJIIH/article/view/7360` |
+  | `group/biharis` | `The Bihari community's own account` | needed | the people whom Sultana 2025 quotes, `https://so07.tci-thaijo.org/index.php/DJIIH/article/view/7360` |
   | `group/biharis` | `Academic consensus` | needed | Sultana's own judgment, in the same article |
-  | `group/hindus-of-pakistan` | `Hindu's own account` | needed | Ramesh Kumar Vankwani, patron-in-chief of the Pakistan Hindu Council, “Equal opportunities”, The News, 4 March 2022, `https://www.thenews.com.pk/print/938467-equal-opportunities` |
+  | `group/hindus-of-pakistan` | `The Hindu community's own account` | needed | Ramesh Kumar Vankwani, patron-in-chief of the Pakistan Hindu Council, “Equal opportunities”, The News, 4 March 2022, `https://www.thenews.com.pk/print/938467-equal-opportunities` |
   | `group/hindus-of-pakistan` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627`: on the Dalit Hindus of Sindh |
-  | `group/sikhs-of-pakistan` | `Sikh's own account` | needed | Teja Singh 1922, `gurdwarareformmo00singrich`; the Puratan Janam Sakhi, `puratan-janam-sakhi` |
+  | `group/sikhs-of-pakistan` | `The Sikh community's own account` | needed | Teja Singh 1922, `gurdwarareformmo00singrich`; the Puratan Janam Sakhi, `puratan-janam-sakhi` |
   | `group/sikhs-of-pakistan` | `Academic consensus` | needed | Bainiwal 2020, `https://www.mdpi.com/2077-1444/11/11/560` |
 
   **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `group/biharis`; `group/hindus-of-pakistan`; `group/sikhs-of-pakistan`.
-  - Waits: `group/muhajirs` (`Muhajir's own account`, `Academic consensus`); `group/bengalis-of-pakistan` (`Bengali's own account`).
+  - Waits: `group/muhajirs` (`The Muhajir community's own account`, `Academic consensus`); `group/bengalis-of-pakistan` (`The Bengali community's own account`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
@@ -84,11 +84,11 @@ Each community of this order has its page under the name that it uses for itself
 
    ```json
    {
-   "group/muhajirs": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Muhajir's own account", "Academic consensus"], "left_to_others": ["refugee", "tribal"], "way_out": "place/karachi"},
-   "group/bengalis-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Bengali's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/karachi"},
-   "group/biharis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Bihari's own account", "Academic consensus"], "left_to_others": ["stranded Pakistanis", "tribal"], "way_out": "place/karachi"},
-   "group/hindus-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Hindu's own account", "Academic consensus"], "left_to_others": ["untouchable", "tribal"], "way_out": "area/sindh"},
-   "group/sikhs-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Sikh's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/nankana-sahib"}
+   "group/muhajirs": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Muhajir community's own account", "Academic consensus"], "left_to_others": ["refugee", "tribal"], "way_out": "place/karachi"},
+   "group/bengalis-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Bengali community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/karachi"},
+   "group/biharis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Bihari community's own account", "Academic consensus"], "left_to_others": ["stranded Pakistanis", "tribal"], "way_out": "place/karachi"},
+   "group/hindus-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Hindu community's own account", "Academic consensus"], "left_to_others": ["untouchable", "tribal"], "way_out": "area/sindh"},
+   "group/sikhs-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Sikh community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/nankana-sahib"}
    }
    ```
 

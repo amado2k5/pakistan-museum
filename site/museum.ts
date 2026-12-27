@@ -8,7 +8,7 @@ import { LOOK } from './templates/shell.ts';
 import { aboutPages, betweenPage, findPage, mapPage, notFoundPage } from './templates/tools.ts';
 
 const museum: Museum = {
-  styles: { sheet: ['tokens.css', 'fonts.css', 'base.css', 'pages.css'] },
+  styles: { sheet: ['tokens.css', 'fonts.css', 'fallback.css', 'base.css', 'pages.css'] },
   firstFonts: LOOK.firstFonts,
   engineScripts: ['theme.js', 'search-keys.js', 'search-text.js'],
   themeColour: LOOK.themeColour,

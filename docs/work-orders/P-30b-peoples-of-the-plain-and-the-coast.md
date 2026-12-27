@@ -50,20 +50,20 @@ Each community of this order has its page under the name that it uses for itself
 
   | Page | Label | Needed or wished | Its document |
   |---|---|---|---|
-  | `group/punjabis` | `Punjabi's own account` | needed | the singers in Temple, `in.ernet.dli.2015.54803`; the Academy of the Punjab in North America, `https://apnaorg.com/` |
+  | `group/punjabis` | `The Punjabi community's own account` | needed | the singers in Temple, `in.ernet.dli.2015.54803`; the Academy of the Punjab in North America, `https://apnaorg.com/` |
   | `group/punjabis` | `Academic consensus` | needed | Sara Kazmi, “Radical Re-tellings of Hir”, South Asia Multidisciplinary Academic Journal 2019, `https://journals.openedition.org/samaj/5294` (CC BY-NC-ND 4.0): how the poets Amrita Pritam and Nasreen Anjum Bhatti took up the tale of Hir to speak of 1947, of the state and of women; it carries the language and its poetry, not the whole people |
-  | `group/saraikis` | `Saraiki's own account` | needed | the tellers whom Skemp 1917 names, `multanistoriesco00skemuoft` |
+  | `group/saraikis` | `The Saraiki community's own account` | needed | the tellers whom Skemp 1917 names, `multanistoriesco00skemuoft` |
   | `group/saraikis` | `Academic consensus` | needed | Sana Ullah, Ijaz Khalid and Shazia Hassan, “Issue of SaraikiStan: Post 18th Amendment”, Global Social Sciences Review 2017, `https://zenodo.org/records/4326576` (CC BY 4.0): political scientists at Mardan and at the National Defence University: the call for a province of their own grew from a sense of neglect inside Punjab |
-  | `group/sindhis` | `Sindhi's own account` | needed | the Sindhi Adabi Board, `https://www.sindhiadabiboard.org/`; Gidvani, `shahabdullatif00gidv` |
+  | `group/sindhis` | `The Sindhi community's own account` | needed | the Sindhi Adabi Board, `https://www.sindhiadabiboard.org/`; Gidvani, `shahabdullatif00gidv` |
   | `group/sindhis` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627` |
-  | `group/baloch` | `Baloch's own account` | needed | the ballads in Dames 1907, `popularpoetryofb01dameuoft` |
+  | `group/baloch` | `The Baloch community's own account` | needed | the ballads in Dames 1907, `popularpoetryofb01dameuoft` |
   | `group/baloch` | `Academic consensus` | needed | Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12` |
-  | `group/sheedis` | `Sheedi's own account` | needed | **none known.** Wanted: a Sheedi speaker, author or body by name. The page of 16 July 2007, `https://www.dawn.com/news/256583/karachi-manghopir-urs-a-living-tribute-to-sheedi-culture`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
+  | `group/sheedis` | `The Sheedi community's own account` | needed | **none known.** Wanted: a Sheedi speaker, author or body by name. The page of 16 July 2007, `https://www.dawn.com/news/256583/karachi-manghopir-urs-a-living-tribute-to-sheedi-culture`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `group/sheedis` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627`: what it says of the Sheedis |
 
   **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `group/punjabis`; `group/saraikis`; `group/sindhis`; `group/baloch`.
-  - Waits: `group/sheedis` (`Sheedi's own account`).
+  - Waits: `group/sheedis` (`The Sheedi community's own account`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
@@ -85,11 +85,11 @@ Each community of this order has its page under the name that it uses for itself
 
    ```json
    {
-   "group/punjabis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Punjabi's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/punjab"},
-   "group/saraikis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Saraiki's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/multan"},
-   "group/sindhis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Sindhi's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/sindh"},
-   "group/baloch": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Baloch's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/balochistan"},
-   "group/sheedis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Sheedi's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/sindh"}
+   "group/punjabis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Punjabi community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/punjab"},
+   "group/saraikis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Saraiki community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/multan"},
+   "group/sindhis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Sindhi community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/sindh"},
+   "group/baloch": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Baloch community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/balochistan"},
+   "group/sheedis": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Sheedi community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/sindh"}
    }
    ```
 

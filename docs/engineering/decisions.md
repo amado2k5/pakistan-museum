@@ -172,3 +172,8 @@ a manifest; the check `head` lets no other link stand there. The museum does not
 
 **To reverse.** When the engine's head takes a manifest, add the file to `site/static/`, with the names and the
 colours read from `site/design.json`, and add its address to `site/addresses.lock`.
+
+## D15 · The label of a community names the community
+
+**Decided.** The label is "The Kashmiri community's own account", and so for every community, in the place of
+"Kashmiri's own account" (27 December 2026).

@@ -49,20 +49,20 @@ Each community of this order has its page under the name that it uses for itself
 
   | Page | Label | Needed or wished | Its document |
   |---|---|---|---|
-  | `group/kashmiris` | `Kashmiri's own account` | needed | Chronicles from Kashmir 2020, `oapen-20.500.12657-41764`, for the words of the Kashmiris whom it names |
+  | `group/kashmiris` | `The Kashmiri community's own account` | needed | Chronicles from Kashmir 2020, `oapen-20.500.12657-41764`, for the words of the Kashmiris whom it names |
   | `group/kashmiris` | `Academic consensus` | needed | the two chapters of 2022, `oapen-20.500.12657-54352` and `oapen-20.500.12657-54354` |
   | `group/people-of-gilgit-baltistan` | `the people of Gilgit-Baltistan's own account` | needed | **none known.** Wanted: a writer, a speaker or a body of Gilgit-Baltistan by name. Shigri, 17 June 2024, `https://www.dawn.com/news/1840437/empowering-gilgit-baltistan`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `group/people-of-gilgit-baltistan` | `Academic consensus` | needed | Martin Sökefeld, “Anthropology of Gilgit-Baltistan: Introduction”, Ethnoscripts 16 (2014), `https://doi.org/10.15460/ethnoscripts.2014.16.1.771` (CC BY-SA 4.0) |
-  | `group/pashtuns` | `Pashtun's own account` | needed | for the past the poets in Raverty 1862, `selectionsfrompo00raverich`; for today residents of Waziristan, by name, in Umar Daraz Wazir and Abubakar Siddique, “For Waziristan's Displaced, A Life Still In Limbo”, Radio Free Europe/Radio Liberty, 9 August 2018, `https://www.rferl.org/a/for-waziristan-s-displaced-a-life-still-in-limbo/29421947.html` |
+  | `group/pashtuns` | `The Pashtun community's own account` | needed | for the past the poets in Raverty 1862, `selectionsfrompo00raverich`; for today residents of Waziristan, by name, in Umar Daraz Wazir and Abubakar Siddique, “For Waziristan's Displaced, A Life Still In Limbo”, Radio Free Europe/Radio Liberty, 9 August 2018, `https://www.rferl.org/a/for-waziristan-s-displaced-a-life-still-in-limbo/29421947.html` |
   | `group/pashtuns` | `Academic consensus` | needed | Abid Ali, “Borderland, Resistance, and Neo-Pashtun Consciousness”, Critical Pakistan Studies 2026, `https://www.cambridge.org/core/journals/critical-pakistan-studies/article/borderland-resistance-and-neopashtun-consciousness-the-case-of-pashtun-tahafuz-protection-movement-in-pakistan/E6697EF186C33F4CDC8ED9EF5C94F152` (CC BY 4.0): a scholar of Swabi, by interviews: war, displacement and the special laws of the frontier shaped how Pashtuns of Pakistan speak of themselves, and Pashtuns who disagree are heard too. Nothing that a movement or a party says in it is cited |
-  | `group/hazaras` | `Hazara's own account` | needed | **none known.** Wanted: a Hazara writer, body or speaker of Quetta by name. The page of 2 April 2023, `https://www.dawn.com/news/1745465`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
+  | `group/hazaras` | `The Hazara community's own account` | needed | **none known.** Wanted: a Hazara writer, body or speaker of Quetta by name. The page of 2 April 2023, `https://www.dawn.com/news/1745465`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `group/hazaras` | `Academic consensus` | needed | Jennifer Creasy, The religious identity of the Hazaras of Afghanistan and modern-day Pakistan, thesis, Glasgow 2009, `https://theses.gla.ac.uk/1277/1/2009CreasyMTh.pdf`, with work among the Hazaras of Quetta |
-  | `group/kalash` | `Kalash's own account` | needed | the Kalasha whom Choudhry and others interviewed, 2017 (CC BY), read at `https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5328377/fullTextXML`: they speak of their festivals, of death, and of papers of identity without a word for their faith |
+  | `group/kalash` | `The Kalash community's own account` | needed | the Kalasha whom Choudhry and others interviewed, 2017 (CC BY), read at `https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5328377/fullTextXML`: they speak of their festivals, of death, and of papers of identity without a word for their faith |
   | `group/kalash` | `Academic consensus` | needed | Siiger 1967, `https://journal.fi/scripta/article/view/67023`, and the judgment of the authors of 2017 |
 
   **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `group/kashmiris`; `group/pashtuns`; `group/kalash`.
-  - Waits: `group/people-of-gilgit-baltistan` (`the people of Gilgit-Baltistan's own account`); `group/hazaras` (`Hazara's own account`).
+  - Waits: `group/people-of-gilgit-baltistan` (`the people of Gilgit-Baltistan's own account`); `group/hazaras` (`The Hazara community's own account`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
@@ -86,11 +86,11 @@ Each community of this order has its page under the name that it uses for itself
 
    ```json
    {
-   "group/kashmiris": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Kashmiri's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/azad-jammu-and-kashmir"},
+   "group/kashmiris": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Kashmiri community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/azad-jammu-and-kashmir"},
    "group/people-of-gilgit-baltistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["the people of Gilgit-Baltistan's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/gilgit-baltistan"},
-   "group/pashtuns": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Pashtun's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/peshawar"},
-   "group/hazaras": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Hazara's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/quetta"},
-   "group/kalash": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Kalash's own account", "Academic consensus"], "left_to_others": ["kafir", "tribal"], "way_out": "place/chitral"}
+   "group/pashtuns": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Pashtun community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/peshawar"},
+   "group/hazaras": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Hazara community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/quetta"},
+   "group/kalash": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Kalash community's own account", "Academic consensus"], "left_to_others": ["kafir", "tribal"], "way_out": "place/chitral"}
    }
    ```
 

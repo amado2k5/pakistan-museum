@@ -225,6 +225,7 @@
  "about.licences.data": "Data",
  "about.licences.pictures": "Pictures",
  "about.licences.pictures.none": "The museum shows no picture yet. When it does, each keeps the licence that is named beside it.",
+ "about.colophon.cut": "{0}, cut from {1}",
  "about.licences.faces": "Typefaces",
  "about.licences.ofl": "SIL Open Font License, version 1.1",
  "about.cite.example": "An example from Lahore",
