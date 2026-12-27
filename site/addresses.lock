@@ -15,10 +15,17 @@
 /map/
 /names/
 /names/event/
+/names/event/a/
+/names/event/c/
+/names/event/d/
+/names/event/kind/event/
+/names/event/kind/migration/
 /names/group/
+/names/group/k/
 /names/holder/
 /names/holder/c/
 /names/monument/
+/names/monument/b/
 /names/monument/kind/fortress/
 /names/monument/kind/garden/
 /names/monument/kind/mausoleum/
@@ -74,6 +81,9 @@
 /names/state/
 /names/state/m/
 /names/topic/
+/names/topic/kind/language/
+/names/topic/kind/political/
+/names/topic/l/
 /names/topic/u/
 /names/work/
 /object/
@@ -81,6 +91,7 @@
 /place/
 /search/
 /source/wikidata/rests-on-it/
+/source/wikipedia-en/rests-on-it/
 /story/
 /tongue/
 /tongue/urdu/

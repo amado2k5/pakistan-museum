@@ -2,6 +2,96 @@
  "v": 1,
  "reviewed": [
   {
+   "id": "event/the-army-public-school-peshawar",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "2cf97fd7daea409276e51546439761e467c0406fca8a798cd0b82a86449d061c",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "Read again after two changes (head 17bd6af). The ruling of the Supreme Court is in the abstract of the study of 2022, which I opened. SSRN's own page, also opened, invites authors to submit papers. The rest is unchanged.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "event/the-crossing-of-the-punjab-in-1947",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "565874922220c8bff9fa6a14b7808ed9f2bba08eec704efac20b98fc6f171a1c",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Every changed sentence was checked. Opened: the scan text of Pakistan, the Heart of Asia, pages 28, 29, 73 and the appendix; Kirpal Singh, chapter VIII, in the second reading. The rest was opened in the first.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "event/the-division-of-the-finds-of-mohenjo-daro-in-1947",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "00fc4c10553536a636646bdfa03e3f526268e1667d3238baca8d274fc8f3a78d",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "The printed text was compared line by line with the one of my second reading: only the flag is gone. The sources were opened in the first two readings.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "group/kalash",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "4809db2ce8bb8ed8340c32d4da4164906aefa1ddeddb29dd450e08c9f796485c",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "The printed text was compared line by line with the one of my second reading: only the flag is gone. The sources were opened in the first two readings.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "monument/gurdwara-janam-asthan",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "ad090c7bbff8e0ce5d5bcae31999b79458212772d478c13491dac2f3a5c69f45",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "The printed text was compared line by line with the one of my second reading: only the flag is gone. The sources were opened in the first two readings.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
    "id": "monument/shrine-of-data-ganj-bakhsh",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-26",
@@ -20,6 +110,24 @@
    }
   },
   {
+   "id": "tension/how-many-died-in-1947-and-in-1971",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "877e63dbb1a8fbaf29d307c3396449f92cbb29a8add88da5facadf063651ac67",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "only-as-a-named-finding",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Every changed sentence was checked against the article Bangladesh genocide, revision 1393277112, and against Kirpal Singh, both opened in the second reading. Talbot was opened in the first.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
    "id": "tension/the-year-ali-al-hujwiri-died",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-26",
@@ -35,6 +143,42 @@
    "second": {
     "reader": "Claude Opus 5.6, fresh reader B",
     "date": "2026-12-26"
+   }
+  },
+  {
+   "id": "tension/whose-is-jammu-and-kashmir",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "e114e53f600758f87fdf371c49a4d72570974603f95ffc92e4989a820793f73d",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "The card has the same text and hash as in my second reading. The article on August 2019 (revision 1391865154) was opened then, the other sources in the first reading.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/the-line-of-control",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "01e65a4932925e5d476c7a74435862f42982ceea2be73ddcd90e426f183d06d3",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "Every changed sentence was checked. Opened: the UN report of 8 July 2019, page 9; Wikipedia revisions 1385285474, 1387966188 and 1391263966. The other sources were opened in the first two readings.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
    }
   }
  ]
