@@ -1,5 +1,5 @@
 // The map: draws the places and monuments whose position a source gives, as numbered marks inside a frame of degrees, and
-// names each mark in a list. It draws no border line: the lines wait for their sources.
+// names each mark in a list. It draws no border line.
 const root = document.documentElement;
 const frame = document.getElementById('map');
 const status = document.getElementById('map-status');
@@ -7,6 +7,10 @@ const S = JSON.parse(frame.dataset.words);
 const say = (words, ...args) => words.replace(/\{(\d)\}/g, (_, i) => args[Number(i)] ?? '');
 const svg = (name, attrs = {}, ...kids) => { const e = document.createElementNS('http://www.w3.org/2000/svg', name); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, String(v)); e.append(...kids); return e; };
 const el = (name, attrs = {}, ...kids) => { const e = document.createElement(name); for (const [k, v] of Object.entries(attrs)) if (v) e.setAttribute(k, v); e.append(...kids); return e; };
+/** What the address asks for: one record, `#<class>/<slug>`, or a choice, `#age=`, `#land=` or `#kind=`. It stands behind the `#`, so it never reaches a server. */
+const asks = () => /^#(?:([a-z]+\/[^/]+)|(age|land|kind)=(.+))$/.exec(location.hash);
+const [asked, one, by, value] = asks() ?? [];
+addEventListener('hashchange', () => { const now = asks()?.[0]; if (now && now !== asked) location.reload(); });
 const done = (words, empty) => { status.textContent = words; if (empty) root.setAttribute('data-empty', ''); root.setAttribute('data-answered', ''); };
 
 async function draw() {
@@ -16,9 +20,8 @@ async function draw() {
     if (!r.ok) { r.body?.cancel().catch(() => {}); throw new Error(String(r.status)); }
     data = await r.json();
   } catch { done(S.away, false); return; }
-  const asked = new URLSearchParams(location.search);
-  const want = (key, value) => !asked.get(key) || asked.get(key) === value;
-  const points = (data.points ?? []).filter((p) => want('age', p.c) && want('land', p.a) && want('kind', p.kd) && want('id', p.id));
+  const want = (key, has) => by !== key || value === has;
+  const points = (data.points ?? []).filter((p) => want('age', p.c) && want('land', p.a) && want('kind', p.kd) && (!one || one === p.id));
   if (!points.length) { done(S.empty, true); return; }
 
   // The frame of the map: the whole country fits the first view, and no land is its centre.
@@ -49,5 +52,7 @@ async function draw() {
   });
   frame.append(picture, legend);
   done(points.length === 1 ? say(S.one, 1) : say(S.many, points.length), false);
+  // The address leads to the row of the record in the list; with the map drawn, the map is what was asked for.
+  if (asked) frame.scrollIntoView({ block: 'center' });
 }
 draw();

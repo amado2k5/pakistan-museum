@@ -30,6 +30,16 @@ The closed list for `schema/perspectives.json`:
   Muhajir, Bengali, Bihari, Hindu, Sikh, Christian, Parsi, Ahmadi, Twelver Shi'i, Ismaili, Hazara, Kalash, Sheedi
 - `As <tradition> tells it`: Sunni, Shi'i, Sufi, Hindu, Buddhist, Sikh, Jain, Zoroastrian, Kalash tradition
 
+Three accounts are **needed** on a framed page: the academic view; the official position of the state whose act or
+claim the page tells; and the own account of each people that the page names as a victim. A finding of a court, a
+commission or a UN body is needed when it is the only source of the core. Every other account of the row is
+**wished**: when the museum has no text of it, its label is left off that page, and the closing part says in one
+sentence whose account the museum has not read. At least two accounts always have a source.
+
+One needed account of a page may say openly that the museum found no published text of it. It then stands under its
+label with that one sentence, which begins "The museum has found no published text of". With two such gaps, or without
+the own account on the page of a community itself (kind D), the page waits.
+
 ## 2. The frames
 Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
 (decision E28 of the engine); the second letter says only which further accounts are collected.
@@ -38,7 +48,7 @@ Where a row has two kinds, the first letter is the kind that the record carries,
 |---|---|---|---|---|---|
 | The partition of 1947 | A | The Indian Independence Act; the awards of the boundary commissions; census figures before and after; counts of the dead and the displaced, which differ, each with who counted | Academic consensus or debate; Official positions of India, Pakistan and the United Kingdom; Punjabi, Sindhi, Muhajir, Hindu and Sikh accounts | "the partition of British India in August 1947"; killed, abducted, fled, crossed, lost | "independence" and "partition" are both given, each with who uses it; "riots"; "holocaust"; "ethnic cleansing" unless a cited scholar uses it; "refugee" and "migrant (muhajir)" as each group names itself |
 | The princely states, 1947 to 1949: Kalat, Junagadh, Bahawalpur, Khairpur, Swat, Chitral, Hunza | B | The instruments of accession; official records | Academic consensus; Official positions of Pakistan and India; Baloch account for Kalat | "the Khan of Kalat signed the accession on <date>" | "annexation"; "merger"; "liberation" |
-| Jammu and Kashmir | B | UN Security Council resolution 47 and those that followed; the ceasefire line of 1949 and the Line of Control of 1972; the Simla Agreement; the boundary agreement of 1963 between China and Pakistan; the reports of the UN human rights office; counts with who counted | Findings of UN bodies; Academic consensus or debate; Official positions of China, India and Pakistan, in alphabetical order; Kashmiri accounts (there are several) | "the part of Jammu and Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan"; "the part that India administers"; "the part that China administers"; "the Line of Control"; every map draws that line as the UN draws it and carries the note "The final status of Jammu and Kashmir has not been agreed" | "occupied"; "integral part"; "jugular vein"; "liberated"; "terrorist"; "freedom fighter"; "martyr"; the names of armed groups |
+| Jammu and Kashmir | B | UN Security Council resolution 47 and those that followed; the ceasefire line of 1949 and the Line of Control of 1972; the Simla Agreement; the boundary agreement of 1963 between China and Pakistan; the reports of the UN human rights office; counts with who counted | Findings of UN bodies; Academic consensus or debate; Official positions of China, India and Pakistan, in alphabetical order; Kashmiri accounts (there are several) | "the part of Jammu and Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan"; "the part that India administers"; "the part that China administers"; "the Line of Control"; no map draws that line (decision E30 of the engine), and every map carries the note "The final status of Jammu and Kashmir has not been agreed" | "occupied"; "integral part"; "jugular vein"; "liberated"; "terrorist"; "freedom fighter"; "martyr"; the names of armed groups |
 | The war of 1971 | A | The surrender signed at Dhaka on 16 December 1971; the report of Pakistan's own commission of inquiry; counts of the dead, which differ very widely, each with who counted | Academic consensus or debate; Official positions of Bangladesh, India and Pakistan, with the report of Pakistan's commission of inquiry under Pakistan's; Bengali accounts, the Hindu Bengali account among them; Bihari account | "the war of 1971, after which East Pakistan became Bangladesh"; killed, raped, fled, surrendered; the Bengali forces are named, because they became the army of a state | "genocide" stands under the label of Bangladesh and of the scholars who use it; "liberation war"; "fall of Dhaka"; "civil war"; "miscreants"; "collaborators" |
 | Balochistan since 1948 | A and C | Official records; the counts of the commission on enforced disappearances; reports of the UN working group; court orders | Findings of the commission, the courts and UN bodies; Academic consensus or debate; Official position of Pakistan; Baloch account | "five periods of armed conflict between Baloch groups and the state: <years>"; "people whom their families report as taken by state forces"; "armed Baloch groups", not named | "insurgent"; "terrorist"; "freedom fighter"; "missing persons" and "enforced disappearance" each under the label of who uses it; "sardars' revolt" |
 | The frontier with Afghanistan | B | The agreement of 1893; later treaties; official statements | Academic consensus; Official positions of Afghanistan (dated) and Pakistan; Pashtun account | "the border drawn in 1893, called the Durand Line" | "imaginary line"; "Pashtunistan" as a settled name |
@@ -102,16 +112,16 @@ The founder saw these forms on 26 December 2026 and kept them. No question is op
 | How many died in 1947, and how many in 1971 | each count with who counted and how |
 | What Jinnah meant on 11 August 1947 | the text of the speech; Academic debate; Official position of Pakistan, dated |
 | Whose is Jammu and Kashmir | Findings of the Security Council; Official positions of China, India and Pakistan; Kashmiri accounts |
-| Sindh in 711 and 712: whose story is told | the early chronicles; Sindhi account; Official position of Pakistan as its textbooks give it; Academic debate |
+| Sindh in 711 and 712: whose story is told | the early chronicles; Academic debate; Sindhi account; Official position of Pakistan as its textbooks give it |
 | What the Indus signs say | each proposed reading with its evidence; Academic consensus that they are not read |
 | Who the people of the Indus cities were, and where the Vedic peoples came from | Academic consensus; Academic debate; as Hindu tradition tells it |
-| Was Ranjit Singh's kingdom tolerant | Sikh account; Academic debate; the Persian chronicles of Lahore |
+| Was Ranjit Singh's kingdom tolerant | the Persian chronicles of Lahore; Academic debate; Sikh account |
 | Whose is the Koh-i-Noor | Holder's statement; Official positions of Afghanistan, India, Iran and Pakistan |
 | Where the Dancing Girl belongs | the agreement on the division of 1947; Official positions of India and Pakistan |
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|

@@ -190,8 +190,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The caption that says where a thing is kept: "Kept at <holder>, <city>". It never has "From here." before it.
 - The footer has this museum's own words: "About Naqsh", "Sources and licences", "Open data".
 - The page on how this museum was made has the title "How the pages are written" and stands at `/about/method/`.
-- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
-  shows its note.
+- No map draws a border line (decision E30 of the engine). Every map carries its note.
 
 ## 4. Motion
 
@@ -276,3 +275,37 @@ frame, or with a caution flag, uses `/share.jpg`.
 - Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
 - Each movement of section 4, with and without reduced motion.
 - The contrast table against the rendered page, not only against the tokens.
+
+## 12. The land map
+
+A manuscript page: the paper is flat, the system of the rivers is thin and blue, and the farmland is a faint green.
+
+The file `site/map-styles.json` holds these colours for both themes. The engine draws the land with them
+(order E-09, `tools/maps/build-basemap.py`), and the moving map takes the colour of its places from it
+(`03-information-architecture.md`, section 2.24). The file is final, by decision E30 of the engine; no order changes it.
+
+| What it is | Name in the file | Light | Dark |
+|---|---|---|---|
+| The ground of the page | `background` | `#E4DEC2` | `#1D1B18` |
+| Bare land, in shadow | `land.shadow` | `#CFC6A2` | `#141210` |
+| Bare land, flat | `land.flat` | `#E0D9BC` | `#25221D` |
+| Bare land, in the light | `land.light` | `#F1ECD8` | `#3D382F` |
+| Farmland, in shadow | `cultivated.shadow` | `#BFCDA6` | `#1C2E20` |
+| Farmland, flat | `cultivated.flat` | `#CAD6B2` | `#253A29` |
+| Farmland, in the light | `cultivated.light` | `#D6DFC1` | `#304833` |
+| Scrub | `scrub` | `#D3D4B0` | `#2A2D21` |
+| Built land | `built` | `#D9B99A` | `#49351F` |
+| Wetland | `wetland` | `#A9C9BE` | `#1E3D37` |
+| Shallow water | `water_shallow` | `#8FB0D4` | `#244A78` |
+| Deep water | `water_deep` | `#B5C9DD` | `#1A3150` |
+| Rivers | `river_line` | `#6C95C6` | `#33609A` |
+| Canals | `canal_line` | `#8FB0D4` | `#244A78` |
+| The coast | `coast_line` | `#4B4740` | `#B9B29D` |
+| A place on the map | `point` | `#981B33` | `#F0909F` |
+| Strength of scrub, a share of 1 | `scrub_strength` | 0.35 | 0.35 |
+| Strength of built land, a share of 1 | `built_strength` | 0.8 | 0.8 |
+| Strength of the coast, a share of 1 | `coast_strength` | 0.6 | 0.4 |
+| Strength of the relief on farmland, a share of 1 | `relief_on_cultivated` | 0.3 | 0.3 |
+
+- A place has at least 3 to 1 against every layer of the land, the shadows included.
+- The picture of the land holds no border and no name.
