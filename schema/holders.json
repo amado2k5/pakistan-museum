@@ -1,6 +1,26 @@
 {
- "about": "The holders of the thin slice.",
+ "about": "The holders of Naqsh: the museums whose things the museum shows or names.",
  "holders": [
+  {
+   "id": "holder/metropolitan-museum-of-art",
+   "label": "The Metropolitan Museum of Art",
+   "short": "The Met",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.metmuseum.org/",
+   "wikidata": "Q160236",
+   "source": "source/met"
+  },
+  {
+   "id": "holder/walters-art-museum",
+   "label": "The Walters Art Museum",
+   "short": "Walters Art Museum",
+   "city": "Baltimore",
+   "country": "United States",
+   "url": "https://thewalters.org/",
+   "wikidata": "Q210081",
+   "source": "source/walters"
+  },
   {
    "id": "holder/cleveland-museum-of-art",
    "label": "The Cleveland Museum of Art",
@@ -8,7 +28,128 @@
    "city": "Cleveland",
    "country": "United States",
    "url": "https://www.clevelandart.org/",
-   "source": "source/cleveland-museum-of-art"
+   "wikidata": "Q657415",
+   "source": "source/cleveland"
+  },
+  {
+   "id": "holder/art-institute-of-chicago",
+   "label": "Art Institute of Chicago",
+   "short": "Art Institute of Chicago",
+   "city": "Chicago",
+   "country": "United States",
+   "url": "https://www.artic.edu/",
+   "wikidata": "Q239303",
+   "source": "source/aic"
+  },
+  {
+   "id": "holder/minneapolis-institute-of-art",
+   "label": "Minneapolis Institute of Art",
+   "short": "Mia",
+   "city": "Minneapolis",
+   "country": "United States",
+   "url": "https://new.artsmia.org/",
+   "wikidata": "Q1700481",
+   "source": "source/mia"
+  },
+  {
+   "id": "holder/cooper-hewitt",
+   "label": "Cooper Hewitt, Smithsonian Design Museum",
+   "short": "Cooper Hewitt",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.cooperhewitt.org/",
+   "wikidata": "Q1129820",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/smithsonian-american-art-museum",
+   "label": "Smithsonian American Art Museum",
+   "short": "Smithsonian American Art Museum",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://americanart.si.edu/",
+   "wikidata": "Q1192305",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/national-museum-of-asian-art",
+   "label": "National Museum of Asian Art",
+   "short": "National Museum of Asian Art",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://asia.si.edu/",
+   "wikidata": "Q105749808",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/wellcome-collection",
+   "label": "Wellcome Collection",
+   "short": "Wellcome Collection",
+   "city": "London",
+   "country": "United Kingdom",
+   "url": "https://wellcomecollection.org/",
+   "wikidata": "Q7981191",
+   "source": "source/wellcome"
+  },
+  {
+   "id": "holder/national-museum-of-pakistan",
+   "label": "National Museum of Pakistan",
+   "short": "National Museum of Pakistan",
+   "city": "Karachi",
+   "country": "Pakistan",
+   "url": "https://www.wikidata.org/wiki/Q1967486",
+   "wikidata": "Q1967486",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/lahore-museum",
+   "label": "Lahore Museum",
+   "short": "Lahore Museum",
+   "city": "Lahore",
+   "country": "Pakistan",
+   "url": "http://www.lahoremuseum.org/",
+   "wikidata": "Q1640876",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/peshawar-museum",
+   "label": "Peshawar Museum",
+   "short": "Peshawar Museum",
+   "city": "Peshawar",
+   "country": "Pakistan",
+   "url": "https://www.kparchaeology.com/front_cms/museum/museum_info/27",
+   "wikidata": "Q1416493",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/taxila-museum",
+   "label": "Taxila Museum",
+   "short": "Taxila Museum",
+   "city": "Taxila",
+   "country": "Pakistan",
+   "url": "https://taxilamuseum.punjab.gov.pk/",
+   "wikidata": "Q7689656",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/swat-museum",
+   "label": "Swat Museum",
+   "short": "Swat Museum",
+   "city": "Saidu Sharif",
+   "country": "Pakistan",
+   "url": "https://www.wikidata.org/wiki/Q25112785",
+   "wikidata": "Q25112785",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/national-museum-new-delhi",
+   "label": "National Museum",
+   "short": "National Museum, New Delhi",
+   "city": "New Delhi",
+   "country": "India",
+   "url": "https://nationalmuseumindia.gov.in/",
+   "wikidata": "Q1356138",
+   "source": "source/wikidata"
   }
  ]
 }

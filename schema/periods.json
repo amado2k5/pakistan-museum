@@ -1,10 +1,246 @@
 {
- "about": "The ages of Naqsh. The thin slice holds one: the age of the Mughal emperors. Its two years are read from Wikidata; the cut into ages is the museum's own (docs/engineering/01-concept.md, section 4). The other ages follow with their records.",
- "first_sure_year": 1526,
- "first_dated_year": 1526,
+ "about": "The ages of Naqsh: fifteen, each with its two years and the source of each year. The cut into ages is the museum's own (docs/engineering/01-concept.md, section 4). first_sure_year 711: from this year on the limits of the ages are known to the year, and the limits before it are conventions of archaeology and of coins, which print with “c.”; its source is that of the limit 711 (the src of the age that begins in 711). first_dated_year -326: the first event of this land that ancient writers date to the year is the battle of the Hydaspes (Q213074); the article “Battle of the Hydaspes” of the English Wikipedia gives May 326 BCE, and a bare year before it prints with “c.”. first_days gives, for 1206, 1849 and 1947, the day on which the age began, from the notes of those limits (25 June 1206, 30 March 1849, 14 August 1947). The years 1001 to 1026 and 1843 to 1849 lie in two ages; a record with such a year alone goes to the shorter age (chapterForYear): 1001 to 1025 to age 10, 1843 to 1848 to age 13.",
+ "first_sure_year": 711,
+ "first_dated_year": -326,
+ "first_days": {
+  "1206": [
+   6,
+   25
+  ],
+  "1849": [
+   3,
+   30
+  ],
+  "1947": [
+   8,
+   14
+  ]
+ },
  "chapters": [
   {
    "n": 1,
+   "id": "period/the-first-people",
+   "label": "The first people",
+   "long": "The age in which people lived in this land by hunting and gathering, and made their tools of stone.",
+   "start": -1900000,
+   "end": -5200,
+   "deep": true,
+   "shown_start": "the first people",
+   "src": {
+    "start": {
+     "wikidata": "Q3938071",
+     "label": "Riwat",
+     "note": "The article “Riwat” of the English Wikipedia (revision 1391564118) says that the stone tools found there are claimed to be 1.9 million years old, and that this is disputed because they were not found where they were first left."
+    },
+    "end": {
+     "wikidata": "Q242148",
+     "label": "Mehrgarh",
+     "note": "The next age begins with its cemetery."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "id": "period/the-first-farmers",
+   "label": "The first farmers",
+   "long": "The age in which people at Mehrgarh, and later in many villages, grew barley and wheat, kept cattle and goats, and began to make pots.",
+   "start": -5200,
+   "end": -2600,
+   "src": {
+    "start": {
+     "wikidata": "Q242148",
+     "label": "Mehrgarh",
+     "note": "The article “Mehrgarh” of the English Wikipedia (revision 1391548088) says that its cemetery started between 5200 and 4900 BCE, after a study of 2025 (doi 10.1038/s41598-025-92621-5). Older books give about 7000 BCE."
+    },
+    "end": {
+     "wikidata": "Q42534",
+     "label": "Indus Valley Civilization",
+     "note": "The years are those of the cities. Green 2022 (doi 10.3389/fpos.2022.823071) gives about 2600 to 1900 BC for them; Wikidata gives 3000 to 1800 BCE for the whole civilisation."
+    }
+   }
+  },
+  {
+   "n": 3,
+   "id": "period/the-indus-cities",
+   "label": "The Indus cities",
+   "long": "The age in which cities such as Mohenjo-daro and Harappa stood on the Indus and its rivers, with planned streets, drains, and seals whose signs nobody can read yet.",
+   "start": -2600,
+   "end": -1900,
+   "src": {
+    "start": {
+     "wikidata": "Q42534",
+     "label": "Indus Valley Civilization",
+     "note": "The years are those of the cities. Green 2022 (doi 10.3389/fpos.2022.823071) gives about 2600 to 1900 BC for them; Wikidata gives 3000 to 1800 BCE for the whole civilisation."
+    },
+    "end": {
+     "wikidata": "Q42534",
+     "label": "Indus Valley Civilization",
+     "note": "The years are those of the cities. Green 2022 (doi 10.3389/fpos.2022.823071) gives about 2600 to 1900 BC for them; Wikidata gives 3000 to 1800 BCE for the whole civilisation."
+    }
+   }
+  },
+  {
+   "n": 4,
+   "id": "period/after-the-cities",
+   "label": "After the cities",
+   "long": "The age in which most of the cities were left, and people lived in villages and smaller towns, in Sindh, in the Punjab and in Swat.",
+   "start": -1900,
+   "end": -518,
+   "src": {
+    "start": {
+     "wikidata": "Q42534",
+     "label": "Indus Valley Civilization",
+     "note": "The years are those of the cities. Green 2022 (doi 10.3389/fpos.2022.823071) gives about 2600 to 1900 BC for them; Wikidata gives 3000 to 1800 BCE for the whole civilisation."
+    },
+    "end": {
+     "wikidata": "Q16001607",
+     "label": "Achaemenid conquest of the Indus Valley",
+     "note": "Wikidata gives about 535 BCE. The article of the same name of the English Wikipedia (revision 1393168132) says that the first secure inscription gives a date before or around 518 BCE; that year is taken."
+    }
+   }
+  },
+  {
+   "n": 5,
+   "id": "period/persian-provinces-and-alexander",
+   "label": "Persian provinces, and Alexander",
+   "long": "The age in which the Persian kings named Gandhara and the Indus valley among their provinces, and in which Alexander of Macedon marched down the Indus.",
+   "start": -518,
+   "end": -305,
+   "src": {
+    "start": {
+     "wikidata": "Q16001607",
+     "label": "Achaemenid conquest of the Indus Valley",
+     "note": "Wikidata gives about 535 BCE. The article of the same name of the English Wikipedia (revision 1393168132) says that the first secure inscription gives a date before or around 518 BCE; that year is taken."
+    },
+    "end": {
+     "wikidata": "Q7447941",
+     "label": "Seleucid–Mauryan War",
+     "note": "Wikidata gives 305 to 303 BCE. The museum takes the first of the two years."
+    }
+   }
+  },
+  {
+   "n": 6,
+   "id": "period/mauryas-indo-greeks-scythians-and-parthians",
+   "label": "Mauryas, Indo-Greeks, Scythians and Parthians",
+   "long": "The age in which Maurya, Greek, Scythian and Parthian kings ruled parts of this land one after another, and the edicts of Ashoka were cut into its rocks.",
+   "start": -305,
+   "end": 50,
+   "src": {
+    "start": {
+     "wikidata": "Q7447941",
+     "label": "Seleucid–Mauryan War",
+     "note": "Wikidata gives 305 to 303 BCE. The museum takes the first of the two years."
+    },
+    "end": {
+     "wikidata": "Q25979",
+     "label": "Kushan Empire",
+     "note": "Cribb and Bracey 2025, volume 1 (https://zenodo.org/records/17184078), Table 1.2, page 12, gives about 50 to 90 for Kujula Kadphises, the first king; Wikidata gives 30 for the empire."
+    }
+   }
+  },
+  {
+   "n": 7,
+   "id": "period/the-kushans-and-gandhara",
+   "label": "The Kushans and Gandhara",
+   "long": "The age in which the Kushan kings ruled the north and the Indus valley, and the workshops of Gandhara made Buddhist sculpture in stone.",
+   "start": 50,
+   "end": 352,
+   "src": {
+    "start": {
+     "wikidata": "Q25979",
+     "label": "Kushan Empire",
+     "note": "Cribb and Bracey 2025, volume 1 (https://zenodo.org/records/17184078), Table 1.2, page 12, gives about 50 to 90 for Kujula Kadphises, the first king, and about 342 to 352 for Kipunadha, the last; Wikidata gives 30 to 375 for the empire."
+    },
+    "end": {
+     "wikidata": "Q25979",
+     "label": "Kushan Empire",
+     "note": "Cribb and Bracey 2025, volume 1 (https://zenodo.org/records/17184078), Table 1.2, page 12, gives about 50 to 90 for Kujula Kadphises, the first king, and about 342 to 352 for Kipunadha, the last; Wikidata gives 30 to 375 for the empire."
+    }
+   }
+  },
+  {
+   "n": 8,
+   "id": "period/huns-shahis-and-the-kings-of-sindh",
+   "label": "Huns, Shahis, and the kings of Sindh",
+   "long": "The age in which Kidarite and other Hun kings and then the Shahis ruled in the north, and the kings of Aror ruled in Sindh.",
+   "start": 352,
+   "end": 711,
+   "src": {
+    "start": {
+     "wikidata": "Q25979",
+     "label": "Kushan Empire",
+     "note": "Cribb and Bracey 2025, volume 1 (https://zenodo.org/records/17184078), Table 1.2, page 12, gives about 342 to 352 for Kipunadha, the last Kushan king, and about 355 to 385 for the Kidarite king Kidara."
+    },
+    "end": {
+     "wikidata": "Q112182472",
+     "label": "Umayyad conquest of Sindh",
+     "note": "Wikidata gives 711 to 713. The article “Arab conquest of Sindh” of the English Wikipedia (revision 1393242000) puts the campaign between 711 and 713; 711, the year in which it began, divides the ages. The battle in which Dahir of Aror died, in 712, lies in the later age."
+    }
+   }
+  },
+  {
+   "n": 9,
+   "id": "period/arab-sindh-and-multan",
+   "label": "Arab Sindh and Multan",
+   "long": "The age in which Arab governors, and then the rulers of Mansura and of Multan, held Sindh and the south of the Punjab.",
+   "start": 711,
+   "end": 1026,
+   "src": {
+    "start": {
+     "wikidata": "Q112182472",
+     "label": "Umayyad conquest of Sindh",
+     "note": "Wikidata gives 711 to 713. The article “Arab conquest of Sindh” of the English Wikipedia (revision 1393242000) puts the campaign between 711 and 713; 711, the year in which it began, divides the ages. The battle in which Dahir of Aror died, in 712, lies in the later age."
+    },
+    "end": {
+     "wikidata": "Q5636647",
+     "label": "Habbari dynasty",
+     "note": "The article “Habbari dynasty” of the English Wikipedia (revision 1363822717) says that the dynasty ruled until Mahmud of Ghazni defeated it in 1026; elsewhere it gives 1024 or 1025."
+    }
+   }
+  },
+  {
+   "n": 10,
+   "id": "period/ghaznavids-and-ghurids",
+   "label": "Ghaznavids and Ghurids",
+   "long": "The age in which the Ghaznavid sultans, and after them the Ghurids, ruled from Peshawar to Lahore.",
+   "start": 1001,
+   "end": 1206,
+   "src": {
+    "start": {
+     "wikidata": "Q4872019",
+     "label": "Battle of Peshawar",
+     "note": "The battle was fought on 27 November 1001. The age begins before the one before it ends: until 1026 the north and Sindh had different rulers."
+    },
+    "end": {
+     "wikidata": "Q1647182",
+     "label": "Muhammad of Ghor",
+     "note": "He died on 15 March 1206."
+    }
+   }
+  },
+  {
+   "n": 11,
+   "id": "period/the-sultanates",
+   "label": "The sultanates",
+   "long": "The age in which the sultans of Delhi, and the Soomra, Samma and Langah rulers, held different parts of this land.",
+   "start": 1206,
+   "end": 1526,
+   "src": {
+    "start": {
+     "wikidata": "Q311151",
+     "label": "Qutb-ud-din Aibak",
+     "note": "He was sultan from 25 June 1206."
+    },
+    "end": {
+     "wikidata": "Q11709",
+     "label": "Lodi dynasty",
+     "note": "Wikidata gives 1526 as its last year."
+    }
+   }
+  },
+  {
+   "n": 12,
    "id": "period/the-mughals-and-the-rulers-of-sindh",
    "label": "The Mughals, and the rulers of Sindh",
    "long": "The age in which the Mughal emperors ruled from Lahore among other capitals, and Sindh had rulers of its own.",
@@ -22,12 +258,128 @@
      "note": "Wikidata gives 1747 as the year in which it began; the next age of the museum starts with it."
     }
    }
+  },
+  {
+   "n": 13,
+   "id": "period/durranis-sikhs-and-the-khans-of-kalat",
+   "label": "Durranis, Sikhs and the khans of Kalat",
+   "long": "The age in which the Durrani kings, the Sikh kingdom of Lahore, the Kalhora and Talpur rulers of Sindh and the khans of Kalat each held a part of this land.",
+   "start": 1747,
+   "end": 1849,
+   "src": {
+    "start": {
+     "wikidata": "Q467627",
+     "label": "Durrani Empire",
+     "note": "Wikidata gives 1747 as the year in which it began."
+    },
+    "end": {
+     "wikidata": "Q243590",
+     "label": "Second Anglo-Sikh war",
+     "note": "Wikidata gives 30 March 1849 as its last day."
+    }
+   }
+  },
+  {
+   "n": 14,
+   "id": "period/british-rule",
+   "label": "British rule",
+   "long": "The age in which Britain ruled most of this land, from the battle of Miani in 1843 to the independence of 1947.",
+   "start": 1843,
+   "end": 1947,
+   "src": {
+    "start": {
+     "wikidata": "Q3246392",
+     "label": "Battle of Miani",
+     "note": "The battle was fought on 17 February 1843. The age begins before the one before it ends: until 1849 Sindh and the Punjab had different rulers."
+    },
+    "end": {
+     "wikidata": "Q843",
+     "label": "Pakistan",
+     "note": "Pakistan became independent on 14 August 1947, under the Indian Independence Act 1947 (legislation.gov.uk)."
+    }
+   }
+  },
+  {
+   "n": 15,
+   "id": "period/pakistan",
+   "label": "Pakistan",
+   "long": "The age of the state of Pakistan, from 14 August 1947 to the present.",
+   "start": 1947,
+   "end": null,
+   "src": {
+    "start": {
+     "wikidata": "Q843",
+     "label": "Pakistan",
+     "note": "Pakistan became independent on 14 August 1947, under the Indian Independence Act 1947 (legislation.gov.uk)."
+    }
+   }
   }
  ],
  "words": [
   [
+   "pala?eolithic",
+   "period/the-first-people"
+  ],
+  [
+   "neolithic",
+   "period/the-first-farmers"
+  ],
+  [
+   "(?<!late )(?<!post-)harappan",
+   "period/the-indus-cities"
+  ],
+  [
+   "late harappan|cemetery h|gandhara grave",
+   "period/after-the-cities"
+  ],
+  [
+   "achaemenid",
+   "period/persian-provinces-and-alexander"
+  ],
+  [
+   "maurya|indo-greek|indo-scythian|indo-parthian",
+   "period/mauryas-indo-greeks-scythians-and-parthians"
+  ],
+  [
+   "kushan",
+   "period/the-kushans-and-gandhara"
+  ],
+  [
+   "kidarite|alchon|hephthalite",
+   "period/huns-shahis-and-the-kings-of-sindh"
+  ],
+  [
+   "habbari",
+   "period/arab-sindh-and-multan"
+  ],
+  [
+   "ghaznavid|ghurid",
+   "period/ghaznavids-and-ghurids"
+  ],
+  [
+   "delhi sultanate|sultanate period",
+   "period/the-sultanates"
+  ],
+  [
    "mughal",
    "period/the-mughals-and-the-rulers-of-sindh"
+  ],
+  [
+   "durrani|sikh empire|talpur",
+   "period/durranis-sikhs-and-the-khans-of-kalat"
+  ],
+  [
+   "british raj|british india|colonial period",
+   "period/british-rule"
+  ],
+  [
+   "dominion of pakistan|pakistan period",
+   "period/pakistan"
+  ],
+  [
+   "gandh[aā]ra(?! grave)",
+   "period/the-kushans-and-gandhara",
+   "period/huns-shahis-and-the-kings-of-sindh"
   ]
  ]
 }

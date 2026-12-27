@@ -56,4 +56,4 @@ Jahangir died on 28 October 1627 near Rajauri, in the foothills of Kashmir, and 
 
 :: see object/portrait-of-raja-jagat-singh-of-nurpur
 
-A small painting in the Cleveland Museum of Art shows Raja Jagat Singh of Nurpur. The museum dates it to about 1619, places it at the court of Jahangir, and says that it was possibly made at Lahore {cite:cleveland-museum-of-art 2013.324}.
+A small painting in the Cleveland Museum of Art shows Raja Jagat Singh of Nurpur. The museum dates it to about 1619, places it at the court of Jahangir, and says that it was possibly made at Lahore {cite:cleveland 2013.324}.
