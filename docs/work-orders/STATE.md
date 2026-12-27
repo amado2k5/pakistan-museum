@@ -60,6 +60,7 @@ The last column holds the numbers of “Hand back” in one line.
 | P-62 | open | | |
 | P-63 | open | | |
 | P-64 | open | | |
+| P-65 | open | | |
 | P-70 | open | | |
 | P-71 | open | | |
 | P-72 | open | | |

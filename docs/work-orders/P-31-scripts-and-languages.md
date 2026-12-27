@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-08 |
-| May run beside | every other order of group B; it shares `ingest/order.json`, `museum.json` (`scripts` alone) and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl`, `museum.json` (`scripts` alone) and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus for the texts; Sonnet for the records |
 | Size | 11 languages and 7 scripts: 17 new pages, because Urdu is done. Counted from the concept, section 6, and from the languages with an open text in `research-A.md`, section 6a |
 | Second reader | no; each text in a script is compared with its source letter by letter by a second run of the writer |
@@ -24,11 +24,11 @@ A visitor who speaks Sindhi, Balochi or Brahui finds the page of their language:
 - **Scripts:** Kharoshthi, Brahmi, Sharada, Greek, Gurmukhi, the Arabic script in its two hands Nastaliq and Naskh, and the signs of the Indus cities.
 - **Sources:** the Linguistic Survey, `in.ernet.dli.2015.32108`, `in.ernet.dli.2015.32109`, `in.ernet.dli.2015.224580`; Trumpp's Sindhi grammar `grammarofsindhil00trum`; Raverty's Pashto dictionary `in.ernet.dli.2015.108705`; Jukes 1900 for Saraiki, `204912920SaraikiDictionary`; Dames's Balochi text book `textbookofbaloch00damerich`; Bray's Brahui language `in.ernet.dli.2015.13132`; the Brahui corpus (`huggingface`, held, CC BY 4.0); the Pashto sets (`mendeley` and `zenodo` 25469680, held, CC BY 4.0); Liljegren's grammar and dictionary of Palula (CC BY 4.0); St Matthew in Balti 1908, `stmatthewinbalti00brit`; Konow 1929 `in.ernet.dli.2015.32007` for Kharoshthi; Hultzsch 1925 for the edicts; CLEAR Global's table for numbers of speakers (`hdx`, held). A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - Record class: `topic`, kinds `language` and `script`. Example: `topic/urdu` in `data/topic/selected-first-00.jsonl`, `content/en/topic/urdu.md`. The slice has no example of the kind `script`: see the engine's `docs/engineering/02-architecture.md`, section 5.
-- **Files that this order writes:** `ingest/selected/languages.json` and its step; `content/en/topic/<slug>.md`; typefaces in `site/fonts/`; `scripts` of `museum.json`.
+- **Files that this order writes:** `ingest/selected/languages.json` and its step; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `content/en/topic/<slug>.md`; typefaces in `site/fonts/`; `scripts` of `museum.json`.
 
 ## Steps
 
-1. Branch `wo/P-31-scripts-and-languages` from `main`. Write the records by hand where P-04 made none: label, names, `written_in`, places with their source.
+1. Branch `wo/P-31-scripts-and-languages` from `main`. Write the records by hand where P-04 made none: label, names, `written_in`, places with their source, and **`tie`** with its source in `x.s.tie`. For a language as `topic/urdu` of the slice has it: “Wikidata names Pakistan among the countries of this language.”, or, where Wikidata does not, the sentence of the source that ties it (“Inscriptions of Lahore are in Persian.”). For a script: “An inscription in this script stands at <place>.” Without `tie` or an edge to a place a topic gets no page, and no check says so.
 2. **The text of each language,** 250 to 500 words, five citations: “Where it is spoken”, with a number, its counter and its year; “How it is written”; its first known texts; “Its words for the things of this museum”: five to ten words (house, river, bread, book, mosque, seal, well, wheel), each from a dictionary with its page, in its own script and in Latin letters. No origin myth, no rank, no “dialect” as a judgment.
 3. An empty list has the sentence of the information architecture: “This museum has no <poets, verse, words> in <language> yet.”
 4. **The text of each script,** 200 to 400 words: when and where it is attested in this land, its direction, five letters or signs with their sound, one real line with its reading and its translation, from an inscription that the museum has a source for.
@@ -56,6 +56,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `grep -c '"kind":"language"' data/topic/*.jsonl` and the same for `script` | at least 11 and 7 |
+| `for s in urdu punjabi sindhi pashto balochi kashmiri persian arabic saraiki brahui balti; do if ! test -f dist/tongue/$s/index.html; then echo $s; fi; done; for s in kharoshthi brahmi sharada greek-script gurmukhi arabic-script indus-signs; do if ! test -f dist/topic/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. These are the slugs; where P-04 made the record, use its id |
 | `python3 -I docs/work-orders/proof.py words content/en/topic/*.md` | 18 texts with Urdu, or fewer with the reason for each; a language 250 to 500 words, a script 200 to 400 |
 | `node .engine/bin/museum.ts check fonts` | passes |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-31-strings.md 55` | 0 open: each string has its source with a page and both comparisons |

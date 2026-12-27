@@ -22,16 +22,16 @@ The page “The first people” at `/age/the-first-people/` tells this age in th
 ## Inputs
 
 - The record `period/the-first-people` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
-- **Sources, in the order in which they are opened:** Biagi 2018 on Sindh and Las Bela, `https://doi.org/10.30687/978-88-6969-252-9/010` (CC BY 4.0); the articles “Riwat” and “Soanian” of the English Wikipedia; `p3k14c`, open radiocarbon dates (CC0), by its rows; the gazetteers for the places. Where a source is named by its number at archive.org, no scan of it was in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Sources, in the order in which they are opened:** Biagi on thirty years of surveys in Sindh and Las Bela, in the harvest: `$MUSEUM_RAW/articles/edizionicafoscari.unive.it/biagi-sindh-lasbela.pdf` (CC BY 4.0; `https://doi.org/10.30687/978-88-6969-252-9/010`); the articles “Riwat” and “Soanian” of the English Wikipedia; `p3k14c`, open radiocarbon dates (CC0), by its rows; the gazetteers for the places. Where a source is named by its number at archive.org, no scan of it was in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` (129 words, below the floor of 300; this age needs the full text), `site/data/seals.json`, `content/notes/place/lahore.json`.
-- **Files that this order writes:** `content/en/period/the-first-people.md` with its `.cites.json`; `content/notes/period/the-first-people.json`; the accounts and their notes; one row of `site/data/seals.json`. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/the-first-people.md` with its `.cites.json`; `content/notes/period/the-first-people.json`; the accounts and their notes; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; one row of `site/data/seals.json`. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
 1. Branch `wo/P-10-the-first-people` from `main`. List the records of the age by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The seal:** a struck stone: a drop shape with three facets drawn as lines. One path of plain lines, in `seals` of `site/data/seals.json` under `the-first-people`.
 3. **The text of the age,** as “An age”, step 3, says. It must tell, each with a source: what the oldest stone tools are and how they were dated, with the doubt that the sources state about Riwat; the camps of the Rohri hills and the flint that was worked there; the caves of Sanghao; the coast; that nothing is known of names, languages or beliefs.
-4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026, that of the Durrani Empire in the slice): Riwat Q3938071, Sanghao Q17113866. The Soan valley, the Rohri hills and the coast of Sindh have a page where P-02 made one. A name that has no record goes under “Not in the import”.
+4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Riwat Q3938071, Sanghao Q17113866. The Soan valley, the Rohri hills and the coast of Sindh have a page where P-02 made one. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **No tension card** belongs to this age by section 5 of the frames. If two sources differ on a date, both stand in the text.
 7. **The margin:** 6 to 10 notes on marked words of the text of the age; one of them explains how a stone tool is dated.
@@ -52,10 +52,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py words content/en/period/the-first-people.md` | 600 to 900; the head, the headings and the citations are not counted |
-| `python3 -I docs/work-orders/proof.py cited content/en/period/the-first-people.md` | 10 citations or more, 4 sources or more |
-| `python3 -I docs/work-orders/proof.py accounts P-10` | 0 missing or outside the form |
-| `python3 -I docs/work-orders/proof.py names P-10`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words 600-900 content/en/period/the-first-people.md` | 600 to 900; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/the-first-people.md` | 10 citations or more, 4 sources or more |
+| `python3 -I docs/work-orders/proof.py accounts P-10`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
+| `python3 -I docs/work-orders/proof.py names P-10`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `test -f dist/age/the-first-people/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

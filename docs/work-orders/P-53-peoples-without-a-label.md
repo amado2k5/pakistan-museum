@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-30a; P-30b; P-30c; P-30d |
-| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | estimated: 10 to 20 peoples as records, and a page for each that has a published source of its own; the list of step 1 gives both numbers |
 | Second reader | yes: the list and its sources; and two fresh readers for every page, neither the writer nor the corrector |
@@ -34,12 +34,12 @@ A Brahui, a Balti or a Gujjar who looks for their people under “People” find
 - The closed list of labels, section 1 of the frames, has 20 communities. The data show more peoples: Brahui Q1258854, Burusho Q367765, the speakers of Shina, Balti Q33086, Wakhi Q34208, Khowar Q938216, Torwali Q2665246, Palula Q2449549 and Indus Kohistani Q33399, Gujjar, Kohistani, Hindkowan, Pahari, and 35 tribes of the check list `states-and-dynasties.json` (kind `Q133311`). Faiths: Zikri, Noorbakhshi, Jain, Buddhist.
 - Sources: Bray 1913, `lifehistoryofbra00brayuoft`; Brahui, Balti and Palula texts of `research-A.md`, section 6a; Badshah and others 2025 on the Zikri, `https://zenodo.org/records/17564507` (CC BY 4.0), a view from outside; Gupta 2014 on Baltis, read and cited; Biddulph 1880; the Hindu Kush Areal Typology, `https://hindukush.clld.org/` (CC BY 4.0).
 - **The decision of 26 December 2026:** a people with a published source of its own gets a label. The schools (Deobandi, Barelvi, Ahl-i Hadith) and the faiths Zikri and Noorbakhshi get none: they stand by name inside the Sunni account or as names in the list, until a page of kind F names its sources.
-- Record class: `group`; example in the engine's `fixture/data/group/test-00.jsonl`. Files that this order writes: `ingest/selected/peoples.json`; `content/en/group/<slug>.md`; `labels` and `frames` of `schema/perspectives.json`; the line of labels in section 1 of `docs/engineering/05-editorial-frames.md`.
+- Record class: `group`; example in the engine's `fixture/data/group/test-00.jsonl`. Files that this order writes: `ingest/selected/peoples.json` and its step; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `content/en/group/<slug>.md`; `labels` and `frames` of `schema/perspectives.json`; the line of labels in section 1 of `docs/engineering/05-editorial-frames.md`.
 
 ## Steps
 
 1. Branch `wo/P-53-peoples-without-a-label` from `main`. Write the list into `docs/work-orders/proof/P-53-peoples.md`, one row each: every people or faith that a source of the harvest names as living in this land today, with the name that it uses for itself, the source of that name, number and counter where one exists, the page of the source, and last the answer of step 3 with its proof.
-2. Make a `group` record for each by “Records by hand”: label, names, places, language, sources. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name (P-01 wrote the sentence into the list; look that it is there).
+2. Make a `group` record for each by “Records by hand”: label, names, places, language, sources, and **`tie`**, the sentence of its source that says where in this land the people live (“Brahuis live in Balochistan.”), with that source in `x.s.tie`. Without `tie` or an edge to a place no page is made, and no check says so. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name (P-01 wrote the sentence into the list; look that it is there).
 3. For each people answer one question, with the page that proves it: **has it a published source of its own?** That is a book, an article, a site or a recording whose author, or whose named speaker, says that they belong to the people, and which speaks about it. A grammar, a word list, a Bible of a mission or a book by an outsider is none. Bray 1913 counts only if the book names the Brahui who told it.
 4. The second reader checks the list and each answer. Repair.
 5. **For each people with yes:** add `<People>'s own account` to `labels` of `schema/perspectives.json`, and the people's name to the line `<Community>'s own account` in section 1 of `docs/engineering/05-editorial-frames.md`, in the same pull request, so that both lists are one. Write the frame (kind D, own account first, then the academic view) and the page, as P-30a says: 400 to 700 words, five citations. Then `node .engine/bin/museum.ts check frames`: it must pass.
@@ -67,7 +67,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `grep -c '"id": *"group/' ingest/selected/peoples.json` | the number of rows of that table |
 | `node .engine/bin/museum.ts check frames`, `check own-voice` and `check second-reader` | all pass; no page of this order is unread |
 | `grep -o "[A-Z][A-Za-z' -]*'s own account" schema/perspectives.json` piped to `sort -u` | each people of the list stands in the line of labels in section 1 of the frames, and each people of that line that has a page stands here |
-| `grep -o 'Its page is not written yet' dist/person/index.html` piped to `wc -l` | the number of records in `data/group/` that have no page |
+| `for f in content/en/group/*.md; do s=$(basename $f .md); if ! test -f dist/group/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`; the build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json` |
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200` with the texts of this order | nothing is outside |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-53-five.md` | 0 open: five rows for each page, one for each test of “A framed page”, step 13. Test 5: a Brahui speaker who is known only through Bray is given as “told to Bray”, with his page. |
+| `grep -o 'Its page is not written yet' dist/person/index.html` piped to `wc -l` | the number of peoples with “no” in the table of step 1 |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

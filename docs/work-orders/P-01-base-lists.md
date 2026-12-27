@@ -88,7 +88,7 @@ The museum has its fifteen ages with their years, its seven lands, its holders a
 
    The Penn Museum (`holder/penn-museum`) and the Rijksmuseum (`holder/rijksmuseum`) get a row on the day on which an order switches them on (P-80).
 7. `schema/sources.json`: 24 rows. Each new row has the licence words as the holder's own page prints them (`terms`), read on that page after its robots file.
-   - The slice's six stay. **`source/cleveland-museum-of-art` becomes `source/cleveland`,** the id of the contract; the museum has one id for one source. Change it in `schema/sources.json`, `schema/holders.json`, line 19 of `ingest/own-manifest.jsonl` (`source`), `ingest/selected/first.json`, and `content/en/story/a-walk-through-mughal-lahore.md` (`{cite:cleveland 2013.324}`); rename `ingest/ledger/cleveland-museum-of-art.jsonl` to `cleveland.jsonl`; let `uv run python .engine/tools/cite/verify.py content/en/story/a-walk-through-mughal-lahore.md` write the `.cites.json` again. `data/` follows by the import. The holder keeps its id, `holder/cleveland-museum-of-art`.
+   - The slice's six stay. **`source/cleveland-museum-of-art` becomes `source/cleveland`,** the id of the contract; the museum has one id for one source. Change it in `schema/sources.json`, `schema/holders.json`, line 19 of `ingest/own-manifest.jsonl` (`source`), `ingest/selected/first.json`, and `content/en/story/a-walk-through-mughal-lahore.md` (`{cite:cleveland 2013.324}`); rename `ingest/ledger/cleveland-museum-of-art.jsonl` to `cleveland.jsonl`; let `uv run python .engine/tools/cite/verify.py content/en/story/a-walk-through-mughal-lahore.md` write the `.cites.json` again. `data/` follows by the import. The holder keeps its id, `holder/cleveland-museum-of-art`. **`main` has published the old address,** so make the file `schema/former.json`: `{"about":"Former addresses of this museum, and the record that took the place of each.","former":{"source/cleveland-museum-of-art":"source/cleveland"},"gone":{}}`. Without this row the check `addresses` says that the address leads nowhere.
    - Collections: `source/met`, `source/walters`, `source/aic`, `source/mia`, `source/smithsonian`, `source/wellcome`.
    - Places and pictures: `source/pleiades`, `source/al-thurayya`, `source/wikimedia-commons`, `source/nasa`.
    - The map: `source/copernicus-dem`, `source/esa-worldcover`, `source/openstreetmap`, `source/natural-earth`, `source/geoboundaries`, with the credits of the engine's `contracts/maps.md`, section 3.
@@ -121,7 +121,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `python3 -I docs/work-orders/proof.py base` | 15 ages in order, the last without an end, each touching the next but for the overlaps 9/10 and 13/14; 15 holders and 24 sources, and the `source` of each holder has its row; five empty lists in `schema/states.json`; three patterns that match nothing; 25 of 25 own files |
 | `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl data/source/schema-00.jsonl` | 15, 7, 15 and 24 lines |
-| `grep -rl -e source/cleveland-museum-of-art -e cite:cleveland-museum-of-art schema ingest content data` | prints nothing |
+| `grep -rl -e source/cleveland-museum-of-art -e cite:cleveland-museum-of-art schema ingest content data` | `schema/former.json` and nothing else |
+| `node .engine/bin/museum.ts check addresses` | passes |
 | `grep -c 'Its page is not written yet' site/strings/en.json` and `grep -c page.unwritten site/templates/parts.ts` | 1 and 1 |
 | `grep -c '"imp":1' data/monument/selected-first-00.jsonl` | 1: Lahore Fort |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |

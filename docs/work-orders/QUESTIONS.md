@@ -6,3 +6,4 @@ prints, never the name. Who answers: `founder`, `engine` (the session that leads
 
 | Date | Order | Question | Who answers | Answer |
 |---|---|---|---|---|
+| 2026-12-26 | P-04 | The item Q21076338 is on the check list of states and dynasties and has no label in any language, so it can stand in no list of `schema/states.json`. It is left out. What is it, and does it belong to this land? | `ground-work` | |

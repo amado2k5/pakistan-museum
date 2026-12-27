@@ -24,14 +24,14 @@ The page “Pakistan” at `/age/pakistan/` tells this age in the museum's voice
 - The record `period/pakistan` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
 - **Sources, in the order in which they are opened:** the constitution of 1973 as the National Assembly prints it, by article; the Constituent Assembly debates, `CAPD_I_1` and `CAPD_V_1` (read and cite); the Indus Waters Treaty, `ielrc.org`; Foreign Relations of the United States, by document number; the open articles on women, schools, sport and cinema of `research-B.md`, sections 6 to 8; the census as the Bureau of Statistics publishes it, by a link; the flood reports of 2022. Where a source is named by its number at archive.org, no scan of it was in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` (129 words, below the floor of 300; this age needs the full text), `site/data/seals.json`, `content/notes/place/lahore.json`.
-- **Files that this order writes:** `content/en/period/pakistan.md` with its `.cites.json`; `content/notes/period/pakistan.json`; the accounts and their notes; one row of `site/data/seals.json`; the tension cards below. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/pakistan.md` with its `.cites.json`; `content/notes/period/pakistan.json`; the accounts and their notes; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; one row of `site/data/seals.json`; the tension cards below. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
 1. Branch `wo/P-19e-pakistan` from `main`. List the records of the age by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The seal:** seven equal squares in a square: the seven lands, none in the middle and none larger. One path of plain lines, in `seals` of `site/data/seals.json` under `pakistan`.
 3. **The text of the age,** as “An age”, step 3, says. It must tell, each with a source: how a state was made in two wings, with its capital at Karachi; constitutions of 1956, 1962 and 1973; one unit and its end; dams, the green revolution and the canals; Islamabad, a new capital; music, film, cricket and hockey; science; women in law, medicine and politics; migration to the Gulf and to Britain; the earthquake of 2005 and the floods of 2010 and 2022, with counts and who counted.
-4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026, that of the Durrani Empire in the slice): Pakistan Q843, the Dominion of Pakistan Q2006542, West Pakistan Q2342822, Mohammad Ali Jinnah Q160554, Fatima Jinnah Q464947, Liaquat Ali Khan Q295713, Benazir Bhutto Q34413, Abdus Salam Q28189, Abdul Sattar Edhi Q317465, Ruth Pfau Q77128, Asma Jahangir Q1522527, Nusrat Fateh Ali Khan Q299073, Faiz Ahmad Faiz Q381296, Sadequain Q732347, Abdur Rahman Chughtai Q28483, Jogendra Nath Mandal Q6214713, Abdul Ghaffar Khan Q312966; the Objectives Resolution Q7075079, the Indus Waters Treaty Q1661917, the Gwadar purchase of 1958 Q27813457, the Tarbela Dam Q1551258, the Mangla Dam Q1286541, the Karakoram Highway Q217099, the Faisal Mosque Q500983, Mazar-e-Quaid Q2571455, Minar-e-Pakistan Q996962. A name that has no record goes under “Not in the import”.
+4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Pakistan Q843, the Dominion of Pakistan Q2006542, West Pakistan Q2342822, Mohammad Ali Jinnah Q160554, Fatima Jinnah Q464947, Liaquat Ali Khan Q295713, Benazir Bhutto Q34413, Abdus Salam Q28189, Abdul Sattar Edhi Q317465, Ruth Pfau Q77128, Asma Jahangir Q1522527, Nusrat Fateh Ali Khan Q299073, Faiz Ahmad Faiz Q381296, Sadequain Q732347, Abdur Rahman Chughtai Q28483, Jogendra Nath Mandal Q6214713, Abdul Ghaffar Khan Q312966; the Objectives Resolution Q7075079, the Indus Waters Treaty Q1661917, the Gwadar purchase of 1958 Q27813457, the Tarbela Dam Q1551258, the Mangla Dam Q1286541, the Karakoram Highway Q217099, the Faisal Mosque Q500983, Mazar-e-Quaid Q2571455, Minar-e-Pakistan Q996962. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **The tension cards:** none of its own. It shows “What Jinnah meant on 11 August 1947” of P-50a once that card has its line.
 7. **The margin:** 6 to 10 notes on marked words of the text of the age; one explains the two wings.
@@ -57,10 +57,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py words content/en/period/pakistan.md` | 600 to 900; the head, the headings and the citations are not counted |
-| `python3 -I docs/work-orders/proof.py cited content/en/period/pakistan.md` | 10 citations or more, 4 sources or more |
-| `python3 -I docs/work-orders/proof.py accounts P-19e` | 0 missing or outside the form |
-| `python3 -I docs/work-orders/proof.py names P-19e`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words 600-900 content/en/period/pakistan.md` | 600 to 900; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/pakistan.md` | 10 citations or more, 4 sources or more |
+| `python3 -I docs/work-orders/proof.py accounts P-19e`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
+| `python3 -I docs/work-orders/proof.py names P-19e`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `test -f dist/age/pakistan/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

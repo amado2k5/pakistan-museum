@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09 |
-| May run beside | every other order of group B but P-30a to P-30d: these four run one after the other, because all write `ingest/selected/communities.json` |
+| May run beside | every other order of group B but P-30a to P-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; both readers Opus |
 | Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (20 communities) |
 | Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
@@ -31,23 +31,23 @@ Each community of this order has its page under the name that it uses for itself
    - The museum's own words: the name the community uses for itself.
    - Left to those who use them: names given by others; "kafir" for the Kalash; "untouchable"; "tribal" as a rank.
 
-- **Sources of the communities themselves, and beside them:** Kalash: the interviews of Choudhry and others 2017, `https://doi.org/10.1080/17482631.2016.1267344` (CC BY 4.0 by its record; the publisher's page refused the ground work: read the copy of PubMed Central), and beside it Siiger 1967, `https://journal.fi/scripta/article/view/67023`, read and cited; Biddulph 1880, `in.ernet.dli.2015.40611`, for dates only. Kashmiri: Chronicles from Kashmir, `oapen-20.500.12657-41764` (CC BY 4.0). Pashtun: the Pashto poets themselves in Raverty 1862, `selectionsfrompo00raverich`, for the past; a source of today is missing. The people of Gilgit-Baltistan: The Empty Granary of Ishkoman 2025, `https://ojs.soap2.ch/roadsides/article/view/8243`; own accounts are missing. Hazara: none in the harvest. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
-- **Example:** `content/en/monument/shrine-of-data-ganj-bakhsh.md`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
+- **Sources of the communities themselves, and beside them:** Kalash: the interviews of Choudhry and others 2017, `https://doi.org/10.1080/17482631.2016.1267344` (CC BY 4.0), in the harvest: `$MUSEUM_RAW/articles/pmc/kalasha-wellbeing.pdf`, and beside it Siiger 1967, `https://journal.fi/scripta/article/view/67023`, read and cited; Biddulph 1880, `in.ernet.dli.2015.40611`, for dates only. Kashmiri: Chronicles from Kashmir, `oapen-20.500.12657-41764` (CC BY 4.0). Pashtun: the Pashto poets themselves in Raverty 1862, `selectionsfrompo00raverich`, for the past; a source of today is missing. The people of Gilgit-Baltistan: The Empty Granary of Ishkoman 2025, `https://ojs.soap2.ch/roadsides/article/view/8243` (link and record only: “What the ground work saved on request” of this folder's README); own accounts are missing. Hazara: none in the harvest. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` refuses them), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
-- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that P-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (P-30a writes it, the other three find it); the records that the import makes of them in `data/group/`; `site/addresses.lock`.
+- **Files that this order writes:** `content/en/group/<slug>.md` with its `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; the records that P-04 did not make, by “Records by hand”, in `ingest/selected/communities.json`, with the step `{ "name": "communities", "run": "selected", "stage": "library", "list": "communities" }` at the end of `ingest/order.json` (P-30a writes it, the other three find it); `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; the records that the import makes of them in `data/group/`; `site/addresses.lock`.
 
 ## Steps
 
-1. Branch `wo/P-30a-peoples-of-the-mountains` from `main`. Look in `data/group/` for each community. If P-04 made the record, its id stands. If not, write it by hand, with the slug below.
+1. Branch `wo/P-30a-peoples-of-the-mountains` from `main`. Look in `data/group/` for each community. If P-04 made the record, its id stands. If not, write it by hand, with the slug below. **Each record carries `tie`,** the sentence of the table, with its source in `x.s.tie`, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without one of them, or an age or an area, a community gets no page, and no check says so. A record that P-04 made without any of them gets its edge in `schema/record-fixes.json`. If the source says it otherwise, write what the source says.
 2. **The pages:**
 
-   | Label in section 1 of the frames | Slug, when the record is made by hand | Q number in the harvest |
-   |---|---|---|
-   | Kashmiri | `kashmiris` | Q1196649 |
-   | the people of Gilgit-Baltistan | `people-of-gilgit-baltistan` | none; Burusho Q367765 is one people among them |
-   | Pashtun | `pashtuns` | Q2556103 |
-   | Hazara | `hazaras` | Q115473 |
-   | Kalash | `kalash` | Q845748 |
+   | Label in section 1 of the frames | Slug, when the record is made by hand | Q number in the harvest | `tie`, to be read in a source |
+   |---|---|---|---|
+   | Kashmiri | `kashmiris` | Q1196649 | “Kashmiris live in Azad Jammu and Kashmir.” |
+   | the people of Gilgit-Baltistan | `people-of-gilgit-baltistan` | none; Burusho Q367765 is one people among them | “They live in Gilgit-Baltistan.” |
+   | Pashtun | `pashtuns` | Q2556103 | “Pashtuns live in Khyber Pakhtunkhwa and in Balochistan.” |
+   | Hazara | `hazaras` | Q115473 | “Hazaras live in Quetta.” |
+   | Kalash | `kalash` | Q845748 | “The Kalash live in valleys of Chitral.” |
 
    The Kalash page is the example page of kind D (section 7 of the frames). Write it first, and let both readers finish it before the next page begins.
 
@@ -79,10 +79,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `ls content/en/group/*.md` piped to `wc -l` | 5 (the texts of the orders before are among them), or fewer with one row each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views` with the texts of this order | two accounts or more on each page; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200` with the texts of this order | 400 to 700 words on the whole page; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-30a-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 1: the study of 2017 on the Kalash is told with whom its authors asked and how many, and to its conclusion, not by the one sentence that suits the page. |
+| `for p in group/kashmiris group/people-of-gilgit-baltistan group/pashtuns group/hazaras group/kalash; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where P-04 made the record, use its id |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `grep -o 'Its page is not written yet' dist/person/index.html` piped to `wc -l` | the number of records in `data/group/` that have no page; the communities stand from A to Z |
+| `grep -o 'Its page is not written yet' dist/person/index.html` piped to `wc -l` | as many as the row above prints, and the communities of the later orders; the communities stand from A to Z. This count alone proves nothing: it is also right when every page is missing |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

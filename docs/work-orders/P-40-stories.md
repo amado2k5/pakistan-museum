@@ -64,7 +64,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `grep -c '^:: place' content/en/story/a-walk-through-mughal-lahore.md` | 8 to 10 |
 | `python3 -I docs/work-orders/proof.py parts content/en/story/a-walk-through-mughal-lahore.md` | 900 to 1,400 words; each part a place with a record and a citation |
-| `python3 -I docs/work-orders/proof.py stories` | 30 candidates, 19 of them numbered, no stop without a record; the chosen touch each age once or more and each land twice or more; at most 5 of the 19 lie in Punjab (with the walk 6) |
+| `python3 -I docs/work-orders/proof.py stories` | no fault: 30 candidates, 19 of them numbered, no stop without a record; the candidates, and the chosen with the walk, touch each age once or more and each land twice or more; at most 10 of the candidates and 6 of the twenty lie in Punjab |
 | `python3 -I docs/work-orders/proof/P-40-choose.py`, run twice, then `git diff --stat docs/work-orders/stories.json` | empty: the same nineteen in the same order |
 | “The proof of a content order” of this folder's README | all rows |
 

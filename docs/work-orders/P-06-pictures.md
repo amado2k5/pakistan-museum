@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-05; E-14; the engine command `museum flags:lock` and the rule of `tools/safety/pictures/rule.ts` (engine pull request 30, open on 26 December 2026) |
+| Needs | P-05; E-14; the engine from `2bf1a25` on, with `museum flags:lock` and the rule of `tools/safety/pictures/rule.ts` |
 | May run beside | P-07 and P-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | Measured on 26 December 2026: 400 pictures of `met`. Planned by the ground work: 163 sets of Commons, 13,745 files at most (`sources-raw/commons-sets-B.json`), none of them here yet |
@@ -32,7 +32,10 @@ Pages have pictures with their maker, licence and a description for people who c
 1. Read the state. If Commons has no line yet, do the 400 pictures of `met` and send the request; the sets come with P-80.
 2. Write `ingest/commons.json`: `v` 1; `sources` ["wikimedia-commons","nasa"]; `group_a_sets` []; `leave_out_sets` ["audio-files","sindhi-pronunciation","urdu-pronunciation","pashto-pronunciation","videos","stamps","imperial-gazetteer-1931-atlas"]; `not_the_country` ["hyderabad, india","punjab, india"]; `depicts` empty; `labels` empty but for the maps of step 5.
 3. Add the steps `media` after the objects, plan, import.
-4. Look at every picture that waits, as “The look at a picture” says: `ingest/reports/commons-queue.jsonl` lists them, and `node .engine/tools/media/look.ts` makes the copies to look at. Always looked at, whatever the rule says: a religious subject with a human figure, Gandhara's reliefs of the life of the Buddha included; every picture of human remains; every picture from 1900 or later with people in it. For Gandhara the answer says that the figure is the Buddha or a donor and no prophet of Islam.
+4. Look at every picture that waits, as “The look at a picture” says. **Two lists, one for each road by which a picture comes:**
+   - **The pictures of the holders (`met`):** `node docs/work-orders/waiting.mjs met` prints each record that waits after the import, with the reason and the object, by the engine's own rule. `ingest/reports/commons-queue.jsonl` holds none of them. Their copies to look at: `node .engine/tools/media/derive.ts --all met`.
+   - **Wikimedia Commons:** `ingest/reports/commons-queue.jsonl` lists the pictures that have no record yet, and `node .engine/tools/media/look.ts` (it comes with E-14) makes the copies; `node docs/work-orders/waiting.mjs commons` prints those that have a record and wait.
+   Whatever the rule lets pass, a reader also looks at every picture of a religious subject with a human figure, Gandhara's reliefs of the life of the Buddha included, at every picture of human remains, and at every picture from 1900 or later with people in it: these are the first rows of the second reader's table (step 10). For Gandhara the answer says that the figure is the Buddha or a donor and no prophet of Islam.
 5. The sets `partition-maps`, `maps-of-kashmir`, `old-maps-of-kashmir` and `maps-of-pakistan`: each map that draws a border gets a row in `labels` of `ingest/commons.json`, `{ "path", "label", "credit" }`: the label has the year, the credit the maker and the year, and the words “Its borders are those of its maker and its year.” The Kashmir note is printed by the page: look that `site/templates/` prints it on a media page whose picture is a map, and add it there if it does not. A map without a maker or a year is refused at its look.
 6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (it comes with E-14; never into `data/`): what is seen, in one or two sentences, without a judgment. The others take the engine's line from their record.
 7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
@@ -58,7 +61,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `node .engine/bin/museum.ts check depiction` and `check licences` | both pass |
-| `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without an answer in `content/reviews/media.json`, or each id has a row in `docs/work-orders/QUESTIONS.md`; 0 rows of `ingest/alt.json` without its three parts; 0 first pictures of importance 1 and 2 without a row |
+| `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without a row in `docs/work-orders/QUESTIONS.md` (a picture that waits for an answer has its row there, with its id); 0 rows of `ingest/alt.json` without its three parts; 0 first pictures of importance 1 and 2 without a row |
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-06-reader.md 300` | 300 rows or more (all pictures that passed when there are fewer), and every removed flag; 0 open |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |

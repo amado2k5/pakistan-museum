@@ -21,6 +21,7 @@ A visitor can follow a road stop by stop: the pass, the river, the port. Each st
 ## Inputs
 
 - Record class: `route`. The slice has no example: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/route/test-00.jsonl`: `"stops":[{"id":"place/test-town-alpha","s":0},{"t":"Test Milestone","geo":[5,5.2],"s":0},…]`.
+- **Files that this order writes:** `ingest/routes.json`; `ingest/selected/routes.json`; two steps in `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `data/route/` by the import; `site/addresses.lock`.
 - Harvest: `hdx`, set `hotosm-railways` (`odbl`): lines of railways, for the still map only.
 - Not to be touched: places. A stop without a record stays a named point.
 
@@ -45,8 +46,8 @@ A visitor can follow a road stop by stop: the pass, the river, the port. Each st
    | `route/indus-steamers` | Sukkur to Kotri: Gazetteer of the Province of Sind 1907, `in.ernet.dli.2015.181584` |
 3. None of these books is in the harvest: “A book that is queued” of this folder's README says how its pages are read. A road that cannot be written so waits: name it in the pull request.
 4. A line on the map is drawn only where a source has the line. Else the stops are points.
-5. One sentence `desc` for each road; the account belongs to the order of the land in which most of its stops lie.
-6. Add the steps `routes` and the list `routes` after the media in `ingest/order.json`. Import, check, build, `addresses:lock`.
+5. **Each road carries `tie`,** the sentence that binds it to this land, with its source in `x.s.tie`, for example “The road runs from Peshawar to the Khyber Pass.” A stop alone does not bind it: without `tie`, an area or an edge to a place the road gets no page, and no check says so. One sentence `desc` for each road; the account belongs to the order of the land in which most of its stops lie.
+6. Add the steps to `ingest/order.json`: the importer `routes` and the list `routes`, both of the stage `routes`. The engine fixes the order of the stages: base, places, im, wikidata, objects, media, routes, library. So put them behind the last step of an earlier stage that is there, and before `library`. It does not matter whether P-06 has merged: when its step `media` comes later, it goes in front of `routes`. Import, check, build, `addresses:lock`.
 
 ## Rules of this order
 
@@ -65,6 +66,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `wc -l data/route/*.jsonl` | at least 6 and at most 12 records by hand; more only from Itiner-e |
+| `for r in khyber-pass-road bolan-pass-road grand-trunk-road-in-pakistan karakoram-highway alexander-in-the-indus-lands faxian-in-gandhara xuanzang-in-gandhara-and-sindh makran-coast debal-to-multan-711-to-713 the-pilgrims-road-to-hinglaj khyber-railway indus-steamers; do if ! test -f dist/route/$r/index.html; then echo $r; fi; done`, after the build | prints only the roads that wait for a book, each named in the pull request |
 | `python3 -I docs/work-orders/proof.py road ingest/selected/routes.json` | each road has three stops or more, each stop its `s`, and the distances show no jump back that the source does not tell |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 

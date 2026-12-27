@@ -24,14 +24,14 @@ The page “Durranis, Sikhs and the khans of Kalat” at `/age/durranis-sikhs-an
 - The record `period/durranis-sikhs-and-the-khans-of-kalat` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
 - **Sources, in the order in which they are opened:** Osborne 1840, `courtcampofrunje00osboiala`; Shahamat Ali 1847, `sikhsafghansinco00shahrich`; Latif, History of the Panjab, `in.ernet.dli.2015.34649`; the Bahawalpur gazetteer, `in.ernet.dli.2015.105641`; the Balochistan gazetteers; Burton 1851, `in.ernet.dli.2015.22744`; Gidvani 1922 on Shah Abdul Latif, `shahabdullatif00gidv`. Where a source is named by its number at archive.org, no scan of it was in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` (129 words, below the floor of 300; this age needs the full text), `site/data/seals.json`, `content/notes/place/lahore.json`.
-- **Files that this order writes:** `content/en/period/durranis-sikhs-and-the-khans-of-kalat.md` with its `.cites.json`; `content/notes/period/durranis-sikhs-and-the-khans-of-kalat.json`; the accounts and their notes; one row of `site/data/seals.json`; the tension cards below. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/durranis-sikhs-and-the-khans-of-kalat.md` with its `.cites.json`; `content/notes/period/durranis-sikhs-and-the-khans-of-kalat.json`; the accounts and their notes; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; one row of `site/data/seals.json`; the tension cards below. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
 1. Branch `wo/P-19c-durranis-sikhs-and-the-khans-of-kalat` from `main`. List the records of the age by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The seal:** a gate between two round towers. One path of plain lines, in `seals` of `site/data/seals.json` under `durranis-sikhs-and-the-khans-of-kalat`.
 3. **The text of the age,** as “An age”, step 3, says. It must tell, each with a source: Ahmad Shah and the wars for the Punjab; the Sikh confederacies and the kingdom of Lahore; Peshawar between Kabul and Lahore; the Khans of Kalat and their confederacy; the Talpur Mirs; the poets Waris Shah, Bulleh Shah, Shah Abdul Latif and Sachal Sarmast; the wars of 1845 to 1849 and the end of the kingdom.
-4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026, that of the Durrani Empire in the slice): the Durrani Empire Q467627, the Sikh Empire Q83572, the Khanate of Kalat Q139948, the Talpur dynasty Q19569014, Bahawalpur Q800236, Hunza Q14957246, Las Bela Q1806438, Makran Q2989469, Kharan Q2989491; Ranjit Singh Q332620, Sada Kaur Q7397465, Hari Singh Nalwa Q3631373, Kharak Singh Q6400556, Chand Kaur Q5070876, Sher Singh Q7494639, Syed Ahmad Barelvi Q4165463; Waris Shah Q3631344, Bulleh Shah Q3351571, Shah Abdul Latif Bhittai Q1396312, Sachal Sarmast Q732446; Derawar Fort Q2474542, the Samadhi of Ranjit Singh Q3383698, the tombs of the Talpur Mirs Q7818706. A name that has no record goes under “Not in the import”.
+4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): the Durrani Empire Q467627, the Sikh Empire Q83572, the Khanate of Kalat Q139948, the Talpur dynasty Q19569014, Bahawalpur Q800236, Hunza Q14957246, Las Bela Q1806438, Makran Q2989469, Kharan Q2989491; Ranjit Singh Q332620, Sada Kaur Q7397465, Hari Singh Nalwa Q3631373, Kharak Singh Q6400556, Chand Kaur Q5070876, Sher Singh Q7494639, Syed Ahmad Barelvi Q4165463; Waris Shah Q3631344, Bulleh Shah Q3351571, Shah Abdul Latif Bhittai Q1396312, Sachal Sarmast Q732446; Derawar Fort Q2474542, the Samadhi of Ranjit Singh Q3383698, the tombs of the Talpur Mirs Q7818706. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **The tension cards:** none of its own. The card “Was Ranjit Singh's kingdom tolerant” belongs to P-54b.
 7. **The margin:** 6 to 10 notes on marked words of the text of the age; one explains the Risalo and links to P-32 when Verse is open.
@@ -54,10 +54,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py words content/en/period/durranis-sikhs-and-the-khans-of-kalat.md` | 600 to 900; the head, the headings and the citations are not counted |
-| `python3 -I docs/work-orders/proof.py cited content/en/period/durranis-sikhs-and-the-khans-of-kalat.md` | 10 citations or more, 4 sources or more |
-| `python3 -I docs/work-orders/proof.py accounts P-19c` | 0 missing or outside the form |
-| `python3 -I docs/work-orders/proof.py names P-19c`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words 600-900 content/en/period/durranis-sikhs-and-the-khans-of-kalat.md` | 600 to 900; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/durranis-sikhs-and-the-khans-of-kalat.md` | 10 citations or more, 4 sources or more |
+| `python3 -I docs/work-orders/proof.py accounts P-19c`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
+| `python3 -I docs/work-orders/proof.py names P-19c`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `test -f dist/age/durranis-sikhs-and-the-khans-of-kalat/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

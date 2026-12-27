@@ -24,14 +24,14 @@ The page “The Mughals, and the rulers of Sindh” at `/age/the-mughals-and-the
 - The record `period/the-mughals-and-the-rulers-of-sindh` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
 - **Sources, in the order in which they are opened:** Jahangir's own memoirs, `tuzukijahangirio00jahauoft`, by page; Latif, Lahore, 1892, `in.ernet.dli.2015.107067`; Vogel 1920 on the picture wall, `in.ernet.dli.2015.104276`; Cousens 1929; Maclagan on the province of Multan, Zenodo 16470902; Cope on the inscriptions of Lahore, Zenodo 16210042; Raverty 1862 for the Pashto poets, `selectionsfrompo00raverich`. Where a source is named by its number at archive.org, no scan of it was in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` itself: 129 words today, which this order replaces; its seal exists and stays.
-- **Files that this order writes:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` with its `.cites.json`; `content/notes/period/the-mughals-and-the-rulers-of-sindh.json`; the accounts and their notes; no seal; the tension cards below. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` with its `.cites.json`; `content/notes/period/the-mughals-and-the-rulers-of-sindh.json`; the accounts and their notes; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; no seal; the tension cards below. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
 1. Branch `wo/P-19b-the-mughals-and-the-rulers-of-sindh` from `main`. List the records of the age by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The seal** exists: the plan of a garden in four parts. Leave it.
 3. **The text of the age,** as “An age”, step 3, says. It must tell, each with a source: Lahore as a capital, 1584 to 1598, with its source; gardens, tombs, tiles and the picture wall; Thatta as a port and a city of books; the rulers of Sindh: Arghun, Tarkhan, Mughal governors, Kalhora; the Pashtun poets and their wars; the first Sikh Gurus and the birth of their community; Rohtas and the road; Nadir Shah's march of 1739.
-4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026, that of the Durrani Empire in the slice): Babur, Humayun and the slice's Akbar Q8597, Jahangir and Shah Jahan Q83672; Nur Jahan Q541530, Bahadur Shah I Q544228, Guru Nanak Q83322, Guru Arjan Q369920, Khushal Khan Khattak Q83794, Rahman Baba Q317408, Pir Roshan Q2658917, Sultan Bahu Q488539, Shah Hussain Q3626436, Mian Mir Q6827571, Wazir Khan Q1669415, Ahmad Lahori Q2551253, Dulla Bhatti Q5313437, Mirza Ghazi Beg Q6874847; the Arghun Q4789547, the Tarkhan Q2910509, the Kalhora Q6352367; the Badshahi Mosque Q330872, the Shah Jahan Mosque at Thatta Q4022334, the Mohabbat Khan Mosque Q2420356, Hiran Minar Q3785753, Makli Q155043, Rohtas Fort Q155188, the Chaukhandi tombs Q5088157. A name that has no record goes under “Not in the import”.
+4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Babur, Humayun and the slice's Akbar Q8597, Jahangir and Shah Jahan Q83672; Nur Jahan Q541530, Bahadur Shah I Q544228, Guru Nanak Q83322, Guru Arjan Q369920, Khushal Khan Khattak Q83794, Rahman Baba Q317408, Pir Roshan Q2658917, Sultan Bahu Q488539, Shah Hussain Q3626436, Mian Mir Q6827571, Wazir Khan Q1669415, Ahmad Lahori Q2551253, Dulla Bhatti Q5313437, Mirza Ghazi Beg Q6874847; the Arghun Q4789547, the Tarkhan Q2910509, the Kalhora Q6352367; the Badshahi Mosque Q330872, the Shah Jahan Mosque at Thatta Q4022334, the Mohabbat Khan Mosque Q2420356, Hiran Minar Q3785753, Makli Q155043, Rohtas Fort Q155188, the Chaukhandi tombs Q5088157. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **The tension cards:** none of its own. The card on the Koh-i-Noor belongs to P-55.
 7. **The margin:** 6 to 10 notes on marked words of the text of the age; keep the slice's notes.
@@ -54,10 +54,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py words content/en/period/the-mughals-and-the-rulers-of-sindh.md` | 600 to 900; the head, the headings and the citations are not counted |
-| `python3 -I docs/work-orders/proof.py cited content/en/period/the-mughals-and-the-rulers-of-sindh.md` | 10 citations or more, 4 sources or more |
-| `python3 -I docs/work-orders/proof.py accounts P-19b` | 0 missing or outside the form |
-| `python3 -I docs/work-orders/proof.py names P-19b`, after the build | 0 without a page, or each that it prints has its reason in the pull request |
+| `python3 -I docs/work-orders/proof.py words 600-900 content/en/period/the-mughals-and-the-rulers-of-sindh.md` | 600 to 900; the head, the headings and the citations are not counted |
+| `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/the-mughals-and-the-rulers-of-sindh.md` | 10 citations or more, 4 sources or more |
+| `python3 -I docs/work-orders/proof.py accounts P-19b`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
+| `python3 -I docs/work-orders/proof.py names P-19b`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `test -f dist/age/the-mughals-and-the-rulers-of-sindh/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

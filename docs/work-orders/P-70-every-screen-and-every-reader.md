@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | all of group B: P-10 to P-19e, P-20 to P-26, P-30a to P-30d, P-31, P-32, P-40 to P-40c, P-50a to P-55, P-60 to P-64 |
+| Needs | all of group B: P-10 to P-19e, P-20 to P-26, P-30a to P-30d, P-31, P-32, P-40 to P-40c, P-50a to P-55, P-60 to P-65 |
 | May run beside | nothing: it reads and repairs the whole site |
 | Model | Sonnet; Opus for what a screen reader hears |
 | Size | six screens by two themes by 30 kinds of pages: 360 looks, and the whole site by `check:browser` |

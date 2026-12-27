@@ -2,20 +2,23 @@
 """The proofs of "Done when" that no command of the engine gives. Standard library only; it reads and changes nothing.
 
 Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <command> …
-  words <text> …      words of each text, without its head, headings, citations and directives
-  cited <text> …      citations, and the number of different sources
-  views <text> …      words of the agreed core and of each account; the longest account against the shortest
-  parts <story> …     words and citations of each part, and the stops without a record
-  road <text or list> the distance in km between one stop and the next, from the positions of the records
-  accounts <order>    the rows of docs/work-orders/accounts.md of that order: which have no text, or one outside the form
-  accounts all        the whole table: rows by order, records that stand twice, unknown orders, first ranks without a row
-  names <order>       the Q numbers under "must have a page" in that order: record, and page in dist/
-  lies <order>        the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
-  table <file> [n]    the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
-  base                the lists of P-01: ages, holders, sources, states.json, caution.json, the 25 own files
-  contested           the rows "contested" of ingest/places.json and ingest/wikidata.json against the flags in data/
-  pictures            pictures that wait without an answer; the rows of ingest/alt.json
-  stories             docs/work-orders/stories.json: stops, ages and lands of the candidates and of the chosen
+  words [600-900] <text> …      words of each text, without its head, headings, citations and directives; with limits: which text is outside
+  cited [10/4] <text> …         citations, and the number of different sources; with limits: the least of each
+  views [core=300-600] [account=100-200] [page=400-700] <text> …
+                                words of the agreed core and of each `:: view`; the longest account against the shortest, at most 1.5
+  parts <story> …               words and citations of each part, and the stops without a record
+  road <text or list>           the distance in km between one stop and the next, from the positions of the records
+  accounts <order>              the rows of docs/work-orders/accounts.md of that order: no text, outside the form (120 to 300 words, 3 citations,
+                                2 sources), or no page in dist/
+  accounts all                  the whole table: rows by order, records that stand twice, unknown orders, first ranks without a row
+  names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one
+  lies <order>                  the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
+  table <file> [n]              the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
+  base                          the lists of P-01: ages, holders, sources, states.json, caution.json, former.json, the 25 own files
+  contested                     the rows "contested" of ingest/places.json and ingest/wikidata.json against the flags in data/
+  pictures                      pictures that wait (waiting.mjs and the Commons queue); a row of QUESTIONS.md excuses one; the rows of ingest/alt.json
+  lines                         ingest/unit-lines.json: 7 lands by 15 ages, each a line with its source, or "none"
+  stories                       docs/work-orders/stories.json: 30 candidates, 19 taken; their stops, ages and lands
 It ends with 1 when something is missing.
 """
 import collections
@@ -25,6 +28,7 @@ import json
 import math
 import os
 import re
+import subprocess
 import sys
 
 CITE = re.compile(r'\{cite:([^\s}]+)[^}]*\}')
@@ -39,6 +43,21 @@ def text(path):
 def words(body):
     body = re.sub(r'(?m)^(::|#).*$', '', CITE.sub('', body))
     return len(re.findall(r"[^\W_]+(?:['’\-][^\W_]+)*", body))
+
+
+def limits(args, form):
+    """Takes a first word such as 600-900 or 10/4 from the list of files."""
+    m = re.fullmatch(form, args[0]) if args else None
+    files = args[1:] if m else args
+    if not files:
+        sys.exit('no text is named')
+    return [int(x) for x in m.groups()] if m else None, files
+
+
+def asked():
+    """What stands in QUESTIONS.md: an id or a number there has its question and is no fault."""
+    with open('docs/work-orders/QUESTIONS.md', encoding='utf-8') as f:
+        return set(re.findall(r'Q\d+|[a-z]+/[a-z0-9-]+', f.read()))
 
 
 def records():
@@ -78,6 +97,8 @@ def rows(path):
                            else [c.strip() for c in line.strip()[1:-1].split('|')])
             elif out:
                 break
+    if len(out) < 2:
+        sys.exit(f'no table in {path}')
     return out[2:]
 
 
@@ -118,30 +139,74 @@ def km(a, b):
     return 12742 * math.asin(math.sqrt(h))
 
 
-def c_words(files):
-    for f in files:
-        print(words(text(f)), f, sep='\t')
-
-
-def c_cited(files):
-    for f in files:
-        got = CITE.findall(text(f))
-        print(f'{len(got)} citations', f'{len(set(got))} sources', f, sep='\t')
-
-
-def c_views(files):
+def c_words(args):
+    least, files = limits(args, r'(\d+)-(\d+)')
     bad = False
     for f in files:
-        body = text(f).split('\n:: end')[0]
-        parts = re.split(r'(?m)^:: view (.+)$', body)
-        print(f'{words(parts[0])}\tagreed core\t{f}')
-        sizes = []
-        for label, part in zip(parts[1::2], parts[2::2]):
-            sizes.append(words(part))
-            print(f'{sizes[-1]}\t{label.strip()}\t{len(CITE.findall(part))} citations')
+        n = words(text(f))
+        wrong = n == 0 or bool(least) and not least[0] <= n <= least[1]
+        bad |= wrong
+        print(n, f, 'OUTSIDE' if wrong else '', sep='\t')
+    return bad
+
+
+def c_cited(args):
+    least, files = limits(args, r'(\d+)/(\d+)')
+    least, bad = least or [1, 1], False
+    for f in files:
+        got = CITE.findall(text(f))
+        wrong = len(got) < least[0] or len(set(got)) < least[1]
+        bad |= wrong
+        print(f'{len(got)} citations', f'{len(set(got))} sources', f, 'TOO FEW' if wrong else '', sep='\t')
+    return bad
+
+
+def c_views(args):
+    size, files = {'core': (300, 600), 'account': (100, 200), 'page': None}, []
+    for a in args:
+        m = re.fullmatch(r'(core|account|page)=(\d+)-(\d+)', a)
+        if m:
+            size[m[1]] = (int(m[2]), int(m[3]))
+        else:
+            files.append(a)
+    if not files:
+        sys.exit('no text is named')
+    if size['page'] and not any(a.startswith('core=') for a in args):
+        size['core'] = None
+    bad = False
+
+    def out(n, kind):
+        return '' if not size[kind] or size[kind][0] <= n <= size[kind][1] else f'OUTSIDE {size[kind][0]} to {size[kind][1]}'
+    for f in files:
+        # A view ends at the next `:: view` or at its `:: end`. What stands before the first view is the core.
+        core, views, here = [], [], None
+        for line in text(f).split('\n'):
+            head = re.match(r':: view (.+)$', line)
+            if head:
+                here = []
+                views.append((head[1].strip(), here))
+            elif re.match(r':: end\s*$', line):
+                here = None
+            elif here is not None:
+                here.append(line)
+            elif not views:
+                core.append(line)
+        n = words('\n'.join(core))
+        say = [(n, 'agreed core', out(n, 'core'))]
+        for label, lines in views:
+            body = '\n'.join(lines)
+            wrong = out(words(body), 'account') or ('' if CITE.search(body) else 'NO CITATION')
+            say.append((words(body), label, wrong))
+        whole = words(text(f))
+        say.append((whole, 'the whole page', out(whole, 'page')))
+        sizes = [words('\n'.join(x)) for _, x in views]
         ratio = max(sizes) / max(min(sizes), 1) if sizes else 0
-        print(f'{ratio:.2f}\tlongest against shortest')
-        bad |= len(sizes) < 2 or ratio > 1.5
+        say.append((f'{ratio:.2f}', 'longest against shortest', 'MORE THAN 1.5' if ratio > 1.5 else ''))
+        say.append((len(views), 'accounts', 'FEWER THAN 2' if len(views) < 2 else ''))
+        print(f)
+        for row in say:
+            print('', *row, sep='\t')
+            bad |= bool(row[2])
     return bad
 
 
@@ -187,6 +252,8 @@ def c_road(files):
 def c_accounts(args):
     if args == ['all']:
         return all_accounts()
+    if not args:
+        sys.exit('name an order, or "all"')
     recs, bad, mine = records(), 0, []
     for r in rows('docs/work-orders/accounts.md'):
         if r[-1] == args[0]:
@@ -199,10 +266,10 @@ def c_accounts(args):
             body = text(f)
             got = CITE.findall(body)
             say = ', '.join(x for x in (
-                f'{words(body)} words' if not 120 <= words(body) else '',
+                f'{words(body)} words' if not 120 <= words(body) <= 300 else '',
                 f'{len(got)} citations' if len(got) < 3 else '',
                 'one source' if len(set(got)) < 2 else '',
-                'no record' if i not in recs else '') if x)
+                'no record' if i not in recs else '' if page(recs[i]) else 'no page in dist/') if x)
         if say:
             bad += 1
             print(i, say, sep='\t')
@@ -239,8 +306,14 @@ def c_base(_):
     if 'end' not in chapters[-1] or chapters[-1]['end'] is not None:
         bad.append('the last age needs "end": null')
     bad += [f'age {c["n"]} has no line' for c in chapters if not c.get('long')]
+    if len(chapters) != 15 or not all(c.get('end', 0) is not None or c is chapters[-1] for c in chapters):
+        bad.append(f'{len(chapters)} ages, and 15 are asked')
     known = {s['id'] for s in load('schema/sources.json')['sources']}
     holders = load('schema/holders.json')['holders']
+    if len(holders) < 15 or len(known) < 24:
+        bad.append(f'{len(holders)} holders and {len(known)} sources; at least 15 and 24 are asked')
+    if load('schema/former.json')['former'].get('source/cleveland-museum-of-art') != 'source/cleveland':
+        bad.append('former.json does not lead source/cleveland-museum-of-art to source/cleveland')
     bad += [f'{h["id"]}: no source {h["source"]}' for h in holders if h['source'] not in known]
     states, caution = load('schema/states.json'), load('schema/caution.json')
     bad += [f'states.json lacks {k}' for k in ('line', 'dynasties', 'eras', 'others', 'out') if not isinstance(states.get(k), list)]
@@ -255,8 +328,8 @@ def c_base(_):
                 if os.path.exists(path):
                     with open(path, 'rb') as g:
                         good += hashlib.sha256(g.read()).hexdigest() == r['sha256']
-    if good != total:
-        bad.append('own files are missing or differ')
+    if good != total or total < 25:
+        bad.append('own files are missing or differ, or the manifest names fewer than 25')
     print(*bad, sep='\n') if bad else None
     print(f'{len(chapters)} ages, {len(holders)} holders, {len(known)} sources, {good} of {total} own files, {len(bad)} faults')
     return bad
@@ -276,20 +349,25 @@ def c_contested(_):
 
 
 def c_pictures(_):
+    got = subprocess.run(['node', 'docs/work-orders/waiting.mjs'], capture_output=True, text=True)
+    if got.returncode:
+        sys.exit('docs/work-orders/waiting.mjs did not run: ' + next((x for x in got.stderr.splitlines() if 'Error' in x), 'no message'))
+    waiting = [line.split('\t')[0] for line in got.stdout.splitlines() if line]
     queue = 'ingest/reports/commons-queue.jsonl'
-    waiting = []
     if os.path.exists(queue):
+        seen = {r['id'] for r in load('content/reviews/media.json')['reviewed']}
         with open(queue, encoding='utf-8') as f:
-            waiting = [json.loads(line)['id'] for line in f if line.strip()]
-    seen = {r['id'] for r in load('content/reviews/media.json')['reviewed']}
-    left = [i for i in waiting if i not in seen]
+            waiting += [i for i in (json.loads(line)['id'] for line in f if line.strip()) if i not in seen]
+    waiting = list(dict.fromkeys(waiting))
+    excused = asked()
+    left = [i for i in waiting if i not in excused]
     alt = load('ingest/alt.json')
     alt = alt if isinstance(alt, list) else next(v for v in alt.values() if isinstance(v, list))
     broken = [r for r in alt if len(r) != 3 or not all(str(x).strip() for x in r)]
     first = {r['img'][0] for r in records().values() if r.get('img') and r.get('imp') in (1, 2)}
     none = sorted(first - {r[0] for r in alt})
     print(*('waits: ' + i for i in left), *('no words: ' + i for i in none), sep='\n')
-    print(f'{len(left)} of {len(waiting)} waiting without an answer; {len(alt)} rows of words, {len(broken)} broken; {len(none)} first pictures without words')
+    print(f'{len(waiting)} waiting, {len(left)} of them without a row in QUESTIONS.md; {len(alt)} rows of words, {len(broken)} broken; {len(none)} first pictures without words')
     return left or broken or none
 
 
@@ -299,16 +377,21 @@ def c_names(args):
     for line in steps.splitlines():
         if 'must have a page' in line:
             want += re.findall(r'\bQ\d+\b', line.split('must have a page', 1)[1])
-    recs = records()
+    recs, excused = records(), asked()
     by = {str(r['ext']['wikidata']): r for r in recs.values() if r.get('ext', {}).get('wikidata')}
-    lost = 0
+    lost = told = 0
     for q in dict.fromkeys(want):
         r = by.get(q)
         say = 'no record' if not r else '' if page(r) else 'no page in dist/'
         if say:
-            lost += 1
+            if q in excused:
+                told += 1
+                say += ', and a row in QUESTIONS.md'
+            else:
+                lost += 1
             print(q, r['id'] if r else '-', say, sep='\t')
-    print(f'{len(set(want))} names, {lost} without a page')
+    print(f'{len(set(want))} names, {lost} without a page and without a row in QUESTIONS.md, {told} with a row')
+    return lost or not want
 
 
 def c_lies(args):
@@ -333,7 +416,31 @@ def c_table(args):
     for r in openrows:
         print('open:', *r[:3], sep='\t')
     print(f'{len(got)} rows, {len(openrows)} open')
-    return bool(openrows) or len(got) < int(args[1] if len(args) > 1 else 1)
+    return bool(openrows) or len(got) < int(args[1] if len(args) > 1 else 0)
+
+
+def c_lines(_):
+    units = [u['unit'] for u in load('schema/admin.json')['units']]
+    chapters = [c['id'] for c in ages()]
+    known = {r for r in records() if r.startswith('source/')}
+    got = load('ingest/unit-lines.json')['lines']
+    bad, told, none = [f'unknown land {u}' for u in got if u not in units], 0, 0
+    for u in units:
+        bad += [f'{u}: unknown age {c}' for c in got.get(u, {}) if c not in chapters]
+        for c in chapters:
+            x = got.get(u, {}).get(c)
+            if x == {'none': True}:
+                none += 1
+            elif not x or not str(x.get('line', '')).strip():
+                bad.append(f'{u} {c}: nothing')
+            else:
+                told += 1
+                bad += [f'{u} {c}: {len(x["line"])} signs'] if len(x['line']) > 200 else []
+                bad += [f'{u} {c}: no source {x.get("src")}'] if x.get('src') not in known else []
+                bad += [f'{u} {c}: no place in the source ("at")'] if not str(x.get('at', '')).strip() else []
+    print(*bad, sep='\n') if bad else None
+    print(f'{len(units)} lands by {len(chapters)} ages: {told} lines, {none} "none", {len(bad)} faults')
+    return bad
 
 
 def c_stories(_):
@@ -359,16 +466,41 @@ def c_stories(_):
             print(s['title'], f'{len(s["stops"])} stops', 'no record: ' + ', '.join(lost) if lost else '', sep='\t')
         else:
             print(s.get('taken', '-'), s['title'], home or 'no one land', f'{full} of {len(here)} full', sep='\t')
-    for chosen, name in ((False, 'all candidates'), (True, 'the chosen')):
+    # The walk through Lahore is chosen from the start.
+    walk = [recs[i] for i in re.findall(r'(?m)^:: place (\S+)', text('content/en/story/a-walk-through-mughal-lahore.md')) if i in recs]
+    a, l, h = seen[True]
+    a.update({x for x in (age(r, chapters) for r in walk) if x})
+    l.update({x for x in (land(r, recs) for r in walk) if x})
+    h.update(['area/punjab'])
+    taken = sorted(s['taken'] for s in listed if s.get('taken') is not None)
+    faults = [] if len(listed) == 30 else [f'{len(listed)} candidates, and 30 are asked']
+    if taken != list(range(1, 20)):
+        faults.append(f'{len(taken)} are taken, and the numbers 1 to 19 are asked')
+    every = [x['id'] for x in load('schema/areas.json')['areas']]
+    for chosen, name, most in ((False, 'the candidates', 10), (True, 'the chosen and the walk', 6)):
         a, l, h = seen[chosen]
+        faults += [f'{name}: no stop in the age {c["n"]}' for c in chapters if not a[c['id']]]
+        faults += [f'{name}: {k} is touched {l[k]} times, and 2 are asked' for k in every if l[k] < 2]
+        faults += [f'{name}: {h["area/punjab"]} lie in Punjab, and {most} is the most'] if h['area/punjab'] > most else []
         print(f'{name}: ages', *(f'{c["n"]}:{a[c["id"]]}' for c in chapters))
         print(f'{name}: lands touched', *(f'{k.split("/")[1]}:{n}' for k, n in sorted(l.items())))
         print(f'{name}: in Punjab', h['area/punjab'])
-    return bad
+    print(*faults, sep='\n') if faults else None
+    return bad or faults
 
 
 COMMANDS = {k[2:]: v for k, v in globals().items() if k.startswith('c_')}
 if __name__ == '__main__':
     if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
         sys.exit(__doc__)
-    sys.exit(1 if COMMANDS[sys.argv[1]](sys.argv[2:]) else 0)
+    try:
+        failed = COMMANDS[sys.argv[1]](sys.argv[2:])
+    except FileNotFoundError as e:
+        sys.exit(f'the file {e.filename} is not there')
+    except json.JSONDecodeError as e:
+        sys.exit(f'a file is no JSON: {e}')
+    except KeyError as e:
+        sys.exit(f'a list lacks the key {e}: see its shape in the order that writes it')
+    except IndexError:
+        sys.exit(f'the command "{sys.argv[1]}" needs one more word: run proof.py without words to see its form')
+    sys.exit(1 if failed else 0)
