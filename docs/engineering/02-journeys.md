@@ -83,7 +83,7 @@ engine.
 3. `/age/<slug>/`: chooses a ruler under "People of this age".
 4. `/person/<slug>/`: reads when the person ruled, with the Hijri year beside the common year.
 5. `/person/<slug>/`: chooses a monument from the connected records.
-6. `/monument/<slug>/`: copies the line under "Cite this page".
+6. `/monument/<slug>/`: copies the line under "How to cite this page".
 7. `/age/`: opens **Ages** to see what came before and after.
 
 **Leaves with** dated facts, each with a source, and lines that can stand in a list of sources.

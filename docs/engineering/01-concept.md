@@ -145,7 +145,6 @@ record and their text, and the picture is never shown.
 - Which lines the map can draw, the Line of Control among them, each with its source: decided from the first import.
 - Whether **Verse** opens as the sixth header word: decided when the first import shows which poems and translations
   are free to use.
-- The faces for Gurmukhi and Devanagari, if the design system names none: chosen by the first work order.
 - The slice below has no harvested picture. The harvest requests for it are sent to the ground-work session.
 
 ## 12. The thin slice

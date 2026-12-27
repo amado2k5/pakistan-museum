@@ -24,7 +24,7 @@ Four rulers and moments that divide their readers are told by the earliest books
 - **The frames of this order:**
 
 1. **The row “Sindh in 711 and 712; Mahmud of Ghazni; Aurangzeb; Ranjit Singh”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
-   - Kind: A and E.
+   - Kind: E and A.
    - The agreed core is taken from: the early chronicles, each with its date and distance from the events.
    - Perspectives, in this order: Sunni sources first; Academic consensus or debate; Sindhi, Hindu and Sikh accounts; Official position of Pakistan as its textbooks give it.
    - The museum's own words: conquered, taxed, built, destroyed, endowed.
@@ -41,12 +41,12 @@ Four rulers and moments that divide their readers are told by the earliest books
 
    | Record | Kind, `order` | Labels, in this order | Way out |
    |---|---|---|---|
-   | `event/sindh-in-711-and-712`, “Sindh in 711 and 712” | A, `islamic` | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `Sindhi's own account`, `Hindu's own account`; `Official position of Pakistan` as its textbooks give it | `monument/grand-mosque-of-banbhore` |
-   | `person/mahmud-of-ghazni`, “Mahmud of Ghazni” | A, `islamic` | the same, without the Sindhi account where it has no source | `period/ghaznavids-and-ghurids` |
-   | `person/aurangzeb`, “Aurangzeb” (Q485547) | A, `islamic` | `As Sunni tradition tells it`; `Academic debate`; the own accounts Hindu, Sikh; `Official position of Pakistan` | `monument/badshahi-mosque` |
-   | `person/ranjit-singh`, “Ranjit Singh” (Q332620) | A, `islamic` | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; the own accounts Sikh, Hindu; `Official position of Pakistan` | `monument/samadhi-of-ranjit-singh` |
+   | `event/sindh-in-711-and-712`, “Sindh in 711 and 712” | E, `islamic` | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; `Sindhi's own account`, `Hindu's own account`; `Official position of Pakistan` as its textbooks give it | `monument/grand-mosque-of-banbhore` |
+   | `person/mahmud-of-ghazni`, “Mahmud of Ghazni” | E, `islamic` | the same, without the Sindhi account where it has no source | `period/ghaznavids-and-ghurids` |
+   | `person/aurangzeb`, “Aurangzeb” (Q485547) | E, `islamic` | `As Sunni tradition tells it`; `Academic debate`; the own accounts Hindu, Sikh; `Official position of Pakistan` | `monument/badshahi-mosque` |
+   | `person/ranjit-singh`, “Ranjit Singh” (Q332620) | E, `islamic` | `As Sunni tradition tells it`; `Academic consensus` or `Academic debate`; the own accounts Sikh, Hindu; `Official position of Pakistan` | `monument/samadhi-of-ranjit-singh` |
 
-   All four are quiet pages. The row says “A and E”; they are written as kind A, which may have the order `islamic`. For the own accounts write the label in the form of section 1 of the frames, with the names of the communities that stand there.
+   The row says “E and A”: the first letter is the kind of the record, so all four are written as kind E, with the order `islamic`. They keep the usual look (`docs/engineering/03-information-architecture.md`, section 2.20). For the own accounts write the label in the form of section 1 of the frames, with the names of the communities that stand there.
 
 3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, and place them in `cards` of `site/data/pages.json`:
 

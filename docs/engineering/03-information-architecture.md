@@ -151,7 +151,7 @@ what stands between block 4 and block 8.
 5. **The text and its margin.** The page's own blocks.
 6. **The notes,** when the page has marked words. Each has a number, its word, its text, its source and "Back to the
    word".
-7. **The sources,** when the page has statements. Then "Cite this page", with the fixed address.
+7. **The sources,** when the page has statements. Then "How to cite this page", with the fixed address.
 8. **The last note:** one to three links onward. Each says in words what stands at the other end.
 9. **The footer** (section 3.2).
 
@@ -383,7 +383,7 @@ This is the page that most visitors look for.
   `src`; the `chapter` of each connected record.
 - **Without scripts:** complete. **Scripted parts:** none.
 - **A place with nothing but a name** keeps every block. All its seals are empty, and "Near here" and its district
-  lead on. The text says "This museum has only the name and the position of <place> so far."
+  lead on. The text says "This museum has the name and the position of <place>, and no text yet."
 - **Title:** "<place>, <district> · Naqsh" where names repeat (`fullTitle`), else "<place> · Naqsh".
   **Description:** `RecordView.description`. **Card:** a picture is allowed under section 2.0.
 - **The last note:** the nearest place with an account; the district; the age with the most records here.
@@ -523,7 +523,7 @@ This is the page that most visitors look for.
   seals of its ages.
 - **Data:** `store.stories`, `store.byClass` for `story`, `rowOf`. **Fields:** `title`, `line`, the `period` of each
   part.
-- **When there is none yet:** "No story is published yet. The ages hold the texts."
+- **When there is none yet:** "This museum has no story yet."
 - **Without scripts:** complete. **Scripted parts:** none.
 - **Title:** "Stories · Naqsh". **Description:** a line in the strings. **Card:** the text card.
 - **The last note:** Ages; Places.
@@ -549,9 +549,9 @@ This is the page that most visitors look for.
 
 - **Address:** the address of its record, for example `/event/<slug>/` or `/topic/<slug>/`.
 - **For:** a subject under a frame of `05-editorial-frames.md`.
-- **Which pages:** a subject whose frame has the kind A, B or C is quiet: `data-tone="quiet"`, a single thin rule,
-  nothing in colour, no seal, no movement. A subject whose frame has only the kinds D, E, F or G has the same blocks
-  in the same order, with the museum's usual frame.
+- **Which pages:** a subject whose record carries the kind A, B or C is quiet: `data-tone="quiet"`, a single thin
+  rule, nothing in colour, no seal, no movement. A subject whose record carries the kind D, E, F or G has the same
+  blocks in the same order, with the museum's usual frame.
 - **It exists only after a second reader has read it** (its line in `content/reviews/pages.json`). The reader is an AI model
   with no part in writing the page, and the page says so. Until then its name stands elsewhere without a link.
 - **Blocks, in order:**
@@ -814,8 +814,8 @@ line**. It stands above the name on every page except the first.
 
 ### 3.5 The skip link and the theme switch
 
-- **The skip link** says "Go to the text" and leads to `#text`. It is the first stop of the keyboard and is seen
-  when it has the focus.
+- **The skip link** says "Go to the text" and leads to `#main`. It is the first stop of the keyboard and is seen when
+  it has the focus.
 - **The theme switch** is a button in the footer with three choices: "As the device", "Paper", "Lamp black". It
   works with the engine's `theme.js`, which reads the choice before the first paint. It is stored on the device
   alone. Without scripts it is absent, and the page follows the device.
@@ -853,8 +853,8 @@ gives the address, and it gives none for a sister that is not live. Then the lin
 - **The reading face, Merriweather, sets every name** in Latin letters, also in the header, the lists and the field.
 - **Noto Nastaliq Urdu** sets Urdu and, where a text is given in Nastaliq, Persian and Punjabi (Shahmukhi).
   **Lateef** sets Arabic, Persian and Sindhi, and also Pashto and Balochi.
-- Kharoshthi, Brahmi, Sharada, Tibetan and Greek each use the face that `04-design-system.md` names. If that document
-  names no face for Gurmukhi and Devanagari, the first work order chooses it.
+- Kharoshthi, Brahmi, Sharada, Tibetan and Greek each use the face that `04-design-system.md` names. It names Noto
+  Sans Gurmukhi and Noto Sans Devanagari for the other two.
 - A Nastaliq line has its own line height, so it is never cut. No name is ever shortened with dots.
 
 ### 4.3 Dates

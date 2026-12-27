@@ -6,7 +6,7 @@
 | Needs | P-09 |
 | May run beside | every other order of group B; it shares `site/data/pages.json` (“Files that several orders write”) |
 | Model | Haiku |
-| Size | the number of records after P-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). `min_nodes` 15000 in `museum.json` is an old number of the museum of Egypt and no target; P-71 sets the floors |
+| Size | the number of records after P-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and 289,000). `min_nodes` 16 in `museum.json` is 80% of the 21 nodes of the slice; P-71 sets the floors |
 | Second reader | no |
 
 ## Goal
