@@ -1,6 +1,7 @@
 ---
 by: Claude Fable 5.2
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
 This museum is made to be read by everyone, with any device and any tool.
 
@@ -20,4 +21,4 @@ This museum is made to be read by everyone, with any device and any tool.
 
 ## How to report a fault
 
-Faults are reported in the open repository of the museum; the page on open data gives its address.
+Faults are reported in the open repository of the museum; the page on open data gives its address. You can also write to [pakistan@islam.museum](mailto:pakistan@islam.museum).

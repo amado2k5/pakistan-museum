@@ -188,9 +188,21 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The header: Places, Ages, People, Things, Tongues. "Verse" joins them when the first import shows poems whose
   texts and translations are free to use. The field in it says "Type a name". The move words: Open the note.
 - The caption that says where a thing is kept: "Kept at <holder>, <city>". It never has "From here." before it.
-- The footer has this museum's own words: "About Naqsh", "Sources and licences", "Open data".
+- The footer has this museum's own words: "About Naqsh", "Sources and licences", "Open data". After them, and after
+  the words of the header, stand the ways to help: Volunteer, Shop, Donate.
 - The page on how this museum was made has the title "How the pages are written" and stands at `/about/method/`.
 - No map draws a border line (decision E30 of the engine). Every map carries its note.
+
+### 3.2 The emblem
+
+- One drawing, `site/static/emblem.svg`, on a tile of its own, so that it serves both themes. No tool and no style
+  changes it.
+- It stands before the name in the header (36 px at the base size), above the words of the footer (44 px), large above
+  the name of About, Volunteer and Donate (112 px), in the browser tab, as the touch icon and on the preview card. The
+  name stands beside it as text, so its `alt` is empty.
+- It is no seal: a seal is the sign of an age. In the header and the footer it stands on quiet pages too, and never in
+  the text of such a page.
+- `tools/static.mjs` makes `favicon.svg`, `apple-touch-icon.png` and `share.jpg` from it.
 
 ## 4. Motion
 
@@ -258,8 +270,8 @@ A page about painful history carries `data-tone="quiet"`. On it:
 
 ## 9. The preview card
 
-`/share.jpg`, a JPEG of 1200 by 630 px: Paper ground, a double crimson rule, the name in Merriweather, and one
-square indigo seal. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
+`/share.jpg`, a JPEG of 1200 by 630 px: Paper ground, a double crimson rule, the name in Merriweather, and the
+emblem. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
 frame, or with a caution flag, uses `/share.jpg`.
 
 ## 10. What this design does not use

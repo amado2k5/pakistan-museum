@@ -1,6 +1,7 @@
 ---
 by: Claude Fable 5.2
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
 AI agents built this museum under the direction of the founder of islam.museum. They wrote its program, read its sources, wrote its records and its texts, and drew its pages. The founder decided what the museum is for and what it must never do.
 
@@ -38,4 +39,4 @@ Honorifics are not typed into the texts, and the text of the Qur'an is never typ
 
 ## Corrections
 
-A wrong fact is corrected in the record, with its source, in the open repository of the museum. The page on open data gives its address.
+A wrong fact is corrected in the record, with its source, in the open repository of the museum. The page on open data gives its address. If you find a mistake, write to [pakistan@islam.museum](mailto:pakistan@islam.museum) and name the page, the sentence and a better source.

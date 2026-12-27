@@ -1,15 +1,15 @@
-// The sign of the museum in site/static/ is drawn from the design, never typed.
+// The icon of the browser tab is the emblem, and every age has a seal.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { signSvg } from '../tools/static.mjs';
+import { emblemSvg } from '../tools/static.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
-test('favicon.svg is what the design and the seals give', () => {
-  assert.equal(readFileSync(join(ROOT, 'site', 'static', 'favicon.svg'), 'utf8'), signSvg());
+test('favicon.svg is the emblem', () => {
+  assert.equal(readFileSync(join(ROOT, 'site', 'static', 'favicon.svg'), 'utf8'), emblemSvg());
 });
 
 test('every age of the museum has a seal of its own', () => {

@@ -64,9 +64,11 @@ summary { min-height: 44px; padding: 8px 0; cursor: pointer; font-weight: var(--
 
 /* The header. It is never fixed. On a phone upright: the name and the link to the field, then the words on the next lines. */
 .site-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; padding: 8px 16px; border-bottom: 1px solid var(--rule); }
-.site-name { font-size: var(--step-1); font-weight: var(--heading-weight); color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+.site-name { font-size: var(--step-1); font-weight: var(--heading-weight); color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 4px; }
+/* The emblem stands on its own tile, so one drawing serves both themes. Its size grows with the text. */
+.emblem { flex: none; display: block; width: 2.1176rem; height: 2.1176rem; }
 .site-name:visited { color: var(--ink); }
-.site-head nav { order: 3; flex: 1 0 100%; }
+.site-head nav { order: 3; flex: 1 0 100%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; }
 .site-head ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 8px; }
 .site-head li { max-width: none; }
 .site-head nav a, .lookup-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; font-size: var(--step-small); }
@@ -74,9 +76,11 @@ summary { min-height: 44px; padding: 8px 0; cursor: pointer; font-weight: var(--
 .lookup-link { margin-inline-start: auto; }
 .lookup { display: none; align-items: center; gap: 4px; margin: 0 0 0 auto; }
 .lookup input[type="search"] { width: 11rem; }
-@media (min-width: 560px) {
-  .site-head nav { order: 0; flex: 0 1 auto; }
-}
+/* The ways to help stand apart from the parts of the museum: under a thin rule on a phone, at the other end of the line on a wider screen. */
+.site-head .help { flex: 1 0 100%; border-top: 1px solid var(--rule); }
+@media (min-width: 560px) { .site-head .help { flex: 0 1 auto; border-top: 0; } }
+/* From here on one line holds the name, the words, the ways to help and the field. */
+@media (min-width: 1280px) and (min-height: 481px) { .site-head nav { order: 0; flex: 1 1 0; } }
 @media (min-width: 1024px) and (min-height: 481px) {
   .lookup { display: flex; }
   .lookup-link { display: none; }
@@ -88,6 +92,7 @@ main { display: block; padding: 16px 16px 48px; }
 /* The footer: the museum's own words, the switch of the theme, the family. */
 .site-foot { border-top: 1px solid var(--rule); padding: 16px 16px 32px; font-size: var(--step-small); }
 .site-foot ul { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 0 16px; }
+.site-foot .emblem { width: 2.5882rem; height: 2.5882rem; margin-bottom: 8px; }
 .site-foot li { max-width: none; }
 .site-foot nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 24px; }
 /* The switch of the theme works with a script alone; it has its room from the first paint, so the footer does not move. */

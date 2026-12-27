@@ -10,8 +10,8 @@ import { addressOf, pathOf } from '#engine/site/lib/address.ts';
 import { typefaceCredits } from '#engine/site/lib/assets.ts';
 import { perspectives } from '#engine/site/lib/frames.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
-import { h, type Raw } from '#engine/site/lib/html.ts';
-import { capital, kindLabel } from '#engine/site/lib/labels.ts';
+import { h, join as joined, type Raw } from '#engine/site/lib/html.ts';
+import { capital, kindLabel, langName } from '#engine/site/lib/labels.ts';
 import { dataFiles, dataTermsLine, licenceName, textLicence } from '#engine/site/lib/licence.ts';
 import { origin } from '#engine/site/lib/meta.ts';
 import { Notes, prose, splitFront, writtenLine } from '#engine/site/lib/prose.ts';
@@ -20,7 +20,8 @@ import { t } from '#engine/site/lib/strings.ts';
 import { classLinks, namesTitle } from './lists.ts';
 import { claim, classWord, kashmirNote, link, rowItem, rows } from './parts.ts';
 import { CLASS_INDEX, CLASS_ORDER, MAP_ROWS, onMap, PAGES, slugOf } from './records.ts';
-import { block, DESIGN, lastNote, leaf, lookup, page, PARTS, type Link } from './shell.ts';
+import { GIVE } from './give.ts';
+import { block, DESIGN, helpRows, lastNote, leaf, lookup, mailLink, page, PARTS, type Link } from './shell.ts';
 
 /** The words that a script of a page shows: they stand in the page, in an attribute of the part that the script fills. */
 const words = (keys: Record<string, string>): string => JSON.stringify(Object.fromEntries(Object.entries(keys).map(([k, key]) => [k, t(key)])));
@@ -114,7 +115,24 @@ export function betweenPage(ctx: Ctx): void {
   })), { family: 'between' });
 }
 
-const ABOUT = ['about', 'method', 'sources', 'licences', 'cite', 'data', 'access', 'privacy', 'colophon'] as const;
+/** The pages with the emblem large at the head and with the address for letters in the margin. */
+const HOSTS: ReadonlySet<string> = new Set(['about', 'volunteer', 'donate']);
+
+/** What the museum lacks today, read from its records: nothing here is typed, so a part goes when its gap is closed. */
+function missing(store: Store): Raw {
+  const all = [...store.byId.values()];
+  const held = (id: string): number => (store.inArea.get(id) ?? []).filter((r) => r.cls !== 'media').length;
+  const pages = (store.byClass.get('topic') ?? []).filter((r) => r.kind === 'language').map((r) => String(r.facts?.find((f) => f.k === 'ISO 639-1')?.v ?? ''));
+  const tongues = [...new Set(all.flatMap((r) => (r.names ?? []).map((n) => n.lang)))].filter((l) => l !== 'en' && !l.includes('-') && !pages.includes(l)).map(langName).sort();
+  const unnamed = all.filter((r) => ['place', 'monument'].includes(r.cls) && !(r.names ?? []).length && hasPage(store, r)).sort((a, b) => (a.sort < b.sort ? -1 : 1));
+  const section = (key: string, body: Raw): Raw => h`<section class="group"><h2>${t(`volunteer.${key}`)}</h2><p>${t(`volunteer.${key}.text`)}</p>${body}</section>`;
+  return h`${section('lands', h`<ul class="rows">${store.areas.map((a) => { const n = held(a.id); return h`<li><a href="${addressOf(a.id)}">${a.label}</a> <span class="meta">${n ? h`${claim(n, `all:area:${slugOf(a.id)}`)} ${t(n === 1 ? 'volunteer.record' : 'volunteer.records')}` : t('seal.empty')}</span></li>`; })}</ul>`)}
+${unnamed.length ? section('names', h`<ul class="rows">${unnamed.map((r) => h`<li>${link(store, r)} <span class="meta">${capital(kindLabel(store, r))}</span></li>`)}</ul>`) : ''}
+${tongues.length ? section('tongues', h`<p>${joined(tongues, ', ')}.</p>`) : ''}
+${store.byClass.get('media')?.length ? '' : section('pictures', h``)}`;
+}
+
+const ABOUT = ['about', 'volunteer', 'donate', 'method', 'sources', 'licences', 'cite', 'data', 'access', 'privacy', 'colophon'] as const;
 const aboutUrl = (name: string): string => (name === 'about' ? '/about/' : `/about/${name}/`);
 
 /** Page type 26: the pages about the museum. The words of each are in content/en/pages/; what the data gives is added here. */
@@ -126,8 +144,12 @@ export function aboutPages(ctx: Ctx): void {
   const termsOf = (r: R): string => licenceName(store, r) || t('source.terms.none');
   const { parent, sisters } = family();
   const added: Record<string, () => Raw | ''> = {
-    about: () => h`<section class="group"><h2>${t('about.holds')}</h2><p>${t('about.holds.all')} ${claim([...store.byClass].filter(([c]) => c !== 'media').reduce((n, [, l]) => n + l.length, 0), 'records')}.</p><ul class="rows">${['period', 'area', ...CLASS_ORDER, 'story'].filter((c) => store.byClass.get(c)?.length).map((c) => h`<li><a href="${CLASS_INDEX[c]!}">${capital(classWord(c, true))}</a> <span class="meta">${claim(store.byClass.get(c)!.length, `records:${c}`)}</span></li>`)}</ul></section>
+    about: () => h`<section class="group"><h2>${t('about.help')}</h2>${helpRows(['volunteer', 'shop', 'donate'])}</section>
+<section class="group"><h2>${t('about.holds')}</h2><p>${t('about.holds.all')} ${claim([...store.byClass].filter(([c]) => c !== 'media').reduce((n, [, l]) => n + l.length, 0), 'records')}.</p><ul class="rows">${['period', 'area', ...CLASS_ORDER, 'story'].filter((c) => store.byClass.get(c)?.length).map((c) => h`<li><a href="${CLASS_INDEX[c]!}">${capital(classWord(c, true))}</a> <span class="meta">${claim(store.byClass.get(c)!.length, `records:${c}`)}</span></li>`)}</ul></section>
 <section class="group"><h2>${t('about.list')}</h2><ul class="rows">${ABOUT.slice(1).map((n) => h`<li><a href="${aboutUrl(n)}">${titleOf(n)}</a> <span class="desc">${t(`about.${n}.desc`)}</span></li>`)}</ul></section>`,
+    volunteer: () => missing(store),
+    donate: () => h`<section class="group" id="ways"><h2>${t('donate.ways')}</h2><p>${t('donate.ways.text')}</p><ul class="rows">${GIVE.map((g) => h`<li><a href="${g.href}" rel="external">${g.name}</a>${g.when ? h` <span class="meta">${t(`donate.when.${g.when}`)}</span>` : ''}</li>`)}</ul></section>
+<section class="group"><h2>${t('donate.other')}</h2>${helpRows(['volunteer', 'shop'])}</section>`,
     method: () => h`<section class="group"><h2>${t('about.method.labels')}</h2><ul class="plain-list">${perspectives().labels.map((label) => h`<li>${label}</li>`)}</ul></section>`,
     sources: () => h`<section class="group"><h2>${t('about.sources.data')}</h2><p>${t('about.sources.data.said')} ${claim(sourcesOf.filter(isData).length, 'data-sources')}.</p><ul class="rows">${sourcesOf.filter(isData).map((r) => h`<li>${link(store, r)} <span class="meta">${termsOf(r)}</span></li>`)}</ul></section>
 <section class="group"><h2>${t('about.sources.kinds')}</h2>${[...Map.groupBy(sourcesOf.filter((r) => !isData(r)), (r) => r.kind)].sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, list]) => h`<h3>${capital(kindLabel(store, { cls: 'source', kind: k }, true))}</h3><ul class="rows">${list.map((r) => h`<li>${link(store, r)} <span class="meta">${termsOf(r)}</span></li>`)}</ul>`)}<p><a href="${CLASS_INDEX.source!}">${namesTitle('source')}</a></p></section>`,
@@ -144,12 +166,15 @@ export function aboutPages(ctx: Ctx): void {
     const { front, body } = splitFront(readFileSync(full, 'utf8'), file);
     const url = aboutUrl(name);
     const next = ABOUT[i + 1];
+    const host = HOSTS.has(name);
+    const list = block(t(host ? 'about.list' : 'about.about.title'), h`<ul class="plain-list">${ABOUT.filter((n) => n !== name).map((n) => h`<li><a href="${aboutUrl(n)}">${titleOf(n)}</a></li>`)}</ul>`);
     ctx.page(url, page(store, { url, title: titleOf(name), desc: t(`about.${name}.desc`) }, leaf({
-      where: name === 'about' ? home() : [{ href: '/about/', text: titleOf('about') }], title: titleOf(name),
+      where: name === 'about' ? home() : [{ href: '/about/', text: titleOf('about') }], title: titleOf(name), emblem: host,
       text: h`${prose(body, new Notes())}${writtenLine(front)}`, more: [added[name]?.() ?? ''],
-      outer: [block(titleOf('about'), h`<ul class="plain-list">${ABOUT.filter((n) => n !== name).map((n) => h`<li><a href="${aboutUrl(n)}">${titleOf(n)}</a></li>`)}</ul>`)],
+      // On these pages the address for letters stands beside the text, and the list of the pages comes last.
+      ...(host ? { outer: [block(t(`${name}.write`), h`<p>${t(`${name}.write.text`)}</p><p>${mailLink()}</p>`), name === 'volunteer' ? kashmirNote() : ''], inner: [list] } : { outer: [list] }),
       after: [lastNote([next ? { href: aboutUrl(next), text: titleOf(next), says: t(`about.${next}.desc`) } : { href: '/', text: config().title, says: t('last.home') }])],
-    })), { family: 'about' });
+    })), { family: host && name !== 'about' ? name : 'about' });
   });
 }
 

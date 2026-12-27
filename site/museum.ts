@@ -19,7 +19,7 @@ const museum: Museum = {
     period: (r) => `/age/${r.slug}/`,
     topic: (r) => (r.kind === 'language' ? `/tongue/${r.slug}/` : null),
   },
-  llms: () => 'Naqsh sets each page as a text with its commentary in the margin. A place is told age by age; an age is told land by land; every name stands in its own script beside the English one, from a cited source.',
+  llms: () => 'Naqsh sets each page as a text with its commentary in the margin. A place is told age by age; an age is told land by land; every name stands in its own script beside the English one, from a cited source. Letters go to pakistan@islam.museum; how to volunteer stands at /about/volunteer/ and how to give at /about/donate/.',
   pages(ctx) {
     homePage(ctx);
     landingPages(ctx);
