@@ -1,0 +1,4423 @@
+[
+ {
+  "id": "Q185562",
+  "en": "Harappa",
+  "ar": "هارابا",
+  "fr": "Harappa",
+  "desc": "archaeological site in Punjab, Pakistan",
+  "sitelinks": 77,
+  "wiki_en": "Harappa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 30.633333333333,
+   "lon": 72.866666666667
+  }
+ },
+ {
+  "id": "Q156093",
+  "en": "Taxila",
+  "ar": "تاكسيلا",
+  "fr": "Taxila",
+  "desc": "archaeological site of the ancient Indian subcontinent, at Taxila, Punjab, Pakistan",
+  "sitelinks": 75,
+  "wiki_en": "Taxila",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.745833333333,
+   "lon": 72.7875
+  }
+ },
+ {
+  "id": "Q330872",
+  "en": "Badshahi Mosque",
+  "ar": "مسجد بادشاهي",
+  "fr": "mosquée Royale",
+  "desc": "mosque in Lahore, Pakistan",
+  "sitelinks": 68,
+  "wiki_en": "Badshahi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.588055555555556,
+   "lon": 74.30944444444444
+  }
+ },
+ {
+  "id": "Q242148",
+  "en": "Mehrgarh",
+  "ar": "مهرغاره",
+  "fr": "Mehrgarh",
+  "desc": "Neolithic archaeological site in Balochistan, Pakistan",
+  "sitelinks": 55,
+  "wiki_en": "Mehrgarh",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 29.2125,
+   "lon": 67.670833
+  }
+ },
+ {
+  "id": "Q500983",
+  "en": "Faisal Mosque",
+  "ar": "مسجد الملك فيصل",
+  "fr": "mosquée Faisal",
+  "desc": "mosque in Islamabad (Pakistan)",
+  "sitelinks": 55,
+  "wiki_en": "Faisal Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.72972222222222,
+   "lon": 73.03722222222223
+  }
+ },
+ {
+  "id": "Q117623",
+  "en": "Takht-i-Bahi",
+  "ar": "تخت بابي",
+  "fr": "Takht-i-Bahi",
+  "desc": "archaeological site of an ancient Buddhist monastery in Pakistan",
+  "sitelinks": 48,
+  "wiki_en": "Takht-i-Bahi",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.320833333333,
+   "lon": 71.945833333333
+  }
+ },
+ {
+  "id": "Q2352054",
+  "en": "Wazir Khan Mosque",
+  "ar": "مسجد وزير خان",
+  "fr": "mosquée de Wazir-Khan",
+  "desc": "mosque in Lahore, Pakistan",
+  "sitelinks": 37,
+  "wiki_en": "Wazir Khan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.583055555556,
+   "lon": 74.323333333333
+  }
+ },
+ {
+  "id": "Q1511531",
+  "en": "Seri Bahlol",
+  "ar": "سرى بهلول",
+  "fr": "Sahr-i-Bahlol",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 33,
+  "wiki_en": "Seri Bahlol",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.255475,
+   "lon": 71.950688888889
+  }
+ },
+ {
+  "id": "Q915851",
+  "en": "Lal Masjid",
+  "ar": "المسجد الأحمر",
+  "fr": "mosquée rouge",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 31,
+  "wiki_en": "Lal Masjid, Islamabad",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.71286111111111,
+   "lon": 73.08697222222222
+  }
+ },
+ {
+  "id": "Q2131024",
+  "en": "Ranikot Fort",
+  "ar": "قلعة رانيكوت",
+  "fr": "fort Ranikot",
+  "desc": "historical fort near Sann, Jamshoro District, Sindh, Pakistan",
+  "sitelinks": 27,
+  "wiki_en": "Ranikot Fort",
+  "kind": [
+   "Q839954",
+   "Q1785071"
+  ],
+  "coord": {
+   "lat": 25.88305556,
+   "lon": 67.93222222
+  }
+ },
+ {
+  "id": "Q4022334",
+  "en": "Shah Jahan Mosque",
+  "ar": "مسجد شاه جهان",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 27,
+  "wiki_en": "Shah Jahan Mosque, Thatta",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 24.747222222222224,
+   "lon": 67.92805555555556
+  }
+ },
+ {
+  "id": "Q1640876",
+  "en": "Lahore Museum",
+  "ar": "متحف لاهور",
+  "desc": "museum in Lahore, Pakistan",
+  "sitelinks": 26,
+  "wiki_en": "Lahore Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 31.568225,
+   "lon": 74.308174
+  }
+ },
+ {
+  "id": "Q7818612",
+  "en": "tomb of Bibi Jawindi",
+  "ar": "قبر بيبي جاويندي",
+  "fr": "tombeau de Bibi Jawindi",
+  "desc": "ruined tomb in Punjab, Pakistan",
+  "sitelinks": 24,
+  "wiki_en": "Tomb of Bibi Jawindi",
+  "kind": [
+   "Q109607",
+   "Q839954",
+   "Q381885"
+  ],
+  "coord": {
+   "lat": 29.240916666666667,
+   "lon": 71.0525
+  }
+ },
+ {
+  "id": "Q1017084",
+  "en": "Kot Diji",
+  "fr": "Kot Diji",
+  "desc": "archeological site that predates the Indus Civilization",
+  "sitelinks": 23,
+  "wiki_en": "Kot Diji",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 27.35,
+   "lon": 68.71666667
+  }
+ },
+ {
+  "id": "Q3346415",
+  "en": "Great Bath, Mohenjo-daro",
+  "fr": "Grands bains de Mohenjo-daro",
+  "desc": "structure at the ruins of Mohenjo-daro in Sindh, Pakistan",
+  "sitelinks": 22,
+  "wiki_en": "Great Bath",
+  "kind": [
+   "Q785952",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 27.32916667,
+   "lon": 68.13888889
+  }
+ },
+ {
+  "id": "Q18206214",
+  "en": "Grand Jamia Mosque, Lahore",
+  "ar": "الجامع الكبير",
+  "fr": "mosquée Grand Jamia",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 21,
+  "wiki_en": "Grand Jamia Mosque, Lahore",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.3681,
+   "lon": 74.185787
+  }
+ },
+ {
+  "id": "Q3478959",
+  "en": "Rigvedic rivers",
+  "fr": "Sept rivières sacrées de l'Inde",
+  "desc": "rivers in the North of the Indian subcontinent and mentioned in the Hindu text Rig Veda",
+  "sitelinks": 20,
+  "wiki_en": "Rigvedic rivers",
+  "kind": [
+   "Q839954",
+   "Q4022",
+   "Q29441572"
+  ]
+ },
+ {
+  "id": "Q477620",
+  "en": "Amri",
+  "desc": "ancient settlement in Sindh province of Pakistan",
+  "sitelinks": 19,
+  "wiki_en": "Amri, Sindh",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 25.90972222,
+   "lon": 67.92361111
+  }
+ },
+ {
+  "id": "Q491993",
+  "en": "Banbhore",
+  "ar": "بنبهور",
+  "fr": "Banbhore",
+  "desc": "archaeological site in Sindh, Pakistan",
+  "sitelinks": 19,
+  "wiki_en": "Banbhore",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 24.752229,
+   "lon": 67.521983
+  }
+ },
+ {
+  "id": "Q2420356",
+  "en": "Mohabbat Khan Mosque",
+  "ar": "مسجد محبت خان",
+  "desc": "mosque in Peshawar, Pakistan",
+  "sitelinks": 19,
+  "wiki_en": "Mahabat Khan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.01065,
+   "lon": 71.573181
+  }
+ },
+ {
+  "id": "Q2503092",
+  "en": "Moti Masjid",
+  "ar": "مسجد موتي",
+  "desc": "17th-century fort in Lahore, Punjab, Pakistan",
+  "sitelinks": 18,
+  "wiki_en": "Moti Masjid (Lahore Fort)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.588333333333,
+   "lon": 74.313888888889
+  }
+ },
+ {
+  "id": "Q3629175",
+  "en": "Katas Raj Temples",
+  "desc": "complex of several Hindu temples in Punjab, Pakistan",
+  "sitelinks": 18,
+  "wiki_en": "Katas Raj Temples",
+  "kind": [
+   "Q1497364"
+  ],
+  "coord": {
+   "lat": 32.72361111111111,
+   "lon": 72.95166666666667
+  }
+ },
+ {
+  "id": "Q1062208",
+  "en": "Chāñhu-daro",
+  "fr": "Chanhu daro",
+  "desc": "ancient human settlement in Pakistan",
+  "sitelinks": 17,
+  "wiki_en": "Chanhudaro",
+  "kind": [
+   "Q839954",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 26.17361111,
+   "lon": 68.32305556
+  }
+ },
+ {
+  "id": "Q1340954",
+  "en": "Sirkap",
+  "ar": "سركب",
+  "fr": "Sirkâp",
+  "desc": "archaeological site near Taxila, Punjab, Pakistan",
+  "sitelinks": 17,
+  "wiki_en": "Sirkap",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.75611111,
+   "lon": 72.82916667
+  }
+ },
+ {
+  "id": "Q2993402",
+  "en": "Masjid e Tooba",
+  "ar": "مسجد طوبى",
+  "desc": "mosque in Karachi, Pakistan",
+  "sitelinks": 17,
+  "wiki_en": "Masjid-e-Tooba",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 24.86,
+   "lon": 67.01
+  }
+ },
+ {
+  "id": "Q4842890",
+  "en": "Bahria Icon Tower",
+  "fr": "Bahria Town ICON",
+  "desc": "Skyscraper in Karachi, Pakistan",
+  "sitelinks": 17,
+  "wiki_en": "Bahria Icon Tower",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.81153,
+   "lon": 67.02869
+  }
+ },
+ {
+  "id": "Q625407",
+  "en": "Pushkalavati",
+  "desc": "archaeological site in Pakistan, former capital of the Gandhara kingdom",
+  "sitelinks": 16,
+  "wiki_en": "Pushkalavati",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.168,
+   "lon": 71.736
+  }
+ },
+ {
+  "id": "Q3765487",
+  "en": "Sharada Peeth",
+  "desc": "ruined temple and ancient centre of learning in Pakistan Occupied Kashmir, India",
+  "sitelinks": 16,
+  "wiki_en": "Sharada Peeth",
+  "kind": [
+   "Q839954",
+   "Q109607",
+   "Q44539"
+  ],
+  "coord": {
+   "lat": 34.79222222222222,
+   "lon": 74.19
+  }
+ },
+ {
+  "id": "Q7639954",
+  "en": "Suneri Mosque",
+  "ar": "مسجد سنهري لاهور",
+  "fr": "Suneri Mosque",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 16,
+  "wiki_en": "Sunehri Mosque, Lahore",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.583083,
+   "lon": 74.319616
+  }
+ },
+ {
+  "id": "Q12904640",
+  "en": "Mosque of Mariyam Zamani Begum",
+  "ar": "مسجد مريم زماني بيكم",
+  "fr": "mosquée de Mariyam Zamani",
+  "desc": "Random Mosque in the Mughal Empire",
+  "sitelinks": 16,
+  "wiki_en": "Begum Shahi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.58694444,
+   "lon": 74.31777778
+  }
+ },
+ {
+  "id": "Q1416493",
+  "en": "Peshawar Museum",
+  "desc": "museum in Peshawar, Pakistan",
+  "sitelinks": 15,
+  "wiki_en": "Peshawar Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 34.007747,
+   "lon": 71.558262
+  }
+ },
+ {
+  "id": "Q7492519",
+  "en": "Sheesh Mahal",
+  "desc": "monument in Lahore, Pakistan",
+  "sitelinks": 15,
+  "wiki_en": "Sheesh Mahal (Lahore Fort)",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.589827,
+   "lon": 74.313165
+  }
+ },
+ {
+  "id": "Q25379332",
+  "en": "Mankiala Stupa",
+  "fr": "Stupa de Mankiala",
+  "desc": "2nd-century Buddhist stupa near the village of Tope Mankiala, Punjab, Pakistan",
+  "sitelinks": 15,
+  "wiki_en": "Manikyala Stupa",
+  "kind": [
+   "Q839954",
+   "Q180987"
+  ],
+  "coord": {
+   "lat": 33.448055555555555,
+   "lon": 73.24333333333334
+  }
+ },
+ {
+  "id": "Q3409597",
+  "en": "Dai Anga Mosque",
+  "ar": "مسجد داي انكه",
+  "fr": "mosquée de Dai Anga",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 14,
+  "wiki_en": "Dai Anga Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.58847,
+   "lon": 74.313787
+  }
+ },
+ {
+  "id": "Q4393874",
+  "en": "Rehman Dheri",
+  "fr": "Rehman Dheri",
+  "desc": "Pre-Harappan archaeological site in Khyber Pakhtunkhwa province, Pakistan",
+  "sitelinks": 14,
+  "wiki_en": "Rehman Dheri",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 31.96611111,
+   "lon": 70.79416667
+  }
+ },
+ {
+  "id": "Q4699379",
+  "en": "Aiwan-e-Sadr",
+  "fr": "Aiwan-e-Sadr",
+  "desc": "official residence of the President of Pakistan",
+  "sitelinks": 14,
+  "wiki_en": "Aiwan-e-Sadr",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.7322,
+   "lon": 73.0983
+  }
+ },
+ {
+  "id": "Q5269314",
+  "en": "Dharmarajika Stupa",
+  "desc": "archaeological site in Punjab, Pakistan",
+  "sitelinks": 14,
+  "wiki_en": "Dharmarajika Stupa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.74472222222222,
+   "lon": 72.84194444444445
+  }
+ },
+ {
+  "id": "Q3095220",
+  "en": "Ganeriwala",
+  "fr": "Ganweriwala",
+  "desc": "Indus Valley Civilization site in Punjab, Pakistan",
+  "sitelinks": 13,
+  "wiki_en": "Ganweriwal",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 28.5,
+   "lon": 71.066666666667
+  }
+ },
+ {
+  "id": "Q7268484",
+  "en": "Quaid-e-Azam Residency",
+  "fr": "Résidence de Quaid-e-Azam",
+  "desc": "building in Ziarat, Balochistan, Pakistan",
+  "sitelinks": 12,
+  "wiki_en": "Quaid-e-Azam Residency",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 30.38073333,
+   "lon": 67.72916667
+  }
+ },
+ {
+  "id": "Q19891620",
+  "en": "Grand Jamia Mosque, Karachi",
+  "ar": "مسجد الجامعة الكبير في كراتشي",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 12,
+  "wiki_en": "Grand Jamia Mosque, Karachi",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 25.0479,
+   "lon": 67.3232
+  }
+ },
+ {
+  "id": "Q40889216",
+  "en": "Amb Temples",
+  "fr": "temples d'Amb",
+  "desc": "temple complex in Pakistan",
+  "sitelinks": 12,
+  "wiki_en": "Amb Temples",
+  "kind": [
+   "Q839954",
+   "Q842402"
+  ],
+  "coord": {
+   "lat": 32.508402777777775,
+   "lon": 71.93653888888889
+  }
+ },
+ {
+  "id": "Q3398837",
+  "en": "Bhong Mosque",
+  "ar": "مسجد بهونك",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 11,
+  "wiki_en": "Bhong Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 28.423055555556,
+   "lon": 69.911388888889
+  }
+ },
+ {
+  "id": "Q3924620",
+  "en": "Frere Hall",
+  "ar": "قاعة فرير",
+  "desc": "British colonial-era building in Karachi, Pakistan",
+  "sitelinks": 11,
+  "wiki_en": "Frere Hall",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.8475,
+   "lon": 67.03277777777778
+  }
+ },
+ {
+  "id": "Q7293050",
+  "en": "Ranigat",
+  "desc": "Buddhist ruins",
+  "sitelinks": 11,
+  "wiki_en": "Ranigat",
+  "kind": [
+   "Q109607",
+   "Q57831",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.2306,
+   "lon": 72.4488
+  }
+ },
+ {
+  "id": "Q13424935",
+  "en": "Chaqchan Mosque",
+  "ar": "مسجد تشاكتشان",
+  "desc": "mosque in Khaplu, Gilgit-Baltistan, Pakistan",
+  "sitelinks": 11,
+  "wiki_en": "Chaqchan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.156062,
+   "lon": 76.330582
+  }
+ },
+ {
+  "id": "Q48730396",
+  "en": "Chitral Museum",
+  "desc": "museum in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 11,
+  "wiki_en": "Chitral Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.847899030562,
+   "lon": 71.78605579102165
+  }
+ },
+ {
+  "id": "Q392562",
+  "en": "Aqsa Mosque",
+  "ar": "المسجد الأقصى (ربوة)",
+  "desc": "mosque in Rabwah, Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "Aqsa Mosque, Rabwah",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.75166667,
+   "lon": 72.91055556
+  }
+ },
+ {
+  "id": "Q1438714",
+  "en": "Skardu Fort",
+  "desc": "historic site in Gilgit-Baltistan, Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "Skardu Fort",
+  "kind": [
+   "Q1785071",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.3039,
+   "lon": 75.6389
+  }
+ },
+ {
+  "id": "Q2977049",
+  "en": "MCB Tower",
+  "desc": "skyscraper in Karachi, Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "MCB Tower",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.8503,
+   "lon": 67.0089
+  }
+ },
+ {
+  "id": "Q4363252",
+  "en": "Pirak",
+  "fr": "Pirak",
+  "desc": "archaeological site belonging to Indus valley civilization located in Balochistan, Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "Pirak",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 29.4437,
+   "lon": 67.844
+  }
+ },
+ {
+  "id": "Q5586577",
+  "en": "Gorkhatri",
+  "desc": "Archaeological site in Peshawar, Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "Gor Khatri",
+  "kind": [
+   "Q839954",
+   "Q33506",
+   "Q22698"
+  ],
+  "coord": {
+   "lat": 34.00861111111111,
+   "lon": 71.58111111111111
+  }
+ },
+ {
+  "id": "Q7461551",
+  "en": "Shaheed Ganj Mosque",
+  "ar": "مسجد الشهيد غنج",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "Shaheed Ganj Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.5785,
+   "lon": 74.3321
+  }
+ },
+ {
+  "id": "Q14762423",
+  "en": "Amburiq Mosque",
+  "ar": "مسجد أمبورك (شيغر)",
+  "desc": "mosque in Gilgit-Baltistan, Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "Amburiq Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.4135,
+   "lon": 75.7382
+  }
+ },
+ {
+  "id": "Q19720743",
+  "en": "Tomb of Nadira Begum",
+  "desc": "tomb in Lahore, Punjab Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "Tomb of Nadira Begum",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.5484,
+   "lon": 74.362
+  }
+ },
+ {
+  "id": "Q48733039",
+  "en": "Abbasi Mosque",
+  "ar": "المسجد العباسي (باكستان)",
+  "desc": "mosque in Punjab, Pakistan",
+  "sitelinks": 10,
+  "wiki_en": "Abbasi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 28.7675,
+   "lon": 71.33694444444444
+  }
+ },
+ {
+  "id": "Q558496",
+  "en": "Alhamra Arts Council",
+  "desc": "building in Lahore, Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Alhamra Arts Council",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.5582766,
+   "lon": 74.3290015
+  }
+ },
+ {
+  "id": "Q2039702",
+  "en": "Nausharo",
+  "fr": "Nausharo",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Nausharo",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 29.365,
+   "lon": 67.588
+  }
+ },
+ {
+  "id": "Q6127550",
+  "en": "Jamal Garhi",
+  "desc": "human settlement in Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Jamal Garhi",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.31666667,
+   "lon": 72.06666667
+  }
+ },
+ {
+  "id": "Q6146435",
+  "en": "Jamia Mosque",
+  "ar": "مسجد الجامع (خداباد)",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Jamia Mosque (Khudabad)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 26.58611111,
+   "lon": 67.72055556
+  }
+ },
+ {
+  "id": "Q6751573",
+  "en": "Mansehra Rock Edicts",
+  "desc": "Tentative World Heritage Site in Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Mansehra Rock Edicts",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.33333333,
+   "lon": 73.16666667
+  }
+ },
+ {
+  "id": "Q6751906",
+  "en": "Brahmanabad (Mansura, Sindh)",
+  "ar": "المنصورة (السند)",
+  "desc": "Capital of Sindh during the Islamic Caliphate",
+  "sitelinks": 9,
+  "wiki_en": "Mansura, Sindh",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 25.88111111,
+   "lon": 68.77694444
+  }
+ },
+ {
+  "id": "Q7268481",
+  "en": "Quaid-e-Azam House",
+  "desc": "museum in Karachi, Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Quaid-e-Azam House",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 24.84888,
+   "lon": 67.03415
+  }
+ },
+ {
+  "id": "Q22949263",
+  "en": "Qasim Ali Khan Mosque",
+  "ar": "مسجد قاسم علي خان",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Qasim Ali Khan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.00938056,
+   "lon": 71.57118056
+  }
+ },
+ {
+  "id": "Q28163477",
+  "en": "Jandial",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Jandial",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.764444,
+   "lon": 72.828889
+  }
+ },
+ {
+  "id": "Q48730555",
+  "en": "Kalasha Dur Museum",
+  "desc": "museum in Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "Kalasha Dur Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.69722222222222,
+   "lon": 71.68194444444444
+  }
+ },
+ {
+  "id": "Q85846777",
+  "en": "New Memon Masjid",
+  "ar": "مسجد ميمون الجديد",
+  "desc": "Mosque in Karachi, Pakistan",
+  "sitelinks": 9,
+  "wiki_en": "New Memon Masjid",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 24.8513784,
+   "lon": 67.0001042
+  }
+ },
+ {
+  "id": "Q854989",
+  "en": "Bhir Mound",
+  "desc": "archaeological Site in Taxila, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Bhir Mound",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.74333333,
+   "lon": 72.82138889
+  }
+ },
+ {
+  "id": "Q1438427",
+  "en": "Altit Fort",
+  "desc": "fort in Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Altit Fort",
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 36.31688,
+   "lon": 74.68209
+  }
+ },
+ {
+  "id": "Q4729512",
+  "en": "All Saints Church, Peshawar",
+  "desc": "church building in Peshawar, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "All Saints Church, Peshawar",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 34.0053,
+   "lon": 71.5712
+  }
+ },
+ {
+  "id": "Q5636763",
+  "en": "Habib Bank Plaza",
+  "desc": "building in Karachi, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Habib Bank Plaza",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.8499,
+   "lon": 67.0055
+  }
+ },
+ {
+  "id": "Q7506675",
+  "en": "Sialkot Fort",
+  "desc": "ruined fort in Punjab, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Sialkot Fort",
+  "kind": [
+   "Q109607",
+   "Q839954",
+   "Q1785071"
+  ],
+  "coord": {
+   "lat": 32.49388888888889,
+   "lon": 74.54166666666667
+  }
+ },
+ {
+  "id": "Q18126603",
+  "en": "Kargah Buddha",
+  "desc": "rock relief in Gilgit-Baltistan, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Kargah Buddha",
+  "kind": [
+   "Q839954",
+   "Q22022298"
+  ],
+  "coord": {
+   "lat": 35.91111111111111,
+   "lon": 74.26277777777777
+  }
+ },
+ {
+  "id": "Q19891235",
+  "en": "Cypress Tomb",
+  "ar": "مقبرة السرو",
+  "desc": "building in Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Cypress Tomb",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.5809,
+   "lon": 74.3641
+  }
+ },
+ {
+  "id": "Q28174027",
+  "en": "Oonchi Mosque",
+  "ar": "مسجد أونشي",
+  "desc": "mosque in Lahore, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Uchi Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28221851",
+  "en": "Neevin Mosque",
+  "ar": "مسجد نيفين",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Neevin Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.5773939,
+   "lon": 74.3150136
+  }
+ },
+ {
+  "id": "Q30595011",
+  "en": "Shahi Eid Gah Mosque",
+  "ar": "مسجد العيد شاه عيد غاه",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Shahi Eid Gah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.2107936,
+   "lon": 71.4789388
+  }
+ },
+ {
+  "id": "Q48728512",
+  "en": "Hund Museum",
+  "desc": "museum in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Hund Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 34.0141,
+   "lon": 72.4329
+  }
+ },
+ {
+  "id": "Q110120869",
+  "en": "Ilyasi Mosque",
+  "ar": "مسجد إلياسي",
+  "desc": "mosque in Abbottabad, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Ilyasi Masjid",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.17115,
+   "lon": 73.25878
+  }
+ },
+ {
+  "id": "Q111602905",
+  "en": "MagnifiScience Centre",
+  "fr": "MagnifiScience Centre",
+  "desc": "Science Centre in Karachi",
+  "sitelinks": 8,
+  "wiki_en": "MagnifiScience Centre",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 24.84638888888889,
+   "lon": 67.00277777777778
+  }
+ },
+ {
+  "id": "Q112892399",
+  "en": "Bhodesar Mosque",
+  "ar": "مسجد بوديسار",
+  "desc": "mosque in Sindh, Pakistan",
+  "sitelinks": 8,
+  "wiki_en": "Bhodesar Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 24.3991,
+   "lon": 70.7309
+  }
+ },
+ {
+  "id": "Q125589",
+  "en": "Fakir Khana",
+  "desc": "museum in Lahore, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Fakir Khana",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 31.5831758,
+   "lon": 74.3097092
+  }
+ },
+ {
+  "id": "Q2369920",
+  "en": "Sutkagan Dor",
+  "desc": "archaeological site of Indus Valley Civilization",
+  "sitelinks": 7,
+  "wiki_en": "Sutkagan Dor",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 25.49833333,
+   "lon": 61.95027778
+  }
+ },
+ {
+  "id": "Q4842507",
+  "en": "Bahawalpur Museum",
+  "desc": "Museum in Bahawalpur, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Bahawalpur Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 29.39,
+   "lon": 71.68555556
+  }
+ },
+ {
+  "id": "Q6065794",
+  "en": "Iqbal Manzil",
+  "desc": "birthplace of Muhammad Iqbal in Sialkot, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Iqbal Manzil",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.50058231031351,
+   "lon": 74.53784271301616
+  }
+ },
+ {
+  "id": "Q6801837",
+  "en": "Shab Bhar Mosque",
+  "ar": "مسجد شب برات",
+  "desc": "mosque in Lahore, Punjab, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Shab Bhar Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.5753,
+   "lon": 74.3176
+  }
+ },
+ {
+  "id": "Q6963180",
+  "en": "Nandana Fort",
+  "desc": "fort near Baghanwala, Tehsil P D Khan, Distt. Chakwal",
+  "sitelinks": 7,
+  "wiki_en": "Nandana",
+  "kind": [
+   "Q1785071",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.7261601,
+   "lon": 73.2283426
+  }
+ },
+ {
+  "id": "Q7089711",
+  "en": "Omar Hayat Mahal",
+  "desc": "haveli mansion in Chiniot, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Omar Hayat Mahal",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.719217,
+   "lon": 72.980056
+  }
+ },
+ {
+  "id": "Q7296947",
+  "en": "Rawat Fort",
+  "desc": "16th century fort in Rawalpindi, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Rawat Fort",
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 33.4981,
+   "lon": 73.1942
+  }
+ },
+ {
+  "id": "Q7461477",
+  "en": "Shahbaz Garhi",
+  "desc": "archaeological site",
+  "sitelinks": 7,
+  "wiki_en": "Shahbaz Garhi",
+  "kind": [
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 34.23555556,
+   "lon": 72.16
+  }
+ },
+ {
+  "id": "Q30324735",
+  "en": "Allahabad Sharif",
+  "desc": "in Kandiaro, Sindh, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Allahabad Sharif",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q30642449",
+  "en": "Shahi Mosque",
+  "ar": "مسجد شاهي شيترال",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Shahi Mosque, Chitral",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.855555555556,
+   "lon": 71.789444444444
+  }
+ },
+ {
+  "id": "Q38251923",
+  "en": "Shrine of Baba Farid",
+  "ar": "ضريح بابا فريد",
+  "desc": "Sufi shrine in Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Shrine of Baba Farid",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.34111111111111,
+   "lon": 73.3875
+  }
+ },
+ {
+  "id": "Q39053987",
+  "en": "Gurdwara Dera Sahib",
+  "desc": "Sikh Gurudwara in Lahore",
+  "sitelinks": 7,
+  "wiki_en": "Gurdwara Dera Sahib",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.58972222222222,
+   "lon": 74.31166666666667
+  }
+ },
+ {
+  "id": "Q39061135",
+  "en": "Shrine of Mian Mir",
+  "desc": "shrine in Lahore, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Shrine of Mian Mir",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.548375,
+   "lon": 74.36003056
+  }
+ },
+ {
+  "id": "Q47916116",
+  "en": "Saleh Kamboh Mosque",
+  "ar": "مسجد صالح كمبة",
+  "desc": "mosque in Lahore, Punjab, Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Saleh Kamboh Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q48304125",
+  "en": "Shahi Mosque",
+  "ar": "مسجد شاهي",
+  "desc": "Mosque in Pakistan",
+  "sitelinks": 7,
+  "wiki_en": "Shahi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.72,
+   "lon": 72.976944444444
+  }
+ },
+ {
+  "id": "Q3938071",
+  "en": "Riwat",
+  "ar": "روات",
+  "fr": "Riwat",
+  "desc": "paleolithic site in Punjab, northern Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Riwat",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.5,
+   "lon": 73.2
+  }
+ },
+ {
+  "id": "Q4730348",
+  "en": "Allahdino",
+  "ar": "اللهدينو",
+  "fr": "Allahdino",
+  "desc": "small village belonging to the Harappan period, located 40 km east of Karachi",
+  "sitelinks": 6,
+  "wiki_en": "Allahdino",
+  "kind": [
+   "Q839954",
+   "Q27916659"
+  ]
+ },
+ {
+  "id": "Q4789142",
+  "en": "Arfa Software Technology Park (RentVM)",
+  "desc": "building in Lahore, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Arfa Software Technology Park",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.475357,
+   "lon": 74.343064
+  }
+ },
+ {
+  "id": "Q5259344",
+  "en": "Denso Hall",
+  "desc": "Library in Karachi, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Denso Hall",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.853,
+   "lon": 67.0041
+  }
+ },
+ {
+  "id": "Q5589473",
+  "en": "Governor's House",
+  "desc": "official residence of the Governor of Sindh, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Governor's House, Karachi",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.850863,
+   "lon": 67.025975
+  }
+ },
+ {
+  "id": "Q7076089",
+  "en": "Ocean Towers",
+  "desc": "shopping mall, corporate offices in Karachi, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Ocean Mall",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.829444444444,
+   "lon": 67.035555555556
+  }
+ },
+ {
+  "id": "Q7285215",
+  "en": "Raiwind Markaz",
+  "ar": "مركز رايويند",
+  "desc": "mosque in Punjab, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Raiwind Markaz",
+  "kind": [
+   "Q32815",
+   "Q1971849"
+  ],
+  "coord": {
+   "lat": 31.1524,
+   "lon": 74.132
+  }
+ },
+ {
+  "id": "Q7522158",
+  "en": "Sindh Museum",
+  "desc": "museum in Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Sindh Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 25.38496,
+   "lon": 68.33767
+  }
+ },
+ {
+  "id": "Q17009210",
+  "en": "Mahmud Ghaznavi Mosque",
+  "ar": "مسجد محمود الغزنوي",
+  "fr": "mosquée de Mahmoud de Ghazni",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Mahmud Ghaznavi Mosque",
+  "kind": [
+   "Q32815",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.74321,
+   "lon": 72.31427
+  }
+ },
+ {
+  "id": "Q18110458",
+  "en": "Bhamala Stupa",
+  "desc": "archaeological site in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Bhamala Stupa",
+  "kind": [
+   "Q180987",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.83277777777778,
+   "lon": 72.97583333333333
+  }
+ },
+ {
+  "id": "Q18210991",
+  "en": "shrine of Jalaluddin Bukhari",
+  "fr": "Tombeau et mosquée de Jalaluddin Bukhari",
+  "desc": "shrine with attached mosque in Punjab, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Shrine of Jalaluddin Bukhari",
+  "kind": [
+   "Q697295",
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 29.24013888888889,
+   "lon": 71.05286111111111
+  }
+ },
+ {
+  "id": "Q20069899",
+  "en": "Khanaq-e-Mullah Noorbakshia Khaplu Bala",
+  "desc": "khanqah in Gilgit-Baltistan, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Khanqah-e-Mualla Noorbakshia Khaplu Bala",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.157,
+   "lon": 76.3452
+  }
+ },
+ {
+  "id": "Q30593539",
+  "en": "Shrine of Shah Abdul Latif Bhittai",
+  "desc": "18th-century shrine in Bhit Shah, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Shrine of Shah Abdul Latif Bhittai",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 25.806005,
+   "lon": 68.4915225
+  }
+ },
+ {
+  "id": "Q46996853",
+  "en": "Bank of Bahawalpur",
+  "ar": "بنك بهاولبور",
+  "desc": "building in Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Bank of Bahawalpur",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q48730029",
+  "en": "Dir Museum",
+  "desc": "museum in Dir, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Dir Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 34.66657552871149,
+   "lon": 72.02910730844214
+  }
+ },
+ {
+  "id": "Q48730043",
+  "en": "Bannu Museum",
+  "desc": "archaeology museum in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Bannu Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.986472222222226,
+   "lon": 70.61349999999999
+  }
+ },
+ {
+  "id": "Q48730055",
+  "en": "Mardan Museum",
+  "desc": "museum in Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Mardan Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 34.1967,
+   "lon": 72.0169
+  }
+ },
+ {
+  "id": "Q48730537",
+  "en": "City Museum, Gorkhatri",
+  "desc": "Peshawar, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "City Museum, Gorkhatri",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 34.0078,
+   "lon": 71.5817
+  }
+ },
+ {
+  "id": "Q48733043",
+  "en": "Al-Sadiq Mosque",
+  "ar": "مسجد الصادق (بهاولبور)",
+  "desc": "mosque in Bahawalpur, Punjab, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Al-Sadiq Mosque, Bahawalpur",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 29.395833333333332,
+   "lon": 71.67416666666666
+  }
+ },
+ {
+  "id": "Q51445191",
+  "en": "Ali Murad Mound",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Ali Murad Mound",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q52791921",
+  "en": "Loriyan Tangai",
+  "fr": "Loriyan Tangai",
+  "desc": "place in Peshwar district",
+  "sitelinks": 6,
+  "wiki_en": "Loriyan Tangai",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.5344,
+   "lon": 71.8711
+  }
+ },
+ {
+  "id": "Q96384167",
+  "en": "Jamia Sakeena-Tu-Sughra",
+  "desc": "mosque in Punjab, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Jamia Sakeena-Tul-Sughra",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 29.586944444444445,
+   "lon": 70.87608333333333
+  }
+ },
+ {
+  "id": "Q96393851",
+  "en": "Moomal Ji Mari",
+  "desc": "Archaeological site in Sindh, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Moomal Ji Mari",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q106777871",
+  "en": "Salman bin Abdulaziz Mosque",
+  "ar": "جامع الملك سلمان في إسلام أباد",
+  "desc": "proposed mosque in Islamabad",
+  "sitelinks": 6,
+  "wiki_en": "Salman bin Abdulaziz Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.6629546,
+   "lon": 73.0096848
+  }
+ },
+ {
+  "id": "Q116457177",
+  "en": "Markazi Jamia Masjid",
+  "ar": "مسجد مركزي جامع (راولبندي)",
+  "desc": "mosque in Rawalpindi, Pakistan",
+  "sitelinks": 6,
+  "wiki_en": "Markazi Jamia Masjid, Rawalpindi",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.61841666666667,
+   "lon": 73.05594444444445
+  }
+ },
+ {
+  "id": "Q5012888",
+  "en": "CMH Masjid Jhelum",
+  "ar": "مسجد المستشفى العسكري جهلم",
+  "desc": "mosque in Punjab, Pakistan",
+  "sitelinks": 5,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.91722222,
+   "lon": 73.69416667
+  }
+ },
+ {
+  "id": "Q6479625",
+  "en": "Lakhueen-jo-daro",
+  "fr": "Lakhan jo Daro",
+  "desc": "ancient ruins in Sukkur, Sindh",
+  "sitelinks": 5,
+  "wiki_en": "Lakhan-Jo-Daro",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q6934355",
+  "en": "Multan Museum",
+  "ar": "متحف ملتان",
+  "sitelinks": 5,
+  "wiki_en": "Multan Museum",
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q16919291",
+  "en": "Manzilgah",
+  "ar": "مسجد منزل جاه",
+  "desc": "mosque in Sukkur, Sindh, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Masjid Manzilgah",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 27.6964,
+   "lon": 68.8783
+  }
+ },
+ {
+  "id": "Q18353187",
+  "en": "Sacred Rock of Hunza",
+  "desc": "predominantly Buddhist ancient Indian cultural site in Gilgit−Baltistan, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Sacred Rock of Hunza",
+  "kind": [
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 36.3131816,
+   "lon": 74.686035
+  }
+ },
+ {
+  "id": "Q19891698",
+  "en": "Haveli Sujan Singh",
+  "desc": "mansion in Punjab, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Haveli Sujan Singh",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.618,
+   "lon": 73.0606
+  }
+ },
+ {
+  "id": "Q25052265",
+  "en": "National Museum of Science and Technology, Lahore",
+  "desc": "Science and Technology Museum in Lahore Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "National Museum of Science and Technology (Pakistan)",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 31.5767,
+   "lon": 74.3533
+  }
+ },
+ {
+  "id": "Q25550234",
+  "en": "Jamia Masjid Thal",
+  "ar": "جامع مسجد ثال",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Jamia Masjid Thal",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.47843576460779,
+   "lon": 72.24540430669586
+  }
+ },
+ {
+  "id": "Q48728025",
+  "en": "Kalawan",
+  "desc": "archaeological site in Taxila, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Kalawan",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.727835,
+   "lon": 72.853069
+  }
+ },
+ {
+  "id": "Q48730193",
+  "en": "Pushkalavati Museum",
+  "desc": "Museum of Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Pushkalavati Museum",
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q48733042",
+  "en": "Rajgan Mosque",
+  "ar": "مسجد راجغان",
+  "desc": "mosque in Khanpur, Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Rajgan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.81597222222222,
+   "lon": 72.93822222222222
+  }
+ },
+ {
+  "id": "Q52084093",
+  "en": "Jhukar-Jo-Daro",
+  "desc": "archaeological site in Sindh, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Jhukar-jo-Daro",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q97735100",
+  "en": "Grand Mosque Banbhore",
+  "ar": "مسجد الجامع (بانبهور)",
+  "desc": "remains of a mosque in Sindh, Pakistan",
+  "sitelinks": 5,
+  "wiki_en": "Jamia Masjid, Banbhore",
+  "kind": [
+   "Q109607",
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 24.752222222222223,
+   "lon": 67.52194444444444
+  }
+ },
+ {
+  "id": "Q124323365",
+  "en": "Sunehri Mosque, Peshawar",
+  "ar": "مسجد سونهري (بيشاور)",
+  "desc": "Mosque in Peshawar",
+  "sitelinks": 5,
+  "wiki_en": "Sunehri Mosque, Peshawar",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.996,
+   "lon": 71.5401
+  }
+ },
+ {
+  "id": "Q126287657",
+  "en": "Yadgaar Mosque",
+  "ar": "مسجد يادغار",
+  "desc": "one of the earliest mosques in Rabwah",
+  "sitelinks": 5,
+  "wiki_en": "Yadgaar Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.7587,
+   "lon": 72.9168
+  }
+ },
+ {
+  "id": "Q1568926",
+  "en": "Sokhta Koh",
+  "desc": "archaeological site belonging to Ancient Harappan civilization of Indian subcontinent, located in present day Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Sokhta Koh",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 25.3,
+   "lon": 63.41666667
+  }
+ },
+ {
+  "id": "Q1660367",
+  "en": "St. John's Church",
+  "desc": "Anglican church, now under the Church of Pakistan,in Jhelum cantonment, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "St. John's Church, Jhelum",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 32.9214,
+   "lon": 73.7222
+  }
+ },
+ {
+  "id": "Q1940444",
+  "en": "St. Andrew's Church",
+  "desc": "church building in Lahore, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "St. Andrew's Church, Lahore",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 31.564802777778,
+   "lon": 74.312105555556
+  }
+ },
+ {
+  "id": "Q3695597",
+  "en": "Hund",
+  "fr": "Hund",
+  "desc": "small village in Pakistan and the site of Alexander the Great's crossing of the Indus",
+  "sitelinks": 4,
+  "wiki_en": "Hund, Khyber Pakhtunkhwa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.01666667,
+   "lon": 72.43333333
+  }
+ },
+ {
+  "id": "Q5501077",
+  "en": "Freemasons Lodge Building",
+  "desc": "building in Karachi, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Freemasons Lodge Building (Karachi)",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.853333333333335,
+   "lon": 67.02638888888889
+  }
+ },
+ {
+  "id": "Q6405231",
+  "en": "St. Anthony's Church",
+  "desc": "Lahore",
+  "sitelinks": 4,
+  "wiki_en": "St. Anthony's Church, Lahore",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 31.564375,
+   "lon": 74.32646667
+  }
+ },
+ {
+  "id": "Q6707063",
+  "en": "Lyallpur Museum",
+  "desc": "Regional History Museum of Sandalbar – showing history, heritage and culture. in Punjab, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Lyallpur Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 31.421772,
+   "lon": 73.083525
+  }
+ },
+ {
+  "id": "Q7299405",
+  "en": "Raywand Mosque",
+  "ar": "مسجد ريواند",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Raywand Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q15983372",
+  "en": "Kapoor Haveli",
+  "desc": "Indian-Pakistani residential building in Peshawar",
+  "sitelinks": 4,
+  "wiki_en": "Kapoor Haveli",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 34.00917,
+   "lon": 71.57167
+  }
+ },
+ {
+  "id": "Q17069015",
+  "en": "Nindowari",
+  "fr": "Nindowari",
+  "desc": "archaeological site",
+  "sitelinks": 4,
+  "wiki_en": "Nindowari",
+  "kind": [
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 27,
+   "lon": 66.5
+  }
+ },
+ {
+  "id": "Q17113866",
+  "en": "Sanghao",
+  "desc": "cave and archaeological site in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Sanghao Cave",
+  "kind": [
+   "Q839954",
+   "Q35509",
+   "Q82794"
+  ],
+  "coord": {
+   "lat": 34.472729,
+   "lon": 72.204291
+  }
+ },
+ {
+  "id": "Q18210542",
+  "en": "House of Dilip Kumar",
+  "desc": "building in Peshawar, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "House of Dilip Kumar",
+  "kind": [
+   "Q1081138",
+   "Q3947"
+  ],
+  "coord": {
+   "lat": 34.00729,
+   "lon": 71.57177
+  }
+ },
+ {
+  "id": "Q25860281",
+  "en": "Diwan-i-Khas (Lahore Fort)",
+  "desc": "Hall of Lahore fort",
+  "sitelinks": 4,
+  "wiki_en": "Diwan-i-Khas (Lahore Fort)",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q28163493",
+  "en": "Shaji-ki-Dheri",
+  "fr": "Shaji-ki-Dheri",
+  "desc": "site of an ancient Kanishka stupa in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Shaji-ki-Dheri",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.99944,
+   "lon": 71.59139
+  }
+ },
+ {
+  "id": "Q28223488",
+  "en": "Sphola Stupa",
+  "desc": "archaeological site in Khyber Phaktunkhwa, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Sphola Stupa",
+  "kind": [
+   "Q180987",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.07472222222222,
+   "lon": 71.20833333333333
+  }
+ },
+ {
+  "id": "Q38250948",
+  "en": "Karachi Port Trust Building",
+  "desc": "British colonial-era building in Karachi, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Karachi Port Trust Building",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.847377,
+   "lon": 66.993269
+  }
+ },
+ {
+  "id": "Q40795218",
+  "en": "Saidu stupa, Swat",
+  "desc": "sacred Buddhist area near Saidu Sharif, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Saidu Sharif Stupa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.757055555556,
+   "lon": 72.362222222222
+  }
+ },
+ {
+  "id": "Q48731226",
+  "en": "State Bank of Pakistan Museum & Art Gallery",
+  "desc": "numismatic museum and art gallerie in Karachi, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "State Bank of Pakistan Museum & Art Gallery",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 24.848405,
+   "lon": 66.9994678
+  }
+ },
+ {
+  "id": "Q48731236",
+  "en": "Archaeological Museum Umerkot",
+  "desc": "archaeology museum in Sindh Province, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Archaeological Museum Umerkot",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 25.36427611723106,
+   "lon": 69.7342519707604
+  }
+ },
+ {
+  "id": "Q53459043",
+  "en": "Lakhmir Mound",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Lakhmir Mound",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q85744951",
+  "en": "Baitul Mukarram Masjid",
+  "ar": "مسجد بيت المكرم (كراتشي)",
+  "desc": "mosque in Karachi, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Baitul Mukarram Mosque, Karachi",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 24.9073634,
+   "lon": 67.0827195
+  }
+ },
+ {
+  "id": "Q85813101",
+  "en": "Victoria Museum, Karachi",
+  "desc": "museum in Karachi",
+  "sitelinks": 4,
+  "wiki_en": "Victoria Museum, Karachi",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 24.851639,
+   "lon": 67.019275
+  }
+ },
+ {
+  "id": "Q88078046",
+  "en": "Aziz Dheri",
+  "fr": "Aziz Dheri",
+  "desc": "archaeological site in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Aziz Dheri",
+  "kind": [
+   "Q839954",
+   "Q180987"
+  ],
+  "coord": {
+   "lat": 34.2454644,
+   "lon": 72.3934053
+  }
+ },
+ {
+  "id": "Q96417828",
+  "en": "Bharchundi Shareef Dargah",
+  "desc": "Shrine in Sindh, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Bharchundi Shareef Dargah",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 28.076788111465284,
+   "lon": 69.6879354985012
+  }
+ },
+ {
+  "id": "Q108403546",
+  "en": "TDF Ghar",
+  "desc": "museum and informal learning space in Karachi",
+  "sitelinks": 4,
+  "wiki_en": "TDF Ghar",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.8778497,
+   "lon": 67.0380648
+  }
+ },
+ {
+  "id": "Q110443012",
+  "en": "Madina Masjid",
+  "desc": "mosque in Karachi, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Madina Masjid case",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q118874526",
+  "en": "Sawi Mosque",
+  "ar": "مسجد ساوي",
+  "desc": "mosque in Multan, Punjab, Pakistan",
+  "sitelinks": 4,
+  "wiki_en": "Sawi Mosque",
+  "kind": [
+   "Q32815",
+   "Q162875"
+  ]
+ },
+ {
+  "id": "Q1659212",
+  "en": "St. Luke's Church",
+  "desc": "Anglican church in Abbottabad",
+  "sitelinks": 3,
+  "wiki_en": "St. Luke's Church, Abbottabad",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 34.1498,
+   "lon": 73.2134
+  }
+ },
+ {
+  "id": "Q5532115",
+  "en": "General Post Office",
+  "desc": "building in Lahore, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "General Post Office, Lahore",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.5657,
+   "lon": 74.3133
+  }
+ },
+ {
+  "id": "Q5589470",
+  "en": "Governor's House",
+  "desc": "historic site in Peshawar",
+  "sitelinks": 3,
+  "wiki_en": "Governor's House, Peshawar",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 34.009083,
+   "lon": 71.556442
+  }
+ },
+ {
+  "id": "Q6405216",
+  "en": "Our Lady of Fatima Church",
+  "desc": "Karachi",
+  "sitelinks": 3,
+  "wiki_en": "Our Lady of Fatima Church, Karachi",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 24.86672,
+   "lon": 67.02199
+  }
+ },
+ {
+  "id": "Q6405241",
+  "en": "St. Jude's Church",
+  "desc": "church in Karachi, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "St. Jude's Church, Karachi",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q6433728",
+  "en": "Kot Bala",
+  "fr": "Balakot",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Kot Bala",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 25.4625,
+   "lon": 66.70833333333333
+  }
+ },
+ {
+  "id": "Q7592350",
+  "en": "St Andrew's Church, Karachi",
+  "desc": "presbyterian church in Saddar, Karachi",
+  "sitelinks": 3,
+  "wiki_en": "St. Andrew's Church, Karachi",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q7818706",
+  "en": "Tombs of Talpur Mirs",
+  "desc": "historic site in Sindh, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Tombs of the Talpur Mirs",
+  "kind": [
+   "Q839954",
+   "Q381885"
+  ],
+  "coord": {
+   "lat": 25.4049,
+   "lon": 68.3657
+  }
+ },
+ {
+  "id": "Q15983089",
+  "en": "St. Paul's Church, Manora",
+  "desc": "church in Karachi, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "St. Paul's Church, Manora",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q15983142",
+  "en": "Monument to Christ the King",
+  "desc": "church in Karachi, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Monument to Christ the King",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 24.86187,
+   "lon": 67.03495
+  }
+ },
+ {
+  "id": "Q17013568",
+  "en": "Paryan-o-Ghundi",
+  "desc": "archeological site in Zhob, Balochistan",
+  "sitelinks": 3,
+  "wiki_en": "Periano Ghundai",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q18109512",
+  "en": "Alam Bridge inscriptions",
+  "desc": "archaeological site in Gilgit, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Alam Bridge inscriptions",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q18111546",
+  "en": "Danyore Rock Inscriptions",
+  "desc": "archaeological site in Danyor, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Danyor Rock Inscriptions",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q18126724",
+  "en": "Keno Daas",
+  "desc": "archaeological site in Gilgit District, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Keno Daas (rock carvings)",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q18128259",
+  "en": "Mughal Minar",
+  "desc": "archaeological site in Gilgit-Baltistan, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Mughal Minar",
+  "kind": [
+   "Q839954",
+   "Q109607",
+   "Q12518"
+  ]
+ },
+ {
+  "id": "Q19891520",
+  "en": "Fortress Square",
+  "desc": "shopping mall in Lahore Cantt, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Fortress Square",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.5325,
+   "lon": 74.36305555555555
+  }
+ },
+ {
+  "id": "Q21073328",
+  "desc": "building in Pakistan",
+  "sitelinks": 3,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q30588039",
+  "en": "WAPDA House",
+  "desc": "office building in Punjab, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "WAPDA House",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.55905556,
+   "lon": 74.32589444
+  }
+ },
+ {
+  "id": "Q30624443",
+  "en": "Bijnot Fort",
+  "desc": "archaeological site in Bahawalpur District, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Bijnot Fort",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 28.089444,
+   "lon": 71.681944
+  }
+ },
+ {
+  "id": "Q55613498",
+  "en": "Haveli Barood Khana",
+  "desc": "historic building in Lahore, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Haveli Barood Khana",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q60744457",
+  "en": "Punjab House",
+  "desc": "building",
+  "sitelinks": 3,
+  "wiki_en": "Punjab House, Murree",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.897375,
+   "lon": 73.380538
+  }
+ },
+ {
+  "id": "Q100371614",
+  "en": "Barikot Ghundai",
+  "desc": "archaeological site in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Bazira",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.67805555555555,
+   "lon": 72.21444444444444
+  }
+ },
+ {
+  "id": "Q109297655",
+  "en": "Nasla Tower",
+  "desc": "Residential building in Karachi",
+  "sitelinks": 3,
+  "wiki_en": "Nasla Tower",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.8602658,
+   "lon": 67.0584246
+  }
+ },
+ {
+  "id": "Q111936541",
+  "en": "Baho Dheri",
+  "desc": "archeological site in Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Baho Dheri",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q118874599",
+  "en": "Akhund Panju Baba Mosque",
+  "ar": "مسجد آخوند بانجو بابا",
+  "desc": "mosque in Akbarpura, Nowshera, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Akhund Panju Baba Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.0384368,
+   "lon": 71.7203094
+  }
+ },
+ {
+  "id": "Q118965342",
+  "en": "Ali Muhammad Khan Mosque",
+  "ar": "مسجد علي محمد خان",
+  "desc": "Mosque in Multan, Punjab, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Ali Muhammad Khan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.1937669490077,
+   "lon": 71.4732952686031
+  }
+ },
+ {
+  "id": "Q136211218",
+  "en": "Madni Masjid, Islamabad",
+  "ar": "مسجد المدينة (باكستان)",
+  "desc": "mosque and seminary complex located in Islamabad, Pakistan",
+  "sitelinks": 3,
+  "wiki_en": "Madni Masjid, Islamabad",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.68250383582925,
+   "lon": 73.10296053743707
+  }
+ },
+ {
+  "id": "Q4705913",
+  "en": "Alamgir Tower Lahore",
+  "desc": "mixed use in Lahore, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Alamgir Tower Lahore",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.5145,
+   "lon": 74.3436
+  }
+ },
+ {
+  "id": "Q4901835",
+  "en": "Bhit Shah Museum",
+  "sitelinks": 2,
+  "wiki_en": "Bhit Shah Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 25.80256146541914,
+   "lon": 68.49061416001665
+  }
+ },
+ {
+  "id": "Q5105561",
+  "en": "Chowk Yadgar",
+  "desc": "public monument in Peshawar, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Chowk Yadgar",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q5108820",
+  "en": "Christ Church Rawalpindi",
+  "desc": "church in Rawalpindi",
+  "sitelinks": 2,
+  "wiki_en": "Christ Church, Rawalpindi",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.587625,
+   "lon": 73.055743
+  }
+ },
+ {
+  "id": "Q5639684",
+  "en": "St Michael's Church, Peshawar",
+  "desc": "church building in Peshawar, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "St Michael's Church, Peshawar",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q5766298",
+  "en": "Hindu Gymkhana, Karachi",
+  "desc": "colonial-era building in Karachi, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Hindu Gymkhana, Karachi",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.852222222222224,
+   "lon": 67.02111111111111
+  }
+ },
+ {
+  "id": "Q6146429",
+  "en": "Jamia Masjid Sialkot",
+  "ar": "مسجد الجمعة سيالكوت",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.72972778,
+   "lon": 73.03715
+  }
+ },
+ {
+  "id": "Q6202692",
+  "en": "Jinnan Wali Dheri",
+  "desc": "archaeological site in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Jinnan Wali Dheri",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.7875,
+   "lon": 72.86333333333333
+  }
+ },
+ {
+  "id": "Q6405270",
+  "en": "St. John Vianney's Church",
+  "desc": "church in Peshawar, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "St. John Vianney's Church, Peshawar",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q6665783",
+  "en": "Akra",
+  "desc": "archaeological site in Bannu District, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Akra, Bannu",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.8772925,
+   "lon": 70.634624
+  }
+ },
+ {
+  "id": "Q6711458",
+  "en": "Bait ul Mukarram Mosque, Karachi",
+  "desc": "A beautiful mosque in Karachi.",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6747388",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6761318",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6773609",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6774117",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6782557",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6782900",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6794398",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6801791",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6801883",
+  "en": "Masjid-e-Shuhda",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.56145,
+   "lon": 74.31984
+  }
+ },
+ {
+  "id": "Q6802140",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6802228",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6813674",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6822007",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q7397148",
+  "en": "Sacred Heart Church, Keamari",
+  "desc": "church in Karachi, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Sacred Heart Church, Keamari",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q7589467",
+  "en": "St. Lawrence's Church, Karachi",
+  "desc": "church in Karachi, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "St. Lawrence's Church, Karachi",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q7591503",
+  "en": "St. Peter’s Church, Karachi",
+  "desc": "church in Karachi, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "St. Peter's Church, Karachi",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q13139164",
+  "en": "Masjid Afghana, Jhelum",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q13211767",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q15221857",
+  "en": "Gondrani",
+  "desc": "archaeological site in Balochistan, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Gondrani",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 26.39416667,
+   "lon": 66.2125
+  }
+ },
+ {
+  "id": "Q15277023",
+  "en": "Shatial",
+  "fr": "Shatial",
+  "desc": "archaeological site in Gilgit-Baltistan, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Shatial",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.52694444,
+   "lon": 73.54333333
+  }
+ },
+ {
+  "id": "Q16319249",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q18128797",
+  "en": "Noorpur Stupas",
+  "desc": "Archaeological site in Gilgit, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Noorpur Stupas",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q19893058",
+  "en": "Lakshmi Building",
+  "desc": "building in Karachi, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Lakshmi Building",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.852222222222224,
+   "lon": 67.00277777777778
+  }
+ },
+ {
+  "id": "Q19895553",
+  "en": "Qamar House",
+  "desc": "Gateway to Pakistan - Qamar House - Karachi",
+  "sitelinks": 2,
+  "wiki_en": "EFU House",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.9,
+   "lon": 67.02
+  }
+ },
+ {
+  "id": "Q20425053",
+  "en": "Ilyasi Masjid",
+  "ar": "مسجد الياسي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q21683199",
+  "en": "St Steven's Church, Kotri",
+  "desc": "church in Kotri, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "St. Steven's Church, Kotri",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 25.36522222,
+   "lon": 68.27802778
+  }
+ },
+ {
+  "id": "Q24897399",
+  "en": "World Trade Center Islamabad",
+  "desc": "mixed-use 14 story development located on the G.T road, DHA, Islamabad, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "World Trade Center Islamabad",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q24945265",
+  "en": "St. Paul's Church, Rawalpindi",
+  "desc": "church in Punjab, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "St. Paul's Church, Rawalpindi",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.591394,
+   "lon": 73.054271
+  }
+ },
+ {
+  "id": "Q25379338",
+  "en": "Shingardara stupa",
+  "desc": "archaeological site in Khyber Phaktunkhwa, Pakistan",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954",
+   "Q180987"
+  ],
+  "coord": {
+   "lat": 34.691389,
+   "lon": 72.247222
+  }
+ },
+ {
+  "id": "Q25379339",
+  "en": "Amlukdara Stupa",
+  "desc": "archaeological site in Khyber Phaktunkhwa, Pakistan",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954",
+   "Amluk-Dara stupa"
+  ],
+  "coord": {
+   "lat": 34.683333,
+   "lon": 72.266667
+  }
+ },
+ {
+  "id": "Q25539804",
+  "en": "Sarai Khola",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Sarai Khola",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q30624878",
+  "en": "Mastuj Fort",
+  "desc": "building in Mastuj Tehsil, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Mastuj Fort",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 36.2848,
+   "lon": 72.5242
+  }
+ },
+ {
+  "id": "Q30752672",
+  "en": "Chapal Skymark",
+  "fr": "Chapal Skymark",
+  "desc": "skyscraper in Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Chapal Skymark",
+  "kind": [
+   "Q11303"
+  ]
+ },
+ {
+  "id": "Q48729847",
+  "en": "Jamia Al-Kauthar Mosque",
+  "desc": "mosque in Islamabad, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Jamia Al-Kauthar Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q61078692",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q96390704",
+  "en": "Lohum Jo Daro",
+  "desc": "mound and archaeological site in Sindh, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Lohum Jo Daro",
+  "kind": [
+   "Q839954",
+   "Q1584134"
+  ],
+  "coord": {
+   "lat": 26.954853,
+   "lon": 67.819674
+  }
+ },
+ {
+  "id": "Q104411511",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q108280672",
+  "en": "Mukhi House",
+  "desc": "museum in Hyderabad, Sindh, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Mukhi House",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 25.3862,
+   "lon": 68.3708
+  }
+ },
+ {
+  "id": "Q109588373",
+  "en": "King Fahd Mosque (Muzaffarabad)",
+  "ar": "جامع الملك فهد (مظفر أباد)",
+  "desc": "Mosque in Muzaffarabad, Pakistan",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q109588377",
+  "ar": "جامع الملك عبد العزيز (مانسيرا)",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q111915791",
+  "en": "Hasrat Mohani Library",
+  "desc": "public library in Hyderabad, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Hasrat Mohani Library",
+  "kind": [
+   "Q28564",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 25.385722,
+   "lon": 68.371441
+  }
+ },
+ {
+  "id": "Q112077625",
+  "en": "Jinnah Courts",
+  "desc": "British colonial-era building in Karachi",
+  "sitelinks": 2,
+  "wiki_en": "Jinnah Courts",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.84805,
+   "lon": 67.02147
+  }
+ },
+ {
+  "id": "Q117187465",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q118470879",
+  "en": "Sindh Police Museum",
+  "desc": "museum in Karachi, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Sindh Police Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 24.869,
+   "lon": 67.0218
+  }
+ },
+ {
+  "id": "Q118874662",
+  "en": "Old Jewish Building, Rawalpindi",
+  "desc": "building in Rawalpindi, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Old Jewish Building, Rawalpindi",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q118874786",
+  "en": "Saint Mary's Cathedral, Multan",
+  "desc": "church in Punjab, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Saint Mary's Cathedral, Multan",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 30.19056,
+   "lon": 71.43714
+  }
+ },
+ {
+  "id": "Q121297292",
+  "en": "Governor's House, Quetta",
+  "desc": "official residence of the governor of Balochistan, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Governor's House, Quetta",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 30.1982,
+   "lon": 67.0059
+  }
+ },
+ {
+  "id": "Q125448937",
+  "en": "Sevakunj Hostel",
+  "desc": "Historical building in Karachi",
+  "sitelinks": 2,
+  "wiki_en": "Sevakunj Hostel",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.855,
+   "lon": 67.0124
+  }
+ },
+ {
+  "id": "Q125577359",
+  "en": "Killi Kechi Beg",
+  "desc": "archaeological site in Balochistan, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Killi Kechi Beg",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q133521250",
+  "en": "Ratto Kot",
+  "desc": "historic fortification in Sindh",
+  "sitelinks": 2,
+  "wiki_en": "Ratto Kot",
+  "kind": [
+   "Q1081138",
+   "Q1785071"
+  ],
+  "coord": {
+   "lat": 24.7511,
+   "lon": 67.2322
+  }
+ },
+ {
+  "id": "Q134174784",
+  "en": "Kalan Kot",
+  "desc": "historic fortification in Sindh",
+  "sitelinks": 2,
+  "wiki_en": "Kalan Kot",
+  "kind": [
+   "Q1081138",
+   "Q1785071"
+  ],
+  "coord": {
+   "lat": 24.70797222222222,
+   "lon": 67.8785
+  }
+ },
+ {
+  "id": "Q134303490",
+  "en": "Faridkot House, Lahore",
+  "desc": "residence and later office",
+  "sitelinks": 2,
+  "wiki_en": "Faridkot House, Lahore",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.548611111111114,
+   "lon": 74.315
+  }
+ },
+ {
+  "id": "Q134890298",
+  "en": "Sindh Assembly building",
+  "desc": "provincial Assembly House of Sindh",
+  "sitelinks": 2,
+  "wiki_en": "Sindh Assembly Building",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.854426,
+   "lon": 67.0202927
+  }
+ },
+ {
+  "id": "Q137999348",
+  "en": "Poonch House",
+  "desc": "government building in Punjab, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Poonch House",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.550833333333333,
+   "lon": 74.30138888888888
+  }
+ },
+ {
+  "id": "Q141353381",
+  "en": "Mai Qamro Mosque",
+  "desc": "mosque in Islamabad, Pakistan",
+  "sitelinks": 2,
+  "wiki_en": "Mai Qamro Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.62028,
+   "lon": 73.29653
+  }
+ },
+ {
+  "id": "Q1659269",
+  "en": "St Philip's Church",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q5062300",
+  "en": "Centre Point Tower",
+  "desc": "building in Karachi, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Centre Point Tower (Karachi)",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q6367739",
+  "en": "Karachi Creek Marina",
+  "desc": "6* Residential Towers in Sindh, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Creek Marina, Karachi",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.764239517417018,
+   "lon": 67.10277254552098
+  }
+ },
+ {
+  "id": "Q6700501",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6799666",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6799704",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6802018",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6916461",
+  "en": "Mosques of Multan",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Mosques of Multan",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6930858",
+  "en": "Mubarak Center",
+  "desc": "building in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.509166666667,
+   "lon": 74.328055555556
+  }
+ },
+ {
+  "id": "Q7495963",
+  "en": "Shia Masjid",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q7529907",
+  "en": "Siraj-ji-Takri",
+  "sitelinks": 1,
+  "wiki_en": "Siraj-ji-Takri",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q7555114",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q7587111",
+  "en": "St. Anthony’s Parish",
+  "desc": "church in Karachi, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "St. Anthony's Parish (Karachi)",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q7587748",
+  "en": "St. Dominic's Church, Bahawalpur",
+  "desc": "church in Bahawalpur, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "St. Dominic's Church, Bahawalpur",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q7588622",
+  "en": "St. John's Church, Peshawar",
+  "desc": "church in Peshawar, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "St. John's Church, Peshawar",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.9988,
+   "lon": 71.5308
+  }
+ },
+ {
+  "id": "Q7590190",
+  "en": "St. Mary's Church, Sukkur",
+  "desc": "church in Sindh, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "St. Mary's Church, Sukkur",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q7863864",
+  "en": "UBL Tower",
+  "sitelinks": 1,
+  "wiki_en": "UBL Tower",
+  "kind": [
+   "Q11303"
+  ]
+ },
+ {
+  "id": "Q12497327",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q13211645",
+  "en": "Nusrat Medina Mosque",
+  "desc": "Mosque in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q15178871",
+  "en": "Al-Muzaffar Mosque",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 30.19888889,
+   "lon": 71.47
+  }
+ },
+ {
+  "id": "Q15983475",
+  "en": "Lucky One (Residential Towers)",
+  "desc": "residential project under construction in Karachi, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Lucky One (Residential Towers)",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q16827657",
+  "en": "FIFA House Lahore",
+  "desc": "building in Lahore, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "FIFA House Lahore",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.510833333333334,
+   "lon": 74.33194444444445
+  }
+ },
+ {
+  "id": "Q17006975",
+  "en": "Judeir-jo-daro",
+  "desc": "archaeological site in Balochistan, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Judeir-jo-daro",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q17199194",
+  "en": "St. Mary's Catholic Church",
+  "desc": "Buttranwali, Gujranwala, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 32.2267,
+   "lon": 74.2455
+  }
+ },
+ {
+  "id": "Q19457809",
+  "en": "Christ Church, Kotri",
+  "desc": "church in Kotri, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Christ Church, Kotri",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q20410108",
+  "ar": "المسجد العباسي بهاولبور",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q24906695",
+  "en": "Wadapind",
+  "desc": "archaeological site in Nowshera, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Wada Pind",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q24944676",
+  "en": "Shakir Ali Museum",
+  "desc": "building in Lahore, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Shakir Ali Museum",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q25110967",
+  "en": "Jungle Khel Eidgah",
+  "sitelinks": 1,
+  "wiki_en": "Jungle Khel Eidgah",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q25538086",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q26218422",
+  "en": "Natural History Museum of the University of Karachi",
+  "desc": "museum in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q28919104",
+  "en": "Islamabad Serena Hotel",
+  "desc": "building in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q29594087",
+  "en": "Lurewala",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 29.091667,
+   "lon": 71.591667
+  }
+ },
+ {
+  "id": "Q30624952",
+  "en": "Birmoghlasht Summer Fort",
+  "desc": "building in Chitral District, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Birmoghlasht Summer Fort",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 35.884463,
+   "lon": 71.766191
+  }
+ },
+ {
+  "id": "Q48784855",
+  "en": "Riwat Site 55",
+  "desc": "Upper Paleolithic archaeological site",
+  "sitelinks": 1,
+  "wiki_en": "Riwat Site 55",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.5,
+   "lon": 73.2
+  }
+ },
+ {
+  "id": "Q55632365",
+  "en": "Saint Thomas' Church, Dera Ismail Khan",
+  "desc": "church in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "St. Thomas' Church, Dera Ismail Khan",
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q61078695",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q61078696",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q61078698",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q61079030",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q64681831",
+  "ar": "جامع الملك عبد العزيز",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q65279131",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q65939940",
+  "en": "Shahdin Manzil, Lahore",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.55949,
+   "lon": 74.32383
+  }
+ },
+ {
+  "id": "Q66134639",
+  "en": "Khanpur Cave",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.7992,
+   "lon": 72.9093
+  }
+ },
+ {
+  "id": "Q66134821",
+  "en": "Badalpur Buddhist stupa and monastery",
+  "desc": "archaeological site in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.7867,
+   "lon": 72.869
+  }
+ },
+ {
+  "id": "Q86004598",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q86452047",
+  "en": "Pakistan Monument Museum",
+  "desc": "museum in Islamabad",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 33.69265,
+   "lon": 73.0695
+  }
+ },
+ {
+  "id": "Q96163698",
+  "en": "Museum in Saidpur, Islamabad",
+  "desc": "building in Saidpur, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.74489,
+   "lon": 73.06811
+  }
+ },
+ {
+  "id": "Q98842807",
+  "en": "Thal Gumbad Mosque",
+  "desc": "mosque in Thal, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.36333333333334,
+   "lon": 70.55361111111111
+  }
+ },
+ {
+  "id": "Q100287102",
+  "en": "shrine of Jahaniyan Jahangasht",
+  "fr": "tombeau et mosquée de Jahaniyan Jahangasht",
+  "desc": "shrine with attached mosque in Punjab, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q697295",
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 29.24288888888889,
+   "lon": 71.05536111111111
+  }
+ },
+ {
+  "id": "Q100695205",
+  "en": "old mosque at Busti Mansoor Shah Wali",
+  "desc": "mosque in Punjab, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 29.615972222222222,
+   "lon": 71.99652777777777
+  }
+ },
+ {
+  "id": "Q100777777",
+  "en": "Dak Chowki",
+  "desc": "building in Wazirabad, Punjab, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 32.44291666666667,
+   "lon": 74.11097222222222
+  }
+ },
+ {
+  "id": "Q107547379",
+  "en": "Kili Ghul Mohammad",
+  "desc": "archaeological site",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 30.25,
+   "lon": 66.983333
+  }
+ },
+ {
+  "id": "Q109814389",
+  "en": "Khilingrong Mosque",
+  "desc": "mosque in Gilgit-Baltistan, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.422222222222224,
+   "lon": 75.74347222222222
+  }
+ },
+ {
+  "id": "Q112114793",
+  "en": "Yadgar Club",
+  "desc": "building",
+  "sitelinks": 1,
+  "wiki_en": "Yadgar Club",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q118950138",
+  "en": "Pakka Khanpur Fort",
+  "desc": "ruined fort in Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Sarai Pakka, Khanpur",
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 33.3097,
+   "lon": 73.342
+  }
+ },
+ {
+  "id": "Q123334160",
+  "en": "Nusserwanjee Building",
+  "desc": "historic building in Karachi, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Nusserwanjee Building",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.8116,
+   "lon": 67.0156
+  }
+ },
+ {
+  "id": "Q124421694",
+  "en": "The Black Hole",
+  "desc": "building in Islamabad, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "The Black Hole (community center)",
+  "kind": [
+   "Q41176",
+   "Q163740"
+  ]
+ },
+ {
+  "id": "Q124448811",
+  "en": "Islamabad Uranium Conversion Facility",
+  "desc": "uranium conversion facility in Islamabad, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Islamabad Uranium Conversion Facility",
+  "kind": [
+   "Q13226383"
+  ]
+ },
+ {
+  "id": "Q128800397",
+  "en": "Abul Qasim Mosque Complex",
+  "desc": "mosque in Islamabad, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q132526719",
+  "en": "Ayub Park Museum",
+  "desc": "museum in Rawalpindi, Pakistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 33.56736111111111,
+   "lon": 73.08397222222223
+  }
+ },
+ {
+  "id": "Q136049387",
+  "en": "Graveyard Wachho Patt",
+  "sitelinks": 1,
+  "kind": [
+   "Q1081138",
+   "Q39614"
+  ]
+ },
+ {
+  "id": "Q136084370",
+  "en": "Well of Marui",
+  "sitelinks": 1,
+  "kind": [
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q137360647",
+  "en": "Nishat Mahal",
+  "desc": "building in Punjab, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Nishat Mahal",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 29.397682,
+   "lon": 71.70129
+  }
+ },
+ {
+  "id": "Q137739216",
+  "en": "Punjab Civil Secretariat",
+  "desc": "building in Punjab, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Punjab Civil Secretariat",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.548611111111114,
+   "lon": 74.32388888888889
+  }
+ },
+ {
+  "id": "Q139022442",
+  "en": "Hiranand Leprosy Hospital",
+  "desc": "leprosy hospital in Karachi, Pakistan",
+  "sitelinks": 1,
+  "wiki_en": "Hiranand Leprosy Hospital",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 24.9915,
+   "lon": 67.0426
+  }
+ },
+ {
+  "id": "Q7939427",
+  "en": "Vogue Towers",
+  "desc": "shopping mall in Gulberg, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.5088,
+   "lon": 74.3499
+  }
+ },
+ {
+  "id": "Q30263878",
+  "en": "National Centre of Excellence in Analytical Chemistry",
+  "desc": "facility in Jamshoro, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q13226383"
+  ],
+  "coord": {
+   "lat": 25.419727,
+   "lon": 68.262774
+  }
+ },
+ {
+  "id": "Q42794795",
+  "en": "Kharkai monestary",
+  "desc": "archeological site in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q56582993",
+  "en": "Center for Non-Communicable Diseases",
+  "desc": "facility in Karachi, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q13226383"
+  ],
+  "coord": {
+   "lat": 24.886067,
+   "lon": 66.995934
+  }
+ },
+ {
+  "id": "Q61750942",
+  "desc": "building in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q65535130",
+  "en": "Asota Stonehenge - Swabi",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.2388408,
+   "lon": 72.3356111
+  }
+ },
+ {
+  "id": "Q66134815",
+  "en": "Saraikala",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.7341,
+   "lon": 72.8002
+  }
+ },
+ {
+  "id": "Q66134817",
+  "en": "Khader Mohra (Akhuri)",
+  "desc": "archaeological site in Punjab, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.7406,
+   "lon": 72.8467
+  }
+ },
+ {
+  "id": "Q66134818",
+  "en": "Kalawan group of buildings",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.7273,
+   "lon": 72.8537
+  }
+ },
+ {
+  "id": "Q66134819",
+  "en": "Giri complex of monuments",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.7288,
+   "lon": 72.8833
+  }
+ },
+ {
+  "id": "Q66134823",
+  "en": "Lalchak mounds",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.7745,
+   "lon": 72.8495
+  }
+ },
+ {
+  "id": "Q66134825",
+  "en": "Giri Mosque",
+  "desc": "archaeological site in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.7285,
+   "lon": 72.8827
+  }
+ },
+ {
+  "id": "Q69132225",
+  "en": "Taxila - Sirsukh",
+  "desc": "archaeological site",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q71551656",
+  "en": "Fortress of Barikot",
+  "desc": "fortifications",
+  "sitelinks": 0,
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 34.681286,
+   "lon": 72.212669
+  }
+ },
+ {
+  "id": "Q71551772",
+  "en": "Fort of Odigram",
+  "desc": "fortifications",
+  "sitelinks": 0,
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 34.741791,
+   "lon": 72.313171
+  }
+ },
+ {
+  "id": "Q110642509",
+  "en": "Masjid Tauheed Ahle-Hadith",
+  "desc": "Mosque",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q111903852",
+  "en": "Jamia Masjid Mehtab",
+  "desc": "Mosque in Jaranwala, Punjab, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 31.3347467,
+   "lon": 73.4183743
+  }
+ },
+ {
+  "id": "Q113384592",
+  "en": "Tomb of Waris Shah",
+  "desc": "tomb of poet Waris Shah in Jandiala Sher Khan",
+  "sitelinks": 0,
+  "kind": [
+   "Q381885",
+   "Q1081138",
+   "Q162875"
+  ]
+ },
+ {
+  "id": "Q116455384",
+  "en": "Institute of Sustainable Halophyte Utilization",
+  "desc": "facility in Karachi, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q13226383"
+  ]
+ },
+ {
+  "id": "Q129311247",
+  "en": "Jamia Mosque Gulzar-e Madina Bhagwal",
+  "desc": "mosque in Bhagwal, Kharian tehsil, Gujrat district, Punjab, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 32.821111,
+   "lon": 73.955556
+  }
+ },
+ {
+  "id": "Q138646836",
+  "desc": "mosque in Khyber Pakhtunkhwa, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.0079613,
+   "lon": 71.5719681
+  }
+ },
+ {
+  "id": "Q139393444",
+  "en": "Mari Indus Temples",
+  "desc": "Hindu temple complex in Punjab, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q1497364"
+  ],
+  "coord": {
+   "lat": 32.958888888888886,
+   "lon": 71.58527777777778
+  }
+ },
+ {
+  "id": "Q140351964",
+  "en": "Center for Advanced Studies in Agriculture and Food Security",
+  "desc": "facility in Faisalabad, Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q13226383"
+  ]
+ },
+ {
+  "id": "Q141110647",
+  "en": "Jamia Masjid Ghousia Dil Sher Brohi",
+  "desc": "Sunni Masque",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 28.04572222222222,
+   "lon": 68.0715
+  }
+ },
+ {
+  "id": "Q141282253",
+  "en": "Debal Congregational Mosque",
+  "desc": "mosque in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141440550",
+  "en": "Shahdara complex",
+  "desc": "monument in Pakistan",
+  "sitelinks": 0,
+  "kind": [
+   "Q4989906",
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 31.622517,
+   "lon": 74.3006945
+  }
+ }
+]
