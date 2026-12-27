@@ -57,7 +57,7 @@ export function mapPage(ctx: Ctx): void {
     where: home(), title: t('map.title'),
     text: h`<p>${t('map.text')}</p><p>${t('kashmir.note')} ${t('kashmir.parts')}</p><p><a href="#map-list">${t('map.skip')}</a></p>`,
     more: [
-      h`<nav class="choices" aria-label="${t('map.choices')}"><ul><li><a href="/map/">${t('map.all')}</a></li>${choice(t('map.byAge'), ages.map((c) => h`<li><a href="/map/?age=${slugOf(c.id)}">${c.label}</a></li>`))}${choice(t('map.byLand'), lands.map((a) => h`<li><a href="/map/?land=${slugOf(a.id)}">${a.label}</a></li>`))}${choice(t('map.byKind'), kinds.map((k) => h`<li><a href="/map/?kind=${k}">${capital(kindLabel(store, { cls: drawn.find((r) => r.kind === k)!.cls, kind: k }, true))}</a></li>`))}</ul></nav>`,
+      h`<nav class="choices" aria-label="${t('map.choices')}"><ul><li><a href="/map/">${t('map.all')}</a></li>${choice(t('map.byAge'), ages.map((c) => h`<li><a id="age=${slugOf(c.id)}" href="/map/#age=${slugOf(c.id)}">${c.label}</a></li>`))}${choice(t('map.byLand'), lands.map((a) => h`<li><a id="land=${slugOf(a.id)}" href="/map/#land=${slugOf(a.id)}">${a.label}</a></li>`))}${choice(t('map.byKind'), kinds.map((k) => h`<li><a id="kind=${k}" href="/map/#kind=${k}">${capital(kindLabel(store, { cls: drawn.find((r) => r.kind === k)!.cls, kind: k }, true))}</a></li>`))}</ul></nav>`,
       h`<div id="map" class="map-frame needs-script" data-fills="map" data-words="${said}"><p id="map-status" class="status" role="status">${t('map.loading')}</p></div><p class="no-script">${t('map.noscript')}</p>`,
       h`<section class="group" id="map-list"><h2>${t('map.list')}</h2>${store.areas.map((a) => {
         const list = drawn.filter((r) => r.area === a.id);

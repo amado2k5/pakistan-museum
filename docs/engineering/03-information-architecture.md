@@ -659,7 +659,7 @@ This is the page that most visitors look for.
 - **Blocks, in order:**
   1. One line, and the Kashmir note, before the drawing.
   2. A link "Go past the map to the list".
-  3. Choices as plain links: by age, by land, by kind.
+  3. Choices as plain links: by age, by land, by kind (`#age=<slug>`, `#land=<slug>`, `#kind=<kind>`).
   4. The map (`data-fills="map"`), in a frame of fixed height.
   5. **The list behind the map:** the lands in their fixed order, each with its best known places and a link to all.
 - **Data:** `store.byClass` for `place` and `monument` with `geo`; `areaView`; `rowOf`.
@@ -674,7 +674,7 @@ This is the page that most visitors look for.
   of `ingest/maps.json` names.
 - **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<class>/<slug>`. The row of
   the record in the list behind the map has that id, so the link holds without scripts. A record without a row there
-  links to `/map/`.
+  links to `/map/`. Nothing of the address reaches a server.
 - **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
   date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `geo`, `geop`, `flags` (`rough-position`, `doubtful-position`), `area`, `chapter`.
