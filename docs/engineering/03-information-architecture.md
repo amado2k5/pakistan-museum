@@ -159,9 +159,10 @@ what stands between block 4 and block 8.
 text. On a phone each margin block follows the text part that it belongs to.
 
 **A marked word and its note.** The word is `<a href="#note-<n>">`, and the note is `<li id="note-<n>">`. The script
-of the museum shows the same element beside its word and puts it back when it closes. It fetches nothing, so it
-fills nothing, and it has no states of its own. If the script does not arrive, the link goes to the note at the
-foot. A note holds an explanation. It never holds a fact that the text needs in order to be true.
+of the museum shows a copy of the note beside its word and takes it away when it closes. It fetches nothing, so it
+fills nothing, and it has no states of its own. With scripts the list at the foot is not shown on a screen, because the
+notes are closed until the visitor opens them. If the script does not arrive, the list stands there and the link goes to
+the note at the foot. A note holds an explanation. It never holds a fact that the text needs in order to be true.
 
 **Notes and sources look different.** A note is reached through a word with a dotted line under it. A source is
 reached through a small raised number, which `cites` writes as "Source <n>".
