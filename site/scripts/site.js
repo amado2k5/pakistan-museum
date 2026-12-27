@@ -27,7 +27,8 @@ for (const form of document.querySelectorAll('form[data-lookup]')) {
 }
 
 // The notes. A marked word is a link to its note at the foot of the page. Here the note opens beside its word (under its
-// paragraph on a phone), and closes again. One note is open at a time.
+// paragraph on a phone), and closes again. One note is open at a time. The open note has the focus; closing it gives the
+// focus back to the word. The style sheet does not show the list at the foot, so an address of a note opens it here.
 const lines = document.querySelector('.note-lines');
 const marked = [...document.querySelectorAll('a.marked[data-note]')];
 if (marked.length && lines) {
@@ -40,23 +41,35 @@ if (marked.length && lines) {
   const place = () => {
     if (!open) return;
     const { el, word } = open;
+    const had = el.contains(document.activeElement) ? document.activeElement : null;
     const margin = leaf?.querySelector(':scope > .outer') ?? leaf?.querySelector(':scope > .inner');
     const beside = WIDE.matches && leaf && margin && getComputedStyle(leaf).position === 'relative';
     el.classList.toggle('beside', Boolean(beside));
+    leaf?.style.removeProperty('padding-bottom');
     if (beside) {
       const [l, m, w] = [leaf.getBoundingClientRect(), margin.getBoundingClientRect(), word.getBoundingClientRect()];
       if (el.parentElement !== leaf) leaf.append(el);
       el.style.setProperty('left', `${m.left - l.left}px`);
       el.style.setProperty('width', `${m.width}px`);
       el.style.setProperty('top', `${w.top - l.top}px`);
+      // A long note near the end of the leaf would lie over what follows it: the leaf then makes room for it.
+      const n = el.getBoundingClientRect();
+      const below = [document.querySelector('.site-foot')];
+      for (let x = leaf.nextElementSibling; x; x = x.nextElementSibling) below.push(x);
+      const over = below.some((x) => { const b = x?.getBoundingClientRect(); return b?.height && b.top < n.bottom && b.bottom > n.top && b.left < n.right && b.right > n.left; });
+      if (over) leaf.style.setProperty('padding-bottom', `${Math.ceil(n.bottom - leaf.getBoundingClientRect().bottom) + 16}px`);
     } else {
       for (const p of ['left', 'width', 'top']) el.style.removeProperty(p);
-      (word.closest('p, li, dd, blockquote') ?? word).after(el);
+      const after = word.closest('p, li, dd, blockquote') ?? word;
+      if (after.nextElementSibling !== el) after.after(el);
     }
+    // An element that moves to another place in the page loses the focus.
+    if (had && document.activeElement !== had) had.focus({ preventScroll: true });
   };
   const close = (back) => {
     if (!open) return;
     open.el.remove();
+    leaf?.style.removeProperty('padding-bottom');
     open.word.setAttribute('aria-expanded', 'false');
     open.word.title = openWords;
     if (back) open.word.focus();
@@ -71,6 +84,7 @@ if (marked.length && lines) {
     const el = document.createElement('aside');
     el.className = 'open-note';
     el.setAttribute('role', 'note');
+    el.tabIndex = -1;
     const text = document.createElement('p');
     text.append(...body.cloneNode(true).childNodes);
     const button = document.createElement('button');
@@ -84,7 +98,21 @@ if (marked.length && lines) {
     word.setAttribute('aria-expanded', 'true');
     word.title = closeWords;
     place();
+    look();
   };
+  const look = () => {
+    open.el.focus({ preventScroll: true });
+    open.el.scrollIntoView({ block: 'nearest' });
+  };
+  // The note opens at its word, and the word stands in the middle of the screen.
+  const showAt = (n) => {
+    const word = wordOf(n);
+    if (!word) return;
+    if (open?.word !== word) show(n);
+    word.scrollIntoView({ block: 'center' });
+    if (open) look();
+  };
+  const fromAddress = () => { const n = /^#note-(\d+)$/.exec(location.hash)?.[1]; if (n) showAt(n); };
   for (const word of marked) {
     word.setAttribute('role', 'button');
     word.setAttribute('aria-expanded', 'false');
@@ -95,13 +123,12 @@ if (marked.length && lines) {
   for (const a of lines.querySelectorAll('a[data-note]')) {
     a.addEventListener('click', (e) => {
       e.preventDefault();
-      const word = wordOf(a.dataset.note);
-      if (open?.word !== word) show(a.dataset.note);
-      word?.scrollIntoView({ block: 'center' });
-      word?.focus({ preventScroll: true });
+      showAt(a.dataset.note);
     });
   }
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(true); });
   addEventListener('resize', place);
+  addEventListener('hashchange', fromAddress);
+  fromAddress();
   for (const d of document.querySelectorAll('.tongue-list')) d.addEventListener('toggle', place);
 }

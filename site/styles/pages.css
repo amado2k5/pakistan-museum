@@ -5,7 +5,8 @@
 .headline { margin: 0 0 8px; font-size: var(--step-small); }
 .headline ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; }
 .headline li { max-width: none; display: flex; align-items: center; }
-.headline li + li::before { content: "·"; padding: 0 8px 0 4px; color: var(--ink2); }
+/* The dot stands after its part and not before the next one: where the line breaks, no line begins with a dot. */
+.headline li:not(:last-child)::after { content: "·"; padding: 0 4px 0 8px; color: var(--ink2); }
 .headline a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; min-width: 24px; }
 .headline .seal { width: 32px; height: 32px; }
 
@@ -52,6 +53,9 @@
 .open-note p { margin: 0 0 8px; }
 @keyframes unfold { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
 .notes, .sources, .last-note { max-width: 38rem; margin: 32px auto 0; }
+/* With scripts a note opens beside its word, so the list at the foot is not shown; it stays for a visitor without scripts
+   (and when a script does not arrive), and on paper. */
+@media screen { html[data-js]:not([data-broken]) .notes { display: none; } }
 .notes ol, .sources ol { padding-inline-start: 24px; }
 .notes li, .sources li { margin-bottom: 8px; }
 .note-word { font-weight: var(--heading-weight); }
@@ -174,9 +178,10 @@ html[data-asked][data-js]:not([data-broken]) .answers { min-height: 100vh; }
   .notes > *, .sources > *, .last-note > * { max-width: 38rem; }
   h1 { font-size: var(--step-4); }
   .leaf-home h1 { font-size: var(--step-5); }
-  /* A note opens beside its word, in the margin. The script sets where. */
+  /* A note opens beside its word, in the margin. The script sets where, counted from the edge of the leaf. The note is a
+     child of the grid: with the column of its neighbours it would be counted from that column, and stand outside the window. */
   .leaf { position: relative; }
-  .open-note.beside { position: absolute; z-index: 1; margin: 0; }
+  .open-note.beside { position: absolute; grid-area: auto; z-index: 1; margin: 0; }
 }
 /* A phone on its side: the text on the left (62 %), the margin on the right. */
 @media (orientation: landscape) and (min-width: 560px) and (max-height: 480px) {
