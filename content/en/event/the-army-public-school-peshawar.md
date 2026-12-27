@@ -29,13 +29,15 @@ It said that a court of inquiry had punished the unit in charge of the first pat
 
 :: view Academic debate
 
-Scholars argue about the military courts that followed the attack. The museum has read their studies only in summary, and one of them in a few pages.
+Scholars disagree about the military courts that followed the attack.
 
-Ahmad and Qayum judged the courts by law in 2021. They find that the trial of civilians by the military does not fit the international rules of a fair trial. The lasting way out of violence, they write, is to make the ordinary courts stronger {cite:ahmad-qayum-military-courts-2021 the abstract}.
+Muhammad Hasnain Ali, of the law college at Kahuta, defends them in a paper of 2023, posted on the site SSRN. Parliament, Ali writes, had the power to set them up in defence of the state, and the Twenty-first Amendment was not against the constitution. Trials under military law do not violate human rights in Ali's view {cite:ali-military-trials-2023 pages 3 and 5}.
 
-Other scholars asked what people think. Hassan, Khan and Hussain asked young students in 2018. They found that the students saw terrorism as one of the main problems of the country, and that views on the policy led by the military differed between ethnic groups {cite:hassan-military-courts-2018 the abstract}. A study of 2025 by Khan, Iqbal and Khan found a divided public. Those who support the courts speak of swift justice. Those who oppose them speak of closed trials and of the rights of the accused. These authors call the policy a reaction, and not a reform {cite:khan-military-courts-2025 pages 78 and 85}.
+Ahmad and Qayum come to the opposite view in 2021. They find that the trial of civilians by the military does not fit the international rules of a fair trial. The lasting way out of violence, they write, is to make the ordinary courts stronger {cite:ahmad-qayum-military-courts-2021 the abstract}.
 
-The museum has read no scholar who defends the courts, and none who writes on the families.
+A study of 2022 asked six people who know the law. Two judges held the courts lawful, because the danger was great. Two other judges, a lawyer and an academic held them unlawful. The authors want such suspects tried under the ordinary course of law {cite:hassan-experts-21st-amendment-2022 sections 3.1.5 and 4}.
+
+Hassan, Khan and Hussain asked young students in 2018. They found that views on the policy led by the military differed between ethnic groups {cite:hassan-military-courts-2018 the abstract}.
 
 :: view Official position of Pakistan
 
@@ -49,6 +51,6 @@ The state calls the dead martyrs, and those who attacked terrorists. Both words 
 
 :: end
 
-The museum has not read the 525 pages of the commission, nor the government's written answer, nor the later hearings of the Supreme Court. It has not found a list of the dead that the state published. It has read no judgment of a court against a person for this attack, and it knows of the executions only from an article of Wikipedia. The families have no account under a name of their own here, because the museum has read their words only in one report of the press. It has not read the Afghans who had to leave. The museum does not name the armed group, and it names no pupil.
+Of the studies of the military courts the museum has read two only in their abstracts, and the paper of 2023 in its first five pages. It has read no scholar who writes on the families. It has not read the 525 pages of the commission, nor the government's written answer, nor the later hearings of the Supreme Court. It has not found a list of the dead that the state published. It has read no judgment of a court against a person for this attack, and it knows of the executions only from an article of Wikipedia. The families have no account under a name of their own here, because the museum has read their words only in one report of the press. It has not read the Afghans who had to leave. The museum does not name the armed group, and it names no pupil.
 
 The order of these accounts is fixed and says nothing about their weight.

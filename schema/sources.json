@@ -355,7 +355,7 @@
    "id": "source/liaquat-ali-khan-1950",
    "kind": "book",
    "label": "Pakistan, the Heart of Asia",
-   "desc": "Speeches of Liaquat Ali Khan, the first Prime Minister of Pakistan, in the United States and Canada in 1950; read in the scan of the Internet Archive.",
+   "desc": "Speeches of Liaquat Ali Khan, the first Prime Minister of Pakistan, in the United States and Canada in 1950, with a speech of Begum Liaquat Ali Khan in the appendix; read in the scan of the Internet Archive.",
    "lic": "read-only",
    "url": "https://archive.org/details/pakistantheheart027153mbp",
    "publisher": "Harvard University Press, Cambridge",
@@ -512,21 +512,57 @@
    "terms": "Copyright; read for facts, cited and linked"
   },
   {
-   "id": "source/khan-military-courts-2025",
+   "id": "source/ali-military-trials-2023",
    "kind": "article",
-   "label": "From Reaction to Rationality (2025)",
-   "desc": "An article on what people in Pakistan think of the military courts, in Theory & Event, volume 28, number 4. The museum has read pages 78 and 85.",
+   "label": "Constitutional and Legal Grounds Supporting Military Trials of Civilians in Pakistan (2023)",
+   "desc": "A paper of 25 pages, posted on SSRN in April 2024. The museum has read its abstract and pages 1 to 5.",
    "lic": "read-only",
-   "url": "https://theoryandevent.org/wp-content/uploads/16-TE-28-4.pdf",
-   "publisher": "Theory & Event",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4787820",
+   "publisher": "SSRN",
    "facts": [
     [
      "author",
-     "Khan, Iqbal and Khan"
+     "Muhammad Hasnain Ali"
     ],
     [
      "year",
-     2025
+     2023
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/hassan-experts-21st-amendment-2022",
+   "kind": "article",
+   "label": "Perceptions of the Eminent Experts over the Twenty-first Amendment (2022)",
+   "desc": "An article in Cogent Social Sciences, volume 8, with interviews of six judges, lawyers and academics.",
+   "lic": "read-only",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/23311886.2022.2087325",
+   "publisher": "Taylor & Francis",
+   "facts": [
+    [
+     "author",
+     "Muhammad Hassan, Ahmed Usman, Farah Amir and Johan Shamsuddin"
+    ],
+    [
+     "year",
+     2022
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/ohchr-kashmir-report-2019",
+   "kind": "web-page",
+   "label": "Second report of the UN human rights office on Kashmir (2019)",
+   "desc": "The report of 8 July 2019 on both parts of Kashmir, from May 2018 to April 2019. The museum has read parts of it.",
+   "lic": "read-only",
+   "url": "https://www.ohchr.org/sites/default/files/Documents/Countries/IN/KashmirUpdateReport_8July2019.pdf",
+   "publisher": "Office of the United Nations High Commissioner for Human Rights",
+   "facts": [
+    [
+     "year",
+     2019
     ]
    ],
    "terms": "Copyright; read for facts, cited and linked"
