@@ -110,7 +110,7 @@
   "Q3695002": "Q843",
   "Q3695540": "Q843"
  },
- "land": {
+ "land": {"event_types": ["Q8068", "Q104212151", "Q25906438"], 
   "note": "states: their citizens, works and participants count as the land's; also_states: kept in the state list only (empires whose centre lay elsewhere, East Pakistan told as history up to 1971, British India); not_land_countries: neighbours inside the box.",
   "states": [
    "Q843",
@@ -191,7 +191,7 @@
    77.9,
    37.2
   ],
-  "drop": [
+  "drop": ["Q29489", "Q4062556", "Q37725207", "Q6932148", "Q117481582", "Q125758842", 
    "Q19805959",
    "Q402145",
    "Q914031",

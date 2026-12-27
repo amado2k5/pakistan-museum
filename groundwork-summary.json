@@ -1,20 +1,21 @@
 {
- "written": "2026-12-27T04:53:02+00:00",
- "manifest_lines": 2129,
+ "written": "2026-12-27T12:16:46+00:00",
+ "manifest_lines": 2477,
  "manifest_counted_from": "manifests/harvest_manifest.classified.jsonl",
  "manifest_by_source": {
   "met": 801,
+  "copernicus-dem": 323,
   "walters": 267,
   "wikidata": 235,
   "rijksmuseum": 214,
   "cleveland": 143,
   "wellcome": 121,
   "aic": 58,
+  "ground-work-index": 54,
   "zenodo": 53,
-  "ground-work-index": 49,
   "mia": 48,
+  "esa-worldcover": 40,
   "hdx": 38,
-  "copernicus-dem": 17,
   "smithsonian": 10,
   "www.mdpi.com": 7,
   "journals.umt.edu.pk": 6,
@@ -24,7 +25,6 @@
   "geoboundaries": 3,
   "archive-org": 3,
   "huggingface": 3,
-  "esa-worldcover": 3,
   "mendeley": 3,
   "edizionicafoscari.unive.it": 3,
   "www.frontiersin.org": 2,
@@ -54,9 +54,9 @@
   "pmc-oa": 1
  },
  "manifest_by_license_class": {
-  "cc0": 1984,
-  "cc-by": 87,
-  "copernicus": 17,
+  "cc0": 1989,
+  "copernicus": 323,
+  "cc-by": 124,
   "odbl": 13,
   "pd": 8,
   "unicode": 6,
@@ -240,12 +240,12 @@
    "top_ext": {}
   },
   "index": {
-   "files": 14,
-   "gb": 0.018,
+   "files": 23,
+   "gb": 0.021,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".json": 12,
+    ".json": 21,
     ".gz": 1,
     ".jsonl": 1
    },
@@ -260,6 +260,11 @@
      "gb": 0.002,
      "images": 0
     },
+    "must-not-miss-before-20261227": {
+     "files": 9,
+     "gb": 0.002,
+     "images": 0
+    },
     "wikidata": {
      "files": 2,
      "gb": 0.008,
@@ -268,27 +273,26 @@
    }
   },
   "land": {
-   "files": 30,
-   "gb": 1.243,
-   "images": 20,
+   "files": 368,
+   "gb": 16.697,
+   "images": 363,
    "pdf": 1,
    "top_ext": {
-    ".tif": 20,
-    ".part": 5,
+    ".tif": 363,
     ".gpkg": 3,
     ".json": 1,
     ".pdf": 1
    },
    "sub": {
     "copernicus-dem-glo30": {
-     "files": 21,
-     "gb": 0.779,
-     "images": 17
+     "files": 323,
+     "gb": 13.076,
+     "images": 323
     },
     "esa-worldcover-2021": {
-     "files": 4,
-     "gb": 0.34,
-     "images": 3
+     "files": 40,
+     "gb": 3.496,
+     "images": 40
     },
     "hydroatlas-pak": {
      "files": 5,
@@ -299,7 +303,7 @@
   },
   "manifests": {
    "files": 23,
-   "gb": 0.002,
+   "gb": 0.003,
    "images": 0,
    "pdf": 0,
    "top_ext": {
@@ -501,12 +505,12 @@
    }
   },
   "scripts": {
-   "files": 98,
+   "files": 99,
    "gb": 0.001,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".py": 76,
+    ".py": 77,
     ".json": 8,
     ".sh": 8,
     ".txt": 5,
@@ -582,12 +586,12 @@
    }
   },
   "wikidata": {
-   "files": 266,
+   "files": 267,
    "gb": 0.109,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".gz": 236,
+    ".gz": 237,
     ".json": 28,
     ".txt": 2
    },
@@ -598,7 +602,7 @@
      "images": 0
     },
     "entities-extra": {
-     "files": 7,
+     "files": 8,
      "gb": 0.022,
      "images": 0
     },
@@ -645,33 +649,33 @@
   }
  },
  "index/wikidata/compact-summary.json": {
-  "items": 116507,
+  "items": 116511,
   "labels_by_language": {
-   "en": 102001,
-   "ur": 32199,
-   "fr": 19379,
-   "es": 18404,
-   "de": 12232,
-   "bn": 11539,
-   "pnb": 7036,
-   "hi": 6877,
-   "fa": 6768,
-   "ar": 6562,
+   "en": 102005,
+   "ur": 32202,
+   "fr": 19382,
+   "es": 18408,
+   "de": 12235,
+   "bn": 11541,
+   "pnb": 7039,
+   "hi": 6881,
+   "fa": 6771,
+   "ar": 6564,
    "arz": 5083,
-   "sd": 4196,
-   "pa": 4174,
-   "id": 2661,
-   "skr": 2616,
-   "tr": 2576,
-   "he": 2405,
-   "ps": 1589,
-   "el": 1577,
-   "hy": 1336,
+   "sd": 4198,
+   "pa": 4177,
+   "id": 2664,
+   "skr": 2617,
+   "tr": 2577,
+   "he": 2408,
+   "ps": 1592,
+   "el": 1580,
+   "hy": 1338,
    "ks": 1182,
    "ka": 981,
-   "ckb": 644,
+   "ckb": 645,
    "ku": 456,
-   "sa": 426,
+   "sa": 427,
    "diq": 349,
    "hyw": 324,
    "kab": 278,
@@ -703,7 +707,7 @@
   "people-top-1500.json": 1475,
   "places-top-1000.json": 1000,
   "buildings-and-sites-top-800.json": 348,
-  "events-top-800.json": 237,
+  "events-top-800.json": 350,
   "works-top-500.json": 92,
   "rows_left_out_by_the_hard_block": 55
  }

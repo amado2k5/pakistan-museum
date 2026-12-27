@@ -20,3 +20,10 @@ Added on 27 December 2026:
 13. **Minneapolis: 37 pictures are missing.** The picture server had no address on 26 and 27 December. The records are here.
 14. **Three books were added from the leads:** Dames 1907 (vol. I), Raverty 1862, Nicholson's *Kashf al-Mahjub* 1911. The *Chachnamah* of 1900 and Raverty's *Tabakat-i-Nasiri* (vol. 1) were already on the list.
 15. **One record is held back from Git:** the Rijksmuseum's photograph RP-F-2001-7-1122E-23, a portrait of two men. The name of their clan stops the safety check, although it is harmless. Only the founder adds an exception to that check. The record is on the drive.
+
+## Events that the first lists missed (27 December 2026)
+
+- **Found:** the script knew only some kinds of event. The Achaemenid conquest of the Indus Valley, the conquests of Multan and Brahmanabad, the coups, the referendums, the floods and the earthquakes were left out, although most entries had been downloaded. `scripts/event_gaps.py` shows what a list leaves out.
+- **Repaired:** more kinds in `must_not_miss.py`, and Pakistan's own in `event_types` of `countries/pakistan.json`. 4 topics that were named but never downloaded as entries were fetched.
+- **Left out by hand (`drop`):** a worldwide protest of 2012, the Treaty of Allahabad, a flood in Bihar, and wars in Rajasthan, the Hill States and western India. East Pakistan stays, as history up to 1971.
+- **Safety check:** the screen of names was widened. Four more texts were flagged and read: three attacks with neutral titles stay, the worldwide protest is one of the entries left out.
