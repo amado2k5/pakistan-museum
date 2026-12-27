@@ -1,6 +1,6 @@
 {
- "written": "2026-12-27T12:16:46+00:00",
- "manifest_lines": 2477,
+ "written": "2026-12-27T14:30:52+00:00",
+ "manifest_lines": 2706,
  "manifest_counted_from": "manifests/harvest_manifest.classified.jsonl",
  "manifest_by_source": {
   "met": 801,
@@ -8,8 +8,10 @@
   "walters": 267,
   "wikidata": 235,
   "rijksmuseum": 214,
+  "wikimedia-commons": 166,
   "cleveland": 143,
   "wellcome": 121,
+  "wikisource": 60,
   "aic": 58,
   "ground-work-index": 54,
   "zenodo": 53,
@@ -30,6 +32,7 @@
   "www.frontiersin.org": 2,
   "oaj.fupress.net": 2,
   "google-fonts": 2,
+  "pa-x": 2,
   "isprs-archives.copernicus.org": 1,
   "nguhist.elpub.ru": 1,
   "press.ierek.com": 1,
@@ -42,6 +45,7 @@
   "periodo": 1,
   "al-thurayya": 1,
   "awmc": 1,
+  "constitute": 1,
   "legislation.gov.uk": 1,
   "ielrc.org": 1,
   "internationalwaterlaw.org": 1,
@@ -54,14 +58,15 @@
   "pmc-oa": 1
  },
  "manifest_by_license_class": {
-  "cc0": 1989,
+  "cc0": 2000,
   "copernicus": 323,
-  "cc-by": 124,
+  "cc-by": 150,
+  "cc-by-sa": 134,
+  "pd": 64,
   "odbl": 13,
-  "pd": 8,
+  "read-only": 9,
   "unicode": 6,
-  "read-only": 6,
-  "cc-by-sa": 3,
+  "nkcr": 2,
   "ofl": 2,
   "ogl": 2,
   "us-gov": 1
@@ -233,11 +238,25 @@
    }
   },
   "images": {
-   "files": 0,
-   "gb": 0.0,
-   "images": 0,
-   "pdf": 0,
-   "top_ext": {}
+   "files": 333,
+   "gb": 0.383,
+   "images": 163,
+   "pdf": 1,
+   "top_ext": {
+    ".json": 167,
+    ".jpg": 142,
+    ".png": 19,
+    ".ogg": 1,
+    ".webp": 1,
+    ".jpeg": 1
+   },
+   "sub": {
+    "commons": {
+     "files": 333,
+     "gb": 0.383,
+     "images": 163
+    }
+   }
   },
   "index": {
    "files": 23,
@@ -302,12 +321,12 @@
    }
   },
   "manifests": {
-   "files": 23,
+   "files": 26,
    "gb": 0.003,
    "images": 0,
    "pdf": 0,
    "top_ext": {
-    ".jsonl": 23
+    ".jsonl": 26
    }
   },
   "maps": {
@@ -351,15 +370,17 @@
    }
   },
   "modern": {
-   "files": 15,
-   "gb": 1.083,
+   "files": 18,
+   "gb": 1.084,
    "images": 0,
    "pdf": 4,
    "top_ext": {
     ".zip": 8,
     ".pdf": 4,
     ".json": 2,
-    ".xlsx": 1
+    ".csv": 2,
+    ".xlsx": 1,
+    ".html": 1
    },
    "sub": {
     "1971": {
@@ -373,7 +394,7 @@
      "images": 0
     },
     "law": {
-     "files": 1,
+     "files": 2,
      "gb": 0.002,
      "images": 0
     },
@@ -383,7 +404,7 @@
      "images": 0
     },
     "treaties": {
-     "files": 2,
+     "files": 4,
      "gb": 0.006,
      "images": 0
     }
@@ -505,15 +526,15 @@
    }
   },
   "scripts": {
-   "files": 99,
+   "files": 101,
    "gb": 0.001,
    "images": 0,
    "pdf": 0,
    "top_ext": {
     ".py": 77,
-    ".json": 8,
+    ".json": 9,
     ".sh": 8,
-    ".txt": 5,
+    ".txt": 6,
     ".pyc": 1
    },
    "sub": {
@@ -523,7 +544,7 @@
      "images": 0
     },
     "countries": {
-     "files": 13,
+     "files": 15,
      "gb": 0.0,
      "images": 0
     },
@@ -570,17 +591,24 @@
    }
   },
   "texts": {
-   "files": 3,
-   "gb": 0.183,
+   "files": 63,
+   "gb": 0.186,
    "images": 0,
    "pdf": 3,
    "top_ext": {
+    ".wiki": 30,
+    ".html": 30,
     ".pdf": 3
    },
    "sub": {
     "manuscripts": {
      "files": 3,
      "gb": 0.183,
+     "images": 0
+    },
+    "wikisource": {
+     "files": 60,
+     "gb": 0.003,
      "images": 0
     }
    }

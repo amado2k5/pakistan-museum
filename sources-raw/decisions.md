@@ -27,3 +27,11 @@ Added on 27 December 2026:
 - **Repaired:** more kinds in `must_not_miss.py`, and Pakistan's own in `event_types` of `countries/pakistan.json`. 4 topics that were named but never downloaded as entries were fetched.
 - **Left out by hand (`drop`):** a worldwide protest of 2012, the Treaty of Allahabad, a flood in Bihar, and wars in Rajasthan, the Hill States and western India. East Pakistan stays, as history up to 1971.
 - **Safety check:** the screen of names was widened. Four more texts were flagged and read: three attacks with neutral titles stay, the worldwide protest is one of the entries left out.
+
+## Laws and agreements (added on 27 December 2026)
+
+- **From where:** the PA-X database (University of Edinburgh), the Constitute Project, and Wikisource in English.
+- **Rights:** the first two are read and cited only. Wikisource's copy is CC BY-SA 4.0; the text itself follows its own page.
+- **The Durand Line and Kashmir** are contested: give each side's view with its source, and mark a border as one source's line.
+- **The laws of 1979 and 1984** are shown as texts of their time, with the views for and against, each labelled. The museum gives no verdict.
+- **Agreements name the parties of the wars.** Some parties are organisations that the museum never names. The files stay on the drive; screen every sentence that is taken from them.

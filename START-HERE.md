@@ -22,28 +22,26 @@ This is the ground work for the museum of Pakistan: the sources, the lists and t
 - Places: 36,977 in `index/gazetteer/`; 33,411 have coordinates. Only 559 have a name in Arabic script there: take Urdu names from the Wikidata file.
 - Objects: 400 pictures of the Met and 58 of Cleveland, checked. Records of the Walters, Penn, Chicago, Minneapolis, the Rijksmuseum, Wellcome and the Smithsonian.
 - Open data: 22 Zenodo records, recordings and word lists of Balti, Brahui and Pashto, 26 open articles.
-- Modern: the Independence Act of 1947, the Indus Waters Treaty of 1960, the International Commission of Jurists on East Pakistan, population, the floods of 2022.
+- Land: heights (323 squares) and land cover (40 squares).
+- Modern: the Independence Act of 1947, the Indus Waters Treaty of 1960, the International Commission of Jurists on East Pakistan, population, the floods of 2022, the constitutions of 1962 and 1973, the Durand Line and Simla agreements, the Hudood laws of 1979, the ordinance of 1984 on the Ahmadis, 20 resolutions of the Security Council, and the peace agreements of the PA-X database.
 
 **Not ready**
 
 - Books: 189 are on the list. None has arrived.
 - Pictures from Wikimedia Commons: 164 sets are on the list. None has arrived.
-- Heights and land cover: downloading. They were missing until this day.
 - Minneapolis: 37 pictures. Its picture server did not answer on 26 and 27 December.
 - Text recognition (OCR): not started. It needs the books.
-- United Nations papers: on the list the founder saves by hand.
+- Other United Nations papers: on the list the founder saves by hand.
 
 ## Jobs
 
-Each job can be started again: it skips what its manifest already holds. First check that it is not running (`ps -p <pid>`).
+Each job can be started again: it skips what its manifest already holds. The queues of all countries lie on the Mac's own disk, in `~/.cache/ground-work-lanes/`, each with a log.
 
-| Job | Pid | Log | Start again |
-|---|---|---|---|
-| Heights | 9010 | `logs/dem.log` | `HARVEST_MANIFEST=dem-margin python3 ../country-museums/tools/dem_margin.py land/copernicus-dem-glo30 23 38 60 80` |
-| Land cover, 40 squares | 9016 | `logs/land-big.log` | `HARVEST_MANIFEST=land-big python3 scripts/big_files.py pakistan-land-big` |
-| Books, then their index | 97217, waits for Indonesia's books (96859) | `logs/books-queue.log`, `logs/books.log` | `scripts/run/pakistan_books_after_indonesia.sh <pid to wait for>` |
-| Commons pictures | 84091, waits for Indonesia's pictures (99567) | `logs/commons-queue.log`, `logs/commons.log` | `scripts/run/pakistan_commons_after_indonesia.sh <pid to wait for>` |
-| Minneapolis pictures | not running | `logs/mia.log` | `HARVEST_MANIFEST=mia python3 -u scripts/mia.py pakistan`, when `iiif.dx.artsmia.org` answers |
+| Job | Queue | Its place |
+|---|---|---|
+| Books, then their index | `lane.sh books` | after Indonesia |
+| Commons pictures, then the picture check | `lane2.sh commons-b` | running |
+| Minneapolis pictures | not queued | `HARVEST_MANIFEST=mia python3 -u scripts/mia.py pakistan`, when `iiif.dx.artsmia.org` answers |
 
 One download at a time from archive.org, two Commons jobs and two OCR workers at most on the whole Mac.
 
