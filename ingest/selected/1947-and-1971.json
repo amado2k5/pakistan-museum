@@ -9,6 +9,7 @@
    "kind": "migration",
    "label": "The crossing of the Punjab in 1947",
    "desc": "The movement of people in both directions across the new border in the Punjab in 1947.",
+   "tie": "People crossed in both directions between the west of the Punjab, now in Pakistan, and the east, now in India.",
    "start": {
     "y": 1947,
     "s": 0
@@ -29,7 +30,8 @@
    "x": {
     "frame": "partition-of-1947",
     "s": {
-     "desc": 0
+     "desc": 0,
+     "tie": 0
     }
    },
    "src": [

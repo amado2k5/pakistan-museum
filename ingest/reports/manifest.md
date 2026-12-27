@@ -6,13 +6,13 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 - 23 files, 4601 lines, 2464 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
-- 1 paths wait: their file is not finished
-- 2463 paths are left to import
+- 2 paths wait: their file is not finished
+- 2462 paths are left to import
 - 2 lines cannot be read
 
 ## Waiting
 
-- the file has another size: 1, such as `datasets/zenodo/of-the-early-history-of-sindh-from-the-chuch-namuh-and-other/_record.json`
+- the file has another size: 2, such as `datasets/zenodo/of-the-early-history-of-sindh-from-the-chuch-namuh-and-other/_record.json`, `index/must-not-miss/events-top-800.json`
 
 ## Lines that cannot be read, by the reason
 
