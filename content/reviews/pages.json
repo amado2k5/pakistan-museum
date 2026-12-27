@@ -23,7 +23,7 @@
    "id": "event/the-crossing-of-the-punjab-in-1947",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-27",
-   "saw": "565874922220c8bff9fa6a14b7808ed9f2bba08eec704efac20b98fc6f171a1c",
+   "saw": "f2989fd057aab9d3cce480f0aca864cec5e2ccedd185e1207a02f571a6f0a743",
    "answers": {
     "left_out": "gap-stated",
     "labels": "right-and-in-order",
@@ -31,7 +31,7 @@
     "hard_block": "no-organisation",
     "pictures": "no-picture"
    },
-   "note": "Every changed sentence was checked. Opened: the scan text of Pakistan, the Heart of Asia, pages 28, 29, 73 and the appendix; Kirpal Singh, chapter VIII, in the second reading. The rest was opened in the first.",
+   "note": "Only five citations of Kirpal Singh changed. Checked in the opened scan text: the list of contents (VIII from page 188, IX from 213, X from 238) and the places of the passages. The other sources were opened in my earlier readings.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
@@ -59,7 +59,7 @@
    "id": "group/kalash",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-27",
-   "saw": "4809db2ce8bb8ed8340c32d4da4164906aefa1ddeddb29dd450e08c9f796485c",
+   "saw": "ebd06ed96ff2f781370e2bfd03a7686efcbcf73eef97dae7151dd18483568f79",
    "answers": {
     "left_out": "gap-stated",
     "labels": "right-and-in-order",
@@ -67,7 +67,7 @@
     "hard_block": "described-not-named",
     "pictures": "no-picture"
    },
-   "note": "The printed text was compared line by line with the one of my second reading: only the flag is gone. The sources were opened in the first two readings.",
+   "note": "Compared with my last reading: only the wording of the label changed. The sources were opened in my earlier readings.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
@@ -149,7 +149,7 @@
    "id": "tension/whose-is-jammu-and-kashmir",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-27",
-   "saw": "e114e53f600758f87fdf371c49a4d72570974603f95ffc92e4989a820793f73d",
+   "saw": "97422c6bdf1beb8c264c8b2c47e063232ed98aaffe43e4aeb0e8921ca6f9d19f",
    "answers": {
     "left_out": "gap-stated",
     "labels": "right-and-in-order",
@@ -157,7 +157,7 @@
     "hard_block": "no-organisation",
     "pictures": "no-picture"
    },
-   "note": "The card has the same text and hash as in my second reading. The article on August 2019 (revision 1391865154) was opened then, the other sources in the first reading.",
+   "note": "Compared with my last reading: only the wording of the label changed. The sources were opened in my earlier readings.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
@@ -167,7 +167,7 @@
    "id": "topic/the-line-of-control",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-27",
-   "saw": "01e65a4932925e5d476c7a74435862f42982ceea2be73ddcd90e426f183d06d3",
+   "saw": "d843cc7cc99d182e86433c4fc012b6d973950d2ac53db1d5e134667de141646f",
    "answers": {
     "left_out": "gap-stated",
     "labels": "right-and-in-order",
@@ -175,7 +175,7 @@
     "hard_block": "described-not-named",
     "pictures": "no-picture"
    },
-   "note": "Every changed sentence was checked. Opened: the UN report of 8 July 2019, page 9; Wikipedia revisions 1385285474, 1387966188 and 1391263966. The other sources were opened in the first two readings.",
+   "note": "Compared with my last reading: only the wording of the label changed. The sources were opened in my earlier readings.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
