@@ -28,12 +28,36 @@ A visitor who speaks Sindhi, Balochi or Brahui finds the page of their language:
 
 ## Steps
 
-1. Branch `wo/P-31-scripts-and-languages` from `main`. Write the records by hand where P-04 made none: label, names, `written_in`, places with their source, and **`tie`** with its source in `x.s.tie`. For a language as `topic/urdu` of the slice has it: “Wikidata names Pakistan among the countries of this language.”, or, where Wikidata does not, the sentence of the source that ties it (“Inscriptions of Lahore are in Persian.”). For a script: “An inscription in this script stands at <place>.” Without `tie` or an edge to a place a topic gets no page, and no check says so.
+1. Branch `wo/P-31-scripts-and-languages` from `main`. Write the records by hand, `imp` 2, with the words of this table; `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. Where the import of P-04 made a record of the same language or script, keep its id and write the text for it: one subject has one record. The number of an item goes into `ext` only from a file of the harvest that holds it.
+
+   | `id` | `kind` | `label` | `desc` |
+   |---|---|---|---|
+   | `topic/punjabi` | `language` | Punjabi | The language of the Punjab, written here in Arabic letters and in India in Gurmukhi. |
+   | `topic/sindhi` | `language` | Sindhi | The language of Sindh, written here in an Arabic script with letters of its own. |
+   | `topic/pashto` | `language` | Pashto | An Iranian language of Pakistan and Afghanistan. |
+   | `topic/balochi` | `language` | Balochi | An Iranian language of Balochistan and of the lands beside it. |
+   | `topic/kashmiri` | `language` | Kashmiri | The language of the valley of Kashmir. |
+   | `topic/persian` | `language` | Persian | An Iranian language in which courts and poets of this land wrote for centuries. |
+   | `topic/arabic` | `language` | Arabic | The language of the Quran and of the oldest mosque inscriptions of this land. |
+   | `topic/saraiki` | `language` | Saraiki | A language of the south of the Punjab and of the lands beside it. |
+   | `topic/brahui` | `language` | Brahui | A Dravidian language of Balochistan. |
+   | `topic/balti` | `language` | Balti | A Tibetic language of Baltistan. |
+   | `topic/kharoshthi` | `script` | Kharoshthi | A script of ancient Gandhara, written from right to left. |
+   | `topic/brahmi` | `script` | Brahmi | A script of ancient India from which many scripts of South Asia come. |
+   | `topic/sharada` | `script` | Sharada | A script of Kashmir and of the lands around it. |
+   | `topic/greek-script` | `script` | The Greek script | The letters on the coins of the Greek kings of Gandhara and the Punjab. |
+   | `topic/gurmukhi` | `script` | Gurmukhi | The script of the Sikh scripture, in which Punjabi is written in India. |
+   | `topic/arabic-script` | `script` | The Arabic script | The script of Arabic, in which most languages of Pakistan are written today. |
+   | `topic/indus-signs` | `script` | The signs of the Indus cities | The signs on the seals and pots of the Indus cities, for which no reading is agreed. |
+
+   Two are shared subjects of the registry (“The shared subjects” of this folder's README). **`topic/kharoshthi`** has its home here. **`topic/arabic-script`** has its home in islam.museum: if P-03 brought the record, keep it as it is; if not, make it with `own` `"im"`. Its text here tells of this land alone: Nastaliq and Naskh, and the letters that Urdu, Sindhi, Pashto and Balochi added.
+
+   Every record also has its names, `written_in`, places with their source, and **`tie`** with its source in `x.s.tie`. For a language as `topic/urdu` of the slice has it: “Wikidata names Pakistan among the countries of this language.”, or, where Wikidata does not, the sentence of the source that ties it (“Inscriptions of Lahore are in Persian.”). For a script: “An inscription in this script stands at <place>.” Without `tie` or an edge to a place a topic gets no page, and no check says so.
 2. **The text of each language,** 250 to 500 words, five citations: “Where it is spoken”, with a number, its counter and its year; “How it is written”; its first known texts; “Its words for the things of this museum”: five to ten words (house, river, bread, book, mosque, seal, well, wheel), each from a dictionary with its page, in its own script and in Latin letters. No origin myth, no rank, no “dialect” as a judgment.
 3. An empty list has the sentence of the information architecture: “This museum has no <poets, verse, words> in <language> yet.”
 4. **The text of each script,** 200 to 400 words: when and where it is attested in this land, its direction, five letters or signs with their sound, one real line with its reading and its translation, from an inscription that the museum has a source for.
 5. **The signs of the Indus cities:** what they are, how many inscriptions are known and who counted, that nobody reads them. The signs appear only as part of an object's picture. No sign is typed. The card “What the Indus signs say” of P-12 stands here too.
-6. **Typefaces** as the design says: Noto Nastaliq Urdu for Urdu, Lateef for Arabic, Persian, Sindhi, Pashto and Balochi, Noto Sans Gurmukhi, Devanagari, Kharoshthi, Brahmi and Sharada. Kashmiri is set in Nastaliq if `check fonts` finds all its letters there, and else in Lateef. Add each face with its licence file, then `node .engine/bin/museum.ts fonts:subset`.
+6. **Typefaces** as the design says: Noto Nastaliq Urdu for Urdu, Lateef for Arabic, Persian, Sindhi, Pashto and Balochi, Noto Sans Gurmukhi, Devanagari, Kharoshthi, Brahmi and Sharada. Kashmiri is set in Nastaliq if `node .engine/bin/museum.ts check:built fonts` finds all its letters there, and else in Lateef. Add each face with its licence file, then `node .engine/bin/museum.ts fonts:subset`.
 7. Compare every string in a script with its source, letter by letter, in a second run after an hour or on another day; write each string into the table of `docs/work-orders/proof/P-31-strings.md`: page, string, reading, source with page, first comparison, second comparison.
 8. Build; look at every page at 390 and 1440 pixels: no letter is cut, no box stands for a letter, Nastaliq has its line height.
 
@@ -56,9 +80,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `grep -c '"kind":"language"' data/topic/*.jsonl` and the same for `script` | at least 11 and 7 |
-| `for s in urdu punjabi sindhi pashto balochi kashmiri persian arabic saraiki brahui balti; do if ! test -f dist/tongue/$s/index.html; then echo $s; fi; done; for s in kharoshthi brahmi sharada greek-script gurmukhi arabic-script indus-signs; do if ! test -f dist/topic/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. These are the slugs; where P-04 made the record, use its id |
-| `python3 -I docs/work-orders/proof.py words content/en/topic/*.md` | 18 texts with Urdu, or fewer with the reason for each; a language 250 to 500 words, a script 200 to 400 |
-| `node .engine/bin/museum.ts check fonts` | passes |
+| `for s in urdu punjabi sindhi pashto balochi kashmiri persian arabic saraiki brahui balti; do if ! test -f dist/tongue/$s/index.html; then echo $s; fi; done; for s in kharoshthi brahmi sharada greek-script gurmukhi arabic-script indus-signs; do if ! test -f dist/topic/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The slugs are those of the table; where P-04 made the record, use its id |
+| `python3 -I docs/work-orders/proof.py words 250-500` with the texts of the ten languages, and `proof.py words 200-400` with those of the seven scripts | nothing is outside; fewer than 17 texts only with the reason for each. `content/en/topic/urdu.md` of the slice stays as it is |
+| `python3 -I docs/work-orders/proof.py shared P-31` | 0 missing |
+| `node .engine/bin/museum.ts check:built fonts`, after the build | passes |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-31-strings.md 55` | 0 open: each string has its source with a page and both comparisons |
 | “The proof of a content order” of this folder's README | all rows |
 

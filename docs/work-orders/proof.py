@@ -5,13 +5,15 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   words [600-900] <text> …      words of each text, without its head, headings, citations and directives; with limits: which text is outside
   cited [10/4] <text> …         citations, and the number of different sources; with limits: the least of each
   views [core=300-600] [account=100-200] [page=400-700] <text> …
-                                words of the agreed core and of each `:: view`; the longest account against the shortest, at most 1.5
+                                words of the agreed core and of each `:: view`; an account under the limit, or longer than 1.5 times another, is a warning
   parts <story> …               words and citations of each part, and the stops without a record
   road <text or list>           the distance in km between one stop and the next, from the positions of the records
   accounts <order>              the rows of docs/work-orders/accounts.md of that order: no text, outside the form (120 to 300 words, 3 citations,
                                 2 sources), or no page in dist/
   accounts all                  the whole table: rows by order, records that stand twice, unknown orders, first ranks without a row
   names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one
+  shared <order>                the shared subjects that this order makes, by the README's table: record, `own`, and no second record with its number;
+                                "all": the whole table, and the table against the engine's registry/subjects.json
   lies <order>                  the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
   table <file> [n]              the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
   base                          the lists of P-01: ages, holders, sources, states.json, caution.json, former.json, the 25 own files
@@ -195,18 +197,23 @@ def c_views(args):
         say = [(n, 'agreed core', out(n, 'core'))]
         for label, lines in views:
             body = '\n'.join(lines)
-            wrong = out(words(body), 'account') or ('' if CITE.search(body) else 'NO CITATION')
+            size_of = words(body)
+            wrong = '' if CITE.search(body) else 'NO CITATION'
+            if size['account'] and size_of > size['account'][1]:
+                wrong = wrong or out(size_of, 'account')
+            elif size['account'] and size_of < size['account'][0]:
+                wrong = wrong or f'warning: under {size["account"][0]}; the page says why'
             say.append((words(body), label, wrong))
         whole = words(text(f))
         say.append((whole, 'the whole page', out(whole, 'page')))
         sizes = [words('\n'.join(x)) for _, x in views]
         ratio = max(sizes) / max(min(sizes), 1) if sizes else 0
-        say.append((f'{ratio:.2f}', 'longest against shortest', 'MORE THAN 1.5' if ratio > 1.5 else ''))
+        say.append((f'{ratio:.2f}', 'longest against shortest', 'warning: more than 1.5; the page says why' if ratio > 1.5 else ''))
         say.append((len(views), 'accounts', 'FEWER THAN 2' if len(views) < 2 else ''))
         print(f)
         for row in say:
             print('', *row, sep='\t')
-            bad |= bool(row[2])
+            bad |= bool(row[2]) and not row[2].startswith('warning')
     return bad
 
 
@@ -392,6 +399,44 @@ def c_names(args):
             print(q, r['id'] if r else '-', say, sep='\t')
     print(f'{len(set(want))} names, {lost} without a page and without a row in QUESTIONS.md, {told} with a row')
     return lost or not want
+
+
+def c_shared(args):
+    with open('docs/work-orders/README.md', encoding='utf-8') as f:
+        part = f.read().split('### The shared subjects', 1)[1].split('\n### ', 1)[0]
+    table = {}
+    for line in part.split('\n'):
+        c = [x.strip().strip('`') for x in line.strip().strip('|').split('|')]
+        if len(c) >= 4 and re.fullmatch(r'[a-z]+/[a-z0-9-]+', c[0]):
+            table[c[0]] = {'home': c[1], 'own': c[2], 'order': re.findall(r'P-\d\d[a-z]?', c[3])}
+    recs, bad, seen = records(), [], 0
+    number = collections.defaultdict(list)
+    for r in recs.values():
+        if (r.get('ext') or {}).get('wikidata'):
+            number[r['ext']['wikidata']].append(r['id'])
+    for i, row in table.items():
+        if not row['order'] or (args[0] != 'all' and args[0] not in row['order']):
+            continue
+        seen += 1
+        r = recs.get(i)
+        if r is None:
+            bad.append(f'{i}: missing')
+            continue
+        if (r.get('own') or '') != row['own']:
+            bad.append(f'{i}: own is "{r.get("own", "")}", and the table has "{row["own"]}"')
+        twins = [x for x in number[(r.get('ext') or {}).get('wikidata')] if x != i]
+        bad += [f'{i}: {x} has the same number' for x in twins]
+    if args[0] == 'all' and os.path.exists('.engine/registry/subjects.json'):
+        for s in load('.engine/registry/subjects.json')['subjects']:
+            if s['home'] == 'pakistan' or 'pakistan' in s['also']:
+                own = '' if s['home'] in (None, 'pakistan') else s['home']
+                if s['id'] not in table:
+                    bad.append(f'{s["id"]}: in the registry and not in the table')
+                elif table[s['id']]['order'] and table[s['id']]['own'] != own:
+                    bad.append(f'{s["id"]}: the registry has the home "{s["home"]}"')
+    print(*bad, sep='\n') if bad else None
+    print(f'{seen} shared subjects, {sum(b.endswith(": missing") for b in bad)} missing, {len(bad)} faults')
+    return bad
 
 
 def c_lies(args):

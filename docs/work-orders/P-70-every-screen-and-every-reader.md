@@ -33,7 +33,7 @@ The museum can be read on a small phone in the sun, on a school computer, with a
 4. The outline that a screen reader gets: one first heading, headings in order, each foreign string with its language, each seal with the name of its age, each picture with its text.
 5. Without scripts: the eight journeys of `docs/engineering/02-journeys.md` can be walked. On a slow line (1.5 megabits, 300 milliseconds): the text stands before the pictures and nothing jumps.
 6. With reduced motion, with 200% text, and printed: the page keeps its text and its sources.
-7. Repair in the museum's theme. A fault of the engine gets an issue in `amado2k5/museum-engine` with the page, the screen and what is seen.
+7. Repair in the museum's theme. A fault of the engine is written into the pull request, with the page, the screen and what is seen, and as one row for `engine` into `docs/work-orders/QUESTIONS.md`: no order opens an issue in another repository.
 
 ## Rules of this order
 
@@ -58,4 +58,4 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the faults by kind; the issues that were opened in the engine.
+“Hand back, in every order” of this folder's README. Also: the faults by kind; the faults of the engine, with their rows in `docs/work-orders/QUESTIONS.md`.

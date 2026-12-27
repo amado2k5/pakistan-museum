@@ -5,7 +5,7 @@
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09; P-08; P-06; P-60 for the credits of the maps |
 | May run beside | every other order of group B; no other order writes `content/en/pages/` |
-| Model | Opus; the reader Opus |
+| Model | Opus; the reader Sonnet, another agent |
 | Size | 9 texts in `content/en/pages/`, counted with `ls content/en/pages` |
 | Second reader | yes: every claim against a count or a file, every credit against its licence |
 

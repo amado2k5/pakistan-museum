@@ -4,10 +4,10 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09; P-30d |
-| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/selected/fixed.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 4 pages; the core of each 300 to 500 words, each account 100 to 200 words. Counted from the two rows |
-| Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
+| Second reader | yes, readers A and B for every page and every card, with the sources open: neither the writer nor the corrector |
 
 ## Goal
 
@@ -38,36 +38,37 @@ A reader can learn what Muslims of this land differ on, from the books of each s
    - Left to those who use them: "Qadiani" and "Mirzai", which the law and some writers use and the community rejects; "sect"; "heretic".
 
 - **Sources, by whose account they carry:** The founding documents of the schools, each by its own printed book with year and page: the ground work has none of them; ask for the free editions, and take care that no title or publisher is one that the hard block covers. Arabic, Persian and Urdu books of 1931 or later: citation only. Nicholson 1911, `kashfalmahjub00usmauoft`, for a Sufi book of this land; the slice's page of the shrine at Lahore. For the Ahmadis: the second amendment and the ordinance of 1984 in the Pakistan Code; the court judgments; `in.ernet.dli.2015.219408` and `in.ernet.dli.2015.215977`; the academic view is missing: ask. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
-- **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` refuses them), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”, in `ingest/selected/schools-shrines-and-the-question-on-the-ahmadis.json` with the step `{ "name": "schools-shrines-and-the-question-on-the-ahmadis", "run": "selected", "stage": "library", "list": "schools-shrines-and-the-question-on-the-ahmadis" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `x.frame` in `ingest/selected/fixed.json`; `content/reviews/pages.json`; `site/addresses.lock`; for the records that this order makes, `ingest/selected/schools-shrines-and-the-question-on-the-ahmadis.json` with the step `{ "name": "schools-shrines-and-the-question-on-the-ahmadis", "run": "selected", "stage": "library", "list": "schools-shrines-and-the-question-on-the-ahmadis" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
 ## Steps
 
 1. Branch `wo/P-54c-schools-shrines-and-the-question-on-the-ahmadis` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
-2. **Write these pages,** each as “A framed page” says:
+2. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. A `tie` is a sentence that a source says; `x.s.tie` names it. Without `tie`, an age, an area or an edge to a place a record gets no page, and no check says so.
 
-   | Record | Kind, `order` | Labels, in this order | Way out |
-   |---|---|---|---|
-   | `topic/shii-and-sunni-in-pakistan`, “Shi'i and Sunni in this land” | F, `islamic` | `As Sunni tradition tells it`; `Academic consensus`; `As Shi'i tradition tells it` | `place/multan` |
-   | `topic/deobandi-barelvi-and-ahl-i-hadith`, “Deobandi, Barelvi and Ahl-i Hadith” | F, `islamic` | `As Sunni tradition tells it`, with each school under its own name inside the account; `Academic consensus` | `area/punjab` |
-   | `topic/the-sufi-shrines`, “The Sufi shrines, and what Muslims say about visiting them” | F, `islamic` | `As Sunni tradition tells it`; `Academic consensus`; `As Sufi tradition tells it`; `As Shi'i tradition tells it` | `area/sindh` |
-   | `topic/the-question-on-the-ahmadis`, “The question on which Muslims and the Ahmadiyya community differ” | F, `islamic` | `As Sunni tradition tells it`; `Academic consensus`; `Ahmadi's own account` | `group/the-ahmadiyya-community` only when that page has no frame; else `area/punjab` |
+   | `id` | `kind` | `label` | `desc` | What binds it to this land | The record |
+   |---|---|---|---|---|---|
+   | `topic/shii-and-sunni-in-pakistan` | `religion` | Shi'i and Sunni in this land | What Sunni and Shi'i Muslims of this land hold in common, and what they differ on. | `tie`: “Sunni and Shi'i Muslims live in Pakistan.” | by this order, in its own list |
+   | `topic/deobandi-barelvi-and-ahl-i-hadith` | `religion` | Deobandi, Barelvi and Ahl-i Hadith | Three schools of Sunni Muslims in South Asia, and what each teaches in its own books. | `tie`: “The three schools have mosques in Pakistan.” | by this order, in its own list |
+   | `topic/the-sufi-shrines` | `religion` | The Sufi shrines, and what Muslims say about visiting them | What Muslims of different schools say about visits to the tombs of Sufi saints. | `tie`: “The shrines that this page names stand in Pakistan.” | by this order, in its own list |
+   | `topic/the-question-on-the-ahmadis` | `religion` | The question on which Muslims and the Ahmadiyya community differ | What Sunni sources and the Ahmadiyya community each say on the question that divides them. | `tie`: “The constitution of Pakistan speaks of this question since 1974.” | by this order, in its own list |
 
-   The fourth page has the order Sunni sources, academic view, Ahmadi account, as the row of the frames and the engine's order `islamic` have it. The community's own page (P-30d, kind D) keeps the Ahmadi account first. A way out never leads to a framed page (the check stops it): use `area/punjab`.
+   **`x.frame`** of each record is the value of `frame` in step 3. Write it into the record's row in its list in the same commit as the frame, not earlier: `check frames` fails when one stands without the other.
+3. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter. The labels stand in the order of the check. A label whose account has no source of its holder is taken out of `labels` and named after `:: end` (“A framed page”, step 4); no other label is put in, and the order never changes. `Academic debate` becomes `Academic consensus` only when two sources say that scholars agree.
 
-3. No tension card belongs to this order by section 5 of the frames.
-4. **What binds each record to this land.** A record without `tie`, an age, an area or an edge to a place gets no page, and no check says so. Look at the record that P-04 or P-05 made; where it is missing, write it by hand; where it has none of these, write the row:
+   ```json
+   {
+   "topic/shii-and-sunni-in-pakistan": {"frame": "schools-and-shrines", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus", "As Shi'i tradition tells it"], "left_to_others": ["grave worship", "innovation", "Wahhabi", "sectarian"], "way_out": "place/multan"},
+   "topic/deobandi-barelvi-and-ahl-i-hadith": {"frame": "schools-and-shrines", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus"], "left_to_others": ["grave worship", "innovation", "Wahhabi", "sectarian"], "way_out": "area/punjab"},
+   "topic/the-sufi-shrines": {"frame": "schools-and-shrines", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus", "As Sufi tradition tells it", "As Shi'i tradition tells it"], "left_to_others": ["grave worship", "innovation", "Wahhabi", "sectarian"], "way_out": "area/sindh"},
+   "topic/the-question-on-the-ahmadis": {"frame": "ahmadis", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus", "Ahmadi's own account"], "left_to_others": ["Qadiani", "Mirzai", "sect", "heretic"], "way_out": "area/punjab"}
+   }
+   ```
 
-   | Record | Carries |
-   |---|---|
-   | `topic/shii-and-sunni-in-pakistan` | `tie`: “Sunni and Shi'i Muslims live in Pakistan.” |
-   | `topic/deobandi-barelvi-and-ahl-i-hadith` | `tie`: “The three schools have mosques in Pakistan.” |
-   | `topic/the-sufi-shrines` | `tie`: “The shrines that this page names stand in Pakistan.” |
-   | `topic/the-question-on-the-ahmadis` | `tie`: “The constitution of Pakistan speaks of this question since 1974.” |
-
-   A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+4. **Write the pages,** each as “A framed page” says. In the page on the three schools each stands under its own name inside the Sunni account. The page on the question has the order of the row: Sunni sources, academic view, Ahmadi account. The community's own page (P-30d, kind D) keeps the Ahmadi account first. A way out never leads to a framed page: the check stops it.
+5. No tension card belongs to this order by section 5 of the frames.
+6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+7. Reader A and reader B for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json` in the form of “A framed page”, step 10. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -90,10 +91,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
-| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check frames` and `node .engine/bin/museum.ts check own-voice` | both pass |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=300-500 account=100-200 content/en/topic/shii-and-sunni-in-pakistan.md content/en/topic/deobandi-barelvi-and-ahl-i-hadith.md content/en/topic/the-sufi-shrines.md content/en/topic/the-question-on-the-ahmadis.md` | core 300 to 500 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py views core=300-500 account=100-200 content/en/topic/shii-and-sunni-in-pakistan.md content/en/topic/deobandi-barelvi-and-ahl-i-hadith.md content/en/topic/the-sufi-shrines.md content/en/topic/the-question-on-the-ahmadis.md` | core 300 to 500 words; two accounts or more, each with a citation and at most 200 words. A warning is no fault: an account under 100 words, or more than 1.5 times as long as another, stands when its sources say no more and the page says so |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-54c-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every school that the cited books name stands on the page or in its list of gaps, not only the three of the title. |
 | `for p in topic/shii-and-sunni-in-pakistan topic/deobandi-barelvi-and-ahl-i-hadith topic/the-sufi-shrines topic/the-question-on-the-ahmadis; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | `npm run check:built` | passes |

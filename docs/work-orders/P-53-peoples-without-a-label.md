@@ -5,9 +5,9 @@
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-30a; P-30b; P-30c; P-30d |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | estimated: 10 to 20 peoples as records, and a page for each that has a published source of its own; the list of step 1 gives both numbers |
-| Second reader | yes: the list and its sources; and two fresh readers for every page, neither the writer nor the corrector |
+| Second reader | yes: the list and its sources; and readers A and B for every page, neither the writer nor the corrector |
 
 ## Goal
 
@@ -34,23 +34,23 @@ A Brahui, a Balti or a Gujjar who looks for their people under “People” find
 - The closed list of labels, section 1 of the frames, has 20 communities. The data show more peoples: Brahui Q1258854, Burusho Q367765, the speakers of Shina, Balti Q33086, Wakhi Q34208, Khowar Q938216, Torwali Q2665246, Palula Q2449549 and Indus Kohistani Q33399, Gujjar, Kohistani, Hindkowan, Pahari, and 35 tribes of the check list `states-and-dynasties.json` (kind `Q133311`). Faiths: Zikri, Noorbakhshi, Jain, Buddhist.
 - Sources: Bray 1913, `lifehistoryofbra00brayuoft`; Brahui, Balti and Palula texts of `research-A.md`, section 6a; Badshah and others 2025 on the Zikri, `https://zenodo.org/records/17564507` (CC BY 4.0), a view from outside; Gupta 2014 on Baltis, read and cited; Biddulph 1880; the Hindu Kush Areal Typology, `https://hindukush.clld.org/` (CC BY 4.0).
 - **The decision of 26 December 2026:** a people with a published source of its own gets a label. The schools (Deobandi, Barelvi, Ahl-i Hadith) and the faiths Zikri and Noorbakhshi get none: they stand by name inside the Sunni account or as names in the list, until a page of kind F names its sources.
-- Record class: `group`; example in the engine's `fixture/data/group/test-00.jsonl`. Files that this order writes: `ingest/selected/peoples.json` and its step; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `content/en/group/<slug>.md`; `labels` and `frames` of `schema/perspectives.json`; the line of labels in section 1 of `docs/engineering/05-editorial-frames.md`.
+- Record class: `group`; example in the engine's `fixture/data/group/test-00.jsonl`, and the rows of `ingest/selected/communities.json`. Files that this order writes: `ingest/selected/peoples.json` and its step; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `content/en/group/<slug>.md`; `labels` and `frames` of `schema/perspectives.json`; the line of labels in section 1 of `docs/engineering/05-editorial-frames.md`.
 
 ## Steps
 
 1. Branch `wo/P-53-peoples-without-a-label` from `main`. Write the list into `docs/work-orders/proof/P-53-peoples.md`, one row each: every people or faith that a source of the harvest names as living in this land today, with the name that it uses for itself, the source of that name, number and counter where one exists, the page of the source, and last the answer of step 3 with its proof.
-2. Make a `group` record for each by “Records by hand”: label, names, places, language, sources, and **`tie`**, the sentence of its source that says where in this land the people live (“Brahuis live in Balochistan.”), with that source in `x.s.tie`. Without `tie` or an edge to a place no page is made, and no check says so. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name (P-01 wrote the sentence into the list; look that it is there).
+2. Make a `group` record for each by “Records by hand”, with every field: `id` `group/<name of the people in small letters>`, `kind` `people`, `label`, `desc` in one sentence (where they live and which language they speak), names, places, language, `src`, and **`tie`**, the sentence of its source that says where in this land the people live (“Brahuis live in Balochistan.”), with that source in `x.s.tie`. Without `tie` or an edge to a place no page is made, and no check says so. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name (P-01 wrote the sentence into the list; look that it is there).
 3. For each people answer one question, with the page that proves it: **has it a published source of its own?** That is a book, an article, a site or a recording whose author, or whose named speaker, says that they belong to the people, and which speaks about it. A grammar, a word list, a Bible of a mission or a book by an outsider is none. Bray 1913 counts only if the book names the Brahui who told it.
 4. The second reader checks the list and each answer. Repair.
-5. **For each people with yes:** add `<People>'s own account` to `labels` of `schema/perspectives.json`, and the people's name to the line `<Community>'s own account` in section 1 of `docs/engineering/05-editorial-frames.md`, in the same pull request, so that both lists are one. Write the frame (kind D, own account first, then the academic view) and the page, as P-30a says: 400 to 700 words, five citations. Then `node .engine/bin/museum.ts check frames`: it must pass.
-6. Two fresh readers for each page, one after the other; the lines into `content/reviews/pages.json`; build, `addresses:lock`.
+5. **For each people with yes:** add `<People>'s own account` to `labels` of `schema/perspectives.json`, and the people's name to the line `<Community>'s own account` in section 1 of `docs/engineering/05-editorial-frames.md`, in the same pull request, so that both lists are one. Write the frame, `"group/<slug>": {"frame":"peoples-and-faiths","kind":"D","labels":["<People>'s own account","Academic consensus"],"left_to_others":["tribal"],"way_out":"<the land or the town>"}`, with `x.frame` in the record's row, and the page, as P-30a says: 400 to 700 words, five citations. Then `node .engine/bin/museum.ts check frames`: it must pass.
+6. Reader A and reader B for each page, one after the other; the lines into `content/reviews/pages.json`; build, `addresses:lock`.
 7. **For each people with no,** and for the faiths: the record and the sentence stay. Ask `ground-work` once for a source of their own, with the list.
 
 ## Rules of this order
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
-- A tribe is no state and no rank. The 35 tribes of the check list get a record only when a source beyond a list of names tells of them.
+- A tribe is no state and no rank. If the importer has made a `group` of an item already, take the item into `leave_out` of `ingest/wikidata.json` with the reason “has its record by hand” and keep the importer's id in the list. The 35 tribes of the check list get a record only when a source beyond a list of names tells of them.
 - One line of a record says where the people live and which language they speak. No origin, no rank, no word of a census writer.
 - Nobody is put into a people by their name or their place of birth.
 - No label is added for a school or for the faiths Zikri and Noorbakhshi.

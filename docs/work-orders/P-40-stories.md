@@ -24,7 +24,7 @@ The first story, “A walk through Mughal Lahore”, becomes a full walk. The ne
 - The slice's story: `content/en/story/a-walk-through-mughal-lahore.md`, five parts today, each with its `:: place`: the fort, the Wazir Khan mosque, the Shalamar Gardens, the tomb of Jahangir, and Lahore for the painting. A part has `:: place`, `:: period` and `:: see`.
 - `docs/work-orders/accounts.md`, and the table of records by age and land of P-09.
 - **The decision of 26 December 2026:** the 30 candidates are found by the rule of step 3 and the 19 chosen by that of step 5, not by hand.
-- Files that this order writes: the story with its `.cites.json`; **Pattern** of a story: the slice's walk. **Example** of the list `docs/work-orders/stories.json`, the 30 candidates: `{"stories":[{"title","line","kind","stops":[record ids],"sources":[source ids],"taken": 1 to 19 or left out}]}`; `docs/work-orders/stories-for-the-founder.md`.
+- **Files that this order writes:** the story with its `.cites.json`; **Pattern** of a story: the slice's walk. **Example** of the list `docs/work-orders/stories.json`, the 30 candidates: `{"stories":[{"title","line","kind","stops":[record ids],"sources":[source ids],"taken": 1 to 19 or left out}]}`; `docs/work-orders/stories-for-the-founder.md`.
 
 ## Steps
 

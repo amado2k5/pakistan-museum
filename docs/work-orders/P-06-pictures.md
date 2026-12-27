@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-05; E-14; the engine from `2bf1a25` on, with `museum flags:lock` and the rule of `tools/safety/pictures/rule.ts` |
+| Needs | P-05; E-14 |
 | May run beside | P-07 and P-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | Measured on 26 December 2026: 400 pictures of `met`. Planned by the ground work: 163 sets of Commons, 13,745 files at most (`sources-raw/commons-sets-B.json`), none of them here yet |
@@ -16,7 +16,7 @@ Pages have pictures with their maker, licence and a description for people who c
 ## Read
 
 - The engine's `contracts/commons.md`, whole; `contracts/objects.md`, section 7; `docs/runbook.md`, step 3.
-- The code of E-14 that reads the files of this order: `tools/media/look.ts` for the looking copies, `ingest/alt.json` for the words of a picture.
+- The code that reads the files of this order: `tools/media/look.ts` of E-14 for the looking copies; for the words of a picture `ingest/alt.json`, which the engine's gate reads (`docs/engineering/03-data-and-ingest.md` of the engine, section 7a).
 - `docs/engineering/03-information-architecture.md`, section 2.0, “Pictures” and “Preview cards”; `docs/engineering/01-concept.md`, section 10; `docs/engineering/decisions.md`, D10.
 - “The look at a picture” and “Run an import” of this folder's README.
 
@@ -26,6 +26,7 @@ Pages have pictures with their maker, licence and a description for people who c
 - Record class: `media`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/media/test-00.jsonl`. `content/reviews/media.json` exists and is empty.
 - **Examples:** the engine's `fixture/data/media/test-00.jsonl` for a record; `{"path":"<path of the manifest line>","label":"A map of the Punjab, 1849","credit":"<maker>, <year>, Wikimedia Commons"}` for a row of `labels` in `ingest/commons.json`; `["media/met-<number>","<title of the file>","A stone relief: a seated man in a pleated robe, two standing men beside him."]` for a row of `ingest/alt.json`.
 - Work folder: `$MUSEUM_WORK/media`. No picture goes into git.
+- **Files that this order writes:** `ingest/commons.json`; `ingest/alt.json`; `ingest/order.json`; `content/reviews/media.json`; `schema/picture-links.json`; `docs/work-orders/pictures-to-delete.md`; `ingest/reports/commons-queue.jsonl` by the import; `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json`, `site/addresses.lock` and the records and reports that the import changes.
 
 ## Steps
 
@@ -37,9 +38,9 @@ Pages have pictures with their maker, licence and a description for people who c
    - **Wikimedia Commons:** `ingest/reports/commons-queue.jsonl` lists the pictures that have no record yet, and `node .engine/tools/media/look.ts` (it comes with E-14) makes the copies; `node docs/work-orders/waiting.mjs commons` prints those that have a record and wait.
    Whatever the rule lets pass, a reader also looks at every picture of a religious subject with a human figure, Gandhara's reliefs of the life of the Buddha included, at every picture of human remains, and at every picture from 1900 or later with people in it: these are the first rows of the second reader's table (step 10). For Gandhara the answer says that the figure is the Buddha or a donor and no prophet of Islam.
 5. The sets `partition-maps`, `maps-of-kashmir`, `old-maps-of-kashmir` and `maps-of-pakistan`: each map that draws a border gets a row in `labels` of `ingest/commons.json`, `{ "path", "label", "credit" }`: the label has the year, the credit the maker and the year, and the words “Its borders are those of its maker and its year.” The Kashmir note is printed by the page: look that `site/templates/` prints it on a media page whose picture is a map, and add it there if it does not. A map without a maker or a year is refused at its look.
-6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (it comes with E-14; never into `data/`): what is seen, in one or two sentences, without a judgment. The others take the engine's line from their record.
+6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (never into `data/`; the title is the label of the media record, or the run stops): what is seen, in one or two sentences, without a judgment. The others take the engine's line from their record.
 7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
-8. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now; the check `media` finds one that is forgotten.
+8. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now; the check `licences` finds one that is forgotten.
 9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
 10. Second reader: every protective flag that was removed, and 300 pictures that passed (all of them when there are fewer). Repair, and run step 7 again.
 

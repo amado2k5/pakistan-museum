@@ -24,6 +24,7 @@ Whoever types a name finds it: “Lahore”, “لاہور”, “ਲਾਹੌ�
 - The records of P-02 to P-09 and their names; `floors.guides` 50, `floors.typed_queries` 12, `floors.start_people` 40.
 - **Example** of a row of the 200: `| لاہور | Arabic, Urdu | a town | place/lahore | place/lahore | came-first |`; of a guide: the engine's `fixture/schema/search-guides.json`.
 - Not to be touched: the engine's search index and `site/scripts/find.js`, except by a repair that a check asks for.
+- **Files that this order writes:** `docs/work-orders/search-200.md`; `docs/work-orders/proof/P-61-search.mjs`; `schema/search.json`; `schema/search-guides.json`.
 
 ## Steps
 

@@ -5,7 +5,7 @@
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-08; P-31 |
 | May run beside | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; the reader Opus |
+| Model | Opus; the reader Sonnet, another agent |
 | Size | the number of rows of `docs/work-orders/free-verse.md`, which P-08 makes. Four pairs of books are known today, in `research-A.md`, “Text and translation pairs”; estimated: 25 to 60 poems and songs |
 | Second reader | yes: every poem against both printed pages, letter by letter |
 

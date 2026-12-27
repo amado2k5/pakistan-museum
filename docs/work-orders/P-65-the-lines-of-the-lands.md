@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-05; P-09; the engine command `museum unit-lines` (the engine pull request “points of the slices”, not merged on 26 December 2026) |
+| Needs | P-05; P-09 |
 | May run beside | every other order of group B; no other order of this group writes `ingest/unit-lines.json` |
 | Model | Opus; the reader Sonnet |
 | Size | 7 lands by 15 ages: 105 entries, counted from `units` of `schema/admin.json` and `chapters` of `schema/periods.json`. How many are lines and how many say “none” is what the command of step 2 prints |
@@ -15,13 +15,13 @@ A visitor who opens the page of a land sees at each of the fifteen ages one sent
 
 ## Read
 
-- The engine's contract of `ingest/unit-lines.json`, as that pull request brings it, and the check `places-complete` in `tools/check/launch.ts`: it asks each land for a line for every age, and without these lines `check:launch` never passes.
+- The engine's contract of `ingest/unit-lines.json` (`contracts/places.md`, section 3.6), and the check `places-complete` in `tools/check/launch.ts`: it asks each land for a line for every age, and without these lines `check:launch` never passes.
 - `docs/engineering/05-editorial-frames.md`, section 2; “The Kashmir note”, “A text and its citations” and “Run an import” of this folder's README.
 
 ## Inputs
 
 - The records of `data/` after P-09; the accounts that are written already; `schema/admin.json` (the keys of the lands: `gb`, `ajk`, `kp`, `ict`, `pb`, `ba`, `sd`); `schema/periods.json`.
-- **The file that this order writes,** `ingest/unit-lines.json`: `{"v":1,"lines":{"<land>":{"<id of the age>":{"line":"…","src":"source/…","at":"<the place in the source>"}}}}`; an age of which the museum holds nothing has `{"none":true}`. Also `docs/work-orders/proof/P-65-reader.md`, and the records that the import changes.
+- **Files that this order writes:** `ingest/unit-lines.json`: `{"v":1,"lines":{"<land>":{"<id of the age>":{"line":"…","src":"source/…","at":"<the place in the source>"}}}}`; an age of which the museum holds nothing has `{"none":true}`. Also `docs/work-orders/proof/P-65-reader.md`, and the records that the import changes.
 - **Two finished lines,** from the texts and records of the slice; both belong to the land `pb`:
 
    ```json
@@ -35,11 +35,11 @@ A visitor who opens the page of a land sees at each of the fifteen ages one sent
 
 ## Steps
 
-1. Branch `wo/P-65-the-lines-of-the-lands` from `main`. Look that `node .engine/bin/museum.ts --help` names `unit-lines`. If it does not, this order waits. Look also that each of the seven records of the lands has `x.unit` with its key: without it `check:launch` says “has no record” of that land. If one lacks it, look for the answer to P-02's question in `docs/work-orders/QUESTIONS.md`.
+1. Branch `wo/P-65-the-lines-of-the-lands` from `main`. Look that each of the seven records of the lands has `x.unit` with its key: without it `check:launch` says “has no record” of that land. If one lacks it, look at `record` in its row of `units` in `schema/admin.json`, which P-02 wrote, and import again.
 2. `node .engine/bin/museum.ts unit-lines` prints, for each land and each age, the records that the museum holds. Keep the list in `$MUSEUM_WORK/unit-lines.txt`.
 3. **One line for each land and age that has a record.** One sentence, at most 200 signs, that says what stood, happened, was made or was found **in this land in this age**. Take the record with the lowest number of importance; of two, the one with more sources in `src`; of two again, the first by the alphabet. The sentence rests on one place in one source, which was opened: `src` is the id of the source, `at` the item, the page or the article with its revision.
 4. A record under a frame gives no line while another record is there. If it is the only one, the line is a dated sentence of the agreed core of its page, once both readers have passed that page; until then the entry is missing, and the pull request names it.
-5. `node .engine/bin/museum.ts unit-lines --fill` writes `{"none":true}` where the museum holds no record. The page then says “nothing recorded yet” (`seal.empty`). Write that entry nowhere by hand, and never where a record exists.
+5. `node .engine/bin/museum.ts unit-lines --fill` writes `{"none":true}` where the museum holds no record. The page then says “nothing recorded yet” (`seal.empty`) Write that entry nowhere by hand, and never where a record exists.
 6. The second reader opens the source of every line, one row each in `docs/work-orders/proof/P-65-reader.md`: land, age, line, source with its place, and last the answer. Repair.
 7. Run the import as the contract says, `flags:lock`, check, build. Open `/area/<land>/` of all seven lands: fifteen ages, each with its line or that sentence.
 

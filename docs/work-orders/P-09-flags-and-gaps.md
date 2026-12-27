@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-03; P-04; P-05; P-06; P-07; P-08; the engine from `2bf1a25` on, with `museum flags:lock` |
+| Needs | P-03; P-04; P-05; P-06; P-07; P-08 |
 | May run beside | nothing: it reads every record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 15,000 to 50,000 after P-04. The slice has 27 records in ten classes |
@@ -22,7 +22,7 @@ Every record carries the flags that protect it, before anybody writes about it. 
 ## Inputs
 
 - `data/`, `ingest/reports/`, `schema/flags.lock.json`, `contested` of `ingest/places.json` and `ingest/wikidata.json`, `schema/living.json`, and the six lists of `index/must-not-miss/`.
-- Files to write: `docs/work-orders/accounts.md`, `ingest/reports/missing.json`, `docs/work-orders/missing.md`.
+- **Files that this order writes:** `docs/work-orders/accounts.md`, `ingest/reports/missing.json`, `docs/work-orders/missing.md`.
 - Example of a record that carries a frame: `monument/shrine-of-data-ganj-bakhsh` in `data/monument/selected-first-00.jsonl`, with its frame in `schema/perspectives.json`.
 
 ## Steps
@@ -59,7 +59,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py accounts all` | no record twice, no order that this folder lacks, the number for each order; the records of importance 1 without a row are ages, lands, sources and records under a frame: name any other |
 | `node .engine/bin/museum.ts ingest --on <today>` a second time, then `git status --short` | no new change |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
-| `node .engine/bin/museum.ts private:check` | 0 |
+| `node .engine/bin/museum.ts private:check --on <today>` | 0 |
 
 ## Hand back
 

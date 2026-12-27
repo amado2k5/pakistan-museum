@@ -4,10 +4,10 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-09; the seven sentences of section 4 of the frames, which the founder kept on 26 December 2026 |
-| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/selected/fixed.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 4 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the three rows and section 7 of the frames |
-| Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
+| Second reader | yes, readers A and B for every page and every card, with the sources open: neither the writer nor the corrector |
 
 ## Goal
 
@@ -44,38 +44,43 @@ The violence of the last decades is told with dates, places and counts, and the 
    - The museum's own words: "five periods of armed conflict between Baloch groups and the state: <years>"; "people whom their families report as taken by state forces"; "armed Baloch groups", not named.
    - Left to those who use them: "insurgent"; "terrorist"; "freedom fighter"; "missing persons" and "enforced disappearance" each under the label of who uses it; "sardars' revolt".
 
-- **Sources, by whose account they carry:** **Peshawar 2014:** the report of the judicial commission that the Supreme Court released in 2020: ask the ground work for a page that is open. **Counts:** the yearly reports of the Human Rights Commission of Pakistan, `https://hrcp-web.org/hrcpweb/publications/`; official counts in the National Assembly's papers; the UN refugee agency's figures on Afghan refugees and on the displaced of 2009 and 2014 (not in the harvest: ask). **UN:** the reports on Afghanistan and those of the working group on enforced disappearances, by document number: the ground work has none. **United States:** Foreign Relations of the United States for 1979 and after, and dated statements. **Balochistan:** Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12`; the counts of the commission of inquiry on its own page. **Community voices:** thin or missing; the pages say so. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
-- **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` refuses them), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”, in `ingest/selected/wars-and-attacks-since-1979.json` with the step `{ "name": "wars-and-attacks-since-1979", "run": "selected", "stage": "library", "list": "wars-and-attacks-since-1979" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Sources, by whose account they carry:** **Peshawar 2014:** the report of the judicial commission that the Supreme Court released in 2020: ask the ground work for a page that is open. **Counts:** the yearly reports of the Human Rights Commission of Pakistan, `https://hrcp-web.org/hrcpweb/publications/`; official counts in the National Assembly's papers; the figures on Afghan refugees and on the displaced of 2009 and 2014, by the source that counted them, as an open source prints them. **UN:** no paper is in the harvest, and its sites are closed to our programs. Asked of the ground work by hand, and waited for by nobody: the reports of the UN mission in Afghanistan on the protection of civilians, and the report of the working group on enforced disappearances on its visit to Pakistan in 2012 (no document number is known to us). **United States:** Foreign Relations of the United States for 1979 and after, and dated statements. **Balochistan:** Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12`; the counts of the commission of inquiry on its own page. **Community voices:** thin or missing; the pages say so. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `x.frame` in `ingest/selected/fixed.json`; `content/reviews/pages.json`; `site/addresses.lock`; for the records that this order makes, `ingest/selected/wars-and-attacks-since-1979.json` with the step `{ "name": "wars-and-attacks-since-1979", "run": "selected", "stage": "library", "list": "wars-and-attacks-since-1979" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
 ## Steps
 
 1. Branch `wo/P-52-wars-and-attacks-since-1979` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
-2. **Write these pages,** each as “A framed page” says:
+2. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. A `tie` is a sentence that a source says; `x.s.tie` names it. Without `tie`, an age, an area or an edge to a place a record gets no page, and no check says so.
 
-   | Record | Kind, `order` | Labels, in this order | Way out |
-   |---|---|---|---|
-   | `event/the-army-public-school-peshawar`, “The Army Public School, Peshawar, 16 December 2014” (Q18670313): the example page of kind C | C, `modern` | `Finding of the judicial commission`; `Official position of Pakistan`; the account of the community attacked, with its label from section 1 | `place/peshawar` |
-   | `topic/attacks-on-schools-shrines-and-markets-since-2001`, “Attacks on schools, shrines, mosques, churches and markets since 2001” | C, `modern` | `Finding of <the court or commission>`; `Official position of Pakistan`; the own accounts Christian, Hazara, Ahmadi, Twelver Shi'i | `area/khyber-pakhtunkhwa` |
-   | `topic/the-wars-in-afghanistan-and-the-north-west-since-1979`, “The wars in Afghanistan and the north-west since 1979” | C, `modern` | `Finding of <UN body>`; `Academic consensus`; `Official position of Pakistan`, `Official position of the United States`; Pashtun | `area/khyber-pakhtunkhwa` |
-   | `topic/balochistan-since-1948`, “Balochistan since 1948” | C, `modern` | `Finding of the commission of inquiry on enforced disappearances`, `Finding of the Supreme Court of Pakistan`, `Finding of the UN working group on enforced disappearances`; `Academic consensus` or `Academic debate`; `Official position of Pakistan`; Baloch | `area/balochistan` |
+   | `id` | `kind` | `label` | `desc` | What binds it to this land | The record |
+   |---|---|---|---|---|---|
+   | `event/the-army-public-school-peshawar` | `event` | The Army Public School, Peshawar, 16 December 2014 | The attack of 16 December 2014 on a school in Peshawar, in which most of the people killed were pupils. | `start` 16 December 2014, and `["occurred_at","place/peshawar"]` | by this order, in its own list |
+   | `topic/attacks-on-schools-shrines-and-markets-since-2001` | `history` | Attacks on schools, shrines, mosques, churches and markets since 2001 | Attacks since 2001 that a court, a commission or an official count documents, with date, place and number of people killed. | `tie`: “The places that this page names lie in Pakistan.” | by this order, in its own list |
+   | `topic/the-wars-in-afghanistan-and-the-north-west-since-1979` | `history` | The wars in Afghanistan and the north-west since 1979 | The wars in Afghanistan since 1979, the people who fled to Pakistan, and the fighting in the north-west since 2001. | `tie`: “People who fled the wars in Afghanistan came to Pakistan.” | by this order, in its own list |
+   | `topic/balochistan-since-1948` | `history` | Balochistan since 1948 | The periods of armed conflict between Baloch groups and the state since 1948, and the people whom their families report as taken. | `tie`: “Balochistan is a province of Pakistan.” | by this order, in its own list |
 
-   The page on the attacks has one row for each attack that a court, a commission or an official count documents: date, place, number of people killed, source. It starts with places whose pages the museum has: the shrine of Data Ganj Bakhsh, the shrine of Lal Shahbaz Qalandar at Sehwan, All Saints Church at Peshawar, the Hazara quarters of Quetta. No list calls itself complete.
+   **`x.frame`** of each record is the value of `frame` in step 3. Write it into the record's row in its list in the same commit as the frame, not earlier: `check frames` fails when one stands without the other.
+3. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter. The labels stand in the order of the check. A label whose account has no source of its holder is taken out of `labels` and named after `:: end` (“A framed page”, step 4); no other label is put in, and the order never changes. `Academic debate` becomes `Academic consensus` only when two sources say that scholars agree.
 
-3. No tension card belongs to this order by section 5 of the frames.
-4. **What binds each record to this land.** A record without `tie`, an age, an area or an edge to a place gets no page, and no check says so. Look at the record that P-04 or P-05 made; where it is missing, write it by hand; where it has none of these, write the row:
+   ```json
+   {
+   "event/the-army-public-school-peshawar": {"frame": "attacks-since-2001", "kind": "C", "labels": ["Finding of the judicial commission on the Army Public School", "Official position of Pakistan"], "left_to_others": ["terrorist", "martyr"], "way_out": "place/peshawar"},
+   "topic/attacks-on-schools-shrines-and-markets-since-2001": {"frame": "attacks-since-2001", "kind": "C", "labels": ["Finding of the Supreme Court of Pakistan", "Official position of Pakistan", "Christian's own account", "Hazara's own account", "Ahmadi's own account", "Twelver Shi'i's own account"], "left_to_others": ["terrorist", "martyr"], "way_out": "area/khyber-pakhtunkhwa"},
+   "topic/the-wars-in-afghanistan-and-the-north-west-since-1979": {"frame": "wars-since-1979", "kind": "C", "labels": ["Finding of the UN Security Council", "Academic consensus", "Official position of Pakistan", "Official position of the United States", "Pashtun's own account"], "left_to_others": ["holy war", "holy warriors", "students"], "way_out": "area/khyber-pakhtunkhwa"},
+   "topic/balochistan-since-1948": {"frame": "balochistan-since-1948", "kind": "C", "labels": ["Finding of the commission of inquiry on enforced disappearances", "Finding of the Supreme Court of Pakistan", "Academic debate", "Official position of Pakistan", "Baloch's own account"], "left_to_others": ["insurgent", "terrorist", "freedom fighter", "missing persons", "enforced disappearance", "sardars' revolt"], "way_out": "area/balochistan"}
+   }
+   ```
 
-   | Record | Carries |
-   |---|---|
-   | `event/the-army-public-school-peshawar` | `start` 16 December 2014, and `["occurred_at","place/peshawar"]` |
-   | `topic/attacks-on-schools-shrines-and-markets-since-2001` | `tie`: “The places that this page names lie in Pakistan.” |
-   | `topic/the-wars-in-afghanistan-and-the-north-west-since-1979` | `tie`: “People who fled the wars in Afghanistan came to Pakistan.” |
-   | `topic/balochistan-since-1948` | `tie`: “Balochistan is a province of Pakistan.” |
-
-   A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. Read the pages that already touch these subjects: `/age/pakistan/`, `/place/peshawar/`, `/place/quetta/`, `/place/karachi/`, `/area/khyber-pakhtunkhwa/`, `/area/balochistan/`. Each has one dated line and the link, and nothing that this order does not have.
-6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-7. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+4. **Write the pages,** each as “A framed page” says. Write the page on the school at Peshawar first: it is the example page of kind C. It is an event, and Q18670313 is the item of the **school**: no number is written into this record.
+   - **The label of the commission** is `Finding of the judicial commission on the Army Public School`. Section 2 of the frames asks for it (“Finding of the court or commission”) and section 1 does not list it: add “the judicial commission on the Army Public School” to the line `Finding of <body>` of section 1 in the same pull request.
+   - **The families of the pupils** are the community attacked, and no label of section 1 is theirs. Their published words stand in the agreed core, attributed and dated. Nobody calls them by a people that they do not name themselves.
+   - The page on the attacks has one row for each attack that a court, a commission or an official count documents: date, place, number of people killed, source. It starts with places whose pages the museum has: the shrine of Data Ganj Bakhsh, the shrine of Lal Shahbaz Qalandar at Sehwan, All Saints Church at Peshawar, the Hazara quarters of Quetta. No list calls itself complete. A finding of a commission or of another court stands in its row, by name, and gets no label.
+   - **What the pages tell without a paper of the United Nations** (rule “Papers of the United Nations” of this folder's README): the page on the wars has the label `Finding of the UN Security Council` only when a resolution on Afghanistan was read, in the paper or in the print of English Wikisource; else the label goes, and the page stands on scholars, both states and a Pashtun account. The number of Afghan refugees is that of the UN refugee agency as another open source prints it, and the sentence names both; without one the form number 5 of section 4 is left out. The page on Balochistan has no label for the UN working group on enforced disappearances: section 1 lacks it, and its reports have not been read. The closing part of each page names what is missing.
+5. No tension card belongs to this order by section 5 of the frames.
+6. Read the pages that already touch these subjects: `/age/pakistan/`, `/place/peshawar/`, `/place/quetta/`, `/place/karachi/`, `/area/khyber-pakhtunkhwa/`, `/area/balochistan/`. Each has one dated line and the link, and nothing that this order does not have.
+7. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+8. Reader A and reader B for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json` in the form of “A framed page”, step 10. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -83,7 +88,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - The words of the row are the museum's words. No synonym is chosen for them.
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
-- **The seven sentences** of section 4 of the frames are written as they stand there. Only `<number>`, `<year>` and `<source>` are filled, each from a document that was read. The founder kept them on 26 December 2026: no question is open.
+- **The seven sentences** of section 4 of the frames are written as they stand there. Only `<number>`, `<year>` and `<source>` are filled, each from a document that was read; a sentence whose document nobody has read is left out, and the closing part of the page names it. The founder kept them on 26 December 2026: no question is open.
 - The form for an attack is that of the row: “On <date> militants attacked <place> and killed <number> people”. Never the group's name, its claim or its reasons, not even in a source's title. A sentence that needs them is not written.
 - “the authorities in Kabul” for 1996 to 2001 and since August 2021; “Afghan fighters against the Soviet army”; “strikes by unmanned United States aircraft”.
 - The dead are not listed by name. A person with a record of their own is named, and the page tells their work first. Children are never named.
@@ -103,10 +108,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
-| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check frames` and `node .engine/bin/museum.ts check own-voice` | both pass |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 4 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-army-public-school-peshawar.md content/en/topic/attacks-on-schools-shrines-and-markets-since-2001.md content/en/topic/the-wars-in-afghanistan-and-the-north-west-since-1979.md content/en/topic/balochistan-since-1948.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-army-public-school-peshawar.md content/en/topic/attacks-on-schools-shrines-and-markets-since-2001.md content/en/topic/the-wars-in-afghanistan-and-the-north-west-since-1979.md content/en/topic/balochistan-since-1948.md` | core 300 to 600 words; two accounts or more, each with a citation and at most 200 words. A warning is no fault: an account under 100 words, or more than 1.5 times as long as another, stands when its sources say no more and the page says so |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-52-five.md 20` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: a law or a military operation after 16 December 2014 is tied to the attack on the school only by a document that names the attack as its cause. |
 | `for p in event/the-army-public-school-peshawar topic/attacks-on-schools-shrines-and-markets-since-2001 topic/the-wars-in-afghanistan-and-the-north-west-since-1979 topic/balochistan-since-1948; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card, without a seal and without a picture as decoration |

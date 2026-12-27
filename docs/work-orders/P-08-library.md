@@ -24,6 +24,7 @@ Every book, article and inscription that a page cites has its own page: title, a
 - Manifest sources: `zenodo` (29 `cc0`, 19 `cc-by`), `huggingface` 3, `mendeley` 3 (`cc-by`), the 13 hosts of articles (26, `unknown`), `archive-org` 3 (`read-only`), `gov.uk`, `legislation.gov.uk` (`ogl`), `icj.org`, `ielrc.org`, `internationalwaterlaw.org` (`read-only`).
 - Record classes: `source`, `work`. Example of a source with a book, `data/source/schema-00.jsonl`: `source/nicholson-kashf-al-mahjub-1911`. The slice has no example of `work`: see the engine's `fixture/data/work/test-00.jsonl`.
 - Not to be touched: the six sources of the slice.
+- **Files that this order writes:** `ingest/library.json`; `ingest/article-titles.jsonl`; `ingest/inscriptions.json`; `ingest/order.json`; `docs/work-orders/books-by-order.md`; `docs/work-orders/free-verse.md`; `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json`, `site/addresses.lock` and the records and reports that the import changes.
 
 ## Steps
 

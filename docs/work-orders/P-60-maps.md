@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-02; E-09; an outline of the units under an open licence; the extract of OpenStreetMap and the terrain in the harvest |
+| Needs | P-02; E-09; the extract of OpenStreetMap and the terrain in the harvest |
 | May run beside | every order of groups A and B after P-02; it changes no record |
 | Model | Sonnet |
 | Size | frame `[60.5, 23.5, 78, 37.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from the plan of the builder. On 26 December 2026 the harvest had no line for OpenStreetMap, Copernicus, WorldCover or Natural Earth |
@@ -22,15 +22,15 @@ Every place page shows where it lies, and the atlas shows the land with its rive
 ## Inputs
 
 - `/Volumes/LaCie/pakistan-museum-raw/`: `osm/extracts/pakistan.osm.pbf`, the Copernicus tiles, ESA WorldCover, Natural Earth: read `Count the harvest` first; if one has no line, ask for it and build without that layer.
-- geoBoundaries: `geoBoundaries-PAK-ADM1.geojson` and two more, held by the ground work until their licence is clear (message of P-01).
+- The outline of the seven units, `schema/geo/units-1.json`, and `ingest/maps.json` with `frame` and `units`: P-02 wrote both. Levels 2 and 3 of geoBoundaries are not used: level 3 stands under the ODbL.
 - The slice has no map file: its places stand in the list of `/map/`. `map.known` in `museum.json` holds the two pairs that the check `positions` reads, both in Punjab. It takes two and no more, so it stays.
 - **Example:** the settings of the engine's `contracts/maps.md`, section 9; a row of `pairs`: `{"shape":"Punjab","place":"place/<the record of the province>"}`.
-- **Files that this order writes:** `ingest/maps.json`; `site/static/map-pakistan.svg`; `schema/geo/units-1.json`; `schema/geo/water.json`; `derived/` (not in git).
+- **Files that this order writes:** `ingest/maps.json`, the keys that P-02 left; `site/static/map-pakistan.svg`; `schema/geo/water.json`; `schema/geo/units-1.json` only if the tool writes it anew, and then with the same seven shapes; `derived/` (not in git).
 
 ## Steps
 
 1. Branch `wo/P-60-maps` from `main`. Count the harvest for the map's sources.
-2. Write `ingest/maps.json` as `contracts/maps.md` says: `frame` from `museum.json`; `zooms` [4, 12]; `detail_tiles` 6000; `osm` the extract; `units` the outline; `pairs`, one row for each of the seven shapes of the outline, `{ "shape", "place" }`: the names in the file are Gilgit-Baltistan, Azad Kashmir, Khyber Pakhtunkhwa, Islamabad Capital Territory, Punjab, Balochistan and Sindh, and `place` is the record that P-02 made of that unit (`pairs` ties a shape to a record; it is no test of positions); `overlays` empty; `notes`: the Kashmir note; `no_points` empty.
+2. Complete `ingest/maps.json` as `contracts/maps.md`, section 9, says: `frame` stays; `zooms` [4, 12]; `detail_tiles` 6000; `osm` the extract; `units` stays; `pairs`, one row for each of the seven shapes of the outline, `{ "shape", "place" }`: the names in the file are Gilgit-Baltistan, Azad Kashmir, Khyber Pakhtunkhwa, Islamabad Capital Territory, Punjab, Balochistan and Sindh, and `place` is the record that P-02 made of that unit (`pairs` ties a shape to a record; it is no test of positions); `overlays` empty; `notes`: the Kashmir note; `no_points` empty.
 3. **Borders.** Draw the coast, the rivers and the outlines of the seven lands as equals, in one weight. **The Line of Control is not drawn** until question 1 of the README is answered: the map shows the land of both parts without a line between them. The note “The final status of Jammu and Kashmir has not been agreed” stands beside every map as text, never in the picture (`contracts/maps.md`, rule 4 of the borders), and is seen without a click at every size. No other state's claim is drawn or coloured.
 4. The border with Afghanistan is drawn as the outline gives it; its name on the map is none. The note of P-51 explains the name “Durand Line”.
 5. Names on the map: from the records, in Latin letters and in Urdu. Neighbours have their plain names. Contested names follow `contested` of `ingest/places.json`.
