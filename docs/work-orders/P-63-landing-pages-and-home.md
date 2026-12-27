@@ -53,9 +53,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check:built` | passes; every `data-claim` equals its count |
+| `node .engine/tools/deploy/smoke.mjs --files-only`, after the build | passes: every address and file that `site/promises.json` names is there |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-63-blocks.md 10` | one row for each landing page: address, the blocks that its section names, the blocks in the built page in their order, and last “the same” or what was left out by which rule; 0 open |
 | `ls -d dist/area/*/*/` piped to `wc -l`, and `grep -o 'nothing recorded yet' dist/area/*/index.html` piped to `wc -l` | 105 together |
-| `grep -o 'href="/age/[a-z-]*/"' dist/age/index.html` piped to `sort -u` and `wc -l`; the same for `dist/index.html` | 15; and the number that section 2.1 names |
+| `grep -o 'href="/age/[a-z-]*/"' dist/age/index.html` piped to `sort -u` and `wc -l`; the same for `dist/index.html` | 15, and 15 |
 | `npm run check`, `npm run build`, `npm run check:browser` | all pass |
 
 ## Hand back

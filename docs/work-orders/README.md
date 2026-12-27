@@ -4,7 +4,7 @@ This folder holds 61 work orders that turn the thin slice into the whole museum:
 and 5 for the opening and after it (C). Whoever takes an order needs that order, this file, and the documents that the order names, and nothing else.
 
 The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
-its words are used to the letter. An order that begins writes its line in `STATE.md`; a question goes into `QUESTIONS.md`.
+its words are used to the letter. Where the frames or `docs/engineering/03-information-architecture.md` say that a map draws a line, decision E30 of the engine stands: no map draws one. An order that begins writes its line in `STATE.md`; a question goes into `QUESTIONS.md`.
 
 ## All orders, in the order of work
 
@@ -267,6 +267,16 @@ A record under `data/` is never changed by hand. A wrong land, age, name or date
 only lines of `data/` that an order of group B changes. More than ten repairs of one kind are one fault of a setting: write it as one row for `museum` into
 `docs/work-orders/QUESTIONS.md` instead.
 
+### Settled names that hold a refused word
+
+The check `own-voice` refuses sixteen words in the museum's own voice, also in a label; the engine's `docs/engineering/08-editorial-method.md`, section 5, has them. For every order:
+
+- **An official name** of a state, a party, an army, a treaty, a holiday or an institution that holds such a word gets a row in `schema/own-voice.json`: `{"names":[{"name":"<letter for letter>","why":"<whose official name>"}]}`. The title of a work counts too. P-04 writes the file, and later orders add rows.
+- **An event** gets plain words as its label, in `labels` of `schema/record-fixes.json`: who did what, where and when.
+- **A side's name for an event** is no settled name. It stands inside the account of that side.
+- When a settled name on a page holds a word, `left_to_others` of that page does not repeat the word.
+- An armed group gets no row, and nobody asks for one.
+
 ### Files that several orders write
 
 The engine's README gets a part with this name; it binds. In this museum these files are shared:
@@ -276,6 +286,9 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | P-02 to P-09, P-30a to P-30d, P-31, P-32, P-50a to P-55, P-53, P-65, P-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last two files are never merged by hand |
 | `schema/sources.json`, `data/source/`, `ingest/stamps.json`, `ingest/state.json` | P-01, P-08, and every order that cites a source without a record | add your row of `schema/sources.json`, change no other; after `main` is merged in, `museum ingest base` runs again and settles the rest |
 | `ingest/reports/private-lists.json` | every order that changes `content/`, `data/`, `schema/`, `ingest/` or `site/` | never merged by hand: merge `main`, then `private:check --on <today>` writes it anew |
+| `schema/own-voice.json` | P-04 writes it first; then any order that meets a settled name | sorted by name, merged row by row; “Settled names that hold a refused word” |
+| `schema/record-fixes.json` | P-02, P-04, then any repair | add rows under their key, change no other row |
+| `site/promises.json` | P-60, P-63, P-64, and every order that adds or takes away a family of pages or a file that a page reads | change only the line of that family or file, name it in the pull request, and run `node .engine/tools/deploy/smoke.mjs --files-only` after the build |
 | `ingest/frames.json` | P-54b, and an order that puts a frame on an imported record | add rows, change no other row |
 | `ingest/own-manifest.jsonl` | P-01, and every order that opens a page outside the harvest: P-07, P-10 to P-26, P-30a to P-30d, P-31, P-32, P-40a to P-40c, P-50a to P-55 | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `schema/former.json` | P-01, P-05, P-80 | add rows, **after** the import: it writes rows of its own into the file; no row is ever taken out |
@@ -556,10 +569,14 @@ The orders P-30a to P-30d and P-50a to P-55 make pages of type 20 (`docs/enginee
 3. **The accounts,** each from a source that “Whose own account it is” allows, each under `:: view <label>`, 100 to 200 words each. That no account is more than one and a half times as long as another is an aim and no gate: an account
    is shorter when its sources say no more, and the page then says so. Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
    date, or a publication of that community.
-4. **When an account has no source.** One account of a page may have none: its label stays in `labels`, and under it stands one sentence without a source, which begins exactly “The museum has found no published text of”, for example “The museum has found no published text of the Sindhi account.” The readers answer `gap-stated`. The page does not wait: the check `frames` lets this sentence pass once on a page, and two fail. A missing
-   account is never filled from another's words. **With two such gaps the page waits,** and also when fewer than two accounts have a source, or when the own account is missing on the page of a community (kind D). A page that waits: its record keeps
-   `below-floor`; no row of `frames`, no `x.frame` and no text of it are committed; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of the order are merged without it.
-   A finding of the United Nations whose paper was not read is no such gap: its label is not put into `labels`, and the closing part names the paper (“Papers of the United Nations”).
+4. **When an account has no source.** The order says for each label of each page if it is **needed** or **wished**, and names its document.
+   - **Needed** are three: the academic view; the official position of the state whose act or claim the page tells; the own account of each people that the page names as one that suffered. On a page of a tradition the tradition itself takes the place of that people. A finding is needed only when it is the only source of the core.
+   - **Wished** is every other label: a third state, a second community, a holder, a neighbour. Without a source its label is not in the frame of the page, and the closing part says in one sentence whose account the museum has not read. That is no gap, and it never makes a page wait.
+   - **One needed account may lack a source.** Its label stays in `labels`, and under it stands one sentence without a source, which begins exactly “The museum has found no published text of”, for example “The museum has found no published text of the Sindhi account.” The readers answer `gap-stated`. The page does not wait: the check `frames` lets this sentence pass once on a page, and two fail. A missing account is never filled from another's words.
+   - **The page waits** with two such gaps, with fewer than two accounts that have a source, or when the own account is missing on the page of a community (kind D). First the search of the order's first step is made, for real.
+   - **A page that waits leaves nothing half done.** Its record keeps `below-floor` and `contested`. No row of `frames`, no text, no `x.frame`, no `x.tensions`, no row in `ingest/frames.json` and no card of it are committed. One row in `docs/work-orders/QUESTIONS.md` holds its id with the class (`topic/<slug>`) and names the source that is wanted: `proof.py` reads that id and passes over the text. The other pages of the order are merged without it.
+   - **An official position has a dated paper** that speaks for the state: a ministry, a head of state or government, a law, a speech in parliament, with its day and address. “Official statements” is no source.
+   - A finding of the United Nations whose paper was not read is no such gap: its label is not put into `labels`, and the closing part names the paper (“Papers of the United Nations”).
 5. **The words that people use:** each word that the row leaves to others, with who uses it and a source.
 6. **A doubt that a cited source states** about the page's central fact is told in the core and attributed.
 7. **A source is read to its outcome.** A judgment is cited with its appeal, a claim with its answer, a count with its

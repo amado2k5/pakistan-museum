@@ -20,7 +20,7 @@ The open museum is looked at with the eyes of a visitor, and a small second depl
 ## Inputs
 
 - The run of the founder's deploy on GitHub, read only; `https://pakistan.islam.museum/`; `docs/work-orders/launch.md`.
-- Record classes: none is changed. Files that this order writes: one small, true repair in the museum, and `docs/work-orders/launch.md`.
+- Record classes: none is changed. Files that this order writes: one small, true repair in the museum, `ingest/reports/private-lists.json` and `docs/work-orders/launch.md`.
 
 ## Steps
 
@@ -48,6 +48,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `gh run view <the run> -R amado2k5/pakistan-museum --log` piped to `grep -i smoke` | passed; the lines stand in the pull request |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-72-looks.md 60` | the 30 looks of step 2 on two screens, and last what was seen; 0 open |
 | `grep -c 'second deploy' docs/work-orders/launch.md` | 1: the predicted writes, the real ones, and the difference: within 10%, or its cause |
+| `node .engine/bin/museum.ts private:check --on <today>`, when the second change touches `content/`, `data/`, `schema/`, `ingest/` or `site/` | 0; `ingest/reports/private-lists.json` is committed |
 
 ## Hand back
 

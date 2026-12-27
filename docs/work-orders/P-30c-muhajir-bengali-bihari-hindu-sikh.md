@@ -31,11 +31,15 @@ Each community of this order has its page under the name that it uses for itself
    - The museum's own words: the name the community uses for itself.
    - Left to those who use them: names given by others; "kafir" for the Kalash; "untouchable"; "tribal" as a rank.
 
-- **Sources of the communities themselves, and beside them:** Sikh: the Puratan Janam Sakhi 1926, `puratan-janam-sakhi`; Teja Singh 1922, `gurdwarareformmo00singrich`; Bainiwal 2020 on Kartarpur, `https://www.mdpi.com/2077-1444/11/11/560` (CC BY 4.0). Hindu: the Hinglaj Puran 1905, `hinglaj-puran_202604`; a source of today is missing. Bihari: Sultana 2025, `https://so07.tci-thaijo.org/index.php/DJIIH/article/view/7360`, which reports what people say of themselves, read and cited. Muhajir: the oral histories of the Citizens Archive of Pakistan, `https://www.citizensarchive.org/`, and of the 1947 Partition Archive, `https://www.1947partitionarchive.org/`, read and cited: all rights reserved. Bengali: thin; the ground work says so. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Sources of the communities themselves, and beside them:** Sikh: the Puratan Janam Sakhi 1926, `puratan-janam-sakhi`; Teja Singh 1922, `gurdwarareformmo00singrich`; Bainiwal 2020 on Kartarpur, `https://www.mdpi.com/2077-1444/11/11/560` (CC BY 4.0). Hindu: the Hinglaj Puran 1905, `hinglaj-puran_202604`. Bihari: Sultana 2025, `https://so07.tci-thaijo.org/index.php/DJIIH/article/view/7360`, which reports what people say of themselves, read and cited. Muhajir: the oral histories of the Citizens Archive of Pakistan, `https://www.citizensarchive.org/`, and of the 1947 Partition Archive, `https://www.1947partitionarchive.org/`, read and cited: all rights reserved. Bengali: see the table of labels. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Whose own account it is** (the rule of this name in this folder's README). A source of the list above that has no row here is a no.
 
   | Source | Own account | Why, and for what |
   |---|---|---|
+  | Fareha Iqtidar Khan 2026 | yes | on a family that came “as Muhajirs”, in the first person |
+  | Zareena, Hussain and Siraj in Dawn 2018 | yes | Bengalis of Karachi by the page |
+  | Vankwani 2022 | yes | patron-in-chief of the Pakistan Hindu Council; the words of that office, with a note that Dalit Hindus speak for themselves too |
+  | Gazdar and Mallah, “Prisoners of Pakistan”, Hussain 2019 | no | the academic view |
   | the Puratan Janam Sakhi | yes | a Sikh book |
   | Teja Singh 1922 | yes | a Sikh author on the reform of the gurdwaras |
   | Bainiwal 2020 | no | it speaks as a scholar: the academic view |
@@ -43,7 +47,24 @@ Each community of this order has its page under the name that it uses for itself
   | the people whom Sultana 2025 quotes | yes | their printed words, with Sultana named; Sultana's judgment is academic |
   | the speakers of the Citizens Archive of Pakistan and of the 1947 Partition Archive | yes | each speaker who says that they belong to the people, by the name and the year that the archive prints |
 
-  **What is missing today:** The Bengalis of Pakistan have no own account in this list, and the Hindus none of today: both pages wait until one is found.
+- **Needed and wished, and the document of each label** (“A framed page”, step 4).
+
+  | Page | Label | Needed or wished | Its document |
+  |---|---|---|---|
+  | `group/muhajirs` | `Muhajir's own account` | needed | Fareha Iqtidar Khan, “The surname does not fit”, Dawn, 11 October 2026, `https://www.dawn.com/news/2035567`: the author's family came “as Muhajirs” in 1951; speakers of the 1947 Partition Archive, `https://www.1947partitionarchive.org/`, and of the Citizens Archive of Pakistan, `https://www.citizensarchive.org/` |
+  | `group/muhajirs` | `Academic consensus` | needed | Gazdar and Mallah, “The Making of a ‘Colony’ in Karachi”, `https://journals.openedition.org/samaj/3248` (not opened by the writer of this order: open and read it first) |
+  | `group/bengalis-of-pakistan` | `Bengali's own account` | needed | Zareena, Baqir Hussain and Shaikh Mohammad Siraj of Karachi, in Mughal and Naqvi, “Bengalis of Karachi demand urgent resolution to identity problem”, Dawn, 16 June 2018, `https://www.dawn.com/news/1414503` |
+  | `group/bengalis-of-pakistan` | `Academic consensus` | needed | “Prisoners of Pakistan”, Modern Asian Studies, `https://www.cambridge.org/core/journals/modern-asian-studies/article/prisoners-of-pakistan-bengali-military-personnel-and-civil-servants-in-pakistan-19711974/A1DD8500DB876D2C3BEC764676E0CF61` (not opened by the writer of this order: open and read it first) |
+  | `group/biharis` | `Bihari's own account` | needed | the people whom Sultana 2025 quotes, `https://so07.tci-thaijo.org/index.php/DJIIH/article/view/7360` |
+  | `group/biharis` | `Academic consensus` | needed | Sultana's own judgment, in the same article |
+  | `group/hindus-of-pakistan` | `Hindu's own account` | needed | Ramesh Kumar Vankwani, patron-in-chief of the Pakistan Hindu Council, “Equal opportunities”, The News, 4 March 2022, `https://www.thenews.com.pk/print/938467-equal-opportunities` |
+  | `group/hindus-of-pakistan` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627`: on the Dalit Hindus of Sindh |
+  | `group/sikhs-of-pakistan` | `Sikh's own account` | needed | Teja Singh 1922, `gurdwarareformmo00singrich`; the Puratan Janam Sakhi, `puratan-janam-sakhi` |
+  | `group/sikhs-of-pakistan` | `Academic consensus` | needed | Bainiwal 2020, `https://www.mdpi.com/2077-1444/11/11/560` |
+
+  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `group/muhajirs`; `group/bengalis-of-pakistan`; `group/biharis`; `group/hindus-of-pakistan`; `group/sikhs-of-pakistan`.
+  - Waits: none.
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
@@ -51,7 +72,7 @@ Each community of this order has its page under the name that it uses for itself
 
 ## Steps
 
-1. Branch `wo/P-30c-muhajir-bengali-bihari-hindu-sikh` from `main`. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
+1. Branch `wo/P-30c-muhajir-bengali-bihari-hindu-sikh` from `main`. Open every document of the table of labels and note the last page that was read. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
 
    | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | The record |
    |---|---|---|---|---|---|
@@ -61,7 +82,7 @@ Each community of this order has its page under the name that it uses for itself
    | `group/hindus-of-pakistan` | `religious-community` | Hindus of Pakistan | The Hindu communities of Sindh and of the other lands of Pakistan. | “Hindus live in Sindh and in other lands of Pakistan.” | by this order, in `ingest/selected/communities.json`; no item found |
    | `group/sikhs-of-pakistan` | `religious-community` | Sikhs of Pakistan | The Sikh communities of Pakistan, at Nankana Sahib, Peshawar and other places. | “Sikhs live at Nankana Sahib and at Peshawar.” | by this order, in `ingest/selected/communities.json`; no number: Q7513720 is “Sikhism in Pakistan”, a faith in a land and not its people |
 
-2. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter. The kind D has one order, so there is no key `order`. `x.frame` of each record is the value of `frame`: write it into the record's row in its list in the same commit, not earlier, because `check frames` fails when one stands without the other. `Academic consensus` becomes `Academic debate` when the page has one scholar alone. Add each label to `labels` when its page is written. The row of a page that waits is **not** committed (step 4).
+2. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter. The kind D has one order, so there is no key `order`. `x.frame` of each record is the value of `frame`: write it into the record's row in its list in the same commit, not earlier, because `check frames` fails when one stands without the other. `Academic consensus` becomes `Academic debate` when the page has one scholar alone. Add each label to `labels` when its page is written. The row of a page that waits is **not** committed (step 4), and a page that waits leaves nothing half done (“A framed page”, step 4).
 
    ```json
    {
@@ -74,7 +95,7 @@ Each community of this order has its page under the name that it uses for itself
    ```
 
 3. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; “Academic consensus” beside it; the names that others gave, with who used them; the way out.
-4. **When no source of the community's own is in the harvest or on an open page,** the page waits: the own account is what a page of kind D is for. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book by a member with a free text. Then the record keeps `below-floor`; no row of `frames`, no `x.frame` and no text of it are committed; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted, and `ground-work` is asked for it. The other pages of this order are merged without it. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name: P-01 wrote that sentence into the list, and this order only looks that it is there.
+4. **When no source of the community's own is in the harvest or on an open page,** the page waits: the own account is what a page of kind D is for. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book by a member with a free text. Then the record keeps `below-floor`; no row of `frames`, no `x.frame` and no text of it are committed; one row in `docs/work-orders/QUESTIONS.md` holds the id with its class (`group/<slug>`) and names the source that is wanted, and `ground-work` is asked for it. The other pages of this order are merged without it. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name: P-01 wrote that sentence into the list, and this order only looks that it is there.
 5. Reader A and reader B for each page, one after the other. Repair, read again, and write the lines in the form of “A framed page”, step 10. In the same commit take `below-floor` out of the record's `flags`, and import. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -102,7 +123,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `python3 -I docs/work-orders/proof.py read group/muhajirs group/bengalis-of-pakistan group/biharis group/hindus-of-pakistan group/sikhs-of-pakistan` | 0 without a line of two readers, or only communities that wait, each with its row in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/muhajirs.md content/en/group/bengalis-of-pakistan.md content/en/group/biharis.md content/en/group/hindus-of-pakistan.md content/en/group/sikhs-of-pakistan.md` | 400 to 700 words on the whole page; two accounts or more with a source, one stated gap at the most, each account with a citation and at most 200 words; a page that waits has no text here. A warning is no fault: an account under 100 words, or more than 1.5 times as long as another, stands when its sources say no more and the page says so |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-30c-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: two interviews of an archive are two people. They do not become “Muhajirs say”. |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-30c-five.md 5 content/en/group/muhajirs.md content/en/group/bengalis-of-pakistan.md content/en/group/biharis.md content/en/group/hindus-of-pakistan.md content/en/group/sikhs-of-pakistan.md` | 0 open: five rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: two interviews of an archive are two people. They do not become “Muhajirs say”. |
 | `for p in group/muhajirs group/bengalis-of-pakistan group/biharis group/hindus-of-pakistan group/sikhs-of-pakistan; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |

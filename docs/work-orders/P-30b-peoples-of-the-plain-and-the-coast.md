@@ -31,11 +31,13 @@ Each community of this order has its page under the name that it uses for itself
    - The museum's own words: the name the community uses for itself.
    - Left to those who use them: names given by others; "kafir" for the Kalash; "untouchable"; "tribal" as a rank.
 
-- **Sources of the communities themselves, and beside them:** Punjabi: the legends that singers told to Temple, `in.ernet.dli.2015.54803`; the page of the Academy of the Punjab in North America, `https://apnaorg.com/`, read and cited. Saraiki: Skemp's Multani stories 1917, `multanistoriesco00skemuoft`, told by speakers. Sindhi: Shah Abdul Latif by Gidvani, `shahabdullatif00gidv`; the Sindhi Adabi Board, `https://www.sindhiadabiboard.org/`, read and cited. Baloch: the ballads in Dames 1907, `popularpoetryofb01dameuoft`, in which the tribes tell their own past; Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12`, for the academic view. Sheedi: no source of their own in the harvest. Beside them: Rose 1919, `b2901086x_0001`, and Ibbetson 1916, `panjabcastes00ibbe`, for numbers and dates. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Sources of the communities themselves, and beside them:** Punjabi: the legends that singers told to Temple, `in.ernet.dli.2015.54803`; the page of the Academy of the Punjab in North America, `https://apnaorg.com/`, read and cited. Saraiki: Skemp's Multani stories 1917, `multanistoriesco00skemuoft`, told by speakers. Sindhi: Shah Abdul Latif by Gidvani, `shahabdullatif00gidv`; the Sindhi Adabi Board, `https://www.sindhiadabiboard.org/`, read and cited. Baloch: the ballads in Dames 1907, `popularpoetryofb01dameuoft`, in which the tribes tell their own past; Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12`, for the academic view. Sheedi: see the table of labels. Beside them: Rose 1919, `b2901086x_0001`, and Ibbetson 1916, `panjabcastes00ibbe`, for numbers and dates. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Whose own account it is** (the rule of this name in this folder's README). A source of the list above that has no row here is a no.
 
   | Source | Own account | Why, and for what |
   |---|---|---|
+  | Qambrani in Dawn 2007 | yes | leads the festival of the Sheedis at Manghopir; Dawn is named as the one who prints it |
+  | Hussain 2019, the study of Hir of 2019, the study of 2020 on a Saraiki province | no | the academic view |
   | the songs in Temple | yes | the words of the Punjabi singers, with Temple named as the one who prints them; not for Temple's notes |
   | the Academy of the Punjab in North America | yes | its publisher is Punjabi; name the page and its year |
   | the stories in Skemp 1917 | yes, for some pages | only for a story whose Saraiki teller the book names; not for Skemp's words |
@@ -45,7 +47,24 @@ Each community of this order has its page under the name that it uses for itself
   | Raisani 2018 | no | it speaks as a scholar: the academic view |
   | Rose 1919, Ibbetson 1916 | no | officers of a colonial government; numbers and dates only |
 
-  **What is missing today:** The Sheedis have no own account in this list: their page waits until one is found.
+- **Needed and wished, and the document of each label** (“A framed page”, step 4).
+
+  | Page | Label | Needed or wished | Its document |
+  |---|---|---|---|
+  | `group/punjabis` | `Punjabi's own account` | needed | the singers in Temple, `in.ernet.dli.2015.54803`; the Academy of the Punjab in North America, `https://apnaorg.com/` |
+  | `group/punjabis` | `Academic consensus` | needed | the study of the retellings of Hir, South Asia Multidisciplinary Academic Journal 2019, `https://journals.openedition.org/samaj/pdf/5294` (not opened by the writer of this order: open and read it first) |
+  | `group/saraikis` | `Saraiki's own account` | needed | the tellers whom Skemp 1917 names, `multanistoriesco00skemuoft` |
+  | `group/saraikis` | `Academic consensus` | needed | the study of the call for a Saraiki province, 2020, `https://zenodo.org/records/4326576` (not opened by the writer of this order: open and read it first) |
+  | `group/sindhis` | `Sindhi's own account` | needed | the Sindhi Adabi Board, `https://www.sindhiadabiboard.org/`; Gidvani, `shahabdullatif00gidv` |
+  | `group/sindhis` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627` |
+  | `group/baloch` | `Baloch's own account` | needed | the ballads in Dames 1907, `popularpoetryofb01dameuoft` |
+  | `group/baloch` | `Academic consensus` | needed | Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12` |
+  | `group/sheedis` | `Sheedi's own account` | needed | Mohammad Yaqoob Qambrani, who leads the community's festival at Manghopir, in “Manghopir urs a living tribute to Sheedi culture”, Dawn, 16 July 2007, `https://www.dawn.com/news/256583/karachi-manghopir-urs-a-living-tribute-to-sheedi-culture` |
+  | `group/sheedis` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627`: what it says of the Sheedis |
+
+  **What is missing today,** as the writer of this order found it on 27 December 2026. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `group/punjabis`; `group/saraikis`; `group/sindhis`; `group/baloch`; `group/sheedis`.
+  - Waits: none.
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
@@ -53,7 +72,7 @@ Each community of this order has its page under the name that it uses for itself
 
 ## Steps
 
-1. Branch `wo/P-30b-peoples-of-the-plain-and-the-coast` from `main`. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
+1. Branch `wo/P-30b-peoples-of-the-plain-and-the-coast` from `main`. Open every document of the table of labels and note the last page that was read. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
 
    | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | The record |
    |---|---|---|---|---|---|
@@ -63,7 +82,7 @@ Each community of this order has its page under the name that it uses for itself
    | `group/baloch` | `people` | Baloch | A people of today's Pakistan, Iran and Afghanistan whose language is Balochi. | “Baloch live in Balochistan and in Sindh.” | by this order, in `ingest/selected/communities.json`; no item found |
    | `group/sheedis` | `people` | Sheedis | A people of Sindh and Balochistan whose forebears came from East Africa. | “Sheedis live in Sindh and in Balochistan.” | in `ingest/selected/fixed.json` since P-04 |
 
-2. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter. The kind D has one order, so there is no key `order`. `x.frame` of each record is the value of `frame`: write it into the record's row in its list in the same commit, not earlier, because `check frames` fails when one stands without the other. `Academic consensus` becomes `Academic debate` when the page has one scholar alone. Add each label to `labels` when its page is written. The row of a page that waits is **not** committed (step 4).
+2. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter. The kind D has one order, so there is no key `order`. `x.frame` of each record is the value of `frame`: write it into the record's row in its list in the same commit, not earlier, because `check frames` fails when one stands without the other. `Academic consensus` becomes `Academic debate` when the page has one scholar alone. Add each label to `labels` when its page is written. The row of a page that waits is **not** committed (step 4), and a page that waits leaves nothing half done (“A framed page”, step 4).
 
    ```json
    {
@@ -76,7 +95,7 @@ Each community of this order has its page under the name that it uses for itself
    ```
 
 3. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; “Academic consensus” beside it; the names that others gave, with who used them; the way out.
-4. **When no source of the community's own is in the harvest or on an open page,** the page waits: the own account is what a page of kind D is for. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book by a member with a free text. Then the record keeps `below-floor`; no row of `frames`, no `x.frame` and no text of it are committed; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted, and `ground-work` is asked for it. The other pages of this order are merged without it. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name: P-01 wrote that sentence into the list, and this order only looks that it is there.
+4. **When no source of the community's own is in the harvest or on an open page,** the page waits: the own account is what a page of kind D is for. Look first in this order: the harvest; a society, council or temple trust of the community that has a public page; a printed book by a member with a free text. Then the record keeps `below-floor`; no row of `frames`, no `x.frame` and no text of it are committed; one row in `docs/work-orders/QUESTIONS.md` holds the id with its class (`group/<slug>`) and names the source that is wanted, and `ground-work` is asked for it. The other pages of this order are merged without it. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name: P-01 wrote that sentence into the list, and this order only looks that it is there.
 5. Reader A and reader B for each page, one after the other. Repair, read again, and write the lines in the form of “A framed page”, step 10. In the same commit take `below-floor` out of the record's `flags`, and import. Then build and `addresses:lock`.
 
 ## Rules of this order
@@ -103,7 +122,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `python3 -I docs/work-orders/proof.py read group/punjabis group/saraikis group/sindhis group/baloch group/sheedis` | 0 without a line of two readers, or only communities that wait, each with its row in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views page=400-700 account=100-200 content/en/group/punjabis.md content/en/group/saraikis.md content/en/group/sindhis.md content/en/group/baloch.md content/en/group/sheedis.md` | 400 to 700 words on the whole page; two accounts or more with a source, one stated gap at the most, each account with a citation and at most 200 words; a page that waits has no text here. A warning is no fault: an account under 100 words, or more than 1.5 times as long as another, stands when its sources say no more and the page says so |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-30b-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: a ballad that is known only through Dames is given as “a ballad that Dames printed in 1907”, with his page. |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-30b-five.md 5 content/en/group/punjabis.md content/en/group/saraikis.md content/en/group/sindhis.md content/en/group/baloch.md content/en/group/sheedis.md` | 0 open: five rows for each page that goes in, one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 5: a ballad that is known only through Dames is given as “a ballad that Dames printed in 1907”, with his page. |
 | `for p in group/punjabis group/saraikis group/sindhis group/baloch group/sheedis; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
