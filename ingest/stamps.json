@@ -14,33 +14,33 @@
   },
   {
    "name": "collections-and-remains",
-   "inputs": "b2d2ce86dcde6376b7ec4edb3982e3898c22dcf393a05f8ac298c11328b2c051",
+   "inputs": "17682f429cb948332e0f2eafd5df083448ea2c25e2a0898e899d8c0bd3ff54ec",
    "after": "0314b88b8d5d510a477cc79368e2847d31c522e51d4a3f50c60de8a55531bf17"
   },
   {
    "name": "places-of-pilgrimage",
-   "inputs": "7764fb63738625f3aaec685f816df301f165a5715b6f2864441ec36fd095c6eb",
-   "after": "c17f1ed269abfcb52d5372bc4bd8b1029f84c1f2f5b01b0ae7c7dd943c7720ba"
+   "inputs": "b9c278b9ff30eb8b0daea5728f4786892846d8edcf4b2739af59b83f97585149",
+   "after": "4615ff9e5f519df2f5e32aa465de84069e48dca9a07e6c409b5e7dce1f9e0fb3"
   },
   {
    "name": "kashmir-the-states-and-the-frontier",
-   "inputs": "9904a4638597aa71c3c1b44ff9eb7a79d2712016edb6833305ae7bdf2d7989d3",
-   "after": "261f152c29e8747a80248085f6fbc823e35780b8e267ba51f2e47284721f3727"
+   "inputs": "25b90598b6f433350711277f33302a91185bf535d8df4615fe05f7c26089b3b0",
+   "after": "ff5c208f291291c6862165e6e71490ceedef09244a3c45d79229dca515554e7e"
   },
   {
    "name": "1947-and-1971",
-   "inputs": "fb4563e76aa179e0f84d5e6da054a55434382114b713ac1ac5c0e8b0ed9483e1",
-   "after": "18b363f5ae450442fd6c621f5c7c55f9f1d747e4c03691a4fae042c87a252247"
+   "inputs": "3300d66145843a3244aaeb4961c77fdb1a7f3928c869d4604f7ae16e98b6d585",
+   "after": "780305a3bb77195d8d329c7f9805a7302279e2cb0a94f0f0ca8e4be31f630b3a"
   },
   {
    "name": "communities",
-   "inputs": "9b07c31e0aff1da81019d9920d6d65d10bbc27eccb290691ad6e44925a9a4117",
-   "after": "3ddfc1a8f6ccbaf7e36b1b3c868acee652dce992ecbdb2a7045990b76de706be"
+   "inputs": "6315c01cbad167561dd2ffed66675d6fd2995b4bae6407c36e8642f5365f18bf",
+   "after": "48e4c115771ea66be1ee52ff0c71790b906429ae79ef504a7c6628581bbefc84"
   },
   {
    "name": "wars-and-attacks-since-1979",
-   "inputs": "7a4fb688465be36766dbcbab3205011ac9bbbbac2399d35d0fcfb85ee6244efd",
-   "after": "d81f06217665de86c14b3c0fbecffad698fd116144005901abc9b4b524e28af2"
+   "inputs": "92d5104df6db7c95e7d496066c761074455ccdc0825aee45d4420cb4cc1beab4",
+   "after": "d23fe8d4762ea0727b19f9941db5287009724745d725b18d1a53cad6ce344308"
   }
  ]
 }

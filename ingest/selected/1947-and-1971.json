@@ -24,8 +24,7 @@
    ],
    "imp": 2,
    "flags": [
-    "contested",
-    "below-floor"
+    "contested"
    ],
    "x": {
     "frame": "partition-of-1947",
