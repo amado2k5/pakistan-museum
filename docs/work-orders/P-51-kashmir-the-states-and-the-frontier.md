@@ -23,11 +23,11 @@ The status of Jammu and Kashmir, the accession of the princely states and the bo
 
 - **The frames of this order:**
 
-1. **The row “Jammu and Kashmir”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+1. **The row “Jammu and Kashmir”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2, but for the Line of Control, where decision E30 stands.
    - Kind: B.
    - The agreed core is taken from: UN Security Council resolution 47 and those that followed; the ceasefire line of 1949 and the Line of Control of 1972; the Simla Agreement; the boundary agreement of 1963 between China and Pakistan; the reports of the UN human rights office; counts with who counted.
    - Perspectives, in this order: Findings of UN bodies; Academic consensus or debate; Official positions of China, India and Pakistan, in alphabetical order; Kashmiri accounts (there are several).
-   - The museum's own words: "the part of Jammu and Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan"; "the part that India administers"; "the part that China administers"; "the Line of Control"; every map draws that line as the UN draws it and carries the note "The final status of Jammu and Kashmir has not been agreed".
+   - The museum's own words: "the part of Jammu and Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan"; "the part that India administers"; "the part that China administers"; "the Line of Control"; no map draws that line (decision E30 of the engine), and every map carries the note "The final status of Jammu and Kashmir has not been agreed".
    - Left to those who use them: "occupied"; "integral part"; "jugular vein"; "liberated"; "terrorist"; "freedom fighter"; "martyr"; the names of armed groups.
 
 2. **The row “The princely states, 1947 to 1949: Kalat, Junagadh, Bahawalpur, Khairpur, Swat, Chitral, Hunza”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.

@@ -60,7 +60,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
-- a road crosses the Line of Control: give its stops on both sides with the Kashmir note, and ask before a line is drawn.
+- a road crosses the Line of Control: give its stops on both sides with the Kashmir note, and draw no line of a border (decision E30 of the engine).
 
 ## Done when
 

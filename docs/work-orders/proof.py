@@ -202,7 +202,7 @@ def c_views(args):
         for label, lines in views:
             body = '\n'.join(lines)
             size_of = words(body)
-            gap = 'found no published text' in body
+            gap = 'The museum has found no published text of' in body
             gaps += gap
             wrong = 'warning: a stated gap' if gap else '' if CITE.search(body) else 'NO CITATION'
             if gap:
@@ -214,7 +214,7 @@ def c_views(args):
             say.append((words(body), label, wrong))
         whole = words(text(f))
         say.append((whole, 'the whole page', out(whole, 'page')))
-        sizes = [words('\n'.join(x)) for _, x in views if 'found no published text' not in '\n'.join(x)]
+        sizes = [words('\n'.join(x)) for _, x in views if 'The museum has found no published text of' not in '\n'.join(x)]
         ratio = max(sizes) / max(min(sizes), 1) if sizes else 0
         say.append((f'{ratio:.2f}', 'longest against shortest', 'warning: more than 1.5; the page says why' if ratio > 1.5 else ''))
         say.append((len(sizes), 'accounts with a source', 'FEWER THAN 2' if len(sizes) < 2 else ''))
