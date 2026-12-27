@@ -1,6 +1,7 @@
 ---
 by: Claude Opus 5.6
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
 The Line of Control runs between the part of Jammu and Kashmir that India administers and the part of Jammu and Kashmir that Pakistan administers: Azad Jammu and Kashmir, and Gilgit-Baltistan {cite:wikipedia-en the article Line of Control, revision 1388021990}. The final status of Jammu and Kashmir has not been agreed.
 
@@ -10,11 +11,11 @@ India's foreign ministry writes that officers of both armies drew the line on ma
 
 People live close to the line on both sides. In 2014 Akhtar's study asked 400 people in the districts of Poonch and Kotli, in the part that Pakistan administers. It says that official figures count 266 people killed and 827 injured by fire in the district of Poonch from 1990 to 2002 {cite:akhtar-living-on-the-frontlines-2017 pages 518 and 522}. A cease-fire was agreed in November 2003 {cite:wikipedia-en the article Line of Control, revision 1388021990}. Of those asked, 79 in 100 said that their life had changed greatly after it {cite:akhtar-living-on-the-frontlines-2017 page 530}. Buses have crossed since 2005 and goods since October 2008 {cite:akhtar-living-on-the-frontlines-2017 pages 532 and 533}.
 
-The fire came back. In March 2017 Pakistan's defence minister counted 1,427 breaches since 2013 and 111 civilians killed {cite:akhtar-living-on-the-frontlines-2017 page 535}. On 25 February 2021 the two armies said together that they would keep all agreements and cease fire along the line from that midnight {cite:pakistan-ispr-25-february-2021}.
+The fire came back. In March 2017 Pakistan's defence minister said that India had broken the cease-fire 1,427 times since 2013 and that 111 civilians had been killed {cite:akhtar-living-on-the-frontlines-2017 page 535}. On 25 February 2021 the two armies said together that they would keep all agreements and cease fire along the line from that midnight {cite:pakistan-ispr-25-february-2021}.
 
 The names differ. The Security Council wrote “cease-fire line” {cite:un-security-council-resolutions-wikisource resolution 209 of 4 September 1965, revision 13896005}. The agreement of 1972 writes “line of control” {cite:simla-agreement-1972 paragraph 4}. By the article of Wikipedia, Pakistan calls the border south of it a “working border”, and India an “international boundary” {cite:wikipedia-en the article Line of Control, revision 1388021990}.
 
-People near the line remember the years of fire. A trader in the study called the cease-fire “a blessing for the people living on the LoC” {cite:akhtar-living-on-the-frontlines-2017 page 531}. Another voice says: “Our children are not safe in these conditions. We want peace.” {cite:akhtar-living-on-the-frontlines-2017 page 534}.
+People near the line remember the years of fire. A trader in the study called the cease-fire “a blessing for the people living on the LoC” {cite:akhtar-living-on-the-frontlines-2017 page 531}. A mother said, when the fire came back in January 2013: “Our children are not safe in these conditions. We want peace.” {cite:akhtar-living-on-the-frontlines-2017 page 534}.
 
 :: view Finding of the UN Security Council
 
@@ -36,7 +37,7 @@ Happymon Jacob wrote a book on the line in 2018. The museum knows this work only
 
 India's Ministry of External Affairs explains its position in a paper called “Clarifications on LoC”. The page carries the date of the Simla Agreement, but it speaks of the 27 years after 1972, so it was written about 1999 {cite:india-mea-line-of-control}.
 
-It says that the line was fixed in nine meetings between 10 August and 11 December 1972, at Suchetgarh and at Wagah. The result was written down and drawn on two sets of maps, each of 27 sheets. A general of each army signed them: Bhagat for India and Abdul Hameed Khan for Pakistan {cite:india-mea-line-of-control}.
+It says that the line was fixed in nine meetings between 10 August and 11 December 1972, at Suchetgarh and at Wagah. The result was written down and drawn on two sets of maps, one from each side, each of 27 sheets. A general of each army signed them: Bhagat for India and Abdul Hameed Khan for Pakistan {cite:india-mea-line-of-control}.
 
 India therefore rejects the claim that the line is not clearly drawn. It says that Pakistan had raised no doubt about it in 27 years. In the paper's words, the doubt is a cover for “armed intrusion across the Line of Control by Pakistan Army” {cite:india-mea-line-of-control}.
 

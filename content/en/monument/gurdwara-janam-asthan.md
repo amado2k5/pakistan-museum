@@ -1,14 +1,15 @@
 ---
 by: Claude Opus 5.6
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
 The Gurdwara Janam Asthan stands at Nankana Sahib, a city of the Punjab west of Lahore {cite:wikipedia-en the article Nankana Sahib, revision 1386014251}. A gurdwara is a house of worship of the Sikhs. This one stands where Guru Nanak, the first Guru of the Sikhs, is told to have been born {cite:wikipedia-en the article Gurdwara Janam Asthan, revision 1377735977}.
 
-The town was once called Talwandi. Max Arthur Macauliffe wrote in 1909 that the house of Guru Nanak's father stood a little way from the fort of Talwandi, and that a temple was put up on the spot {cite:macauliffe-sikh-religion-1909 pages lxix to lxxii}. Who built the present house is told in two ways. Macauliffe says that Raja Tej Singh had the temple rebuilt and made larger {cite:macauliffe-sikh-religion-1909 page lxxi}. The article of Wikipedia says that Ranjit Singh had the present building made in the nineteenth century. It also says that a grandson of Guru Nanak, Baba Dharam Chand, is believed to have built the first gurdwara in the sixteenth century {cite:wikipedia-en the article Gurdwara Janam Asthan, revision 1377735977}.
+The town was once called Talwandi. Max Arthur Macauliffe wrote in 1909 that the house of Guru Nanak's father stood a little way from the fort of Talwandi, and that a temple was put up on the spot {cite:macauliffe-sikh-religion-1909 pages lxix to lxxii}. Who built the present house is told in two ways. Macauliffe says that Raja Tej Singh had the temple rebuilt and made larger {cite:macauliffe-sikh-religion-1909 page lxxii}. The article of Wikipedia says that Ranjit Singh had the present building made in the nineteenth century. It also says that a grandson of Guru Nanak, Baba Dharam Chand, is believed to have built the first gurdwara in the sixteenth century {cite:wikipedia-en the article Gurdwara Janam Asthan, revision 1377735977}.
 
-The gurdwara is one of nine in the city {cite:wikipedia-en the article Gurdwara Janam Asthan, revision 1377735977}. Macauliffe tells of other sacred places there: a place where the Guru played as a child, and a tank that Rai Bular, the lord of the town, had made and that was later made larger {cite:macauliffe-sikh-religion-1909 page 2}.
+The gurdwara is one of nine in the city {cite:wikipedia-en the article Gurdwara Janam Asthan, revision 1377735977}. Macauliffe tells of another sacred place there: where the Guru played as a child, Rai Bular, the lord of the town, had a small tank made, and it was later made larger {cite:macauliffe-sikh-religion-1909 page 2}.
 
-On 20 February 1921 people were killed here. The article of Wikipedia counts 86 Sikhs, who died after a confrontation between the men of the manager, Narayan Das, and members of the Akali movement {cite:wikipedia-en the article Gurdwara Janam Asthan, revision 1377735977}.
+On 20 February 1921 people were killed here. The article of Wikipedia counts 86 Sikhs, who died after a confrontation between the men of the manager, Narayan Das, and members of the Akali movement {cite:wikipedia-en the article Gurdwara Janam Asthan, revision 1377735977}. The article on the city says that the manager ordered his men to fire on them {cite:wikipedia-en the article Nankana Sahib, revision 1386014251}.
 
 In 1947 the new border left the gurdwara in Pakistan. Tejpaul Singh Bainiwal, a scholar of religion, writes that the Sikhs then lost open access to more than three quarters of their most important historic gurdwaras, this one among them {cite:bainiwal-kartarpur-2020 page 3}. On 25 January 1952 the Akal Takht at Amritsar added words to the daily prayer that ask for the free sight and care of Nankana Sahib {cite:bainiwal-kartarpur-2020 page 3}. In September 1974 India and Pakistan signed a protocol on visits to shrines, and this gurdwara is on its list {cite:bainiwal-kartarpur-2020 page 4}. Bainiwal tells of a group of 25 Sikhs who came in 1975 {cite:bainiwal-kartarpur-2020 page 5}. In January 2020 there was vandalism at Nankana Sahib, and Pakistan's Prime Minister condemned it {cite:bainiwal-kartarpur-2020 page 15}.
 
@@ -20,7 +21,7 @@ The birth of Guru Nanak is remembered every year. In 1909 Macauliffe wrote that 
 
 :: view Academic debate
 
-The accounts agree on the place and the year, and differ on the month. Max Arthur Macauliffe set them side by side in 1909. He gives the third day of the light half of the month of Baisakh, in the year 1526 of the Vikram calendar, which is the spring of 1469 {cite:macauliffe-sikh-religion-1909 page lxxii}.
+The accounts agree on the place and the year, and differ on the month. Max Arthur Macauliffe set them side by side in 1909. He gives the third day of the light half of the month of Baisakh, in the year 1526 of the Vikram calendar, which is the spring of 1469 {cite:macauliffe-sikh-religion-1909 page lxx}.
 
 His main reason is the age of the books. All the old accounts of the Guru's life give Baisakh. The month of Kartik stands in the book of a group called the Handalis and in modern books {cite:macauliffe-sikh-religion-1909 pages lxxxiii to lxxxvi}. He adds that the fair at Nankana was still held in Baisakh in the year 1872 of the same calendar, which is about 1815 {cite:macauliffe-sikh-religion-1909 pages lxxxiv to lxxxvi}.
 

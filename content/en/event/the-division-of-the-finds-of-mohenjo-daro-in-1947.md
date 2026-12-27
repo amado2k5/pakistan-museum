@@ -1,6 +1,7 @@
 ---
 by: Claude Opus 5.6
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
 Mohenjo-daro lies in Sindh, in today's Pakistan {cite:wikipedia-en the article Mohenjo-daro, revision 1393114429}. Many of the finds from the site were in Delhi when India and Pakistan became two states in 1947 {cite:india-pakistan-agreements-1948 page 75}. In December 1948 the two states still did not agree on whose they were {cite:india-pakistan-agreements-1948 page 74}.
 
@@ -36,7 +37,7 @@ This is the case of India's delegation, as the same minutes print it. Museums we
 
 The rule on things to be sent back did not cover them. It spoke of things that had left their first museum after 1 January 1947. The first museum of these finds was the one at Mohenjo-daro, and they had left it earlier. The museum at Lahore was only a substitute until a national museum was founded {cite:india-pakistan-agreements-1948 page 75}. The conference of 1947 was only an occasion to bring them: the plan to move them to Delhi was older {cite:india-pakistan-agreements-1948 pages 75 and 76}.
 
-India said that it came in a spirit of compromise. It would leave the 2,049 pieces at Lahore and give Pakistan a similar set, and it asked for doubles of finds from Taxila in return {cite:india-pakistan-agreements-1948 page 76}.
+India said that it came in a spirit of compromise. It would leave the 2,049 pieces at Lahore and give Pakistan a similar set, and it asked for doubles of finds from Taxila in return. By India's paper, Pakistan's own High Commissioner had proposed to divide the finds two to one, with first choice for India. India accepted, but the proposal was withdrawn, because Pakistan's delegation did not approve it {cite:india-pakistan-agreements-1948 page 76}.
 
 :: end
 

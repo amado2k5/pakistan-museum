@@ -1,8 +1,9 @@
 ---
 by: Claude Opus 5.6
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
-The Kalash, or Kalasha, live in three valleys of Chitral, in the north-west of Pakistan: Bumburet, Rumbur and Birir {cite:wikipedia-en the article Kalash people, revision 1392987199}. They keep a faith with many gods, and a language and rites of their own {cite:choudhry-kalasha-2017 pages 1 and 3}. Their language, Kalasha, is close to Khowar, the language of their neighbours. The census of 2023 counted 7,466 people who speak it as their mother tongue {cite:wikipedia-en the article Kalash people, revision 1392987199}. In the same article the number of those who keep the old faith is smaller, because many Kalash are now Muslims {cite:wikipedia-en the article Kalash people, revision 1392987199}.
+The Kalash, or Kalasha, live in three valleys of Chitral, in the north-west of Pakistan: Bumburet, Rumbur and Birir {cite:wikipedia-en the article Kalash people, revision 1392987199}. They are known for a faith with many gods, and for a language and rites of their own {cite:choudhry-kalasha-2017 pages 1 and 3}. Their language, Kalasha, is close to Khowar, the language of their neighbours. The census of 2023 counted 7,466 people who speak it as their mother tongue {cite:wikipedia-en the article Kalash people, revision 1392987199}. In the same article the number of those who keep the old faith is smaller, because many Kalash are now Muslims {cite:wikipedia-en the article Kalash people, revision 1392987199}.
 
 Where they came from is told in more than one way. One tradition speaks of a land called Tsiyam. Another says that they descend from the army of Alexander. The article of Wikipedia adds that there is no evidence that Alexander passed through this area {cite:wikipedia-en the article Kalash people, revision 1392987199}.
 
@@ -14,13 +15,13 @@ These are words of Kalash people that four scholars printed in 2017: Choudhry, P
 
 One of them said: “We are Pakistani, live peacefully with Muslims; our forefathers lived in these Hindukush mountain ranges and were descendants of Alexander.” {cite:choudhry-kalasha-2017 page 7} Another explained the dance at a funeral. It does not mean that they are not sad. They are glad that the soul of the one they loved is free {cite:choudhry-kalasha-2017 page 8}. A third said that they thank the gods for giving them so much {cite:choudhry-kalasha-2017 page 8}.
 
-They also told of troubles. The office for identity cards had no entry for their religion. It was added once, and taken out after a few months {cite:choudhry-kalasha-2017 page 8}. Preachers, Muslim and Christian, come to change their faith, and robbers take their animals {cite:choudhry-kalasha-2017 page 9}. One said: “We are not going to leave this place” {cite:choudhry-kalasha-2017 page 9}.
+They also told of troubles. The office for identity cards had no entry for their religion. It was added once, and taken out after a few months {cite:choudhry-kalasha-2017 page 8}. Preachers, Muslim and Christian, come to change their faith, and robberies have become common {cite:choudhry-kalasha-2017 page 9}. One said: “We are not going to leave this place” {cite:choudhry-kalasha-2017 page 9}.
 
 :: view Academic debate
 
-The four authors of 2017 asked what helps the Kalash to live well in hard conditions. Their answer has five parts, and faith, festivals and pride in who they are run through them. They conclude that the people they met were strong and hopeful, though poor health care, few schools and pressure to change their faith weigh on them. They name the limits of their work too: it is small, and it comes from one valley {cite:choudhry-kalasha-2017 pages 7 to 12}.
+The four authors of 2017 asked what helps the Kalash to live well in hard conditions. They find five things: contentment, pride in who they are, tolerance, work shared by men and women, and gratitude. The faith of the Kalash runs through all five. They conclude that the people they met were strong and hopeful, though poor health care, little higher education and pressure to change their faith weigh on them. They name the limits of their work too: it is small, and it comes from one valley {cite:choudhry-kalasha-2017 pages 7 to 12}.
 
-Halfdan Siiger worked in Chitral in 1948 and asked about the gods. The dehar, or shaman, is a person set apart by a calling, who must keep pure. Spirits speak to the people through the dehar, in a trance or in dreams, when it pleases them, and not when the dehar wishes {cite:siiger-kalash-1967 pages 74, 77 and 78}. Siiger wrote of about three thousand Kalash, and thought that they would probably soon lose their faith {cite:siiger-kalash-1967 page 69}. The study of 2017 still found it alive {cite:choudhry-kalasha-2017 page 8}.
+Halfdan Siiger worked in Chitral in 1948 and asked about the gods. The dehar, or shaman, is a person set apart by a calling, who must keep pure. Spirits speak to the people through the dehar, in a trance or in dreams, when it pleases them, and not when the dehar wishes {cite:siiger-kalash-1967 pages 74, 77 and 78}. Siiger wrote of about three thousand Kalash, and thought that they would probably soon lose their own culture and faith {cite:siiger-kalash-1967 page 69}. The study of 2017 still found it alive {cite:choudhry-kalasha-2017 page 8}.
 
 Siiger's title calls them “Kafirs”, a name that others gave them {cite:siiger-kalash-1967 page 69}.
 

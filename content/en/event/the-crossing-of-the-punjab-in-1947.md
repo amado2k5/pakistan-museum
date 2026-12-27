@@ -1,6 +1,7 @@
 ---
 by: Claude Opus 5.6
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
 In August 1947 British India became two states, India and Pakistan, and a new border cut the Punjab in two. A commission of judges under Cyril Radcliffe drew it {cite:wikipedia-en the article Partition of India, revision 1391743564}. Within a few months most Muslims of the east had crossed to the west, and most Hindus and Sikhs of the west had crossed to the east {cite:kirpal-singh-partition-of-the-punjab chapter VIII}.
 
@@ -46,15 +47,15 @@ Sikh neighbours warned them that an attack would come at two in the night. It wa
 
 :: view Hindu's own account
 
-This is the account of a Hindu woman born in 1942 at Niaz Baig, near Lahore. The archive wrote it down from an interview. She was about five years old, so she tells much of it as her family told it {cite:1947-partition-archive the interview with a woman born in 1942, from Niaz Baig}.
+This is the account of a Hindu woman born in 1942 at Niaz Baig, near Lahore. The archive wrote it down from an interview. She was about five years old. She did not know what was happening, but she felt that things changed {cite:1947-partition-archive the interview with a woman born in 1942, from Niaz Baig}.
 
-Before they left, the family asked for a blessing at the temple of Bhadrakali. They buried what was of value, and went from Kasur to Kapurthala in June or July 1947. She says in her own language that they came with only two sets of clothes: “Ham do kapde me aayen the” {cite:1947-partition-archive the interview with a woman born in 1942, from Niaz Baig}.
+The family used to ask for a blessing at the temple of Bhadrakali, on their road, before every journey. She saw people attacked in the street. They buried what was of value, and went from Kasur to Kapurthala in June or July 1947. She says in her own language that they came with only two sets of clothes: “Ham do kapde me aayen the” {cite:1947-partition-archive the interview with a woman born in 1942, from Niaz Baig}.
 
 They went on to Jalandhar, Haridwar and Saharanpur. In the camps food was dropped from the air. Her father was given a house that a Muslim family had left. She wished to see her old home again {cite:1947-partition-archive the interview with a woman born in 1942, from Niaz Baig}.
 
 :: view Sikh's own account
 
-Two Sikhs tell of it in the same archive. One is a woman born in 1926, from the district of Sialkot. Her husband, a captain in the army, set up a camp and a convoy at Daska. Families were afraid of him until he showed the long hair under his turban, and they knew that he was a Sikh. The train took two nights to reach Amritsar. There people called out the greeting “Sat Sri Akal”, and those on the train answered {cite:1947-partition-archive the interview with a woman born in 1926, from the district of Sialkot}.
+Two Sikhs tell of it in the same archive. One is a woman born in 1926, from the district of Sialkot. Her husband, a captain in the army, set up a camp and a convoy at Daska. Families were afraid of him until he showed the long hair under his turban, and they knew that he was a Sikh. The train took two nights to reach Amritsar. There she heard the call “Jo Bole So Nihal” and the answer “Sat Sri Akal”, and knew that they had crossed the border {cite:1947-partition-archive the interview with a woman born in 1926, from the district of Sialkot}.
 
 The other was born in 1933 at Dhudial, in the district of Jhelum. The train to Patiala took about ten hours, with its windows shut. The family then lived in a gurdwara with about 120 others. Of those days this speaker says: “We became like animals” {cite:1947-partition-archive the interview with a Sikh born in 1933, from Dhudial}.
 
