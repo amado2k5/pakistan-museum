@@ -15,7 +15,7 @@ This museum is made to be read by everyone, with any device and any tool.
 
 ## What is known not to work
 
-- The map draws marks without any border or river yet. The list behind the map names every place that it shows.
+- The map draws marks and no border line, and it has no river yet. The list behind the map names every place that it shows.
 - The name field and the question between two names need a script. The names from A to Z hold every record without one.
 
 ## How to report a fault

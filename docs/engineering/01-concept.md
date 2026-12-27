@@ -142,7 +142,6 @@ record and their text, and the picture is never shown.
 - Which languages get a page at the start, and which scripts each needs: decided from the gazetteer and the texts.
 - The exact ages and their names: fixed from the sources of the first import.
 - Whether districts get their own row of seals: decided from the counts.
-- Which lines the map can draw, the Line of Control among them, each with its source: decided from the first import.
 - Whether **Verse** opens as the sixth header word: decided when the first import shows which poems and translations
   are free to use.
 - The slice below has no harvested picture. The harvest requests for it are sent to the ground-work session.

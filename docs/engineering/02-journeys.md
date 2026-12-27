@@ -343,9 +343,9 @@ sent from one quiet page straight to another as the only way on.
 the subject shows its name without a link.
 
 **A page that touches Kashmir** carries this note in its margin, also when it is not a quiet page: "The final status
-of Jammu and Kashmir has not been agreed". Each map carries the same note, draws the Line of Control as the UN draws
-it, and names three parts in the frame's words: the part that Pakistan administers, the part that India administers
-and the part that China administers.
+of Jammu and Kashmir has not been agreed". Each map carries the same note, draws no border line (decision E30 of the
+engine), and names three parts in the frame's words: the part that Pakistan administers, the part that India
+administers and the part that China administers.
 
 ## 5. Journeys between museums
 
