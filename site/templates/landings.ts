@@ -213,7 +213,7 @@ export function landPages(ctx: Ctx): void {
         where: [{ href: '/place/', text: DESIGN.header[0]! }, { href: url, text: a.label }, { href: addressOf(c.chapter.id), text: h`${seal(c.chapter.id)}<span>${c.chapter.label}</span>` }],
         kind: h`${seal(c.chapter.id)}<span>${cross.years}</span>`, title, text: h`<p>${t('landAge.desc', c.chapter.label, a.label)}</p>`,
         more: [classGroups(store, cross.groups, () => undefined)],
-        outer: [block(t('home.more'), h`<ul class="plain-list"><li><a href="${addressOf(c.chapter.id)}">${t('landAge.toAge', c.chapter.label)}</a></li><li><a href="${url}">${t('landAge.toLand', a.label)}</a></li></ul>`)],
+        outer: [KASHMIR.has(a.id) ? kashmirNote() : '', block(t('home.more'), h`<ul class="plain-list"><li><a href="${addressOf(c.chapter.id)}">${t('landAge.toAge', c.chapter.label)}</a></li><li><a href="${url}">${t('landAge.toLand', a.label)}</a></li></ul>`)],
         after: [lastNote([laterAge ? { href: landAge(a.id, laterAge.chapter.id), text: t('landAge.title', laterAge.chapter.label, a.label), says: t('last.sameLand') } : undefined,
           nextLand ? { href: landAge(nextLand.id, c.chapter.id), text: t('landAge.title', c.chapter.label, nextLand.label), says: t('last.sameAge2') } : undefined,
           { href: url, text: a.label, says: t('last.land') }])],

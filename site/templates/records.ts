@@ -61,7 +61,10 @@ export function cards(store: Store, id: string, verdict = true): Raw | '' {
 }
 
 /** The link to the museum of the family that owns a subject, when that museum is live. */
-const home = (v: RecordView): Raw | '' => (v.home ? block(t('home.title'), h`<p>${t('home.text.sister')} ${v.home.url ? h`<a href="${v.home.url}" rel="external">${v.home.name}</a>` : v.home.name}.</p>`) : '');
+const home = (v: RecordView): Raw | '' => (v.home?.url ? block(t('home.title'), h`<p>${t('home.text.sister')} <a href="${v.home.url}" rel="external">${v.home.name}</a>.</p>`) : '');
+
+/** The Kashmir note in the margin of a record that lies in one of the two lands. */
+const inKashmir = (r: R): Raw | '' => (r.area && KASHMIR.has(r.area) ? kashmirNote() : '');
 
 /** The groups of connected records, each with its first rows and the way to all of them. */
 function groups(store: Store, v: RecordView, list: readonly Group[] = v.groups): Raw | '' {
@@ -121,7 +124,7 @@ function plainRecord(ctx: Ctx, v: RecordView): void {
   const said = textOf(store, v);
   write(ctx, v, 'record', v.fullTitle, leaf({
     where: whereOf(store, v), kind: v.kind, title: v.title, under: under(v), tongue: tongue(v, false), text: said.text,
-    outer: [said.lines, home(v)], more: [groups(store, v), v.r.cls === 'monument' ? near(store, v) : '', cards(store, v.r.id)],
+    outer: [said.lines, inKashmir(v.r), home(v)], more: [groups(store, v), v.r.cls === 'monument' ? near(store, v) : '', cards(store, v.r.id)],
     inner: [block(t('margin.facts'), facts(v)), alsoWritten(v), identifiers(v)],
     after: [said.foot, sources(v.sources, v.citeName, v.r.url), lastNote(ways(store, v))],
   }));
@@ -175,7 +178,7 @@ function objectPage(ctx: Ctx, v: RecordView): void {
   const sameAge = (store.byClass.get('object') ?? []).find((x) => x !== v.r && x.chapter === v.r.chapter && hasPage(store, x));
   write(ctx, v, 'object', v.fullTitle, leaf({
     where: whereOf(store, v), kind: v.kind, title: v.title, under: [ownName(v), v.when, kept ? h`${kept}${number ? h` <span class="meta">${number}</span>` : ''}` : '', ...v.remarks], tongue: tongue(v, false),
-    text: said.text, outer: [said.lines, home(v)],
+    text: said.text, outer: [said.lines, inKashmir(v.r), home(v)],
     more: [
       from.length ? h`<section class="group"><h2>${t('object.from')}</h2>${from.map((g) => h`<h3>${g.title}</h3>${rows(store, g.shown, { from: v.r.id, cert: g.cert })}`)}</section>` : '',
       holder ? h`<section class="group"><h2>${t('object.kept')}</h2>${rows(store, [holder], { from: v.r.id })}${provenance.length ? h`<h3>${t('object.provenance')}</h3><ol class="plain-list">${provenance.map((f) => h`<li>${f.parts.map((p) => h`${p.text}${cites(p.note)}`)}</li>`)}</ol>` : ''}</section>` : '',

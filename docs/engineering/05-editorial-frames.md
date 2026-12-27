@@ -102,10 +102,10 @@ The founder saw these forms on 26 December 2026 and kept them. No question is op
 | How many died in 1947, and how many in 1971 | each count with who counted and how |
 | What Jinnah meant on 11 August 1947 | the text of the speech; Academic debate; Official position of Pakistan, dated |
 | Whose is Jammu and Kashmir | Findings of the Security Council; Official positions of China, India and Pakistan; Kashmiri accounts |
-| Sindh in 711 and 712: whose story is told | the early chronicles; Sindhi account; Official position of Pakistan as its textbooks give it; Academic debate |
+| Sindh in 711 and 712: whose story is told | the early chronicles; Academic debate; Sindhi account; Official position of Pakistan as its textbooks give it |
 | What the Indus signs say | each proposed reading with its evidence; Academic consensus that they are not read |
 | Who the people of the Indus cities were, and where the Vedic peoples came from | Academic consensus; Academic debate; as Hindu tradition tells it |
-| Was Ranjit Singh's kingdom tolerant | Sikh account; Academic debate; the Persian chronicles of Lahore |
+| Was Ranjit Singh's kingdom tolerant | the Persian chronicles of Lahore; Academic debate; Sikh account |
 | Whose is the Koh-i-Noor | Holder's statement; Official positions of Afghanistan, India, Iran and Pakistan |
 | Where the Dancing Girl belongs | the agreement on the division of 1947; Official positions of India and Pakistan |
 

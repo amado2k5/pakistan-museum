@@ -82,7 +82,7 @@ export function facts(v: RecordView, skip: (key: string) => boolean = () => fals
 /** The identifiers of a record at other places, each a link. */
 export const identifiers = (v: RecordView): Raw | '' => block(t('rec.ids'), v.ids.length ? h`<ul class="plain-list">${v.ids.map((x) => h`<li>${x.label}: <a href="${x.href}" rel="external">${x.lang ? name(x.text, x.lang) : x.text}</a></li>`)}</ul>` : '');
 
-/** The Kashmir note, for the two lands that Pakistan administers there and for every map. */
+/** The Kashmir note, for the two lands that Pakistan administers there and for every record in them. Every map also names the three parts. */
 export const kashmirNote = (parts = false): Raw => h`<section class="block"><h2>${t('kashmir.title')}</h2><p>${t('kashmir.note')}</p>${parts ? h`<p>${t('kashmir.parts')}</p>` : ''}</section>`;
 
 /** The marked words of one page with their notes: the museum's own data beside the text (content/notes/). */

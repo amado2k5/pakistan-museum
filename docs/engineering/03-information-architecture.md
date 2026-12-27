@@ -662,10 +662,22 @@ This is the page that most visitors look for.
   4. The map (`data-fills="map"`), in a frame of fixed height.
   5. **The list behind the map:** the lands in their fixed order, each with its best known places and a link to all.
 - **Data:** `store.byClass` for `place` and `monument` with `geo`; `areaView`; `rowOf`.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
+  cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
+  of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `?id=<class>/<slug>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `geo`, `geop`, `flags` (`rough-position`, `doubtful-position`), `area`, `chapter`.
 - **How it is drawn:** the whole country fits the first view. No land is a centre: every land has the same line and
-  the same ground. The Line of Control is drawn as the UN draws it. A rough position has an open mark, and a
-  doubtful one is left out and named in the list.
+  the same ground. The Line of Control is drawn as the UN draws it. On the still map a rough position has an open
+  mark. The moving map holds only sure positions. A doubtful one is on neither, and the list names it.
 - **The states of `map`:**
 
 | State | The exact words |
@@ -674,8 +686,8 @@ This is the page that most visitors look for.
 | An empty answer | "No place in this choice has a known position. The list below names them." |
 | The service away | "The map did not load. The list below holds the same places." |
 
-- **Without scripts:** the frame of the map is absent. The page says "The map needs a script. The list below holds
-  the same places."
+- **Without scripts:** the still map stands in the frame of the map. The page says "The map needs a script. The list
+  below holds the same places."
 - **Title:** "Map · Naqsh". **Description:** a line in the strings. **Card:** the text card.
 - **The last note:** Places; the names of the places from A to Z.
 
