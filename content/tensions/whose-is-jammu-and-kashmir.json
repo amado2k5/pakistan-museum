@@ -1,0 +1,44 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-26",
+ "question": "Whose is Jammu and Kashmir?",
+ "agreed": "India, Pakistan and China each administer a part of Jammu and Kashmir. The final status of Jammu and Kashmir has not been agreed. By the Simla Agreement of 1972 India and Pakistan are to meet again on a final settlement.",
+ "open": "Each state and each party sees the question in its own way. The museum has one text of each voice below, and has not read the people of Gilgit-Baltistan in their own words.",
+ "readings": [
+  {
+   "label": "Finding of the UN Security Council",
+   "says": "On 30 March 1951 the Council said that the final decision on the State is to follow the will of the people, by a free and impartial plebiscite under the United Nations.",
+   "sources": [
+    "source/un-security-council-resolutions-wikisource"
+   ]
+  },
+  {
+   "label": "Official position of China",
+   "says": "On 6 August 2019 its foreign ministry called Kashmir an issue left from the past between India and Pakistan. It asked both to settle it by dialogue, and not to change the state of things alone.",
+   "sources": [
+    "source/china-mfa-6-august-2019"
+   ]
+  },
+  {
+   "label": "Official position of India",
+   "says": "A paper of its embassy in Washington, without a printed date and copied in 2009, says that the State joined India by its accession, that its assembly called this final, and that the resolutions of 1948 and 1949 no longer have a meaning.",
+   "sources": [
+    "source/india-embassy-note-on-kashmir"
+   ]
+  },
+  {
+   "label": "Official position of Pakistan",
+   "says": "On 5 August 2019 its foreign ministry called the land a disputed territory by the resolutions of the Security Council, which no step of India alone can change, and spoke of the right of its people to self-determination.",
+   "sources": [
+    "source/pakistan-mofa-5-august-2019"
+   ]
+  },
+  {
+   "label": "Kashmiri's own account",
+   "says": "Bhawani Bashir Yasir of Srinagar, who writes as “a Kashmiri nationalist”, wrote in 2020 that the State had been one in politics and was divided by force. Kashmiri parties differ, and this is one voice.",
+   "sources": [
+    "source/chronicles-from-kashmir-2020"
+   ]
+  }
+ ]
+}

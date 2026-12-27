@@ -1,0 +1,30 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-26",
+ "question": "How many died in 1947, and how many in 1971?",
+ "agreed": "Very many people were killed in 1947, on both sides of the new border and most of them in the Punjab. No office counted them all at the time.",
+ "open": "The counts of 1947 differ widely, and some are for a part of the land only. The museum has read no source on the dead of 1971 yet, so this card gives no number for that year.",
+ "readings": [
+  {
+   "label": "Academic debate",
+   "says": "Ian Talbot wrote in 2019 that the estimates for the whole Partition run from a quarter of a million to two million, and that the exact number will never be known.",
+   "sources": [
+    "source/talbot-legacies-of-the-partition-2019"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "Kirpal Singh judged that the number cannot be found. Singh lists the counts of others: G. D. Khosla, 200,000 to 250,000 Hindus and Sikhs and, as Khosla believed, as many Muslims; Penderel Moon, near 200,000 in all; Ian Stephens, 500,000; Michael Edwardes, 600,000. The museum knows these four only through Singh.",
+   "sources": [
+    "source/kirpal-singh-partition-of-the-punjab"
+   ]
+  },
+  {
+   "label": "Official position of Pakistan",
+   "says": "By Kirpal Singh, the paper “First Year of Pakistan” of Pakistan's government gives half a million people killed. The museum has not read that paper itself.",
+   "sources": [
+    "source/kirpal-singh-partition-of-the-punjab"
+   ]
+  }
+ ]
+}

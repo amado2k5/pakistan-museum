@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "about": "The records of order P-54a that the page on the birthplace of Guru Nanak needs: the gurdwara and its town.",
+ "by": "Claude Opus 5.6",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "place/nankana-sahib",
+   "kind": "city",
+   "label": "Nankana Sahib",
+   "desc": "A city of the Punjab, west of Lahore.",
+   "geo": [
+    31.449187,
+    73.712437
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "in_area",
+     "area/punjab",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "imp": 2,
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q2353077",
+     "url": "https://www.wikidata.org/wiki/Q2353077"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Nankana Sahib, revision 1386014251",
+     "url": "https://en.wikipedia.org/w/index.php?title=Nankana_Sahib&oldid=1386014251"
+    }
+   ]
+  },
+  {
+   "id": "monument/gurdwara-janam-asthan",
+   "kind": "shrine",
+   "label": "The birthplace of Guru Nanak at Nankana Sahib",
+   "desc": "The gurdwara at Nankana Sahib that Sikhs visit as the birthplace of Guru Nanak.",
+   "rel": [
+    [
+     "located_in",
+     "place/nankana-sahib",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "imp": 2,
+   "flags": [
+    "contested",
+    "below-floor"
+   ],
+   "x": {
+    "frame": "places-of-faith",
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Gurdwara Janam Asthan, revision 1377735977",
+     "url": "https://en.wikipedia.org/w/index.php?title=Gurdwara_Janam_Asthan&oldid=1377735977"
+    },
+    {
+     "id": "source/macauliffe-sikh-religion-1909",
+     "loc": "pages lxix to lxxii"
+    }
+   ]
+  }
+ ]
+}

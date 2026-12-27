@@ -1,10 +1,21 @@
 {
- "about": "The labels of Naqsh (docs/engineering/05-editorial-frames.md, section 1) that the thin slice uses, and its one frame: the shrine of Data Ganj Bakhsh at Lahore, kind F. The page has no Shi'i account and no account of the schools of the subcontinent from their own sources, and it says so in its last part: the museum's library for Pakistan is not gathered yet. The label of each is added with its source.",
+ "about": "The labels of Naqsh (docs/engineering/05-editorial-frames.md, section 1) that its pages use, and its frames: the shrine of Data Ganj Bakhsh at Lahore, kind F, and one example page of each other kind. A wished account without a source has no label here, and its page says so in its last part.",
  "labels": [
   "Academic consensus",
   "Academic debate",
   "As Sunni tradition tells it",
-  "As Sufi tradition tells it"
+  "As Sufi tradition tells it",
+  "Official position of Pakistan",
+  "Official position of India",
+  "As Sikh tradition tells it",
+  "Finding of the UN Security Council",
+  "Kashmiri's own account",
+  "Punjabi's own account",
+  "Hindu's own account",
+  "Sikh's own account",
+  "Kalash's own account",
+  "Finding of the judicial commission on the Army Public School",
+  "Official position of China"
  ],
  "frames": {
   "monument/shrine-of-data-ganj-bakhsh": {
@@ -23,6 +34,105 @@
     "sectarian"
    ],
    "way_out": "place/lahore"
+  },
+  "event/the-division-of-the-finds-of-mohenjo-daro-in-1947": {
+   "frame": "taken-and-divided",
+   "kind": "G",
+   "labels": [
+    "Academic debate",
+    "Official position of Pakistan",
+    "Official position of India"
+   ],
+   "left_to_others": [
+    "gift",
+    "saved",
+    "discovered"
+   ],
+   "way_out": "place/mohenjo-daro"
+  },
+  "monument/gurdwara-janam-asthan": {
+   "frame": "places-of-faith",
+   "kind": "E",
+   "order": "ancient",
+   "labels": [
+    "Academic debate",
+    "As Sikh tradition tells it"
+   ],
+   "left_to_others": [
+    "myth",
+    "really",
+    "proved",
+    "idol"
+   ],
+   "way_out": "place/nankana-sahib"
+  },
+  "topic/the-line-of-control": {
+   "frame": "jammu-and-kashmir",
+   "kind": "B",
+   "labels": [
+    "Finding of the UN Security Council",
+    "Academic debate",
+    "Official position of India",
+    "Official position of Pakistan",
+    "Kashmiri's own account"
+   ],
+   "left_to_others": [
+    "occupied",
+    "integral part",
+    "jugular vein",
+    "liberated",
+    "terrorist",
+    "freedom fighter",
+    "martyr"
+   ],
+   "way_out": "area/gilgit-baltistan"
+  },
+  "event/the-crossing-of-the-punjab-in-1947": {
+   "frame": "partition-of-1947",
+   "kind": "A",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of India",
+    "Official position of Pakistan",
+    "Punjabi's own account",
+    "Hindu's own account",
+    "Sikh's own account"
+   ],
+   "left_to_others": [
+    "riots",
+    "holocaust",
+    "ethnic cleansing",
+    "refugee",
+    "migrant (muhajir)"
+   ],
+   "way_out": "area/punjab"
+  },
+  "group/kalash": {
+   "frame": "peoples-and-faiths",
+   "kind": "D",
+   "labels": [
+    "Kalash's own account",
+    "Academic debate"
+   ],
+   "left_to_others": [
+    "kafir",
+    "tribal"
+   ],
+   "way_out": "place/chitral"
+  },
+  "event/the-army-public-school-peshawar": {
+   "frame": "attacks-since-2001",
+   "kind": "C",
+   "labels": [
+    "Finding of the judicial commission on the Army Public School",
+    "Official position of Pakistan"
+   ],
+   "left_to_others": [
+    "terrorist",
+    "martyr"
+   ],
+   "way_out": "place/peshawar"
   }
  }
 }

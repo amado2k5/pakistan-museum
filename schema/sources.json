@@ -72,6 +72,382 @@
    "lic": "read-only",
    "url": "https://news.un.org/en/story/2010/07/343852",
    "publisher": "United Nations"
+  },
+  {
+   "id": "source/india-pakistan-agreements-1948",
+   "kind": "document",
+   "label": "Agreements between India and Pakistan reached at Inter-Dominion Conferences, 1948",
+   "desc": "The papers of the conferences of 1948, printed by India, with the minutes of the Museum Committee of December 1948; read in the scan text of the Internet Archive.",
+   "lic": "read-only",
+   "url": "https://archive.org/details/in.ernet.dli.2015.35519",
+   "publisher": "Ministry of External Affairs, India",
+   "terms": "No licence is printed; read for facts, cited and linked"
+  },
+  {
+   "id": "source/dawn-mohenjo-daro-petition-2016",
+   "kind": "newspaper",
+   "label": "Dawn: a petition on the Dancing Girl, 11 October 2016",
+   "desc": "One report of the newspaper Dawn on a petition at the Lahore High Court.",
+   "lic": "read-only",
+   "url": "https://www.dawn.com/news/1289393",
+   "publisher": "Dawn",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/dawn-mohenjo-daro-interview-2016",
+   "kind": "newspaper",
+   "label": "Dawn: an interview on the Dancing Girl, 11 October 2016",
+   "desc": "One interview of the newspaper Dawn with a former director of archaeology of Pakistan.",
+   "lic": "read-only",
+   "url": "https://www.dawn.com/news/1289410",
+   "publisher": "Dawn",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/puratan-janam-sakhi-1948",
+   "kind": "book",
+   "label": "Puratan Janam Sakhi",
+   "desc": "The old account of the life of Guru Nanak, in Punjabi, in the edition printed at Amritsar in November 1948; read in the scan of the Internet Archive.",
+   "lic": "read-only",
+   "url": "https://archive.org/details/puratan-janam-sakhi",
+   "publisher": "Khalsa Samachar, Amritsar",
+   "facts": [
+    [
+     "year",
+     1948
+    ]
+   ],
+   "terms": "No licence is printed; read for facts, cited and linked"
+  },
+  {
+   "id": "source/macauliffe-sikh-religion-1909",
+   "kind": "book",
+   "label": "The Sikh Religion, its Gurus, Sacred Writings and Authors, volume I",
+   "desc": "The first volume of the work of Max Arthur Macauliffe, with the life of Guru Nanak; read in the scan of the Internet Archive.",
+   "lic": "pd",
+   "url": "https://archive.org/details/thesikhreligion01macauoft",
+   "publisher": "Clarendon Press, Oxford",
+   "facts": [
+    [
+     "author",
+     "Max Arthur Macauliffe"
+    ],
+    [
+     "year",
+     1909
+    ]
+   ],
+   "terms": "Public domain: published in 1909; the author died in 1913"
+  },
+  {
+   "id": "source/bainiwal-kartarpur-2020",
+   "kind": "article",
+   "label": "Religious and Political Dimensions of the Kartarpur Corridor, 2020",
+   "desc": "An article of Tejpaul Singh Bainiwal in the journal Religions, volume 11, number 560. It is on Kartarpur; the museum uses its passages on the birthplace of Guru Nanak.",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.3390/rel11110560",
+   "publisher": "MDPI",
+   "facts": [
+    [
+     "author",
+     "Tejpaul Singh Bainiwal"
+    ],
+    [
+     "year",
+     2020
+    ]
+   ],
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/un-security-council-resolutions-wikisource",
+   "kind": "document",
+   "label": "Resolutions of the United Nations Security Council, in the print of English Wikisource",
+   "desc": "Single resolutions on India and Pakistan. A text that cites one names its number and the revision that was read.",
+   "lic": "pd",
+   "url": "https://en.wikisource.org/wiki/Portal:United_Nations_Security_Council_Resolutions",
+   "publisher": "United Nations; English Wikisource",
+   "terms": "Public domain: official documents of the United Nations"
+  },
+  {
+   "id": "source/simla-agreement-1972",
+   "kind": "document",
+   "label": "The Simla Agreement, 2 July 1972",
+   "desc": "The text of the agreement between India and Pakistan, as India's Ministry of External Affairs printed it; read in the copy of the Internet Archive of 17 January 2016.",
+   "lic": "read-only",
+   "url": "https://web.archive.org/web/20160117165259/http://www.mea.gov.in/bilateral-documents.htm?dtl%2F5541%2FSimla+Agreement",
+   "publisher": "Ministry of External Affairs, India",
+   "facts": [
+    [
+     "year",
+     1972
+    ]
+   ],
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/india-mea-line-of-control",
+   "kind": "web-page",
+   "label": "Ministry of External Affairs, India: Clarifications on LoC",
+   "desc": "A paper of India's Ministry of External Affairs on the Line of Control; read in the copy of the Internet Archive of 7 September 2021.",
+   "lic": "read-only",
+   "url": "https://web.archive.org/web/20210907104803/https://mea.gov.in/in-focus-article.htm?19004%2F",
+   "publisher": "Ministry of External Affairs, India",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/pakistan-ispr-25-february-2021",
+   "kind": "web-page",
+   "label": "Inter Services Public Relations, Pakistan: press release 37 of 2021",
+   "desc": "The joint statement of the two directors general of military operations, 25 February 2021, as the press office of Pakistan's armed forces printed it; read in the copy of the Internet Archive.",
+   "lic": "read-only",
+   "url": "https://web.archive.org/web/20220520073558/https://ispr.gov.pk/press-release-detail.php?id=6068",
+   "publisher": "Inter Services Public Relations, Pakistan",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/pakistan-mofa-22-august-2023",
+   "kind": "web-page",
+   "label": "Ministry of Foreign Affairs, Pakistan: a protest over the killing of a civilian, 22 August 2023",
+   "desc": "One press release of Pakistan's Ministry of Foreign Affairs on the Line of Control.",
+   "lic": "read-only",
+   "url": "https://www.mofa.gov.pk/press-releases/indian-charge-d-affaires-summoned-to-register-pakistans-strong-protest-over-killing-of-a-civilian-at-the-line-of-control",
+   "publisher": "Ministry of Foreign Affairs, Pakistan",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/pakistan-mofa-22-may-2023",
+   "kind": "web-page",
+   "label": "Ministry of Foreign Affairs, Pakistan: the Foreign Minister before the assembly at Muzaffarabad, 22 May 2023",
+   "desc": "The speech of Pakistan's Foreign Minister to the Legislative Assembly of Azad Jammu and Kashmir.",
+   "lic": "read-only",
+   "url": "https://www.mofa.gov.pk/press-releases/foreign-ministers-address-to-the-legislative-assembly-of-azad-jammu-and-kashmir22-may-2023",
+   "publisher": "Ministry of Foreign Affairs, Pakistan",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/akhtar-living-on-the-frontlines-2017",
+   "kind": "article",
+   "label": "Living on the frontlines: Perspective from Poonch and Kotli region of AJK, 2017",
+   "desc": "A study of Shaheen Akhtar in the Journal of Political Studies, volume 24, number 2, with a survey of 400 people who live near the Line of Control.",
+   "lic": "read-only",
+   "url": "https://pu.edu.pk/images/journal/pols/pdf-files/16_24_2_17.pdf",
+   "publisher": "University of the Punjab, Lahore",
+   "facts": [
+    [
+     "author",
+     "Shaheen Akhtar"
+    ],
+    [
+     "year",
+     2017
+    ]
+   ],
+   "terms": "No licence is printed; read for facts, cited and linked"
+  },
+  {
+   "id": "source/chronicles-from-kashmir-2020",
+   "kind": "book",
+   "label": "Chronicles from Kashmir: An Annotated, Multimedia Script",
+   "desc": "A book of plays made with theatre artists of Srinagar, edited by Nandita Dinesh; the museum has read the introduction of Bhawani Bashir Yasir.",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.11647/OBP.0223",
+   "publisher": "Open Book Publishers, Cambridge",
+   "facts": [
+    [
+     "editor",
+     "Nandita Dinesh"
+    ],
+    [
+     "year",
+     2020
+    ]
+   ],
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/india-embassy-note-on-kashmir",
+   "kind": "web-page",
+   "label": "Embassy of India, Washington: A Comprehensive Note on Jammu and Kashmir, the United Nations",
+   "desc": "One page of a paper of India's government, without a printed date; read in the copy of the Internet Archive of 17 November 2009.",
+   "lic": "read-only",
+   "url": "https://web.archive.org/web/20091117125422/http://www.indianembassy.org/policy/Kashmir/Kashmir_MEA/UN.html",
+   "publisher": "Embassy of India, Washington",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/pakistan-mofa-5-august-2019",
+   "kind": "web-page",
+   "label": "Ministry of Foreign Affairs, Pakistan: the answer to the announcements of India, 5 August 2019",
+   "desc": "One press release of Pakistan's Ministry of Foreign Affairs.",
+   "lic": "read-only",
+   "url": "https://mofa.gov.pk/press-releases/response-to-indian-announcements-on-occupied-jammu-kashmir",
+   "publisher": "Ministry of Foreign Affairs, Pakistan",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/china-mfa-6-august-2019",
+   "kind": "web-page",
+   "label": "Ministry of Foreign Affairs, China: remarks on Jammu and Kashmir, 6 August 2019",
+   "desc": "One answer of the spokesperson of China's Ministry of Foreign Affairs.",
+   "lic": "read-only",
+   "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/fyrbt/202405/t20240530_11349613.html",
+   "publisher": "Ministry of Foreign Affairs, China",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/talbot-legacies-of-the-partition-2019",
+   "kind": "article",
+   "label": "Legacies of the Partition for India and Pakistan, 2019",
+   "desc": "An article of Ian Talbot in the journal Politeja, volume 16, number 2 (59), pages 7 to 25.",
+   "lic": "read-only",
+   "url": "https://doi.org/10.12797/Politeja.16.2019.59.01",
+   "publisher": "Księgarnia Akademicka, Kraków",
+   "facts": [
+    [
+     "author",
+     "Ian Talbot"
+    ],
+    [
+     "year",
+     2019
+    ]
+   ],
+   "terms": "CC BY-NC-ND 4.0; read for facts, cited and linked"
+  },
+  {
+   "id": "source/kirpal-singh-partition-of-the-punjab",
+   "kind": "thesis",
+   "label": "The Partition of the Punjab",
+   "desc": "The thesis of Kirpal Singh at the Punjab University, Chandigarh; the museum has read the chapters on the movement of people and on the dead, in the scan of the Internet Archive.",
+   "lic": "read-only",
+   "url": "https://archive.org/details/the-partition-of-the-punjab_202007",
+   "publisher": "Punjab University, Chandigarh",
+   "facts": [
+    [
+     "author",
+     "Kirpal Singh"
+    ]
+   ],
+   "terms": "No licence is printed; read for facts, cited and linked"
+  },
+  {
+   "id": "source/india-fact-finding-report-1948",
+   "kind": "document",
+   "label": "Report of the Fact Finding Branch, New Delhi, 20 July 1948",
+   "desc": "A report of India's Ministry of Relief and Rehabilitation on attacks on Hindus and Sikhs in 1947; read in part, in the scan of the Internet Archive.",
+   "lic": "pd",
+   "url": "https://archive.org/details/partition-of-india-atrocities-report",
+   "publisher": "Ministry of Relief and Rehabilitation, India",
+   "facts": [
+    [
+     "year",
+     1948
+    ]
+   ],
+   "terms": "Public Domain Mark 1.0, as the page of the scan gives it"
+  },
+  {
+   "id": "source/liaquat-ali-khan-1950",
+   "kind": "book",
+   "label": "Pakistan, the Heart of Asia",
+   "desc": "Speeches of Liaquat Ali Khan, the first Prime Minister of Pakistan, in the United States and Canada in 1950; read in the scan of the Internet Archive.",
+   "lic": "read-only",
+   "url": "https://archive.org/details/pakistantheheart027153mbp",
+   "publisher": "Harvard University Press, Cambridge",
+   "facts": [
+    [
+     "author",
+     "Liaquat Ali Khan"
+    ],
+    [
+     "year",
+     1950
+    ]
+   ],
+   "terms": "No licence is printed; read for facts, cited and linked"
+  },
+  {
+   "id": "source/1947-partition-archive",
+   "kind": "web-page",
+   "label": "The 1947 Partition Archive: interviews",
+   "desc": "Summaries of interviews with people who lived through 1947. The museum names no person: a text that cites an interview gives the year of birth and the place.",
+   "lic": "read-only",
+   "url": "https://www.1947partitionarchive.org/",
+   "publisher": "The 1947 Partition Archive",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/choudhry-kalasha-2017",
+   "kind": "article",
+   "label": "A study of the wellbeing of the Kalasha of Chitral, 2017",
+   "desc": "A study of Fahad Riaz Choudhry, Miriam Sang-Ah Park, Karen Golden and Iram Zehra Bokharey, with interviews in the valley of Bhamburat.",
+   "lic": "cc-by",
+   "url": "https://doi.org/10.1080/17482631.2016.1267344",
+   "publisher": "International Journal of Qualitative Studies on Health and Well-being",
+   "facts": [
+    [
+     "year",
+     2017
+    ]
+   ],
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/siiger-kalash-1967",
+   "kind": "article",
+   "label": "Halfdan Siiger: a study of supernatural beings and the shaman among the Kalash, 1967",
+   "desc": "An article in the journal Scripta Instituti Donneriani Aboensis, from field work in Chitral in 1948. Its printed title holds a name that others gave to the Kalash.",
+   "lic": "read-only",
+   "url": "https://doi.org/10.30674/scripta.67023",
+   "publisher": "Scripta Instituti Donneriani Aboensis",
+   "facts": [
+    [
+     "author",
+     "Halfdan Siiger"
+    ],
+    [
+     "year",
+     1967
+    ]
+   ],
+   "terms": "CC BY-NC-ND 4.0; read for facts, cited and linked"
+  },
+  {
+   "id": "source/dawn-25-september-2020",
+   "kind": "newspaper",
+   "label": "Dawn: the report of the judicial commission is made public, 25 September 2020",
+   "desc": "One report of the newspaper Dawn, which quotes the report of the judicial commission on the Army Public School.",
+   "lic": "read-only",
+   "url": "https://www.dawn.com/news/1581564",
+   "publisher": "Dawn",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/radio-pakistan-17-december-2018",
+   "kind": "web-page",
+   "label": "Radio Pakistan: the fourth anniversary of the attack on the Army Public School, 17 December 2018",
+   "desc": "One report of the state broadcaster, with the messages of ministers.",
+   "lic": "read-only",
+   "url": "https://www.radio.gov.pk/16-12-2018/anniversary-of-aps-attack-being-observed-today",
+   "publisher": "Pakistan Broadcasting Corporation",
+   "terms": "Copyright; read for facts, cited and linked"
+  },
+  {
+   "id": "source/pakistan-21st-amendment-2015",
+   "kind": "document",
+   "label": "Constitution (Twenty-first Amendment) Act, 2015",
+   "desc": "The act of parliament of 7 January 2015, in the print of a site on the constitution of Pakistan.",
+   "lic": "read-only",
+   "url": "https://pakistani.org/pakistan/constitution/amendments/21amendment.html",
+   "publisher": "Parliament of Pakistan; pakistani.org",
+   "facts": [
+    [
+     "year",
+     2015
+    ]
+   ],
+   "terms": "No licence is printed; read for facts, cited and linked"
   }
  ]
 }

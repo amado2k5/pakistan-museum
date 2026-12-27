@@ -1,0 +1,89 @@
+{
+ "v": 1,
+ "about": "The records of order P-52 that the page on the Army Public School needs: the event, and the city.",
+ "by": "Claude Opus 5.6",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "place/peshawar",
+   "kind": "city",
+   "label": "Peshawar",
+   "desc": "The capital and the largest city of Khyber Pakhtunkhwa.",
+   "geo": [
+    34.014444,
+    71.5675
+   ],
+   "geop": "exact",
+   "rel": [
+    [
+     "in_area",
+     "area/khyber-pakhtunkhwa",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "imp": 2,
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "loc": "Q1113311",
+     "url": "https://www.wikidata.org/wiki/Q1113311"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "loc": "the article Peshawar, revision 1393100965",
+     "url": "https://en.wikipedia.org/w/index.php?title=Peshawar&oldid=1393100965"
+    }
+   ]
+  },
+  {
+   "id": "event/the-army-public-school-peshawar",
+   "kind": "event",
+   "label": "The Army Public School, Peshawar, 16 December 2014",
+   "desc": "The attack of 16 December 2014 on a school in Peshawar, in which most of the people killed were pupils.",
+   "start": {
+    "y": 2014,
+    "m": 12,
+    "d": 16,
+    "s": 0
+   },
+   "rel": [
+    [
+     "occurred_at",
+     "place/peshawar",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "imp": 2,
+   "flags": [
+    "contested",
+    "below-floor"
+   ],
+   "x": {
+    "frame": "attacks-since-2001",
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/dawn-25-september-2020",
+     "loc": "the whole report"
+    },
+    {
+     "id": "source/radio-pakistan-17-december-2018",
+     "loc": "the whole report"
+    }
+   ]
+  }
+ ]
+}
