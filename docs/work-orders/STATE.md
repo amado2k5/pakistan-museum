@@ -1,0 +1,68 @@
+# The state of the orders
+
+One line for each order. States: `open`, `taken` (by whom, since which day), `in review` (pull request), `merged` (pull request, day), `waits` (for what).
+The last column holds the numbers of “Hand back” in one line.
+
+| ID | State | Pull request | Numbers |
+|---|---|---|---|
+| P-01 | open | | |
+| P-02 | open | | |
+| P-03 | open | | |
+| P-04 | open | | |
+| P-05 | open | | |
+| P-06 | open | | |
+| P-07 | open | | |
+| P-08 | open | | |
+| P-09 | open | | |
+| P-10 | open | | |
+| P-11 | open | | |
+| P-12 | open | | |
+| P-13 | open | | |
+| P-14 | open | | |
+| P-15 | open | | |
+| P-16 | open | | |
+| P-17 | open | | |
+| P-18 | open | | |
+| P-19 | open | | |
+| P-19a | open | | |
+| P-19b | open | | |
+| P-19c | open | | |
+| P-19d | open | | |
+| P-19e | open | | |
+| P-20 | open | | |
+| P-21 | open | | |
+| P-22 | open | | |
+| P-23 | open | | |
+| P-24 | open | | |
+| P-25 | open | | |
+| P-26 | open | | |
+| P-30a | open | | |
+| P-30b | open | | |
+| P-30c | open | | |
+| P-30d | open | | |
+| P-31 | open | | |
+| P-32 | open | | |
+| P-40 | open | | |
+| P-40a | open | | |
+| P-40b | open | | |
+| P-40c | open | | |
+| P-50a | open | | |
+| P-50b | open | | |
+| P-51 | open | | |
+| P-52 | open | | |
+| P-53 | open | | |
+| P-54a | open | | |
+| P-54b | open | | |
+| P-54c | open | | |
+| P-55 | open | | |
+| P-60 | open | | |
+| P-61 | open | | |
+| P-62 | open | | |
+| P-63 | open | | |
+| P-64 | open | | |
+| P-65 | open | | |
+| P-70 | open | | |
+| P-71 | open | | |
+| P-72 | open | | |
+| P-80 | open | | |
+| P-81 | open | | |
