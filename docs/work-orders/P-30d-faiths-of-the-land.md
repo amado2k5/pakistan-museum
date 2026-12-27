@@ -52,15 +52,15 @@ Each community of this order has its page under the name that it uses for itself
 
   | Page | Label | Needed or wished | Its document |
   |---|---|---|---|
-  | `group/christians-of-pakistan` | `Christian's own account` | needed | Sarwar 2021, `https://www.mdpi.com/2077-1444/12/12/1116`; Imad-ud-din, `ldpd_10987304_000` |
+  | `group/christians-of-pakistan` | `The Christian community's own account` | needed | Sarwar 2021, `https://www.mdpi.com/2077-1444/12/12/1116`; Imad-ud-din, `ldpd_10987304_000` |
   | `group/christians-of-pakistan` | `Academic consensus` | needed | Navyug Gill, “Limits of Conversion”, Journal of Asian Studies 2019, `https://www.cambridge.org/core/journals/journal-of-asian-studies/article/limits-of-conversion-caste-labor-and-the-question-of-emancipation-in-colonial-panjab/7BE9EA08A9A7DD8432B6054B51CD6407` (free to read, no open licence): a historian: many labourers of the lowest castes of the Punjab became Christians before 1947, and the change of faith did not free them from their place in the village |
-  | `group/parsis-of-pakistan` | `Parsi's own account` | needed | Karaka 1884, `historyofparsisi01karauoft`; Dhalla 1914, `zoroastriantheol00dhaluoft` |
+  | `group/parsis-of-pakistan` | `The Parsi community's own account` | needed | Karaka 1884, `historyofparsisi01karauoft`; Dhalla 1914, `zoroastriantheol00dhaluoft` |
   | `group/parsis-of-pakistan` | `Academic consensus` | needed | **none known.** Wanted: a scholar on the Parsis of Karachi with a free text. Grigor, “Time of Historicism, Print Revival, and Parsi Patronage of Architecture”, Iranian Studies 2023, was opened and is no such account: it speaks of Bombay and Iran, and names Karachi once. Until then the gap sentence |
-  | `group/the-ahmadiyya-community` | `Ahmadi's own account` | needed | the Review of Religions 1902, `in.ernet.dli.2015.219408`; the community's press office, for example 24 May 2018, `https://www.pressahmadiyya.com/press-releases/2018/05/ahmadiyya-muslim-community-condemns-attempted-demolition-mosque-historical-building-sialkot-pakistan/` |
+  | `group/the-ahmadiyya-community` | `The Ahmadi community's own account` | needed | the Review of Religions 1902, `in.ernet.dli.2015.219408`; the community's press office, for example 24 May 2018, `https://www.pressahmadiyya.com/press-releases/2018/05/ahmadiyya-muslim-community-condemns-attempted-demolition-mosque-historical-building-sialkot-pakistan/` |
   | `group/the-ahmadiyya-community` | `Academic consensus` | needed | Ali Qadir, “Doors to the Imaginal”, Religions 9 (2018) 91, `https://www.mdpi.com/2077-1444/9/4/91` (CC BY 4.0): a scholar: tells how the community came to be excluded by law in 1974, and reads its founder beside older Persian thought; the article speaks of its “heresy” in quotation marks, and the page does not take over the word |
-  | `group/twelver-shiis-of-pakistan` | `Twelver Shi'i's own account` | needed | the speakers ʿAli Raza Rizvi and Shahenshah Naqvi of Karachi, whose words Jafri prints, with Jafri named (the same article) |
+  | `group/twelver-shiis-of-pakistan` | `The Twelver Shi'i community's own account` | needed | the speakers ʿAli Raza Rizvi and Shahenshah Naqvi of Karachi, whose words Jafri prints, with Jafri named (the same article) |
   | `group/twelver-shiis-of-pakistan` | `Academic consensus` | needed | Mohammad Nabeel Jafri, “Orating Origins”, Critical Pakistan Studies 1 (2023), `https://www.cambridge.org/core/product/BE25B5ADC93582BBBE0732F7EC39F609/core-reader` (CC BY 4.0) |
-  | `group/ismailis-of-pakistan` | `Ismaili's own account` | needed | the Institute of Ismaili Studies, an institution of the community, on its places at Karachi and in Hunza, 1 December 2025, `https://www.iis.ac.uk/news/2025/december/heritage-stewardship-journey/` |
+  | `group/ismailis-of-pakistan` | `The Ismaili community's own account` | needed | the Institute of Ismaili Studies, an institution of the community, on its places at Karachi and in Hunza, 1 December 2025, `https://www.iis.ac.uk/news/2025/december/heritage-stewardship-journey/` |
   | `group/ismailis-of-pakistan` | `Academic consensus` | needed | **none known.** Wanted: a scholar on the Ismailis of this land with a free text. Emadi 2018, “End of a Princely State in Hunza”, `https://core.ac.uk/download/234691322.pdf`, did not open on 27 December 2026: the host asks for a bot check, and nobody passes one. Until then the gap sentence |
 
   **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
@@ -96,11 +96,11 @@ Each community of this order has its page under the name that it uses for itself
 
    ```json
    {
-   "group/christians-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Christian's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/punjab"},
-   "group/parsis-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Parsi's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/karachi"},
-   "group/the-ahmadiyya-community": {"frame": "ahmadiyya-community", "kind": "D", "labels": ["Ahmadi's own account", "Academic consensus"], "left_to_others": ["Qadiani", "Mirzai", "sect", "heretic"], "way_out": "area/punjab"},
-   "group/twelver-shiis-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Twelver Shi'i's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/gilgit-baltistan"},
-   "group/ismailis-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["Ismaili's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/gilgit-baltistan"}
+   "group/christians-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Christian community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/punjab"},
+   "group/parsis-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Parsi community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "place/karachi"},
+   "group/the-ahmadiyya-community": {"frame": "ahmadiyya-community", "kind": "D", "labels": ["The Ahmadi community's own account", "Academic consensus"], "left_to_others": ["Qadiani", "Mirzai", "sect", "heretic"], "way_out": "area/punjab"},
+   "group/twelver-shiis-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Twelver Shi'i community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/gilgit-baltistan"},
+   "group/ismailis-of-pakistan": {"frame": "peoples-and-faiths", "kind": "D", "labels": ["The Ismaili community's own account", "Academic consensus"], "left_to_others": ["tribal"], "way_out": "area/gilgit-baltistan"}
    }
    ```
    The Ahmadi page has the same two accounts as the others: the law of Pakistan stands in its agreed core, dated.

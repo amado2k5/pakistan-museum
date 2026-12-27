@@ -53,7 +53,7 @@ On 22 August 2023 its Ministry of Foreign Affairs called in India's envoy. It pr
 
 On the land itself its Foreign Minister spoke on 22 May 2023 in the assembly of Azad Jammu and Kashmir: the final decision is to be made by the people, in a free and impartial plebiscite under the United Nations {cite:pakistan-mofa-22-may-2023}.
 
-:: view Kashmiri's own account
+:: view The Kashmiri community's own account
 
 This account is about the division of the land, and not about the line by name. Bhawani Bashir Yasir founded a theatre school at Srinagar, and wrote an introduction to a book of plays in 2020 as “a Kashmiri nationalist” and an “insider” {cite:chronicles-from-kashmir-2020 pages xi and xii}. Yasir writes that the partition of 1947 “forcibly divided” the State of Jammu and Kashmir, which had been one in politics though it held many regions. It broke the State, in Yasir's words, “geographically, intellectually, socially, culturally and politically” {cite:chronicles-from-kashmir-2020 pages xi and xii}. Yasir also writes of the years since the late 1980s: of the militancy, of violence, and of the operations of the military {cite:chronicles-from-kashmir-2020 page xi}.
 

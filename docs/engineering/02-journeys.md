@@ -187,7 +187,7 @@ museum's own voice does not use it.
 1. `/person/`: chooses "Peoples and communities", which lists them from A to Z with no rank.
 2. `/group/<slug>/`: sees the name that the community uses for itself, as the title.
 3. `/group/<slug>/`: reads the agreed facts, then the sentence about the order, then the community's own account
-   under the label "Kalash's own account".
+   under the label "The Kalash community's own account".
 4. `/group/<slug>/`: reads "Academic consensus" beside it, set at the same size.
 5. `/group/<slug>/`: chooses the language of the community in the margin.
 6. `/tongue/<slug>/`: reads where it is spoken, how it is written, and its words for the things of this museum.

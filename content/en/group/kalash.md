@@ -15,7 +15,7 @@ In 2017 a Kalash man became a member of the provincial assembly for the first ti
 
 They are known for their festivals. The most important is Chawmos, two weeks long, at the winter solstice {cite:wikipedia-en the article Kalash people, revision 1392987199}. A great spring festival is called Joshi, and in 1948 Halfdan Siiger, a Danish scholar, watched its dances {cite:siiger-kalash-1967 page 73}. The festivals are also how the Kalash remember: people sing, dance and give thanks to the gods together {cite:choudhry-kalasha-2017 page 8}.
 
-:: view Kalash's own account
+:: view The Kalash community's own account
 
 These are words of Kalash people that four scholars printed in 2017: Choudhry, Park, Golden and Bokharey. They spoke with six women and eight men of one valley, Bhamburat, aged 20 to 58 {cite:choudhry-kalasha-2017 pages 1 and 2}. The museum gives no names.
 

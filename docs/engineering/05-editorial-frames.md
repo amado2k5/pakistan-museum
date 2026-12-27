@@ -27,7 +27,7 @@ The closed list for `schema/perspectives.json`:
   office; the commission of inquiry into the war of 1971 that Pakistan's government appointed; Pakistan's commission
   of inquiry on enforced disappearances; the judicial commission on the Army Public School; the Supreme Court of
   Pakistan; another court, named
-- `<Community>'s own account`: Kashmiri, Baloch, Sindhi, Pashtun, Punjabi, Saraiki, the people of Gilgit-Baltistan,
+- `The <Community> community's own account`: Kashmiri, Baloch, Sindhi, Pashtun, Punjabi, Saraiki, the people of Gilgit-Baltistan,
   Muhajir, Bengali, Bihari, Hindu, Sikh, Christian, Parsi, Ahmadi, Twelver Shi'i, Ismaili, Hazara, Kalash, Sheedi
 - `As <tradition> tells it`: Sunni, Shi'i, Sufi, Hindu, Buddhist, Sikh, Jain, Zoroastrian, Kalash tradition
 

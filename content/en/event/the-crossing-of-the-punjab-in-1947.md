@@ -41,13 +41,13 @@ Liaquat Ali Khan said that seven million people were “driven out of their ance
 
 Kirpal Singh cites a second paper of Pakistan's government, “First Year of Pakistan”. By Singh it gives half a million people killed. The museum has not read that paper itself {cite:kirpal-singh-partition-of-the-punjab pages 266 and 267}.
 
-:: view Punjabi's own account
+:: view The Punjabi community's own account
 
 This is the account of a Muslim woman from a family that spoke Urdu and Punjabi, born in 1932. The 1947 Partition Archive wrote it down from an interview. Her family came from a village in the district of Hoshiarpur, now in India {cite:1947-partition-archive post 7594, the interview with a woman born in 1932, from the district of Hoshiarpur}.
 
 Sikh neighbours warned them that an attack would come at two in the night. It was the second day of Eid. They left on foot and with bullock carts, and Sikh families went with them for the first eleven miles. Some 500 or 600 people came together. She saw dead bodies in the river Sutlej. She put mud on herself, because she was afraid of being abducted and raped. In the camps there was cholera, and her mother-in-law died. An army truck took them to Amritsar and a train to Lahore. Later the family was given six acres near Multan {cite:1947-partition-archive post 7594, the interview with a woman born in 1932, from the district of Hoshiarpur}.
 
-:: view Hindu's own account
+:: view The Hindu community's own account
 
 This is the account of a Hindu woman born in 1942 at Niaz Baig, near Lahore. The archive wrote it down from an interview. She was about five years old. She did not know what was happening, but she felt that things changed {cite:1947-partition-archive post 6528, the interview with a woman born in 1942, from Niaz Baig}.
 
@@ -55,7 +55,7 @@ The family used to ask for a blessing at the temple of Bhadrakali, on their road
 
 They went on to Jalandhar, Haridwar and Saharanpur. In the camps food was dropped from the air. Her father was given a house that a Muslim family had left. She wished to see her old home again {cite:1947-partition-archive post 6528, the interview with a woman born in 1942, from Niaz Baig}.
 
-:: view Sikh's own account
+:: view The Sikh community's own account
 
 Two Sikhs tell of it in the same archive. One is a woman born in 1926, from the district of Sialkot. Her husband, a captain in the army, set up a camp and a convoy at Daska. Families were afraid of him until he showed the long hair under his turban, and they knew that he was a Sikh. The train took two nights to reach Amritsar. There she heard the call “Jo Bole So Nihal” and the answer “Sat Sri Akal”, and knew that they had crossed the border {cite:1947-partition-archive post 7630, the interview with a woman born in 1926, from the district of Sialkot}.
 
