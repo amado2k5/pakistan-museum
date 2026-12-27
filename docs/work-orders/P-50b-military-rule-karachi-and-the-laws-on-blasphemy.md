@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-09 |
+| Needs | P-09; P-09a |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/selected/fixed.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 5 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the three rows; no card belongs to them |
@@ -49,7 +49,6 @@ What the courts found, what the state said and what the people who were hurt say
 
   | Source | Own account | Why, and for what |
   |---|---|---|
-  | Bishop Azad Marshall in Dawn 2023 | yes | president of the Church of Pakistan |
   | the press office of the Ahmadiyya Muslim Community | yes | a release that speaks of the laws; one that names an armed group is not cited |
   | Husain 2014, Reayat 2026, Gazdar and Mallah | no | the academic view |
   | the National Assembly, the Foreign Minister | no | official positions |
@@ -81,19 +80,19 @@ What the courts found, what the state said and what the people who were hurt say
   | `topic/the-laws-on-blasphemy` | `Academic consensus` | needed | Muzaffar Husain, “Blasphemy laws and mental illness in Pakistan”, Psychiatric Bulletin 2014, `https://www.cambridge.org/core/journals/the-psychiatric-bulletin/article/blasphemy-laws-and-mental-illness-in-pakistan/60CB4CFE7BF4F665C4D4E8720E467509` (CC BY 4.0): a psychiatrist: gives the sections of the code with their years, says that nobody has counted the accused well, and asks for protection of accused people who are ill |
   | `topic/the-laws-on-blasphemy` | `Official position of Pakistan` | needed | the Foreign Minister at the European Parliament, 26 May 2021, `https://mofa.gov.pk/remarks-by-the-foreign-minister-at-the-european-parliaments-foreign-affairs-committee-afet-may-26-2021` |
   | `topic/the-laws-on-blasphemy` | `Ahmadi's own account` | needed | the community's press office, 10 October 2025, `https://www.pressahmadiyya.com/press-releases/2025/10/hazrat-mirza-masroor-ahmad-prays-for-victims-following-terror-attack-on-ahmadiyya-mosque-in-rabwah-pakistan/`: the community itself says that the laws deny its members civil and religious rights and forbid them to call themselves Muslims |
-  | `topic/the-laws-on-blasphemy` | `Christian's own account` | needed | Bishop Azad Marshall, president of the Church of Pakistan, in Dawn, 17 August 2023, `https://www.dawn.com/news/1770581/at-mobs-mercy-christians-cry-out-for-justice` |
+  | `topic/the-laws-on-blasphemy` | `Christian's own account` | needed | **none known.** Wanted: a church, a bishop or a Christian author by name on this subject. The page of 17 August 2023, `https://www.dawn.com/news/1770581/at-mobs-mercy-christians-cry-out-for-justice`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `topic/the-laws-on-blasphemy` | `Hindu's own account` | needed | **none known.** Wanted: a Hindu author or council on these laws. Until then the gap sentence |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
-  - Goes in: `event/military-rule-in-pakistan`; `topic/the-laws-on-blasphemy` (one gap: `Hindu's own account`).
-  - Waits: `event/the-trial-of-zulfikar-ali-bhutto` (`Finding of the Supreme Court of Pakistan`, `Academic consensus`); `event/karachi-1985-to-2016` (`Official position of Pakistan`, `Muhajir's own account`, `Sindhi's own account`, `Pashtun's own account`); `event/sindh-in-1983-and-1986` (`Academic consensus`, `Official position of Pakistan`, `Sindhi's own account`).
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `event/military-rule-in-pakistan`.
+  - Waits: `event/the-trial-of-zulfikar-ali-bhutto` (`Finding of the Supreme Court of Pakistan`, `Academic consensus`); `event/karachi-1985-to-2016` (`Official position of Pakistan`, `Muhajir's own account`, `Sindhi's own account`, `Pashtun's own account`); `event/sindh-in-1983-and-1986` (`Academic consensus`, `Official position of Pakistan`, `Sindhi's own account`); `topic/the-laws-on-blasphemy` (`Christian's own account`, `Hindu's own account`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `x.frame` in `ingest/selected/fixed.json`; `content/reviews/pages.json`; `site/addresses.lock`; for the records that this order makes, `ingest/selected/military-rule-karachi-and-the-laws-on-blasphemy.json` with the step `{ "name": "military-rule-karachi-and-the-laws-on-blasphemy", "run": "selected", "stage": "library", "list": "military-rule-karachi-and-the-laws-on-blasphemy" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; for a source that has no record yet, its row in `schema/sources.json`, with `data/source/`, `ingest/stamps.json` and `ingest/state.json` by `museum ingest base` (“A new source” of this folder's README).
 
 ## Steps
 
-1. Branch `wo/P-50b-military-rule-karachi-and-the-laws-on-blasphemy` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked.
+1. Branch `wo/P-50b-military-rule-karachi-and-the-laws-on-blasphemy` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names. **Then look for each needed account that has no source,** before anything is written: first in `docs/work-orders/accounts-found.md`, which P-09a wrote, then where that table did not look, as “Where an open source is looked for” of this folder's README says. When both tables have a text for one account, the open one that speaks most directly on the subject comes first, and both may be cited. Write into the hand-back where you looked.
 2. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. A `tie` is a sentence that a source says; `x.s.tie` names it. Without `tie`, an age, an area or an edge to a place a record gets no page, and no check says so. `flags` of each is `["contested","below-floor"]`: `contested` stays for good, `below-floor` goes out with the page (step “Reader A and reader B”).
 
    | `id` | `kind` | `label` | `desc` | What binds it to this land | The record |

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-09; P-30a |
+| Needs | P-09; P-09a; P-30a |
 | May run beside | every other order of group B but P-30a to P-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `ingest/selected/fixed.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (20 communities) |
@@ -36,7 +36,6 @@ Each community of this order has its page under the name that it uses for itself
 
   | Source | Own account | Why, and for what |
   |---|---|---|
-  | Qambrani in Dawn 2007 | yes | leads the festival of the Sheedis at Manghopir; Dawn is named as the one who prints it |
   | Hussain 2019; Kazmi 2019; Ullah, Khalid and Hassan 2017 | no | the academic view |
   | the songs in Temple | yes | the words of the Punjabi singers, with Temple named as the one who prints them; not for Temple's notes |
   | the Academy of the Punjab in North America | yes | its publisher is Punjabi; name the page and its year |
@@ -59,12 +58,12 @@ Each community of this order has its page under the name that it uses for itself
   | `group/sindhis` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627` |
   | `group/baloch` | `Baloch's own account` | needed | the ballads in Dames 1907, `popularpoetryofb01dameuoft` |
   | `group/baloch` | `Academic consensus` | needed | Raisani 2018, `https://njips.nust.edu.pk/index.php/njips/article/view/12` |
-  | `group/sheedis` | `Sheedi's own account` | needed | Mohammad Yaqoob Qambrani, who leads the community's festival at Manghopir, in “Manghopir urs a living tribute to Sheedi culture”, Dawn, 16 July 2007, `https://www.dawn.com/news/256583/karachi-manghopir-urs-a-living-tribute-to-sheedi-culture` |
+  | `group/sheedis` | `Sheedi's own account` | needed | **none known.** Wanted: a Sheedi speaker, author or body by name. The page of 16 July 2007, `https://www.dawn.com/news/256583/karachi-manghopir-urs-a-living-tribute-to-sheedi-culture`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `group/sheedis` | `Academic consensus` | needed | Ghulam Hussain, “Appropriation of Caste Spaces in Pakistan”, Religions 10 (2019) 627, `https://www.mdpi.com/2077-1444/10/11/627`: what it says of the Sheedis |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
-  - Goes in: `group/punjabis`; `group/saraikis`; `group/sindhis`; `group/baloch`; `group/sheedis`.
-  - Waits: none.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `group/punjabis`; `group/saraikis`; `group/sindhis`; `group/baloch`.
+  - Waits: `group/sheedis` (`Sheedi's own account`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
@@ -72,7 +71,7 @@ Each community of this order has its page under the name that it uses for itself
 
 ## Steps
 
-1. Branch `wo/P-30b-peoples-of-the-plain-and-the-coast` from `main`. Open every document of the table of labels and note the last page that was read. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
+1. Branch `wo/P-30b-peoples-of-the-plain-and-the-coast` from `main`. Open every document of the table of labels and note the last page that was read. **Then look for each needed account that has no source,** before anything is written: first in `docs/work-orders/accounts-found.md`, which P-09a wrote, then where that table did not look, as “Where an open source is looked for” of this folder's README says. When both tables have a text for one account, the open one that speaks most directly on the subject comes first, and both may be cited. Write into the hand-back where you looked. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
 
    | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | The record |
    |---|---|---|---|---|---|

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-09 |
+| Needs | P-09; P-09a |
 | May run beside | every other order of group B but P-30a to P-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `ingest/selected/fixed.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (20 communities) |
@@ -36,8 +36,6 @@ Each community of this order has its page under the name that it uses for itself
 
   | Source | Own account | Why, and for what |
   |---|---|---|
-  | Shigri 2024 | yes | the page of Dawn says that the writer belongs to Gilgit-Baltistan; the words of this one writer, not of a people as one |
-  | Changezi and Gulzari in Dawn 2023 | yes | Hazaras by the page; Dawn and Notezai are named as those who print them |
   | the residents of Waziristan in Radio Free Europe/Radio Liberty 2018 | yes | the page calls them Pashtuns; the two reporters are named |
   | Sökefeld 2014, Creasy 2009, Ali 2026 | no | the academic view |
   | the Kalasha whom Choudhry and others interviewed, 2017 | yes | their printed words, with the four authors named as those who print them; the authors' own judgment is academic |
@@ -53,18 +51,18 @@ Each community of this order has its page under the name that it uses for itself
   |---|---|---|---|
   | `group/kashmiris` | `Kashmiri's own account` | needed | Chronicles from Kashmir 2020, `oapen-20.500.12657-41764`, for the words of the Kashmiris whom it names |
   | `group/kashmiris` | `Academic consensus` | needed | the two chapters of 2022, `oapen-20.500.12657-54352` and `oapen-20.500.12657-54354` |
-  | `group/people-of-gilgit-baltistan` | `the people of Gilgit-Baltistan's own account` | needed | Afzal Ali Shigri, “Empowering Gilgit-Baltistan”, Dawn, 17 June 2024, `https://www.dawn.com/news/1840437/empowering-gilgit-baltistan`: the page says that the writer belongs to Gilgit-Baltistan |
+  | `group/people-of-gilgit-baltistan` | `the people of Gilgit-Baltistan's own account` | needed | **none known.** Wanted: a writer, a speaker or a body of Gilgit-Baltistan by name. Shigri, 17 June 2024, `https://www.dawn.com/news/1840437/empowering-gilgit-baltistan`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `group/people-of-gilgit-baltistan` | `Academic consensus` | needed | Martin Sökefeld, “Anthropology of Gilgit-Baltistan: Introduction”, Ethnoscripts 16 (2014), `https://doi.org/10.15460/ethnoscripts.2014.16.1.771` (CC BY-SA 4.0) |
   | `group/pashtuns` | `Pashtun's own account` | needed | for the past the poets in Raverty 1862, `selectionsfrompo00raverich`; for today residents of Waziristan, by name, in Umar Daraz Wazir and Abubakar Siddique, “For Waziristan's Displaced, A Life Still In Limbo”, Radio Free Europe/Radio Liberty, 9 August 2018, `https://www.rferl.org/a/for-waziristan-s-displaced-a-life-still-in-limbo/29421947.html` |
   | `group/pashtuns` | `Academic consensus` | needed | Abid Ali, “Borderland, Resistance, and Neo-Pashtun Consciousness”, Critical Pakistan Studies 2026, `https://www.cambridge.org/core/journals/critical-pakistan-studies/article/borderland-resistance-and-neopashtun-consciousness-the-case-of-pashtun-tahafuz-protection-movement-in-pakistan/E6697EF186C33F4CDC8ED9EF5C94F152` (CC BY 4.0): a scholar of Swabi, by interviews: war, displacement and the special laws of the frontier shaped how Pashtuns of Pakistan speak of themselves, and Pashtuns who disagree are heard too. Nothing that a movement or a party says in it is cited |
-  | `group/hazaras` | `Hazara's own account` | needed | the writer Hasan Riza Changezi and the researcher Fida Gulzari, in Muhammad Akbar Notezai, “The Last of the Hazaras”, Dawn, 2 April 2023, `https://www.dawn.com/news/1745465` |
+  | `group/hazaras` | `Hazara's own account` | needed | **none known.** Wanted: a Hazara writer, body or speaker of Quetta by name. The page of 2 April 2023, `https://www.dawn.com/news/1745465`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `group/hazaras` | `Academic consensus` | needed | Jennifer Creasy, The religious identity of the Hazaras of Afghanistan and modern-day Pakistan, thesis, Glasgow 2009, `https://theses.gla.ac.uk/1277/1/2009CreasyMTh.pdf`, with work among the Hazaras of Quetta |
-  | `group/kalash` | `Kalash's own account` | needed | the Kalasha whom Choudhry and others interviewed, 2017, `https://doi.org/10.1080/17482631.2016.1267344` |
+  | `group/kalash` | `Kalash's own account` | needed | the Kalasha whom Choudhry and others interviewed, 2017 (CC BY), read at `https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5328377/fullTextXML`: they speak of their festivals, of death, and of papers of identity without a word for their faith |
   | `group/kalash` | `Academic consensus` | needed | Siiger 1967, `https://journal.fi/scripta/article/view/67023`, and the judgment of the authors of 2017 |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
-  - Goes in: `group/kashmiris`; `group/people-of-gilgit-baltistan`; `group/pashtuns`; `group/hazaras`; `group/kalash`.
-  - Waits: none.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `group/kashmiris`; `group/pashtuns`; `group/kalash`.
+  - Waits: `group/people-of-gilgit-baltistan` (`the people of Gilgit-Baltistan's own account`); `group/hazaras` (`Hazara's own account`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`. It is a page of kind F; a page of kind D has the community's own account first.
 - Record class: `group`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/group/test-00.jsonl`.
@@ -72,7 +70,7 @@ Each community of this order has its page under the name that it uses for itself
 
 ## Steps
 
-1. Branch `wo/P-30a-peoples-of-the-mountains` from `main`. Open every document of the table of labels and note the last page that was read. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
+1. Branch `wo/P-30a-peoples-of-the-mountains` from `main`. Open every document of the table of labels and note the last page that was read. **Then look for each needed account that has no source,** before anything is written: first in `docs/work-orders/accounts-found.md`, which P-09a wrote, then where that table did not look, as “Where an open source is looked for” of this folder's README says. When both tables have a text for one account, the open one that speaks most directly on the subject comes first, and both may be cited. Write into the hand-back where you looked. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
 
    | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | The record |
    |---|---|---|---|---|---|

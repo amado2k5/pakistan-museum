@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
 | Needs | P-03; P-04; P-05; P-06; P-07; P-08 |
-| May run beside | nothing: it reads every record |
+| May run beside | P-09a, which touches no record; nothing else, because it reads every record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 15,000 to 50,000 after P-04. The slice has 27 records in ten classes |
 | Second reader | yes: every record that is flagged never shown, human remains, modern dead or contested, and a sample of 200 that were not flagged |

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-09 |
+| Needs | P-09; P-09a |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/selected/fixed.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 7 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row; the shrine of Data Ganj Bakhsh at Lahore is done in the slice |
@@ -75,7 +75,7 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
   | `monument/shrine-of-baba-farid` | `As Sufi tradition tells it` | needed | **none known.** Wanted: a book of the Chishti order on the saint, for example the Jawahir-i Faridi. Until then the gap sentence |
   | `monument/shrine-of-baba-farid` | `As Sikh tradition tells it` | wished | **none known.** Wanted: the page on Pattan in the Puratan Janam Sakhi, `puratan-janam-sakhi`: the book opens, and nobody has found the page yet. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `monument/gurdwara-janam-asthan`; `topic/the-buddha-in-gandhara`.
   - Waits: `monument/hinglaj-mata` (`Academic consensus`); `monument/katas-raj` (`As Hindu tradition tells it`); `monument/shrine-of-baha-ud-din-zakariya` (`As Sufi tradition tells it`); `monument/shrine-of-lal-shahbaz-qalandar` (`As Sufi tradition tells it`); `monument/shrine-of-baba-farid` (`Academic debate`, `As Sufi tradition tells it`).
 
@@ -84,7 +84,7 @@ A pilgrim and a historian can read the same page about Nankana Sahib, Sehwan, Hi
 
 ## Steps
 
-1. Branch `wo/P-54a-places-of-pilgrimage` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked.
+1. Branch `wo/P-54a-places-of-pilgrimage` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names. **Then look for each needed account that has no source,** before anything is written: first in `docs/work-orders/accounts-found.md`, which P-09a wrote, then where that table did not look, as “Where an open source is looked for” of this folder's README says. When both tables have a text for one account, the open one that speaks most directly on the subject comes first, and both may be cited. Write into the hand-back where you looked.
 2. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. A `tie` is a sentence that a source says; `x.s.tie` names it. Without `tie`, an age, an area or an edge to a place a record gets no page, and no check says so. `flags` of each is `["contested","below-floor"]`: `contested` stays for good, `below-floor` goes out with the page (step “Reader A and reader B”).
 
    | `id` | `kind` | `label` | `desc` | What binds it to this land | The record |

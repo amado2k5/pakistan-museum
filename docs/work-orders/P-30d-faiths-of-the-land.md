@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-09; P-30c |
+| Needs | P-09; P-09a; P-30c |
 | May run beside | every other order of group B but P-30a to P-30d: these four run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `ingest/selected/fixed.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (20 communities) |
@@ -37,7 +37,6 @@ Each community of this order has its page under the name that it uses for itself
   | Source | Own account | Why, and for what |
   |---|---|---|
   | Rizvi and Naqvi in Jafri 2023 | yes | their printed words as speakers of the Twelver Shi'i gatherings of Karachi, with Jafri named; Jafri's judgment is academic |
-  | Bishop Azad Marshall in Dawn 2023 | yes | president of the Church of Pakistan |
   | the press office of the Ahmadiyya Muslim Community | yes | the community itself; a release that names an armed group is not cited |
   | the Institute of Ismaili Studies 2025 | yes | an institution of the community; when its reader holds it for a scholarly voice, look for a page of the Ismaili Council for Pakistan |
   | Gill 2019, Qadir 2018 | no | the academic view |
@@ -53,7 +52,7 @@ Each community of this order has its page under the name that it uses for itself
 
   | Page | Label | Needed or wished | Its document |
   |---|---|---|---|
-  | `group/christians-of-pakistan` | `Christian's own account` | needed | Sarwar 2021, `https://www.mdpi.com/2077-1444/12/12/1116`; Imad-ud-din, `ldpd_10987304_000`; Bishop Azad Marshall, president of the Church of Pakistan, in Dawn, 17 August 2023, `https://www.dawn.com/news/1770581/at-mobs-mercy-christians-cry-out-for-justice` |
+  | `group/christians-of-pakistan` | `Christian's own account` | needed | Sarwar 2021, `https://www.mdpi.com/2077-1444/12/12/1116`; Imad-ud-din, `ldpd_10987304_000` |
   | `group/christians-of-pakistan` | `Academic consensus` | needed | Navyug Gill, “Limits of Conversion”, Journal of Asian Studies 2019, `https://www.cambridge.org/core/journals/journal-of-asian-studies/article/limits-of-conversion-caste-labor-and-the-question-of-emancipation-in-colonial-panjab/7BE9EA08A9A7DD8432B6054B51CD6407` (free to read, no open licence): a historian: many labourers of the lowest castes of the Punjab became Christians before 1947, and the change of faith did not free them from their place in the village |
   | `group/parsis-of-pakistan` | `Parsi's own account` | needed | Karaka 1884, `historyofparsisi01karauoft`; Dhalla 1914, `zoroastriantheol00dhaluoft` |
   | `group/parsis-of-pakistan` | `Academic consensus` | needed | **none known.** Wanted: a scholar on the Parsis of Karachi with a free text. Grigor, “Time of Historicism, Print Revival, and Parsi Patronage of Architecture”, Iranian Studies 2023, was opened and is no such account: it speaks of Bombay and Iran, and names Karachi once. Until then the gap sentence |
@@ -64,7 +63,7 @@ Each community of this order has its page under the name that it uses for itself
   | `group/ismailis-of-pakistan` | `Ismaili's own account` | needed | the Institute of Ismaili Studies, an institution of the community, on its places at Karachi and in Hunza, 1 December 2025, `https://www.iis.ac.uk/news/2025/december/heritage-stewardship-journey/` |
   | `group/ismailis-of-pakistan` | `Academic consensus` | needed | **none known.** Wanted: a scholar on the Ismailis of this land with a free text. Emadi 2018, “End of a Princely State in Hunza”, `https://core.ac.uk/download/234691322.pdf`, did not open on 27 December 2026: the host asks for a bot check, and nobody passes one. Until then the gap sentence |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `group/christians-of-pakistan`; `group/the-ahmadiyya-community`; `group/twelver-shiis-of-pakistan`.
   - Waits: `group/parsis-of-pakistan` (`Academic consensus`); `group/ismailis-of-pakistan` (`Academic consensus`).
 
@@ -74,7 +73,7 @@ Each community of this order has its page under the name that it uses for itself
 
 ## Steps
 
-1. Branch `wo/P-30d-faiths-of-the-land` from `main`. Open every document of the table of labels and note the last page that was read. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
+1. Branch `wo/P-30d-faiths-of-the-land` from `main`. Open every document of the table of labels and note the last page that was read. **Then look for each needed account that has no source,** before anything is written: first in `docs/work-orders/accounts-found.md`, which P-09a wrote, then where that table did not look, as “Where an open source is looked for” of this folder's README says. When both tables have a text for one account, the open one that speaks most directly on the subject comes first, and both may be cited. Write into the hand-back where you looked. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. **Each record carries `tie`,** with its source in `x.s.tie`, `flags` `["below-floor"]` until its text is read, and where a source names a town or a valley also the edge `["lived_in","place/<id>",{"s":<n>}]`. Without `tie`, an edge to a place, an age or an area a community gets no page, and no check says so.
 
    | `id` | `kind` | `label` | `desc` | `tie`, to be read in a source | The record |
    |---|---|---|---|---|---|

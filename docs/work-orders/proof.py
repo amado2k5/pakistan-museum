@@ -10,7 +10,9 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   road <text or list>           the distance in km between one stop and the next, from the positions of the records
   accounts <order>              the rows of docs/work-orders/accounts.md of that order: no text, outside the form (120 to 300 words, 3 citations,
                                 2 sources), or no page in dist/
-  waits                         the framed pages, counted from the tables "Needed and wished" of the orders: pages, in hand, wait
+  sources                       the framed pages, from the tables "Needed and wished" of the orders and from accounts-found.md of P-09a:
+                                the gaps of each page; pages, in hand, wait, before and after; a gap without a row there is a fault
+  sources fifth                 the rows 1, 6, 11 ... of accounts-found.md, and whether the reader of P-09a has answered each
   accounts all                  the whole table: rows by order, records that stand twice, unknown orders, first ranks without a row
   names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one
   shared <order>                the shared subjects that this order makes, by the README's table: record, `own`, and no second record with its number;
@@ -308,21 +310,100 @@ def all_accounts():
     return twice or unknown or not listed
 
 
-def c_waits(_):
-    """In hand: at most one needed account without an opened document, two accounts with one, and on the page of a community its own."""
-    pages = {}
-    for f in sorted(glob.glob('docs/work-orders/P-*.md')):
-        with open(f, encoding='utf-8') as g:
-            for m in re.finditer(r'(?m)^ *\| `([a-z]+/[a-z0-9-]+)` \| `[^`|]+` \| (needed|wished) \| (.*) \|$', g.read()):
-                pages.setdefault((os.path.basename(f).split('-')[1], m[1]), []).append((m[2] == 'needed', not m[3].startswith(('**none known.**', '**known, and not read.**'))))
-    wait = []
-    for (order, page_id), accounts in pages.items():
-        gaps = [n for n, (needed, there) in enumerate(accounts) if needed and not there]
-        if len(gaps) > 1 or sum(there for _, there in accounts) < 2 or (page_id.startswith('group/') and 0 in gaps):
-            wait.append(f'P-{order} {page_id}')
-    print(*wait, sep='\n')
-    print(f'{len(pages)} pages, {len(pages) - len(wait)} in hand, {len(wait)} wait')
-    return not pages
+FOUND, READER = 'docs/work-orders/accounts-found.md', 'docs/work-orders/proof/P-09a-reader.md'
+HEAD = '| Page | Label | Needed or wished |'
+NONE = ('**none known.**', '**known, and not read.**')
+
+
+def closed_hosts():
+    more = ['un.org', 'undocs.org', 'supremecourt.gov.pk', 'persee.fr', 'hal.science', 'iranicaonline.org']
+    return re.compile(r'https?://(?:[a-z0-9-]+\.)*(?:' + '|'.join(re.escape(h) for h in [s[0] for s in load('schema/closed-sites.json')['sites']] + more) + r')(?![a-z0-9.-])')
+
+
+def framed_pages():
+    """(order, page) -> its accounts in the order of the frame: label, needed, in hand. A document on a closed host is not in hand."""
+    out, shut = {}, closed_hosts()
+    for path in sorted(glob.glob('docs/work-orders/P-[35]*.md')):
+        with open(path, encoding='utf-8') as f:
+            for m in re.finditer(r'(?m)^ *\| `([a-z]+/[a-z0-9-]+)` \| `([^`|]+)` \| (needed|wished) \| (.*) \|$', f.read()):
+                there = [d for d in m[4].split('; ') if not shut.search(d)] and not m[4].startswith(NONE)
+                out.setdefault((os.path.basename(path).split('-')[1], m[1]), []).append((m[2], m[3] == 'needed', bool(there)))
+    return out
+
+
+def waits(page, accounts):
+    """The needed accounts without an opened document, and whether the page waits ("A framed page", step 4)."""
+    gaps = [n for n, (_, needed, there) in enumerate(accounts) if needed and not there]
+    return gaps, len(gaps) > 1 or sum(there for _, _, there in accounts) < 2 or (page.startswith('group/') and 0 in gaps)
+
+
+def found_tables():
+    out, now = {9: [], 5: []}, None
+    if os.path.exists(FOUND):
+        with open(FOUND, encoding='utf-8') as f:
+            for line in f:
+                row = [c.strip() for c in line.strip()[1:-1].split('|')]
+                if line.startswith(HEAD):
+                    now = len(row)
+                elif not line.startswith('|'):
+                    now = None
+                elif now in out and not line.startswith('|---'):
+                    out[now].append(row)
+    return out[9], out[5]
+
+
+def c_sources(args):
+    found, lost = found_tables()
+    bad = []
+    if args[:1] == ['fifth']:
+        read = {r[0]: r for r in rows(READER)} if os.path.exists(READER) else {}
+        for n in range(1, len(found) + 1, 5):
+            answer = read.get(str(n))
+            print(n, *found[n - 1][:2], answer[-1] if answer else 'not read', sep='\t')
+            if not answer or not answer[-1]:
+                bad.append(f'row {n} has no answer of the reader')
+        if not found:
+            bad.append(f'{FOUND} has no row')
+        print(*bad or ['no fault'], sep='\n')
+        return bad
+    pages, shut = framed_pages(), closed_hosts()
+    labels = {page: [a[0] for a in accounts] for (_, page), accounts in pages.items()}
+    extra, asked_for = set(), set()
+    for n, table in ((9, found), (5, lost)):
+        for i, r in enumerate(table, 1):
+            where = f'{"found" if n == 9 else "not found"}, row {i}'
+            key = tuple(c.strip('`') for c in r[:2])
+            if len(r) != n or not all(r):
+                bad.append(f'{where}: {len(r)} cells, or an empty one; {n} are asked')
+            elif key[1] not in labels.get(key[0], []):
+                bad.append(f'{where}: no such page or label in the orders')
+            elif not re.fullmatch(r'\d{4}-\d\d-\d\d', r[-1]) or r[2] not in ('needed', 'wished'):
+                bad.append(f'{where}: the day, or needed or wished')
+            elif n == 9 and shut.search(r[4]):
+                bad.append(f'{where}: its address is on a closed host')
+            else:
+                asked_for.add(key)
+                if n == 9:
+                    extra.add(key)
+    count = {'before': 0, 'after': 0}
+    todo = 0
+    for (order, page), accounts in pages.items():
+        gaps, was = waits(page, accounts)
+        now = [(label, needed, there or (page, label) in extra) for label, needed, there in accounts]
+        left, still = waits(page, now)
+        count['before'] += was
+        count['after'] += still
+        todo += len(gaps)
+        if left or still:
+            print(f'P-{order}', page, 'waits' if still else 'one gap', ', '.join(accounts[n][0] for n in left) or 'only one account in hand', sep='\t')
+        bad += [f'{page}: no row for {accounts[n][0]}' for n in gaps if (page, accounts[n][0]) not in asked_for]
+    if not os.path.exists(FOUND):
+        bad = [f'{FOUND} is not there yet: P-09a writes it']
+    for when, n in count.items():
+        print(f'{when}: {len(pages)} pages, {len(pages) - n} in hand, {n} wait')
+    print(f'{todo} accounts to look for; {len(found)} rows found, {len(lost)} not found')
+    print(*bad or ['no fault'], sep='\n')
+    return bad
 
 
 def load(path):

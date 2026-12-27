@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-05; P-09 |
+| Needs | P-05; P-09; P-09a |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/selected/fixed.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 5 pages and 2 cards; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row, section 5 and section 7 of the frames |
@@ -35,7 +35,7 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
 
   | Source | Own account | Why, and for what |
   |---|---|---|
-  | the Antiquities Act, the director general, the letter of 1976, the release of 2016 | no | official positions, each with its day |
+  | the Antiquities Act, the release of 2016 | no | official positions, each with its day |
   | Latif 1891 | no | the academic view |
   | the holders' statements | no | attributed and dated, in the core |
   | the statements of the four states | no | official positions |
@@ -46,7 +46,7 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
   | Page | Label | Needed or wished | Its document |
   |---|---|---|---|
   | `event/the-division-of-the-finds-of-mohenjo-daro-in-1947` | `Academic consensus` | needed | the agreements between India and Pakistan, `in.ernet.dli.2015.35519`, with the annual reports of the Archaeological Survey |
-  | `event/the-division-of-the-finds-of-mohenjo-daro-in-1947` | `Official position of Pakistan` | needed | the director general Jamal Shah, in Dawn, 11 October 2016, `https://www.dawn.com/news/1289393/move-to-bring-dancing-girl-back-from-india` |
+  | `event/the-division-of-the-finds-of-mohenjo-daro-in-1947` | `Official position of Pakistan` | needed | **none known.** Wanted: a dated paper of Pakistan on the division. The page of 11 October 2016, `https://www.dawn.com/news/1289393/move-to-bring-dancing-girl-back-from-india`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `event/the-division-of-the-finds-of-mohenjo-daro-in-1947` | `Official position of India` | needed | **none known.** Wanted: a paper of India's government or of the National Museum at New Delhi on the division. Until then the gap sentence |
   | `topic/the-sculpture-of-gandhara-abroad` | `Academic consensus` | needed | The Rediscovery and Reception of Gandharan Art, `oapen-20.500.12657-58985`; Lim 1970, `https://bulletin.rijksmuseum.nl/article/view/21107` |
   | `topic/the-sculpture-of-gandhara-abroad` | `Official position of Pakistan` | needed | the Antiquities Act, 1975, section 26, on export, `https://khalidzafar.com/wp-content/files_mf/1527159296AntiquitiesAct1975.pdf`, a copy that is compared with the Pakistan Code |
@@ -55,7 +55,7 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
   | `object/the-koh-i-noor` | `Official position of Afghanistan` | wished | **none known.** Wanted: a paper of an Afghan government on the stone. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
   | `object/the-koh-i-noor` | `Official position of India` | needed | Ministry of Culture, 19 April 2016, in the copy `https://taxguru.in/corporate-law/govt-efforts-bring-kohinoor-diamond.html` |
   | `object/the-koh-i-noor` | `Official position of Iran` | wished | **none known.** Wanted: a paper of Iran's government on the stone. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
-  | `object/the-koh-i-noor` | `Official position of Pakistan` | needed | Prime Minister Bhutto's letter of August 1976, quoted by Dawn, 29 December 2006, `https://dawn.com/news/225486/bhutto-approached-uk-over-kohinoor-documents` |
+  | `object/the-koh-i-noor` | `Official position of Pakistan` | needed | **none known.** Wanted: the letter of the Prime Minister of August 1976, or another dated paper of Pakistan. The page of 29 December 2006, `https://dawn.com/news/225486/bhutto-approached-uk-over-kohinoor-documents`, is a link only: Dawn's `robots.txt` refuses ClaudeBot. Until then the gap sentence |
   | `topic/human-remains-from-the-indus-cemeteries` | `Academic consensus` | needed | the annual reports of the Archaeological Survey, by the page |
   | `topic/human-remains-from-the-indus-cemeteries` | `Official position of Pakistan` | needed | **none known.** Wanted: a paper of Pakistan's department of archaeology on the remains. Until then the gap sentence |
   | `topic/human-remains-from-the-indus-cemeteries` | `Official position of India` | wished | **none known.** Wanted: a paper of India, where a part of them is kept. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
@@ -63,16 +63,16 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
   | `topic/relics-of-the-buddha` | `Official position of Pakistan` | needed | **none known.** Wanted: a paper of Pakistan on the relics. Until then the gap sentence |
   | `topic/relics-of-the-buddha` | `Official position of India` | wished | **none known.** Wanted: a paper of India on the relics. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
-  - Goes in: `event/the-division-of-the-finds-of-mohenjo-daro-in-1947` (one gap: `Official position of India`); `topic/the-sculpture-of-gandhara-abroad`; `object/the-koh-i-noor`.
-  - Waits: `topic/human-remains-from-the-indus-cemeteries` (`Official position of Pakistan`); `topic/relics-of-the-buddha` (`Official position of Pakistan`).
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  - Goes in: `topic/the-sculpture-of-gandhara-abroad`; `object/the-koh-i-noor` (one gap: `Official position of Pakistan`).
+  - Waits: `event/the-division-of-the-finds-of-mohenjo-daro-in-1947` (`Official position of Pakistan`, `Official position of India`); `topic/human-remains-from-the-indus-cemeteries` (`Official position of Pakistan`); `topic/relics-of-the-buddha` (`Official position of Pakistan`).
 
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `x.frame` in `ingest/selected/fixed.json`; the cards; `content/reviews/pages.json`; `site/addresses.lock`; for the records that this order makes, `ingest/selected/collections-and-remains.json` with the step `{ "name": "collections-and-remains", "run": "selected", "stage": "library", "list": "collections-and-remains" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; for a source that has no record yet, its row in `schema/sources.json`, with `data/source/`, `ingest/stamps.json` and `ingest/state.json` by `museum ingest base` (“A new source” of this folder's README).
 
 ## Steps
 
-1. Branch `wo/P-55-collections-and-remains` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked.
+1. Branch `wo/P-55-collections-and-remains` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names. **Then look for each needed account that has no source,** before anything is written: first in `docs/work-orders/accounts-found.md`, which P-09a wrote, then where that table did not look, as “Where an open source is looked for” of this folder's README says. When both tables have a text for one account, the open one that speaks most directly on the subject comes first, and both may be cited. Write into the hand-back where you looked.
 2. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. A `tie` is a sentence that a source says; `x.s.tie` names it. Without `tie`, an age, an area or an edge to a place a record gets no page, and no check says so. `flags` of each is `["contested","below-floor"]`: `contested` stays for good, `below-floor` goes out with the page (step “Reader A and reader B”).
 
    | `id` | `kind` | `label` | `desc` | What binds it to this land | The record |
@@ -107,8 +107,8 @@ A visitor can follow the finds of the Indus cities, the sculpture of Gandhara, t
 
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
-   | `whose-is-the-koh-i-noor.json`, “Whose is the Koh-i-Noor” | the holder's statement, in `agreed`; the official positions of India and Pakistan, and those of Afghanistan and Iran as soon as a paper of theirs is read | `object/the-koh-i-noor` |
-   | `where-the-dancing-girl-belongs.json`, “Where the Dancing Girl belongs” | the agreement on the division of 1947, in `agreed`; the official position of Pakistan, and that of India as soon as its paper is read, in the order of the page on the division | the record of the Dancing Girl (Q17008494) and the page on the division |
+   | `whose-is-the-koh-i-noor.json`, “Whose is the Koh-i-Noor” | the holder's statement, in `agreed`; the official position of India, and those of Pakistan, Afghanistan and Iran as soon as a paper of theirs is read | `object/the-koh-i-noor` |
+   | `where-the-dancing-girl-belongs.json`, “Where the Dancing Girl belongs” | the agreement on the division of 1947, in `agreed`; the official positions of India and Pakistan, each as soon as its paper is read, in the order of the page on the division; without either the card waits | the record of the Dancing Girl (Q17008494) and the page on the division |
 
 6. **Which pages go in.** Count for each page the needed accounts without a source. None or one, and two accounts or more with a source: the page goes in, and the one gap has its sentence. Two or more: the page waits as “A framed page”, step 4, says, and leaves nothing half done: `below-floor` and `contested` stay; no frame, no text, no `x.frame`, no `x.tensions`, no row in `ingest/frames.json` and no card is committed; one row in `docs/work-orders/QUESTIONS.md` holds the id of the page with its class and names the source that is wanted. The other pages are merged without it. A card of several pages goes in with the first of them, with the readings that have a source.
 7. Reader A and reader B for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json` in the form of “A framed page”, step 10. In the same commit take `below-floor` out of the `flags` of each record whose page is read; `contested` stays. Import, build and `addresses:lock`.

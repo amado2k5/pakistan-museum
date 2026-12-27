@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-09; P-30d |
+| Needs | P-09; P-09a; P-30d |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/data/pages.json`, `ingest/order.json`, `ingest/selected/fixed.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | 4 pages; the core of each 300 to 500 words, each account 100 to 200 words. Counted from the two rows |
@@ -66,7 +66,7 @@ A reader can learn what Muslims of this land differ on, from the books of each s
   | `topic/the-question-on-the-ahmadis` | `Academic consensus` | needed | Ali Qadir, “Doors to the Imaginal”, Religions 9 (2018) 91, `https://www.mdpi.com/2077-1444/9/4/91` (CC BY 4.0): a scholar: sets the claims of the founder beside older Persian thought, and tells of the amendment of 1974 |
   | `topic/the-question-on-the-ahmadis` | `Ahmadi's own account` | needed | the Review of Religions 1902, `in.ernet.dli.2015.219408`; The Teachings of Islam 1910, `in.ernet.dli.2015.215977` |
 
-  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py waits` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
+  **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `topic/shii-and-sunni-in-pakistan` (one gap: `As Sunni tradition tells it`); `topic/the-sufi-shrines` (one gap: `As Sunni tradition tells it`); `topic/the-question-on-the-ahmadis` (one gap: `As Sunni tradition tells it`).
   - Waits: `topic/deobandi-barelvi-and-ahl-i-hadith` (`As Sunni tradition tells it`, `Academic consensus`).
 
@@ -75,7 +75,7 @@ A reader can learn what Muslims of this land differ on, from the books of each s
 
 ## Steps
 
-1. Branch `wo/P-54c-schools-shrines-and-the-question-on-the-ahmadis` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names. **Then look for each needed account that has no source,** before anything is written: the community's own associations, congregations, foundations, newspapers and archives; the ministry's site and the official journal; open books and theses; each after its `robots.txt`. Write into the hand-back where you looked.
+1. Branch `wo/P-54c-schools-shrines-and-the-question-on-the-ahmadis` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names. **Then look for each needed account that has no source,** before anything is written: first in `docs/work-orders/accounts-found.md`, which P-09a wrote, then where that table did not look, as “Where an open source is looked for” of this folder's README says. When both tables have a text for one account, the open one that speaks most directly on the subject comes first, and both may be cited. Write into the hand-back where you looked.
 2. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. A `tie` is a sentence that a source says; `x.s.tie` names it. Without `tie`, an age, an area or an edge to a place a record gets no page, and no check says so. `flags` of each is `["contested","below-floor"]`: `contested` stays for good, `below-floor` goes out with the page (step “Reader A and reader B”).
 
    | `id` | `kind` | `label` | `desc` | What binds it to this land | The record |

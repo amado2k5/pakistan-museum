@@ -1,6 +1,6 @@
 # The work orders of Naqsh, the museum of Pakistan
 
-This folder holds 61 work orders that turn the thin slice into the whole museum: 9 for its foundation (A), 47 for its content (B)
+This folder holds 62 work orders that turn the thin slice into the whole museum: 10 for its foundation (A), 47 for its content (B)
 and 5 for the opening and after it (C). Whoever takes an order needs that order, this file, and the documents that the order names, and nothing else.
 
 The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
@@ -21,7 +21,8 @@ wording stands in the head of each order.
 | P-06 | [Pictures](P-06-pictures.md) | P-05, E-14 | P-07 and P-08; all three write `ingest/order.json` (“Files that several orders write”) | Sonnet for the import; Opus for every look | yes | 400 pictures of `met`. Planned by the ground work: 163 sets of Commons, 13,745 files at most … |
 | P-07 | [Roads and crossings](P-07-routes.md) | P-02, E-12 | P-03 to P-06; all write `ingest/order.json` (“Files that several orders write”) | Sonnet | no | 13 routes by hand (the list of “Steps”); the roads of Itiner-e in this land were not measured, … |
 | P-08 | [The library: books, articles, inscriptions](P-08-library.md) | P-01, E-10, E-11 | P-02 to P-07; all write `ingest/order.json` (“Files that several orders write”) | Sonnet | no | `zenodo` 48 paths, `huggingface` and `mendeley` 6, 26 articles with a link only, 3 files of … |
-| P-09 | [Flags, gaps, and the sharing out of the accounts](P-09-flags-and-gaps.md) | P-03, P-04, P-05, P-06, P-07, P-08 | nothing: it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 15,000 to 50,000 after … |
+| P-09 | [Flags, gaps, and the sharing out of the accounts](P-09-flags-and-gaps.md) | P-03, P-04, P-05, P-06, P-07, P-08 | P-09a, which touches no record; nothing else, because it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 15,000 to 50,000 after … |
+| P-09a | [Open sources for the framed pages](P-09a-open-sources-for-the-framed-pages.md) | P-01 | every other order of group A: it reads the harvest and the web, and changes no record. It … | Opus | yes | 36 pages with 55 needed accounts that are not in hand; at most 20 minutes a page, so 12 hours … |
 | P-10 | [Age 1: The first people](P-10-the-first-people.md) | P-09 | every other order of group B; it shares `site/data/seals.json`, `site/data/pages.json`, … | Opus | no | estimated: 5 to 15 accounts, from two sites of the check list and the deep-time sites of P-02. |
 | P-11 | [Age 2: The first farmers](P-11-the-first-farmers.md) | P-09 | every other order of group B; it shares `site/data/seals.json`, `site/data/pages.json`, … | Opus | no | estimated: 8 to 20 accounts, from six sites of the check list. |
 | P-12 | [Age 3: The Indus cities](P-12-the-indus-cities.md) | P-09 | every other order of group B; it shares `site/data/seals.json`, `site/data/pages.json`, … | Opus | yes | estimated: 20 to 35 accounts, from 13 names of the check lists and the objects of P-05. |
@@ -44,25 +45,25 @@ wording stands in the head of each order.
 | P-24 | [The land Punjab](P-24-punjab.md) | P-09 | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with … | Opus | no | estimated: 150 to 220 accounts of places: half of the 416 best-known places at most. |
 | P-25 | [The land Balochistan](P-25-balochistan.md) | P-09 | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with … | Opus | no | estimated: 35 to 45 accounts of places. |
 | P-26 | [The land Sindh](P-26-sindh.md) | P-09 | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with … | Opus | no | estimated: 65 to 90 accounts of places. |
-| P-30a | [Peoples of the mountains and the north-west: Kashmiri, the people of Gilgit-Baltistan, Pashtun, Hazara, Kalash](P-30a-peoples-of-the-mountains.md) | P-09 | every other order of group B but P-30a to P-30d: these four run one after the other, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
-| P-30b | [Peoples of the plain, the plateau and the coast: Punjabi, Saraiki, Sindhi, Baloch, Sheedi](P-30b-peoples-of-the-plain-and-the-coast.md) | P-09, P-30a | every other order of group B but P-30a to P-30d: these four run one after the other, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
-| P-30c | [Muhajir, Bengali, Bihari, Hindu and Sikh](P-30c-muhajir-bengali-bihari-hindu-sikh.md) | P-09, P-30b | every other order of group B but P-30a to P-30d: these four run one after the other, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
-| P-30d | [Christian, Parsi, Ahmadi, Twelver Shi'i and Ismaili](P-30d-faiths-of-the-land.md) | P-09, P-30c | every other order of group B but P-30a to P-30d: these four run one after the other, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
+| P-30a | [Peoples of the mountains and the north-west: Kashmiri, the people of Gilgit-Baltistan, Pashtun, Hazara, Kalash](P-30a-peoples-of-the-mountains.md) | P-09, P-09a | every other order of group B but P-30a to P-30d: these four run one after the other, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
+| P-30b | [Peoples of the plain, the plateau and the coast: Punjabi, Saraiki, Sindhi, Baloch, Sheedi](P-30b-peoples-of-the-plain-and-the-coast.md) | P-09, P-09a, P-30a | every other order of group B but P-30a to P-30d: these four run one after the other, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
+| P-30c | [Muhajir, Bengali, Bihari, Hindu and Sikh](P-30c-muhajir-bengali-bihari-hindu-sikh.md) | P-09, P-09a, P-30b | every other order of group B but P-30a to P-30d: these four run one after the other, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
+| P-30d | [Christian, Parsi, Ahmadi, Twelver Shi'i and Ismaili](P-30d-faiths-of-the-land.md) | P-09, P-09a, P-30c | every other order of group B but P-30a to P-30d: these four run one after the other, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in … |
 | P-31 | [Scripts and languages](P-31-scripts-and-languages.md) | P-08 | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl`, … | Opus for the texts; Sonnet for the records | no | 11 languages and 7 scripts: 17 new pages, because Urdu is done. Counted from the concept, … |
 | P-32 | [Verse](P-32-verse.md) | P-08, P-31 | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl` … | Opus; the reader Sonnet, another agent | yes | the number of rows of `docs/work-orders/free-verse.md`, which P-08 makes. Four pairs of books … |
 | P-40 | [Stories: the first walk, and the choice of the next nineteen](P-40-stories.md) | P-09, P-07 | every other order of group B; it shares `site/addresses.lock` (“Files that several orders … | Opus | no | 1 story and a list of 30 candidates; the floor of `museum.json` is 20 stories, so 19 are chosen |
 | P-40a | [Stories 1 to 6](P-40a-stories-1-to-6.md) | P-40 | every other order of group B, the other two orders of stories among them; it shares … | Opus | no | Six stories of 600 to 1,200 words, each with five to eight parts |
 | P-40b | [Stories 7 to 12](P-40b-stories-7-to-12.md) | P-40 | every other order of group B, the other two orders of stories among them; it shares … | Opus | no | Six stories of 600 to 1,200 words, each with five to eight parts |
 | P-40c | [Stories 13 to 19](P-40c-stories-13-to-19.md) | P-40 | every other order of group B, the other two orders of stories among them; it shares … | Opus | no | Seven stories of 600 to 1,200 words, each with five to eight parts |
-| P-50a | [1947 and 1971](P-50a-1947-and-1971.md) | P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 3 pages and 2 cards; the core of each page 400 to 600 words, each account 100 to 200 words. … |
-| P-50b | [Military rule, Karachi, and the laws on blasphemy](P-50b-military-rule-karachi-and-the-laws-on-blasphemy.md) | P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
-| P-51 | [Jammu and Kashmir, the princely states, and the frontier](P-51-kashmir-the-states-and-the-frontier.md) | P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages and 1 card; the core of each 400 to 600 words, each account 100 to 200 words. Counted … |
-| P-52 | [The wars since 1979, the attacks since 2001, and Balochistan since 1948](P-52-wars-and-attacks-since-1979.md) | P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
-| P-53 | [Peoples for whom the museum has no label yet](P-53-peoples-without-a-label.md) | P-30a, P-30b, P-30c, P-30d | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | estimated: 10 to 20 peoples as records, and a page for each that has a published source of its … |
-| P-54a | [The Buddha in Gandhara, and the places of pilgrimage](P-54a-places-of-pilgrimage.md) | P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 7 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
-| P-54b | [Sindh in 711 and 712, Mahmud of Ghazni, Aurangzeb, Ranjit Singh](P-54b-rulers-whose-memory-is-divided.md) | P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages and 2 cards; the core of each 400 to 600 words, each account 100 to 200 words. Counted … |
-| P-54c | [Shi'i and Sunni, the schools, the shrines, and the question on the Ahmadis](P-54c-schools-shrines-and-the-question-on-the-ahmadis.md) | P-09, P-30d | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages; the core of each 300 to 500 words, each account 100 to 200 words. Counted from the … |
-| P-55 | [What was taken and what was divided](P-55-collections-and-remains.md) | P-05, P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages and 2 cards; the core of each 300 to 600 words, each account 100 to 200 words. Counted … |
+| P-50a | [1947 and 1971](P-50a-1947-and-1971.md) | P-09, P-09a | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 3 pages and 2 cards; the core of each page 400 to 600 words, each account 100 to 200 words. … |
+| P-50b | [Military rule, Karachi, and the laws on blasphemy](P-50b-military-rule-karachi-and-the-laws-on-blasphemy.md) | P-09, P-09a | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
+| P-51 | [Jammu and Kashmir, the princely states, and the frontier](P-51-kashmir-the-states-and-the-frontier.md) | P-09, P-09a | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages and 1 card; the core of each 400 to 600 words, each account 100 to 200 words. Counted … |
+| P-52 | [The wars since 1979, the attacks since 2001, and Balochistan since 1948](P-52-wars-and-attacks-since-1979.md) | P-09, P-09a | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
+| P-53 | [Peoples for whom the museum has no label yet](P-53-peoples-without-a-label.md) | P-09a, P-30a, P-30b, P-30c, P-30d | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | estimated: 10 to 20 peoples as records, and a page for each that has a published source of its … |
+| P-54a | [The Buddha in Gandhara, and the places of pilgrimage](P-54a-places-of-pilgrimage.md) | P-09, P-09a | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 7 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the … |
+| P-54b | [Sindh in 711 and 712, Mahmud of Ghazni, Aurangzeb, Ranjit Singh](P-54b-rulers-whose-memory-is-divided.md) | P-09, P-09a | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages and 2 cards; the core of each 400 to 600 words, each account 100 to 200 words. Counted … |
+| P-54c | [Shi'i and Sunni, the schools, the shrines, and the question on the Ahmadis](P-54c-schools-shrines-and-the-question-on-the-ahmadis.md) | P-09, P-09a, P-30d | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages; the core of each 300 to 500 words, each account 100 to 200 words. Counted from the … |
+| P-55 | [What was taken and what was divided](P-55-collections-and-remains.md) | P-05, P-09, P-09a | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages and 2 cards; the core of each 300 to 600 words, each account 100 to 200 words. Counted … |
 | P-60 | [The maps](P-60-maps.md) | P-02, E-09, E-15, extract, terrain | every order of groups A and B after P-02; it changes no record | Sonnet; the reader Opus | yes | frame `[60.5, 23.5, 78, 37.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from … |
 | P-61 | [Search](P-61-search.md) | P-09, P-31 | every other order of group B; it changes `schema/search.json` and … | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of 200 … |
 | P-62 | [The graph](P-62-graph.md) | P-09 | every other order of group B; it shares `site/data/pages.json` (“Files that several … | Haiku | no | the number of records after P-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 … |
@@ -80,7 +81,8 @@ wording stands in the head of each order.
 - **First P-01, alone.** Then **P-02,** which also writes the outline of the country, `schema/geo/units-1.json`: every later order that asks whether a place lies in this land reads it. Beside P-02 **P-08** may run, as soon as E-10 and E-11 are merged. **P-07** follows P-02 and may run beside P-03 to P-06.
 - **P-03, P-04, P-05 and P-06 run one after the other,** because each reads the records of the one before. They and P-02, P-07 and P-08 all write
   `ingest/order.json`, `ingest/stamps.json` and `ingest/state.json`: whoever merges second runs the import again on the new `main`.
-- **P-09 stands alone.** Nobody writes an account before it is merged.
+- **P-09 stands alone,** but for P-09a, which touches no record. Nobody writes an account before P-09 is merged.
+- **P-09a** may begin as soon as P-01 is merged, and runs beside all other orders of group A. Every framed order (P-30a to P-30d, P-50a to P-55, P-53) needs it.
 - **After P-09 the orders of ages, lands, communities, languages and frames may run beside each other.** Each touches only its own texts.
   Some files are shared: “Files that several orders write” names them and says who waits. Merge `main` before the pull request.
 - **P-30a, P-30b, P-30c and P-30d run one after the other:** all four write `ingest/selected/communities.json`.
@@ -202,6 +204,25 @@ queue of the ground work (`sources-raw/ia-candidates.tsv`), and `sources-raw/res
 3. A **whole** book, for a table, an index or many pages, is asked of `ground-work` (“Ask the ground work”).
 4. **No order waits for one book alone.** A sentence that only that book carries is left out, and the pull request names it.
 
+### Where an open source is looked for
+
+P-09a goes this way for every framed page, and each framed order after it for what is still missing. The places, in this order:
+
+1. The harvest and `own/`: `grep -il <word> "$MUSEUM_RAW"/manifests/*.jsonl`, `ls "$MUSEUM_OWN_RAW"`.
+2. **Open studies:** OpenEdition (`journals.openedition.org`, `books.openedition.org`), DOAJ, OAPEN, DOAB, Europe PMC by its open interface, the repositories and theses of universities, and the open issues of a journal. Search the subject in English, French, German, Urdu, Sindhi, Persian and Punjabi.
+3. The community's own associations, churches, temples, mosques, shrines, foundations, archives and newspapers, in its own language too.
+4. Ministries, the state's news agency, the official journals and the debates of parliaments.
+5. Wikisource and the Internet Archive, for texts out of copyright alone (“A book that is queued”).
+
+The rules, for each of them:
+
+- **`robots.txt` first,** in a command of its own; look at the answer; the page comes in a later command, with a pause between two pages, and with the name `islam.museum research (https://islam.museum)`. **A host that refuses ClaudeBot by name, or every program but some search engines, is closed to us:** its address is a link, nothing is taken from it, and it gets its row in `schema/closed-sites.json`.
+- No login, no form, no way around a bot check or a pay wall, no mirror of a book in copyright.
+- **What was found on 27 December 2026.** Let us in: OpenEdition, Zenodo, MDPI, Cambridge Core for its open articles, the Internet Archive, Europe PMC, the Institute of Ismaili Studies, the 1947 Partition Archive, Pakistan's foreign ministry, the Office of the Historian of the United States. Refuse ClaudeBot by name: **Dawn,** so its pages are links only. Ask for a bot check or answer 403: Taylor and Francis, Oxford Academic, the downloads of CORE, HAL, the Encyclopaedia Iranica, the Supreme Court of Pakistan, the site of India's Prime Minister. Read each file again: it can change.
+- **A page that is read is saved** to `MUSEUM_OWN_RAW`, with its line in `ingest/own-manifest.jsonl`, only when it is out of copyright or its licence is CC0, CC BY or CC BY-SA. Everything else, NC and ND among it, is read and cited: the address, the day and the place in the text are noted, and no copy is kept.
+- A summary by a search engine or by another program is no reading. Whoever writes a row has opened the text and stands at the place.
+- A source whose title or address the hard block catches is not cited, and it is not written down anywhere.
+
 ### What the ground work saved on request
 
 These came on 26 December 2026, after 23:56 UTC. Their manifest is `manifests/harvest_manifest-requests.jsonl`; the paths stand below `$MUSEUM_RAW`.
@@ -279,16 +300,21 @@ The check `own-voice` refuses sixteen words in the museum's own voice, also in a
 
 ### The framed pages: what is in hand
 
-**56 pages, 40 in hand, 16 wait.** `python3 -I docs/work-orders/proof.py waits` counted this on 27 December 2026 from the tables of labels in P-30a to P-30d and P-50a to P-55.
-In hand means that the text of each document was opened; one that is only known, asked for or queued counts as missing. The count changes with the tables: whoever changes one runs the command and writes the new numbers and the day here.
+**56 pages, 30 in hand, 26 wait.** `python3 -I docs/work-orders/proof.py sources` counted this on 27 December 2026 from the tables of labels in P-30a to P-30d and P-50a to P-55, before P-09a.
+In hand means that the text of each document was opened, on a host that lets our programs in; one that is only known, asked for, queued or on a closed host counts as missing. The count changes with the tables: whoever changes one runs the command and writes the new numbers and the day here.
 
-- P-30c: `group/muhajirs`.
+- P-30a: `group/people-of-gilgit-baltistan`, `group/hazaras`.
+- P-30b: `group/sheedis`.
+- P-30c: `group/muhajirs`, `group/bengalis-of-pakistan`.
 - P-30d: `group/parsis-of-pakistan`, `group/ismailis-of-pakistan`.
-- P-50b: `event/the-trial-of-zulfikar-ali-bhutto`, `event/karachi-1985-to-2016`, `event/sindh-in-1983-and-1986`.
+- P-50a: `event/partition-1947`.
+- P-50b: `event/the-trial-of-zulfikar-ali-bhutto`, `event/karachi-1985-to-2016`, `event/sindh-in-1983-and-1986`, `topic/the-laws-on-blasphemy`.
+- P-51: `topic/the-princely-states-1947-to-1949`.
+- P-52: `event/the-army-public-school-peshawar`, `topic/attacks-on-schools-shrines-and-markets-since-2001`.
 - P-54a: `monument/hinglaj-mata`, `monument/katas-raj`, `monument/shrine-of-baha-ud-din-zakariya`, `monument/shrine-of-lal-shahbaz-qalandar`, `monument/shrine-of-baba-farid`.
 - P-54b: `event/sindh-in-711-and-712`, `person/aurangzeb`.
 - P-54c: `topic/deobandi-barelvi-and-ahl-i-hadith`.
-- P-55: `topic/human-remains-from-the-indus-cemeteries`, `topic/relics-of-the-buddha`.
+- P-55: `event/the-division-of-the-finds-of-mohenjo-daro-in-1947`, `topic/human-remains-from-the-indus-cemeteries`, `topic/relics-of-the-buddha`.
 
 ### Files that several orders write
 
@@ -303,7 +329,9 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | `schema/record-fixes.json` | P-02, P-04, then any repair | add rows under their key, change no other row |
 | `site/promises.json` | P-60, P-63, P-64, and every order that adds or takes away a family of pages or a file that a page reads | change only the line of that family or file, name it in the pull request, and run `node .engine/tools/deploy/smoke.mjs --files-only` after the build |
 | `ingest/frames.json` | P-54b, and an order that puts a frame on an imported record | add rows, change no other row |
-| `ingest/own-manifest.jsonl` | P-01, and every order that opens a page outside the harvest: P-07, P-10 to P-26, P-30a to P-30d, P-31, P-32, P-40a to P-40c, P-50a to P-55 | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
+| `docs/work-orders/accounts-found.md` | P-09a writes it; P-30a to P-30d and P-50a to P-55 read it | a later order that finds an account adds its row at the end of the first table, and changes no other row |
+| `schema/closed-sites.json` | P-09a, and any order that meets a host that refuses us | add a row: host, reason, day; take none out |
+| `ingest/own-manifest.jsonl` | P-01, P-09a, and every order that opens a page outside the harvest: P-07, P-10 to P-26, P-30a to P-30d, P-31, P-32, P-40a to P-40c, P-50a to P-55 | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `schema/former.json` | P-01, P-05, P-80 | add rows, **after** the import: it writes rows of its own into the file; no row is ever taken out |
 | `ingest/selected/fixed.json` | P-04 makes it; P-30a to P-30d, P-50a, P-51, P-54a, P-54b write `x.frame` into a row | change only the row of your record |
 | `ingest/maps.json`, `schema/geo/` | P-02 (the outline), P-60 | P-60 adds its keys and changes none of P-02 |
@@ -586,7 +614,8 @@ The orders P-30a to P-30d and P-50a to P-55 make pages of type 20 (`docs/enginee
    - **Needed** are three: the academic view; the official position of the state whose act or claim the page tells; the own account of each people that the page names as one that suffered. On a page of a tradition the tradition itself takes the place of that people. A finding is needed only when it is the only source of the core.
    - **Wished** is every other label: a third state, a second community, a holder, a neighbour. Without a source its label is not in the frame of the page, and the closing part says in one sentence whose account the museum has not read. That is no gap, and it never makes a page wait.
    - **One needed account may lack a source.** Its label stays in `labels`, and under it stands one sentence without a source, which begins exactly “The museum has found no published text of”, for example “The museum has found no published text of the Sindhi account.” The readers answer `gap-stated`. The page does not wait: the check `frames` lets this sentence pass once on a page, and two fail. A missing account is never filled from another's words.
-   - **The page waits** with two such gaps, with fewer than two accounts that have a source, or when the own account is missing on the page of a community (kind D). First the search of the order's first step is made, for real.
+   - **The page waits** with two such gaps, with fewer than two accounts that have a source, or when the own account is missing on the page of a community (kind D). First the search of the order's first step is made, for real, after that of P-09a.
+   - **The academic account never rests on a book in copyright alone.** The first document that it cites is one that anyone can open.
    - **A page that waits leaves nothing half done.** Its record keeps `below-floor` and `contested`. No row of `frames`, no text, no `x.frame`, no `x.tensions`, no row in `ingest/frames.json` and no card of it are committed. One row in `docs/work-orders/QUESTIONS.md` holds its id with the class (`topic/<slug>`) and names the source that is wanted: `proof.py` reads that id and passes over the text. The other pages of the order are merged without it.
    - **An official position has a dated paper** that speaks for the state: a ministry, a head of state or government, a law, a speech in parliament, with its day and address. “Official statements” is no source.
    - A finding of the United Nations whose paper was not read is no such gap: its label is not put into `labels`, and the closing part names the paper (“Papers of the United Nations”).

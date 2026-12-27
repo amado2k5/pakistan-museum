@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Naqsh, the museum of Pakistan (`amado2k5/pakistan-museum`) |
-| Needs | P-30a; P-30b; P-30c; P-30d |
+| Needs | P-09a; P-30a; P-30b; P-30c; P-30d |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus writes; reader A is Opus and reader B is Sonnet, two agents that had no part in the text |
 | Size | estimated: 10 to 20 peoples as records, and a page for each that has a published source of its own; the list of step 1 gives both numbers |
