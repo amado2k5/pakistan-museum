@@ -53,6 +53,7 @@ page.
 /about/licences/                      the licence of each kind of thing
 /about/cite/                          how to cite
 /about/data/                          open data
+/about/api/                           the open API, and MCP for AI
 /about/access/                        accessibility
 /about/privacy/                       privacy
 /about/colophon/                      who made the museum, and with what
@@ -740,6 +741,7 @@ scripted part, and the same form without scripts. Their figures are in section 6
 | Licences | `/about/licences/` | texts, data, pictures, typefaces, each with its licence |
 | How to cite | `/about/cite/` | the form of a citation; a page, a note, a thing; an example from Lahore |
 | Open data | `/about/data/` | the files, their terms and credits; the repository |
+| Open API | `/about/api/` | the records as JSON, the MCP server for AI, the questions to the graph, the terms. The engine writes the words (`site/kit/api-page.ts`), so this page has no file in `content/en/pages/`; each part keeps the id of its heading, because the footer leads to `#mcp` |
 | Accessibility | `/about/access/` | what works; what is known not to work; how to report a fault |
 | Privacy | `/about/privacy/` | no cookies, no account; what the host adds; what `/between/` sends; letters; the links to the shop and the ways to give |
 | Colophon | `/about/colophon/` | who made the museum, its typefaces, its engine, the source of its idea |
@@ -814,9 +816,11 @@ scripted part, and the same form without scripts. Their figures are in section 6
 | 1 | About Naqsh | `/about/` |
 | 2 | Sources and licences | `/about/sources/` |
 | 3 | Open data | `/about/data/` |
-| 4 | Volunteer | `/about/volunteer/` |
-| 5 | Shop | `https://shop.islam.museum/` |
-| 6 | Donate | `/about/donate/` |
+| 4 | Open API | `/about/api/`, put in by the engine |
+| 5 | MCP for AI | `/about/api/#mcp`, put in by the engine |
+| 6 | Volunteer | `/about/volunteer/` |
+| 7 | Shop | `https://shop.islam.museum/` |
+| 8 | Donate | `/about/donate/` |
 
 The emblem stands above the words. Under the words: the theme switch; the place for a language switch (section 3.6); and the links to islam.museum and
 to the sister museums that are live, read with `family()`.

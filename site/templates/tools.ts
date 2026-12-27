@@ -4,6 +4,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join as path } from 'node:path';
 import { config, family } from '#engine/tools/lib/config.mjs';
 import { ROOT } from '#engine/tools/lib/paths.ts';
+import { apiPage } from '#engine/site/kit/api-page.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl, rowOf } from '#engine/site/kit/views.ts';
 import { addressOf, pathOf } from '#engine/site/lib/address.ts';
@@ -132,10 +133,11 @@ ${tongues.length ? section('tongues', h`<p>${joined(tongues, ', ')}.</p>`) : ''}
 ${store.byClass.get('media')?.length ? '' : section('pictures', h``)}`;
 }
 
-const ABOUT = ['about', 'volunteer', 'donate', 'method', 'sources', 'licences', 'cite', 'data', 'access', 'privacy', 'colophon'] as const;
+const ABOUT = ['about', 'volunteer', 'donate', 'method', 'sources', 'licences', 'cite', 'data', 'api', 'access', 'privacy', 'colophon'] as const;
 const aboutUrl = (name: string): string => (name === 'about' ? '/about/' : `/about/${name}/`);
 
-/** Page type 26: the pages about the museum. The words of each are in content/en/pages/; what the data gives is added here. */
+/** Page type 26: the pages about the museum. The words of each are in content/en/pages/; what the data gives is added here.
+ *  The page of the open API has no file there: the engine writes its words. */
 export function aboutPages(ctx: Ctx): void {
   const { store } = ctx;
   const titleOf = (name: string): string => t(`about.${name}.title`);
@@ -143,6 +145,7 @@ export function aboutPages(ctx: Ctx): void {
   const isData = (r: R) => ['dataset', 'museum-collection'].includes(r.kind);
   const termsOf = (r: R): string => licenceName(store, r) || t('source.terms.none');
   const { parent, sisters } = family();
+  const api = apiPage(store);
   const added: Record<string, () => Raw | ''> = {
     about: () => h`<section class="group"><h2>${t('about.help')}</h2>${helpRows(['volunteer', 'shop', 'donate'])}</section>
 <section class="group"><h2>${t('about.holds')}</h2><p>${t('about.holds.all')} ${claim([...store.byClass].filter(([c]) => c !== 'media').reduce((n, [, l]) => n + l.length, 0), 'records')}.</p><ul class="rows">${['period', 'area', ...CLASS_ORDER, 'story'].filter((c) => store.byClass.get(c)?.length).map((c) => h`<li><a href="${CLASS_INDEX[c]!}">${capital(classWord(c, true))}</a> <span class="meta">${claim(store.byClass.get(c)!.length, `records:${c}`)}</span></li>`)}</ul></section>
@@ -156,21 +159,26 @@ export function aboutPages(ctx: Ctx): void {
     licences: () => h`<section class="group"><h2>${t('about.licences.now')}</h2><dl class="facts"><div><dt>${t('about.licences.texts')}</dt><dd>${textLicence()}</dd></div><div><dt>${t('about.licences.data')}</dt><dd>${dataTermsLine(store)}</dd></div><div><dt>${t('about.licences.pictures')}</dt><dd>${t('about.licences.pictures.none')}</dd></div><div><dt>${t('about.licences.faces')}</dt><dd>${typefaceCredits().map((f) => f.cutFrom).join(', ')}: ${t('about.licences.ofl')}</dd></div></dl></section>`,
     cite: () => { const r = store.byId.get('place/lahore'); return r ? h`<section class="group"><h2>${t('about.cite.example')}</h2><p>“${r.label}.” <cite>${config().title}</cite>. <span class="address">${origin()}${r.url}</span></p></section>` : ''; },
     data: () => h`<section class="group"><h2>${t('about.data.files')}</h2><ul class="rows">${dataFiles(store).map((f) => h`<li><a href="/data/${f.name}">${f.name}</a> <span class="meta">${capital(classWord(f.cls, true))} · ${f.licence}</span>${f.credit.length ? h` <span class="desc">${t('about.data.credit')} ${f.credit.map((c) => c.source.label).join('; ')}</span>` : ''}</li>`)}<li><a href="/data/index.json">index.json</a> <span class="meta">${t('about.data.index')}</span></li></ul><p>${dataTermsLine(store)}</p><p><a href="${repositoryUrl()}" rel="external">${t('about.data.repo')}</a></p></section>`,
+    api: () => h`${api.sections.map((s) => h`<section class="group"><h2 id="${s.id}">${s.title}</h2>${s.body}</section>`)}`,
     colophon: () => h`<section class="group"><h2>${t('about.licences.faces')}</h2><ul class="plain-list">${typefaceCredits().map((f) => h`<li>${f.family === f.cutFrom ? f.family : t('about.colophon.cut', f.family, f.cutFrom)}. ${f.copyright} <a href="${f.licence!}">${t('about.licences.ofl')}</a></li>`)}</ul></section>
 <section class="group"><h2>${t('about.colophon.family')}</h2><ul class="plain-list"><li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></section>`,
   };
-  ABOUT.forEach((name, i) => {
+  const textOf = (name: string): Raw => {
+    if (name === 'api') return h`<p>${api.line}</p>${api.intro}`;
     const file = `content/en/pages/${name}.md`;
     const full = path(ROOT, file);
     if (!existsSync(full)) throw new Error(`${file} is missing: every page about the museum has its words there`);
     const { front, body } = splitFront(readFileSync(full, 'utf8'), file);
+    return h`${prose(body, new Notes())}${writtenLine(front)}`;
+  };
+  ABOUT.forEach((name, i) => {
     const url = aboutUrl(name);
     const next = ABOUT[i + 1];
     const host = HOSTS.has(name);
     const list = block(t(host ? 'about.list' : 'about.about.title'), h`<ul class="plain-list">${ABOUT.filter((n) => n !== name).map((n) => h`<li><a href="${aboutUrl(n)}">${titleOf(n)}</a></li>`)}</ul>`);
     ctx.page(url, page(store, { url, title: titleOf(name), desc: t(`about.${name}.desc`) }, leaf({
       where: name === 'about' ? home() : [{ href: '/about/', text: titleOf('about') }], title: titleOf(name), emblem: host,
-      text: h`${prose(body, new Notes())}${writtenLine(front)}`, more: [added[name]?.() ?? ''],
+      text: textOf(name), more: [added[name]?.() ?? ''],
       // On these pages the address for letters stands beside the text, and the list of the pages comes last.
       ...(host ? { outer: [block(t(`${name}.write`), h`<p>${t(`${name}.write.text`)}</p><p>${mailLink()}</p>`), name === 'volunteer' ? kashmirNote() : ''], inner: [list] } : { outer: [list] }),
       after: [lastNote([next ? { href: aboutUrl(next), text: titleOf(next), says: t(`about.${next}.desc`) } : { href: '/', text: config().title, says: t('last.home') }])],

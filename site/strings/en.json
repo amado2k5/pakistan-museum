@@ -207,6 +207,8 @@
  "about.cite.desc": "The form of a citation of a page, a note or a thing.",
  "about.data.title": "Open data",
  "about.data.desc": "The files of the records, their terms and credits, and the repository.",
+ "about.api.title": "Open API",
+ "about.api.desc": "The records as JSON for programs, and the address where an AI can ask the museum.",
  "about.access.title": "Accessibility",
  "about.access.desc": "What works, what is known not to work, and how to report a fault.",
  "about.privacy.title": "Privacy",
