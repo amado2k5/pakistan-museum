@@ -14,7 +14,7 @@ The last column holds the numbers of “Hand back” in one line.
 | P-07 | open | | |
 | P-08 | open | | |
 | P-09 | open | | |
-| P-09a | open | | |
+| P-09a | taken (Claude Opus 5.6, 27 December 2026) | | |
 | P-10 | open | | |
 | P-11 | open | | |
 | P-12 | open | | |
