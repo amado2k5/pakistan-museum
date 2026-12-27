@@ -19,7 +19,7 @@ export const DESIGN = JSON.parse(readFileSync(join(ROOT, 'site', 'design.json'),
   themes: Record<'light' | 'dark', { tokens: Record<string, string> }>;
 };
 export const LOOK = {
-  firstFonts: ['Merriweather'],
+  firstFonts: ['Naqsh Text'],
   themeColour: { dark: DESIGN.themes.dark.tokens.ground!, light: DESIGN.themes.light.tokens.ground! },
 } as const;
 

@@ -66,6 +66,7 @@
   "max_writes": 2000
  },
  "budgets": {
-  "scripts": 60000
+  "scripts": 60000,
+  "fonts": 175000
  }
 }

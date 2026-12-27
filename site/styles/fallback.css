@@ -1,0 +1,7 @@
+/* The faces of the device that stand in until those of the museum arrive, scaled to their width and height. */
+@font-face{font-family:"Merriweather fallback Georgia";font-style:normal;font-weight:400;src:local("Georgia"),local("Georgia");size-adjust:108.05%;ascent-override:91.07%;descent-override:25.27%;line-gap-override:0.00%}
+@font-face{font-family:"Merriweather fallback Georgia";font-style:normal;font-weight:700;src:local("Georgia Bold"),local("Georgia");size-adjust:95.29%;ascent-override:103.26%;descent-override:28.65%;line-gap-override:0.00%}
+@font-face{font-family:"Merriweather fallback Georgia";font-style:italic;font-weight:400;src:local("Georgia Italic"),local("Georgia");size-adjust:100.20%;ascent-override:98.20%;descent-override:27.25%;line-gap-override:0.00%}
+@font-face{font-family:"Merriweather fallback Times New Roman";font-style:normal;font-weight:400;src:local("Times New Roman"),local("Times New Roman");size-adjust:118.55%;ascent-override:83.00%;descent-override:23.03%;line-gap-override:0.00%}
+@font-face{font-family:"Merriweather fallback Times New Roman";font-style:normal;font-weight:700;src:local("Times New Roman Bold"),local("Times New Roman");size-adjust:113.38%;ascent-override:86.79%;descent-override:24.08%;line-gap-override:0.00%}
+@font-face{font-family:"Merriweather fallback Times New Roman";font-style:italic;font-weight:400;src:local("Times New Roman Italic"),local("Times New Roman");size-adjust:111.17%;ascent-override:88.51%;descent-override:24.56%;line-gap-override:0.00%}
