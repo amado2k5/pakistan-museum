@@ -53,6 +53,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-70-looks.md 360` | 360 rows (30 pages, 6 screens, 2 themes): page, screen, theme, what is seen, and last “right” or its repair; 0 open |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-70-journeys.md 8` | the eight journeys without scripts, and last what was repaired; 0 open |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check:browser` | passes on all pages of `site/check-pages.json` |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 

@@ -43,7 +43,7 @@ The founder gets one message with everything that is needed to open the museum: 
    | `registry` | the entry of this museum; every shared subject, by its exact id, with `own` where it is due | the lead; the orders in “The shared subjects” of this folder's README |
 5. The fresh reader walks the eight journeys on the built site, one by one, as the person that each describes, and writes where it was lost, what it did not understand and what it missed. Repair, and let the reader walk the failed ones again.
 6. Look that the folder `pakistan` is on the protected list (`SEPARATE`) of islam.museum's clean-up script, `scripts/r2-cleanup.mjs` in `amado2k5/islam-museum`: `gh api repos/amado2k5/islam-museum/contents/scripts/r2-cleanup.mjs -H 'Accept: application/vnd.github.raw' | grep -n pakistan`. `check:launch` asks the same. If it is not there, write the line for the founder; do not edit.
-7. Write `docs/work-orders/launch.md`: the steps of the runbook with their order for this museum; the table of “The fields of each workflow” with every field that is known, and **“the founder reads it from the plan-only run”** where the runbook asks for one, because plan-only runs are the founder's too; the pictures to delete; the estimate of writes (new files of pages, pictures and tiles, counted from the build) against the budget that the museums share; the secrets **by name only**.
+7. Write `docs/work-orders/launch.md`: the steps of the runbook with their order for this museum; the table of “The fields of each workflow” with every field that is known, and **“the founder reads it from the plan-only run”** where the runbook asks for one, because plan-only runs are the founder's too; the pictures to delete; the two archives of the map, with the folder that P-60 names; the estimate of writes (new files of pages, pictures and tiles, counted from the build) against the budget that the museums share; the secrets **by name only**.
 8. The open rows of `docs/work-orders/QUESTIONS.md` with what the site does until each is answered.
 9. Write the message to the founder as the first part of `docs/work-orders/launch.md`, under “To the founder”, at most 300 words, and copy it into the pull request. The session that leads this folder reads the pull request and hands the message on. Start nothing.
 
@@ -67,6 +67,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-71-journeys.md 8` | eight journeys: who, the way that was walked, where the reader was lost, and last what was repaired; 0 open |
 | `grep -c 'the founder reads it from the plan-only run' docs/work-orders/launch.md` | 3 or more: `max_writes` of the runs for UAT, production and media, as the runbook's table has them |
 | `find dist -type f -not -path 'dist/_meta/*'` piped to `wc -l`, and `grep max_writes museum.json` | the second is the first, rounded up to the next thousand |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
 
 ## Hand back

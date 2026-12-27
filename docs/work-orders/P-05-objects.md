@@ -56,10 +56,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/object/*.jsonl` | at least 330 and at most 1,000 records; the number is named by holder |
+| `python3 -I docs/work-orders/proof.py made object ingest/objects` | at least 330 and at most 1,000 records; the number is named by holder |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-05-reader.md 100` | 100 rows, 0 open: object, sentence on its provenance, the holder's words, and last the answer |
-| `cat data/object/*.jsonl` piped to `grep -vc held_by` | 0 |
+| `python3 -I docs/work-orders/proof.py made object ingest/objects without=held_by` | 0 |
 | `cat data/object/*.jsonl` piped to `grep -c -e object/cleveland-170834 -e portrait-of-raja-jagat-singh` | 1: one record of the portrait |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

@@ -67,6 +67,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-65-reader.md 1` | one row for each line, 0 open |
 | `node .engine/bin/museum.ts check:launch --list` piped to `grep -c -e 'has no line for' -e 'has no record'` | 0 |
 | `for a in gilgit-baltistan azad-jammu-and-kashmir khyber-pakhtunkhwa islamabad-territory punjab balochistan sindh; do if ! test -f dist/area/$a/index.html; then echo $a; fi; done`, after the build | prints nothing |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

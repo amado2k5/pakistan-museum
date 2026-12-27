@@ -33,7 +33,7 @@ Every record carries the flags that protect it, before anybody writes about it. 
 4. Read 200 records that have no flag, chosen as every n-th over all classes, and look for a prophet, a Companion, remains, the modern dead, a tie to a blocked organisation, and a living private person.
 5. Every picture that waits gets its look, and the import and the packing run again.
 6. Write `docs/work-orders/accounts.md` as “How the accounts are shared out” says: one table with the columns record (the id between backticks), label, class, age, land, importance, order. The order is the last column, and nothing else stands in it: the proof of each later order reads it. One order for each record. A record of two ages goes to the age of its beginning, a record of two lands to the first in the fixed order.
-7. Write `docs/work-orders/missing.md` from `ingest/reports/missing.json`: for each class, how many records have no date, place, picture, licence or second source; for each age and each land, how many records there are; which rows of `index/must-not-miss/` have no record, and why. Send it to `ground-work` as one request. **What the orders name and the harvest lacks** was asked for on 26 December 2026. Six files and ten items came; “What the ground work saved on request” of this folder's README names them. Ask again, unless they have come since, for these:
+7. Write `docs/work-orders/missing.md` from `ingest/reports/missing.json`: for each class, how many records have no date, place, picture, licence or second source; for each age and each land, how many records there are; which **states, places, buildings and works** of `index/must-not-miss/` have no record, and why; the persons and the events without one are one number together, without a reason. Send it to `ground-work` as one request. **What the orders name and the harvest lacks** was asked for on 26 December 2026. Six files and ten items came; “What the ground work saved on request” of this folder's README names them. Ask again, unless they have come since, for these:
    - al-Baladhuri, The Origins of the Islamic State, part II, translated by Murgotten, 1924, `originsofislamic02albauoft` (P-07, P-18, P-54b).
    - The data of the Hindu Kush Areal Typology, `https://hindukush.clld.org/`, CC BY 4.0 (P-53).
    Do not ask again for the five works that the README lists as “link and record only”: a person saves them by hand or nobody does.
@@ -43,7 +43,7 @@ Every record carries the flags that protect it, before anybody writes about it. 
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
-- A protective flag is never removed by whoever gains from its removal. A second, independent reader decides, with a line in the review file.
+- No protective flag is taken out, `contested` neither (“A flag stays” of this folder's README).
 - The reports name no private person and no id of a private list.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:

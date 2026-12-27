@@ -23,7 +23,7 @@ Seven more stories can be read: the numbers 13 to 19 of the list, each told in p
 - `docs/work-orders/stories-for-the-founder.md`, the numbers 13 to 19: title, line, kind, stops by record id, sources.
 - **Example:** `content/en/story/a-walk-through-mughal-lahore.md` with its `.cites.json`: the head has `title`, `kind` and `line`; a part has `:: place`, `:: period` and `:: see`.
 - The records and accounts of the stops. Record class: none is changed.
-- Files that this order writes: `content/en/story/<slug>.md`, one for each story, with its `.cites.json`; notes in `content/notes/story/<slug>.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- Files that this order writes: `content/en/story/<slug>.md`, one for each story, with its `.cites.json`; notes in `content/notes/story/<slug>.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; for a source that has no record yet, its row in `schema/sources.json`, with `data/source/`, `ingest/stamps.json` and `ingest/state.json` by `museum ingest base` (“A new source” of this folder's README).
 
 ## Steps
 
@@ -50,10 +50,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `git diff --name-only --diff-filter=A main -- content/en/story` piped to `grep -c '\.md$'` | seven: the numbers 13 to 19 of the list, or fewer with a row in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py parts` with the new stories | each 600 to 1,200 words and five to eight parts; each part a place with a record and a citation |
-| `python3 -I docs/work-orders/proof.py cited 5/3` with the new stories | 3 sources or more in each |
-| `for f in content/en/story/*.md; do s=$(basename $f .md); if ! test -f dist/story/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
+| `git diff --name-only --diff-filter=A main -- 'content/en/story/*.md'` piped to `wc -l` | seven: the numbers 13 to 19 of the list, or fewer with a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py parts $(git diff --name-only --diff-filter=A main -- 'content/en/story/*.md')` | each 600 to 1,200 words and five to eight parts; each part a place with a record and a citation |
+| `python3 -I docs/work-orders/proof.py cited 5/3 $(git diff --name-only --diff-filter=A main -- 'content/en/story/*.md')` | 3 sources or more in each |
+| `for f in $(git diff --name-only --diff-filter=A main -- 'content/en/story/*.md'); do s=$(basename $f .md); if ! test -f dist/story/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

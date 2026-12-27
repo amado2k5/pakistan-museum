@@ -45,13 +45,23 @@ What the courts found, what the state said and what the people who were hurt say
    - Left to those who use them: "blasphemer"; "defender of the faith"; "martyr".
 
 - **Sources, by whose account they carry:** **Courts:** the judgments of the Supreme Court of Pakistan on its own site, read page by page after its robots.txt: the four judgments on military rule, the appeal of 1979 and the opinion of 2024 on the Bhutto trial, the acquittal of 2018 in the best-known case under the blasphemy laws and the review of 2019. **Laws:** the Pakistan Code, `https://pakistancode.gov.pk/english/index.php`; the constitution of the National Assembly, `https://na.gov.pk/uploads/documents/1549886415_632.pdf`. **State:** proclamations and dated statements in Foreign Relations of the United States 1955–57 vol. VIII and 1964–68 vol. XXV. **Scholars and counts:** Kirmani 2024 on Lyari, `https://journals.openedition.org/samaj/9435`; the yearly reports of the Human Rights Commission of Pakistan, `https://hrcp-web.org/hrcpweb/publications/`, read and cited. **Communities:** thin; name what is missing. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Whose own account it is** (the rule of this name in this folder's README). A source of the list above that has no row here is a no.
+
+  | Source | Own account | Why, and for what |
+  |---|---|---|
+  | the people of Lyari whom Kirmani 2024 quotes | yes | their printed words, under the people that they name themselves, with Kirmani named |
+  | the judgments, the Pakistan Code, the proclamations, the papers of the United States | no | courts and states |
+  | the Human Rights Commission of Pakistan | no | a counter, named with its count |
+
+  **What is missing today:** The two pages on Karachi and Sindh and the page on the laws on blasphemy lack two own accounts or more in this list. They wait until sources have come, and the two pages on military rule are merged without them.
+
 - **Example, for the form and not for the lengths:** `content/en/monument/shrine-of-data-ganj-bakhsh.md` (its accounts have 68, 85 and 181 words, and `proof.py views` finds two of them too short), its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-year-ali-al-hujwiri-died.json`, its lines in `content/reviews/pages.json`.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `x.frame` in `ingest/selected/fixed.json`; `content/reviews/pages.json`; `site/addresses.lock`; for the records that this order makes, `ingest/selected/military-rule-karachi-and-the-laws-on-blasphemy.json` with the step `{ "name": "military-rule-karachi-and-the-laws-on-blasphemy", "run": "selected", "stage": "library", "list": "military-rule-karachi-and-the-laws-on-blasphemy" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `x.frame` in `ingest/selected/fixed.json`; `content/reviews/pages.json`; `site/addresses.lock`; for the records that this order makes, `ingest/selected/military-rule-karachi-and-the-laws-on-blasphemy.json` with the step `{ "name": "military-rule-karachi-and-the-laws-on-blasphemy", "run": "selected", "stage": "library", "list": "military-rule-karachi-and-the-laws-on-blasphemy" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; for a source that has no record yet, its row in `schema/sources.json`, with `data/source/`, `ingest/stamps.json` and `ingest/state.json` by `museum ingest base` (“A new source” of this folder's README).
 
 ## Steps
 
-1. Branch `wo/P-50b-military-rule-karachi-and-the-laws-on-blasphemy` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read.
-2. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. A `tie` is a sentence that a source says; `x.s.tie` names it. Without `tie`, an age, an area or an edge to a place a record gets no page, and no check says so.
+1. Branch `wo/P-50b-military-rule-karachi-and-the-laws-on-blasphemy` from `main`. Open every source of “Inputs” and note the last page that was read. Ask `ground-work` at once for what “What is missing today” names.
+2. **The records.** Every field that a list by hand needs stands here; `imp` is 2. The sentence of `desc` is the museum's own: `x.s.desc` names the source that was read for it, and where that source says it otherwise, write what the source says. A `tie` is a sentence that a source says; `x.s.tie` names it. Without `tie`, an age, an area or an edge to a place a record gets no page, and no check says so. `flags` of each is `["contested","below-floor"]`: `contested` stays for good, `below-floor` goes out with the page (step “Reader A and reader B”).
 
    | `id` | `kind` | `label` | `desc` | What binds it to this land | The record |
    |---|---|---|---|---|---|
@@ -62,7 +72,7 @@ What the courts found, what the state said and what the people who were hurt say
    | `topic/the-laws-on-blasphemy` | `law` | The laws on blasphemy, and the cases under them | What the Pakistan Penal Code says on offences against religion, and how the courts judged under it. | `tie`: “These laws stand in the Pakistan Penal Code.” | by this order, in its own list |
 
    **`x.frame`** of each record is the value of `frame` in step 3. Write it into the record's row in its list in the same commit as the frame, not earlier: `check frames` fails when one stands without the other.
-3. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter. The labels stand in the order of the check. A label whose account has no source of its holder is taken out of `labels` and named after `:: end` (“A framed page”, step 4); no other label is put in, and the order never changes. `Academic debate` becomes `Academic consensus` only when two sources say that scholars agree.
+3. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter. The labels stand in the order of the check. One account without a source keeps its label and has its one sentence; with two, the page waits and its row is **not** committed (“A framed page”, step 4). No other label is put in, and the order never changes. `Academic debate` becomes `Academic consensus` only when two sources say that scholars agree.
 
    ```json
    {
@@ -76,8 +86,8 @@ What the courts found, what the state said and what the people who were hurt say
 
 4. **Write the pages,** each as “A framed page” says. A judgment of a lower court stands in the agreed core with its appeal, and gets no label. The proclamations and the texts of the laws stand in the core too.
 5. No tension card belongs to this order by section 5 of the frames.
-6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-7. Reader A and reader B for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json` in the form of “A framed page”, step 10. Then build and `addresses:lock`.
+6. **Which pages go in.** Count for each page the accounts without a source. None or one: the page goes in, and the one gap has its sentence. Two or more: the page waits as “A framed page”, step 4, says: `below-floor` stays, no frame, no `x.frame` and no text is committed, and one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted. The other pages are merged without it.
+7. Reader A and reader B for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json` in the form of “A framed page”, step 10. In the same commit take `below-floor` out of the `flags` of each record whose page is read; `contested` stays. Import, build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -103,8 +113,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `node .engine/bin/museum.ts check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | passes |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 5 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/military-rule-in-pakistan.md content/en/event/the-trial-of-zulfikar-ali-bhutto.md content/en/event/karachi-1985-to-2016.md content/en/event/sindh-in-1983-and-1986.md content/en/topic/the-laws-on-blasphemy.md` | core 300 to 600 words; two accounts or more, each with a citation and at most 200 words. A warning is no fault: an account under 100 words, or more than 1.5 times as long as another, stands when its sources say no more and the page says so |
+| `python3 -I docs/work-orders/proof.py read event/military-rule-in-pakistan event/the-trial-of-zulfikar-ali-bhutto event/karachi-1985-to-2016 event/sindh-in-1983-and-1986 topic/the-laws-on-blasphemy` | 0 without a line of two readers, or only pages that wait, each with its row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/military-rule-in-pakistan.md content/en/event/the-trial-of-zulfikar-ali-bhutto.md content/en/event/karachi-1985-to-2016.md content/en/event/sindh-in-1983-and-1986.md content/en/topic/the-laws-on-blasphemy.md` | core 300 to 600 words; two accounts or more with a source, one stated gap at the most, each account with a citation and at most 200 words; a page that waits has no text here. A warning is no fault: an account under 100 words, or more than 1.5 times as long as another, stands when its sources say no more and the page says so |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-50b-five.md 25` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: the opinion of 2024 is tied to the trial of 1977 to 1979 in the words of the court itself, and in no others. |
 | `for p in event/military-rule-in-pakistan event/the-trial-of-zulfikar-ali-bhutto event/karachi-1985-to-2016 event/sindh-in-1983-and-1986 topic/the-laws-on-blasphemy; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the text card, without a seal and without a picture as decoration |

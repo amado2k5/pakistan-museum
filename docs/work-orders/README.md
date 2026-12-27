@@ -63,7 +63,7 @@ wording stands in the head of each order.
 | P-54b | [Sindh in 711 and 712, Mahmud of Ghazni, Aurangzeb, Ranjit Singh](P-54b-rulers-whose-memory-is-divided.md) | P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages and 2 cards; the core of each 400 to 600 words, each account 100 to 200 words. Counted … |
 | P-54c | [Shi'i and Sunni, the schools, the shrines, and the question on the Ahmadis](P-54c-schools-shrines-and-the-question-on-the-ahmadis.md) | P-09, P-30d | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 4 pages; the core of each 300 to 500 words, each account 100 to 200 words. Counted from the … |
 | P-55 | [What was taken and what was divided](P-55-collections-and-remains.md) | P-05, P-09 | every other order of group B; it shares `schema/perspectives.json`, … | Opus writes; reader A is Opus and reader B is Sonnet, two … | yes | 5 pages and 2 cards; the core of each 300 to 600 words, each account 100 to 200 words. Counted … |
-| P-60 | [The maps](P-60-maps.md) | P-02, E-09, extract, terrain | every order of groups A and B after P-02; it changes no record | Sonnet | no | frame `[60.5, 23.5, 78, 37.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from … |
+| P-60 | [The maps](P-60-maps.md) | P-02, E-09, E-15, extract, terrain | every order of groups A and B after P-02; it changes no record | Sonnet; the reader Opus | yes | frame `[60.5, 23.5, 78, 37.5]` of `museum.json`, zooms 4 to 12; the number of tiles comes from … |
 | P-61 | [Search](P-61-search.md) | P-09, P-31 | every other order of group B; it changes `schema/search.json` and … | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of 200 … |
 | P-62 | [The graph](P-62-graph.md) | P-09 | every other order of group B; it shares `site/data/pages.json` (“Files that several … | Haiku | no | the number of records after P-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 … |
 | P-63 | [The landing pages and the first page](P-63-landing-pages-and-home.md) | P-10 to P-19e, P-20 to P-26 | P-50a to P-55, P-61, P-62; it shares `site/data/pages.json` with them (“Files that … | Opus for the words; Sonnet for the templates | no | the ten landing pages of `docs/engineering/03-information-architecture.md`, sections 2.1 to … |
@@ -86,7 +86,7 @@ wording stands in the head of each order.
 - **P-30a, P-30b, P-30c and P-30d run one after the other:** all four write `ingest/selected/communities.json`.
 - **Good first orders of group B:** P-19b (the slice is its base), P-24 and P-26 (the most records), P-12, P-30a (the example page of kind D), P-51 (its words
   stand on two lands and every map), P-31.
-- **Best after others:** P-18 after P-54b, P-19e after P-50a to P-52, P-54c after P-30d, P-40a to P-40c after P-40, P-63 after all ages and lands, P-64 after P-60, P-65 as late as it can, because every record that comes after it can turn a “none” into a line.
+- **Best after others:** P-18 after P-54b, P-19e after P-50a to P-52, P-54c after P-30d, P-40a to P-40c after P-40, P-63 after all ages and lands, P-64 after P-60, P-60 after E-15, P-65 as late as it can, because every record that comes after it can turn a “none” into a line.
 - **P-70, P-71 and P-72 stand at the end, one after the other.** P-80 runs when the harvest is FINAL and P-65 is merged, but not while P-70 or P-71 is open; its
   last step, `check:launch`, waits for every order that fills a floor (the table in P-71).
 - **The machine is shared:** one full build or one import at a time on it. Writing and reading can go on beside.
@@ -98,7 +98,7 @@ Until an answer is there, the stricter reading holds, as each row says.
 
 | No. | Question | Answers to choose from | Waits | Until the answer |
 |---|---|---|---|---|
-| 1 | The frames say that every map draws the Line of Control as the UN draws it. The harvest has no UN geodata with clear terms. From which source is the line drawn? | (a) From the UN's own geodata, after its terms are cleared in writing. (b) From the public-domain boundary data of the United States Department of State, compared with the UN's map. (c) No line, for good: the note alone. | P-60, for the line only | No line is drawn. The note “The final status of Jammu and Kashmir has not been agreed” stands on every map. |
+| 1 | Decision E30 draws no border on any map. The frames say that every map draws the Line of Control as the UN draws it. May a visitor turn that line on, off at first, and from which source? The harvest has no UN geodata with clear terms. | (a) Yes, from the UN's own geodata, after its terms are cleared in writing. (b) Yes, from the public-domain boundary data of the United States Department of State, compared with the UN's map. (c) No line, for good: the note alone, and the sentence of the frames is changed. | nothing: P-60 goes on without the line | No line is drawn. The note “The final status of Jammu and Kashmir has not been agreed” stands beside every map. |
 | 2 | Which language comes first after English? The concept names none. | (a) Urdu: the lead's advice. (b) Punjabi or Sindhi. (c) None before the museum has been open for some months. | P-81 | English alone; every name in its own tongues. |
 | 3 | The ground work asks: may the manuscripts of the Qasimiyya Library (Sindh) be shown, although the public-domain mark is only the uploader's, and may the editors of gandhari.org be asked for permission to show some inscriptions as text? Any contact with an institution or a person is the founder's. | (a) The founder writes to both. (b) The founder writes to gandhari.org, and the library's pages stay out. (c) Neither. | nothing; P-08 and P-31 go on | Both are links only. Nobody writes to anybody. |
 
@@ -242,8 +242,14 @@ answer: finish the order without the material, or take the next one. Never start
    work folder and is never copied, quoted or committed.
 6. Run the same import again. It must change no file (`git status --short` prints the same list).
 7. `node .engine/bin/museum.ts flags:lock`, and commit `schema/flags.lock.json`.
-8. `npm run check`, then `node .engine/bin/museum.ts private:check --on <today>` once more; commit `ingest/reports/private-lists.json`.
+8. `node .engine/bin/museum.ts private:check --on <today>` once more, commit `ingest/reports/private-lists.json`, then `npm run check` (“The mark of the private lists”).
    The report gives **one number** for all private lists together, and never an id or a name.
+
+### The mark of the private lists
+
+A change in `content/`, `data/`, `schema/`, `ingest/` or `site/` makes the check `private-lists` fail until the mark is new. So every order that changes one of them runs
+`node .engine/bin/museum.ts private:check --on <today>` before `npm run check`, commits `ingest/reports/private-lists.json`, and does both again after `main` is merged in. The command reads the lists itself and prints
+one number. The lists are in their folder before the first order begins, so no order waits for them.
 
 ### A repair of a record
 
@@ -251,8 +257,8 @@ A record under `data/` is never changed by hand. A wrong land, age, name or date
 
 | The record comes from | The row stands in |
 |---|---|
-| `ingest/places` | `keep`, `leave_out` or `contested` of `ingest/places.json` |
-| `ingest/wikidata` | `keep`, `leave_out` or `contested` of `ingest/wikidata.json` |
+| `ingest/places` | `keep`, `leave_out` or `contested` of `ingest/places.json`; the land of one place: `rels` of `schema/record-fixes.json` with `alone` (P-02, step 9) |
+| `ingest/wikidata` | `keep`, `leave_out` (never a person) or `contested` of `ingest/wikidata.json` |
 | an importer of objects | `places`, `home` or `elsewhere` of `ingest/objects.json` |
 | a list by hand (`ingest/selected-…`) | that list in `ingest/selected/` |
 | any of them, for one label, name, date or relation that a book or a page proves | `schema/record-fixes.json`, with its evidence (the keys stand in the engine's `tools/ingest/lib/fixes.ts`) |
@@ -268,10 +274,14 @@ The engine's README gets a part with this name; it binds. In this museum these f
 | File | Orders | Rule |
 |---|---|---|
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | P-02 to P-09, P-30a to P-30d, P-31, P-32, P-50a to P-55, P-53, P-65, P-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last two files are never merged by hand |
+| `schema/sources.json`, `data/source/`, `ingest/stamps.json`, `ingest/state.json` | P-01, P-08, and every order that cites a source without a record | add your row of `schema/sources.json`, change no other; after `main` is merged in, `museum ingest base` runs again and settles the rest |
+| `ingest/reports/private-lists.json` | every order that changes `content/`, `data/`, `schema/`, `ingest/` or `site/` | never merged by hand: merge `main`, then `private:check --on <today>` writes it anew |
+| `ingest/frames.json` | P-54b, and an order that puts a frame on an imported record | add rows, change no other row |
 | `ingest/own-manifest.jsonl` | P-01, and every order that opens a page outside the harvest: P-07, P-10 to P-26, P-30a to P-30d, P-31, P-32, P-40a to P-40c, P-50a to P-55 | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `schema/former.json` | P-01, P-05, P-80 | add rows, **after** the import: it writes rows of its own into the file; no row is ever taken out |
 | `ingest/selected/fixed.json` | P-04 makes it; P-30a to P-30d, P-50a, P-51, P-54a, P-54b write `x.frame` into a row | change only the row of your record |
 | `ingest/maps.json`, `schema/geo/` | P-02 (the outline), P-60 | P-60 adds its keys and changes none of P-02 |
+| `site/map-styles.json` | no order | it is final (decision E30 of the engine); no order changes it |
 | `schema/admin.json`, `schema/wikidata-types.json` | P-01, P-02, P-04 | one after the other |
 | `ingest/selected/communities.json`, `data/group/` | P-30a, P-30b, P-30c, P-30d | one after the other, in this order |
 | `ingest/places.json`, `ingest/wikidata.json` | P-02, P-04, P-09, then any repair | add rows, change no other row |
@@ -358,12 +368,78 @@ letter, and no order makes a record under another id for the same subject.** `ow
 | `state/abbasid-caliphate` | `iraq` | `iraq` | P-04 | `ingest/selected/fixed.json` |
 | `topic/kharoshthi` | `pakistan` |  | P-31 | `ingest/selected/languages.json` |
 | `topic/arabic-script` | `im` | `im` | P-31 | copied by P-03; if it did not come, `ingest/selected/languages.json` |
-| `state/safavids` |  |  | none | a question for `engine`: no source of ours ties it to this land |
-| `state/ilkhanate` |  |  | none | the same question |
-| `state/jalayirids` |  |  | none | the same question |
-| `topic/hadrami-diaspora` | `yemen` | `yemen` | none | the same question |
+| `state/safavids` |  |  | none | no tie in our sources |
+| `state/ilkhanate` |  |  | none | no tie in our sources |
+| `state/jalayirids` |  |  | none | no tie in our sources |
+| `topic/hadrami-diaspora` | `yemen` |  | none | no tie in our sources |
+
+**Four subjects have no record: our sources name no tie of theirs to this land** (decided on 27 December 2026). An order that finds a source with a tie writes it as a row into `docs/work-orders/QUESTIONS.md`, and
+the record comes back with it. When `check:launch` names one of the four, P-71 tells the session that leads this folder; no order makes the record to please the check.
 
 An empty home means that no museum of the family has it. A new import that finds one of these items keeps the id of this table; the importer takes an item that a record has already as that record.
+
+### Ids that an importer makes
+
+An importer makes the id of its record from the label and the kind of the item, so nobody knows it before the first plan. These ids stand in the orders as a **name for the item beside them,** and no more: the
+archaeological sites, for example, can come out as `monument/…` and not as `place/…`.
+
+| Written in the orders | Item |
+|---|---|
+| `place/chitral` | Q12126543 |
+| `place/harappa` | Q185562 |
+| `place/islamabad` | Q1362 |
+| `place/karachi` | Q8660 |
+| `place/mohenjo-daro` | Q5725 |
+| `place/multan` | Q185453 |
+| `place/nankana-sahib` | Q2353077 |
+| `place/peshawar` | Q1113311 |
+| `place/quetta` | Q185458 |
+| `place/sehwan` | Q3308397 |
+| `place/taxila` | Q156093 |
+| `monument/badshahi-mosque` | Q330872 |
+| `monument/grand-mosque-banbhore` | Q97735100 |
+| `monument/samadhi-of-ranjit-singh` | Q3383698 |
+| `monument/takht-i-bahi` | Q117623 |
+| `person/aurangzeb` | Q485547 |
+| `person/mahmud-of-ghazni` | Q189271 |
+| `person/mohammad-ali-jinnah` | Q160554 |
+| `person/ranjit-singh` | Q332620 |
+
+**P-02 and P-04 make them true.** After its import each runs `python3 -I docs/work-orders/proof.py ids`: it reads the record that carries the number, and prints each id that is another one. The order then writes the
+true id in the place of the written one, in every file of `docs/work-orders/` and in `ingest/selected/fixed.json`, in the same pull request. After P-04 every id in an order is an id of a record. Another record that an
+importer made is always looked up by its number, never by a guess.
+
+### Nobody can read here who was left out
+
+The engine leaves out whom it must, and nobody can read from this repository who that was. No table, question, report, proof, commit message or pull request holds a **person without a record** beside a name, a number of an item, a label,
+a reason or a description. A table of a must-not-miss list has the rows that have a record; all others are **one count,** without a reason. A person never goes into `leave_out` of a settings file: a wish of that kind goes to the
+session that leads this folder, by the mailbox and without the name. States, places, monuments and works may be named as missing, with the reason.
+
+### A flag stays
+
+No order takes out a protective flag that `schema/flags.lock.json` holds, `contested` among them. A framed page needs its frame and the line of both readers, and keeps its flag. A flag that looks wrong is a row in
+`docs/work-orders/QUESTIONS.md` with the id of the record or the picture; the flag stays until the engine's session has answered. `below-floor` is no protective flag: it goes out when the page comes in.
+
+### A new source
+
+A text may cite only a source that has a record. Look first in `data/source/`: P-01 made 24, and P-08 one for each book of the harvest.
+
+1. When it has none, add a row to `schema/sources.json`, in the shape of P-01, step 7: an id made of the publisher and the short title, `kind`, `label`, `desc`, `lic`, `url`, `publisher`, `terms`. The words in `terms` read as the class in `lic`.
+2. `node .engine/bin/museum.ts ingest base --on <today>` makes the record that `cite/verify.py` reads. Then `private:check` (“The mark of the private lists”).
+3. **`source/wikipedia-en` is one row for all articles,** and it is there since the slice: the title and the revision stand in the citation, with the address `/wiki/…`. Nobody makes a second one.
+4. After `main` is merged in, run `museum ingest base` again: it settles `data/source/`, `ingest/stamps.json` and `ingest/state.json`, which nobody merges by hand.
+
+### Typefaces
+
+| Script | Files that are there, in `site/fonts/` |
+|---|---|
+| Latin | `merriweather-latin-400-normal.4ab71632be.woff2`, `merriweather-latin-400-italic.b3058ab160.woff2`, `merriweather-latin-700-normal.4b1baa0c9e.woff2`; for ā, ī, ṭ and the like `merriweather-latin-ext-400-normal.5a1da28178.woff2`, `merriweather-latin-ext-400-italic.e77858050f.woff2`, `merriweather-latin-ext-700-normal.efc88d70ad.woff2` |
+| Urdu, and Persian or Punjabi in Nastaliq | `noto-nastaliq-urdu-arabic-400-normal.890d632b98.woff2` |
+| Arabic, Persian, Sindhi, Pashto, Balochi | `lateef-arabic-400-normal.d6691c8dc7.woff2` |
+| Gurmukhi | `noto-sans-gurmukhi-gurmukhi-400-normal.e9a0332173.woff2` |
+
+**No file is there for** Devanagari, Kharoshthi, Brahmi, Sharada and Greek. Until one has come, a page gives such signs in words and in Latin letters, and prints none of them. Nobody downloads a face.
+P-31 asks `ground-work` once for these, each with its licence text: Noto Sans Devanagari, Noto Sans Kharoshthi, Noto Sans Brahmi, Noto Sans Sharada, Noto Serif (Greek).
 
 ### A text and its citations
 
@@ -421,8 +497,8 @@ section 2.8. The slice's age is the pattern: `content/en/period/the-mughals-and-
    age, in the fixed order of the lands, and says which lands have "nothing recorded yet".
 4. **The margin:** 6 to 10 notes on marked words, in `content/notes/period/<slug>.json`.
 5. **The accounts** of this order in `docs/work-orders/accounts.md`, all of them.
-6. **The names that the page must hold.** Each name of the order has a page, or a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason, and stands in the
-   pull request under "Not in the import". Nobody adds one from memory.
+6. **The names that the page must hold.** Each name of the order has a page. A place, a state, a monument or a work without a record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason.
+   A person or an event without a record gets none: the pull request says one number, and no more (“Nobody can read here who was left out”). Nobody adds a name from memory.
 7. **The tension cards** that the order names, in `content/tensions/<slug>.json`, and their place in `cards` of
    `site/data/pages.json`. A card waits until its line stands in `content/reviews/pages.json`.
 8. **The lead picture,** at most one: a picture that passed its look, of a place or an object, never under a frame, never
@@ -471,18 +547,19 @@ The orders P-30a to P-30d and P-50a to P-55 make pages of type 20 (`docs/enginee
 
 1. **Write the frame** into `frames` of `schema/perspectives.json`, as the order writes it out: `frame`; `kind`; `order` only for the kinds A (`modern`)
    and E (`ancient`, or `islamic` for the row of 711); `labels`: only the accounts that the page has, because the check
-   asks for each label of the frame, in the order of the row; `left_to_others`, never empty; `way_out`, a page without a frame. A label whose account has no source comes
-   out of `labels`, and the page names the gap (step 4). Add each label that is new to `labels` of the file; only labels of
-   `docs/engineering/05-editorial-frames.md`, section 1. **In the same commit write `x.frame` into the record's row** in its list in `ingest/selected/`, equal to
-   `frame`, and import: `check frames` fails when one stands without the other.
+   asks for each label of the frame, in the order of the row; `left_to_others`, never empty; `way_out`, a page without a frame. An account without a source: step 4. Add each label that is new to `labels` of the file; only labels of
+   `docs/engineering/05-editorial-frames.md`, section 1. **In the same commit give the record its frame.** A record by hand has
+   `x.frame` in its row in `ingest/selected/`, equal to `frame`. A record that an importer made gets it from `ingest/frames.json`, a list `{ "<id>": "<frame>" }`: the ingest puts it on the record, and gives the record the
+   flag `below-floor` until both readers' line stands. Then import: `check frames` fails when the frame and the record do not agree.
 2. **The agreed core:** 300 to 600 words of dated facts and counted figures, each figure with who counted it and when,
    and the range where counts differ. Its last paragraph says how the subject is remembered.
-3. **The accounts,** each under `:: view <label>`, 100 to 200 words each. That no account is more than one and a half times as long as another is an aim and no gate: an account
+3. **The accounts,** each from a source that “Whose own account it is” allows, each under `:: view <label>`, 100 to 200 words each. That no account is more than one and a half times as long as another is an aim and no gate: an account
    is shorter when its sources say no more, and the page then says so. Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
    date, or a publication of that community.
-4. After `:: end`: **every account of the row that is missing, by its label, and why** ("The museum has read no source of
-   its own for the … account yet"). A missing account is never filled from another's words. A page with fewer than two
-   accounts is not published; it stays a branch, and the question goes to `docs/work-orders/QUESTIONS.md`.
+4. **When an account has no source.** One account of a page may have none: its label stays in `labels`, and under it stands this one sentence, “The museum found no published text of the <people> account.” The readers answer `gap-stated`. (Until the engine lets this sentence pass in the check `frames`, a page with one gap waits too: the row of 27 December in `docs/work-orders/QUESTIONS.md`.) A missing
+   account is never filled from another's words. **With two such gaps the page waits,** and also when fewer than two accounts have a source, or when the own account is missing on the page of a community (kind D). A page that waits: its record keeps
+   `below-floor`; no row of `frames`, no `x.frame` and no text of it are committed; one row in `docs/work-orders/QUESTIONS.md` names the source that is wanted; the other pages of the order are merged without it.
+   A finding of the United Nations whose paper was not read is no such gap: its label is not put into `labels`, and the closing part names the paper (“Papers of the United Nations”).
 5. **The words that people use:** each word that the row leaves to others, with who uses it and a source.
 6. **A doubt that a cited source states** about the page's central fact is told in the core and attributed.
 7. **A source is read to its outcome.** A judgment is cited with its appeal, a claim with its answer, a count with its
@@ -495,7 +572,8 @@ The orders P-30a to P-30d and P-50a to P-55 make pages of type 20 (`docs/enginee
     `content/reviews/pages.json`. A change of one word makes the line stale: read again.
     **The names have a role:** `by: Claude Opus 5.6` in the head of the text for the writer; `"reader": "Claude Opus 5.6, reader A"` and, in `second`,
     `"reader": "Claude Sonnet 5.6, reader B"`. They are two agents that had no part in the text, and when it can be two different models.
-11. **The build makes the page only when the line stands** and holds for the present words. Before that `dist/` has no page, and that is right. After the line: `npm run build`, then `node .engine/bin/museum.ts addresses:lock`, and commit `site/addresses.lock`.
+11. **The build makes the page only when the line stands** and holds for the present words. Before that `dist/` has no page, and that is right. With the line, in the same commit: take `below-floor` out of the record's `flags` (`contested` stays)
+    and import. Then `npm run build`, `node .engine/bin/museum.ts addresses:lock`, and commit `site/addresses.lock`.
 12. A page of the kinds A, B or C is quiet: the text card, no seal, no colour, no movement, no picture as decoration. A page of
     the kinds D to G has the same blocks in the museum's usual frame.
 
@@ -515,9 +593,47 @@ The orders P-30a to P-30d and P-50a to P-55 make pages of type 20 (`docs/enginee
 15. The slice's page shows the form. Its accounts have 68, 85 and 181 words, so it is no measure of length: `proof.py views` is.
     It fails on an account over 200 words, on one without a citation, and on fewer than two accounts; it warns of a short one and of a ratio over 1.5.
 
+### Whose own account it is
+
+A text is a community's own account when its author or its publisher **belongs to the community.** The first sentence names that author or publisher, and the year. It is also one when a scholar prints it: then the scholar is named too, and only the
+printed words count, never the scholar's. A colonial officer, a traveller or a novelist from outside is never its voice. Each order says yes or no for every source that it lists; a source that it does not name there is a no.
+For a source that an order finds later the writer answers the question in the pull request, with the page that shows who wrote it.
+
+### The shape of a card
+
+A card is `content/tensions/<slug>.json`. `agreed` and `open` are plain texts, not lists. Each reading has these three keys and no other: `label`, `says`, `sources`, the last a list of ids. The slice's card, whole:
+
+```json
+{
+ "by": "Claude Fable 5.2",
+ "written": "2026-12-26",
+ "question": "In which year did Ali al-Hujwiri die?",
+ "agreed": "He wrote the Kashf al-Mahjub in the later years of his life, in part at Lahore, and people visit the shrine at Lahore as his tomb.",
+ "open": "The dates that are given for his death differ. The museum has read one scholar on them, Reynold Nicholson, who wrote in 1911; both readings below rest on his preface.",
+ "readings": [
+  {
+   "label": "Academic debate",
+   "says": "Reynold Nicholson wrote in 1911 that the date of his death is given as 456 or 464 of the Hijra, which he sets beside 1063 to 1064 and 1071 to 1072 of the common era. He does not say which books give these two dates. In a note he adds that Azad gives 465 in the Ma'athir al-Kiram.",
+   "sources": [
+    "source/nicholson-kashf-al-mahjub-1911"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "Nicholson himself judged it likely that al-Hujwiri outlived al-Qushayri, who died in 465, and proposed a year between 465 and 469 of the Hijra. He calls this his conjecture.",
+   "sources": [
+    "source/nicholson-kashf-al-mahjub-1911"
+   ]
+  }
+ ]
+}
+```
+
+The checks that read a card are `frames` and `second-reader`; there is no check with the name of the cards.
+
 ### The readings of a tension card
 
-The check of a card wants each reading under a label of the closed list, and asks for no order. What section 5 of the frames
+**The readings stand in the order of the accounts on the framed page of the same subject,** although the check of a card asks for no order. Each stands under a label of the closed list. What section 5 of the frames
 calls “the text of the speech”, “the early chronicles”, “the Persian chronicles of Lahore”, “the agreement on the division of 1947” or
 “Holder's statement” is no label: it stands in `agreed`, attributed and dated. A count stands under the label of who counted. A
 proposed reading of the Indus signs stands under `Academic debate`.
@@ -536,6 +652,7 @@ Stop the order, write one row into `docs/work-orders/QUESTIONS.md`, and take the
 - a class of record, a kind or a predicate is needed that the schema does not have;
 - a check fails and seems wrong: write the file, the line and the check's own words, and for the hard block the number of
   the entry, never the name;
+- a row of `schema/sources.json` whose words in `terms` do not read as the class in `lic`: `check schema` says so, and the licence must be the true one of that source;
 - the licence of a source is unclear: "CC BY-IGO" without a version, "public domain" without a reason, or an uploader's mark
   on a book that is not old.
 
@@ -543,6 +660,7 @@ Stop the order, write one row into `docs/work-orders/QUESTIONS.md`, and take the
 
 | Command | Result |
 |---|---|
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check` | passes |
 | `npm run build`, then `npm run check:built` | both pass |
 | `npm run check:browser` | passes |

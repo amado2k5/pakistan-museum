@@ -55,9 +55,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/source/*.jsonl` | 24 in `schema-00.jsonl`, and in the files of the library one record for each distinct work of the inputs; the plan's number and this one are the same |
+| `python3 -I docs/work-orders/proof.py made source ingest/library` | one record for each distinct work of the inputs: the plan's number and this one are the same |
 | `grep -c '^## P-' docs/work-orders/books-by-order.md` | 41: one part for each order from P-10 to P-55; a part without a source names the request |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/free-verse.md` | 0 open: each row has a poem, a language, two sources, and last their pages; or the file says in words that there is none |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

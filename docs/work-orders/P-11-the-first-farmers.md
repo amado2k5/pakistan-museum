@@ -24,14 +24,14 @@ The page “The first farmers” at `/age/the-first-farmers/` tells this age in 
 - The record `period/the-first-farmers` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
 - **Sources, in the order in which they are opened:** the articles “Mehrgarh” and “Rehman Dheri” of the English Wikipedia; Memoir 35 on Nal, `in.ernet.dli.2015.35489`; Stein in Waziristan and northern Balochistan, `in.ernet.dli.2015.35549`; `p3k14c`; James and others 2024 on Harappa from 3700 BCE, `https://doi.org/10.15184/aqy.2024.196` (CC BY 4.0). Where a source is named by its number at archive.org, no scan of it was in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/the-mughals-and-the-rulers-of-sindh.md` (129 words, below the floor of 300; this age needs the full text), `site/data/seals.json`, `content/notes/place/lahore.json`.
-- **Files that this order writes:** `content/en/period/the-first-farmers.md` with its `.cites.json`; `content/notes/period/the-first-farmers.json`; the accounts and their notes; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; one row of `site/data/seals.json`. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/the-first-farmers.md` with its `.cites.json`; `content/notes/period/the-first-farmers.json`; the accounts and their notes; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; one row of `site/data/seals.json`. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says; for a source that has no record yet, its row in `schema/sources.json`, with `data/source/`, `ingest/stamps.json` and `ingest/state.json` by `museum ingest base` (“A new source” of this folder's README).
 
 ## Steps
 
 1. Branch `wo/P-11-the-first-farmers` from `main`. List the records of the age by class with their importance, from `docs/work-orders/accounts.md` and `data/`.
 2. **The seal:** an ear of barley: one stem and three pairs of grains. One path of plain lines, in `seals` of `site/data/seals.json` under `the-first-farmers`.
 3. **The text of the age,** as “An age”, step 3, says. It must tell, each with a source: barley, wheat, cattle and goats at Mehrgarh; mud-brick houses and stores; the first pots, with the time before them; the small clay figures; the towns with walls at Rehman Dheri and Kot Diji; how the graves of Mehrgarh are told: in words alone.
-4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Mehrgarh Q242148, Kili Ghul Mohammad Q107547379, Amri Q477620, Kot Diji Q1017084, Rehman Dheri Q4393874, Nausharo Q2039702. Nal (Sohr Damb) where P-02 made it. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+4. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Mehrgarh Q242148, Kili Ghul Mohammad Q107547379, Amri Q477620, Kot Diji Q1017084, Rehman Dheri Q4393874, Nausharo Q2039702. Nal (Sohr Damb) where P-02 made it. A place, a state, a monument or a work without a record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several. Persons and events without a record are one number in the pull request, and no more (“Nobody can read here who was left out” of this folder's README).
 5. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 6. **No tension card** belongs to this age by section 5 of the frames. If two sources differ on a date, both stand in the text.
 7. **The margin:** 6 to 10 notes on marked words of the text of the age; one of them explains what “before pottery” means.
@@ -57,7 +57,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py words 600-900 content/en/period/the-first-farmers.md` | 600 to 900; the head, the headings and the citations are not counted |
 | `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/the-first-farmers.md` | 10 citations or more, 4 sources or more |
 | `python3 -I docs/work-orders/proof.py accounts P-11`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
-| `python3 -I docs/work-orders/proof.py names P-11`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py names P-11`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md`; the last number is that of the persons and events without a record |
 | `test -f dist/age/the-first-farmers/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 

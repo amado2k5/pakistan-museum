@@ -29,7 +29,7 @@ Whoever types a name finds it: “Lahore”, “لاہور”, “ਲਾਹੌ�
 ## Steps
 
 1. Branch `wo/P-61-search` from `main`.
-2. Write `docs/work-orders/search-200.md`: one table with 200 questions as people ask them: the words, script and language, the kind, the id of the page that must be the first answer (“none” where the museum has nothing), the id that came first, and last the verdict: `came-first`, `rightly-none`, or the reason of the miss. At least 60 in the Arabic script (Urdu, Shahmukhi, Sindhi, Pashto, Balochi), 15 in Gurmukhi, 40 with and without diacritics, 25 old or English spellings (Moultan, Scinde, Cutchi, Rawul Pindee), 20 villages and small towns, 10 that must find nothing.
+2. Write `docs/work-orders/search-200.md`: one table with 200 questions as people ask them: the words, script and language, the kind, the id of the page that must be the first answer (“none” where the museum has nothing), the id that came first, and last the verdict: `came-first`, `rightly-none`, or the reason of the miss. At least 60 in the Arabic script (Urdu, Shahmukhi, Sindhi, Pashto, Balochi), 15 in Gurmukhi, 40 with and without diacritics, 25 old or English spellings (Moultan, Scinde, Cutchi, Rawul Pindee), 20 villages and small towns, 10 that must find nothing: invented words, or sights of another continent such as the Colosseum. No row holds a person, a group or an organisation that the museum does not have.
 3. Spellings that are one go into `schema/search.json`: `y`/`i`, `w`/`v`, `ee`/`i`, `oo`/`u`, `q`/`k`, `kh`/`x`, hyphens and spaces, `ā`/`a`; in the Arabic script ی/ي, ک/ك, ہ/ه, ھ, ں/ن and vowel signs. One fold at a time: run the 200 questions after each, and drop a fold that breaks an answer.
 4. Write 50 guides into `schema/search-guides.json`: the words that people type, a plain title, and two to four pages. Every age, every land and every head word has one.
 5. `first`: for each name that several records share (Multan, Kashmir, Punjab, Bukhari), the page that comes first, with a reason in the pull request.
@@ -55,6 +55,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node docs/work-orders/proof/P-61-search.mjs`, then `python3 -I docs/work-orders/proof.py table docs/work-orders/search-200.md 200` | 200 rows, 0 open |
 | `grep -c -e came-first -e rightly-none docs/work-orders/search-200.md` | 190 or more; the 10 that must find nothing are all right |
 | `python3 -I -c "import json;d=json.load(open('schema/search-guides.json'));print(len(d['guides']),len(d['start']['people']),len(d['typed']))"` | 50 or more, 40 and 12 or more; `npm run check` refuses a guide that leads to no record |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
 
 ## Hand back

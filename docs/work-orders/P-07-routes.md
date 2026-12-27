@@ -66,9 +66,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/route/*.jsonl` | at least 6 and at most 13 records by hand; more only from Itiner-e |
+| `python3 -I docs/work-orders/proof.py made route ingest/selected-routes` | at least 6 and at most 13; `proof.py made route ingest/routes` has those of Itiner-e |
 | `for r in khyber-pass-road bolan-pass-road grand-trunk-road silk-roads karakoram-highway alexander-in-the-indus-lands faxian-in-gandhara xuanzang-in-gandhara-and-sindh makran-coast debal-to-multan-711-to-713 the-pilgrims-road-to-hinglaj khyber-railway indus-steamers; do if ! test -f dist/route/$r/index.html; then echo $r; fi; done`, after the build | prints only the roads that wait for a book, each named in the pull request |
 | `python3 -I docs/work-orders/proof.py road ingest/selected/routes.json` | each road has three stops or more, each stop its `s`, and the distances show no jump back that the source does not tell |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

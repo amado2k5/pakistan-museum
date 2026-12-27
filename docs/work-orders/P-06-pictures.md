@@ -7,7 +7,7 @@
 | May run beside | P-07 and P-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | Measured on 26 December 2026: 400 pictures of `met`. Planned by the ground work: 163 sets of Commons, 13,745 files at most (`sources-raw/commons-sets-B.json`), none of them here yet |
-| Second reader | yes: an independent reader for every protective flag that was removed, and for a sample of 300 pictures that passed; two readers where the rule asks for two |
+| Second reader | yes: an independent reader for a sample of 300 pictures that passed, and for every flag that looks wrong; two readers where the rule asks for two |
 
 ## Goal
 
@@ -42,7 +42,7 @@ Pages have pictures with their maker, licence and a description for people who c
 7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
 8. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now; the check `licences` finds one that is forgotten.
 9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
-10. Second reader: every protective flag that was removed, and 300 pictures that passed (all of them when there are fewer). Repair, and run step 7 again.
+10. Second reader: 300 pictures that passed (all of them when there are fewer), and every picture whose flag looks wrong. No flag is taken out: a wrong one is a row in `docs/work-orders/QUESTIONS.md` with the id of the picture (“A flag stays” of this folder's README). Repair, and run step 7 again.
 
 ## Rules of this order
 
@@ -64,7 +64,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check depiction` and `check licences` | both pass |
 | `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without a row in `docs/work-orders/QUESTIONS.md` (a picture that waits for an answer has its row there, with its id); 0 rows of `ingest/alt.json` without its three parts; 0 first pictures of importance 1 and 2 without a row |
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-06-reader.md 300` | 300 rows or more (all pictures that passed when there are fewer), and every removed flag; 0 open |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-06-reader.md 300` | 300 rows or more (all pictures that passed when there are fewer); 0 open. `git diff origin/main -- schema/flags.lock.json` shows no line that is gone |
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 
 ## Hand back

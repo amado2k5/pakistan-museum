@@ -51,6 +51,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
+| `node .engine/bin/museum.ts private:check --on <today>`, before the checks and once more after `main` is merged in | 0; `ingest/reports/private-lists.json` is committed |
 | `npm run check:built` | passes; every `data-claim` equals its count |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/P-63-blocks.md 10` | one row for each landing page: address, the blocks that its section names, the blocks in the built page in their order, and last “the same” or what was left out by which rule; 0 open |
 | `ls -d dist/area/*/*/` piped to `wc -l`, and `grep -o 'nothing recorded yet' dist/area/*/index.html` piped to `wc -l` | 105 together |
