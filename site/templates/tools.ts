@@ -7,6 +7,7 @@ import { ROOT } from '#engine/tools/lib/paths.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl, rowOf } from '#engine/site/kit/views.ts';
 import { addressOf, pathOf } from '#engine/site/lib/address.ts';
+import { typefaceCredits } from '#engine/site/lib/assets.ts';
 import { perspectives } from '#engine/site/lib/frames.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
 import { h, type Raw } from '#engine/site/lib/html.ts';
@@ -115,7 +116,6 @@ export function betweenPage(ctx: Ctx): void {
 
 const ABOUT = ['about', 'method', 'sources', 'licences', 'cite', 'data', 'access', 'privacy', 'colophon'] as const;
 const aboutUrl = (name: string): string => (name === 'about' ? '/about/' : `/about/${name}/`);
-const FONTS = JSON.parse(readFileSync(path(ROOT, 'site', 'fonts', 'fonts.json'), 'utf8')) as { family: string }[];
 
 /** Page type 26: the pages about the museum. The words of each are in content/en/pages/; what the data gives is added here. */
 export function aboutPages(ctx: Ctx): void {
@@ -131,10 +131,11 @@ export function aboutPages(ctx: Ctx): void {
     method: () => h`<section class="group"><h2>${t('about.method.labels')}</h2><ul class="plain-list">${perspectives().labels.map((label) => h`<li>${label}</li>`)}</ul></section>`,
     sources: () => h`<section class="group"><h2>${t('about.sources.data')}</h2><p>${t('about.sources.data.said')} ${claim(sourcesOf.filter(isData).length, 'data-sources')}.</p><ul class="rows">${sourcesOf.filter(isData).map((r) => h`<li>${link(store, r)} <span class="meta">${termsOf(r)}</span></li>`)}</ul></section>
 <section class="group"><h2>${t('about.sources.kinds')}</h2>${[...Map.groupBy(sourcesOf.filter((r) => !isData(r)), (r) => r.kind)].sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, list]) => h`<h3>${capital(kindLabel(store, { cls: 'source', kind: k }, true))}</h3><ul class="rows">${list.map((r) => h`<li>${link(store, r)} <span class="meta">${termsOf(r)}</span></li>`)}</ul>`)}<p><a href="${CLASS_INDEX.source!}">${namesTitle('source')}</a></p></section>`,
-    licences: () => h`<section class="group"><h2>${t('about.licences.now')}</h2><dl class="facts"><div><dt>${t('about.licences.texts')}</dt><dd>${textLicence()}</dd></div><div><dt>${t('about.licences.data')}</dt><dd>${dataTermsLine(store)}</dd></div><div><dt>${t('about.licences.pictures')}</dt><dd>${t('about.licences.pictures.none')}</dd></div><div><dt>${t('about.licences.faces')}</dt><dd>${[...new Set(FONTS.map((f) => f.family))].join(', ')}: ${t('about.licences.ofl')}</dd></div></dl></section>`,
+    licences: () => h`<section class="group"><h2>${t('about.licences.now')}</h2><dl class="facts"><div><dt>${t('about.licences.texts')}</dt><dd>${textLicence()}</dd></div><div><dt>${t('about.licences.data')}</dt><dd>${dataTermsLine(store)}</dd></div><div><dt>${t('about.licences.pictures')}</dt><dd>${t('about.licences.pictures.none')}</dd></div><div><dt>${t('about.licences.faces')}</dt><dd>${typefaceCredits().map((f) => f.cutFrom).join(', ')}: ${t('about.licences.ofl')}</dd></div></dl></section>`,
     cite: () => { const r = store.byId.get('place/lahore'); return r ? h`<section class="group"><h2>${t('about.cite.example')}</h2><p>“${r.label}.” <cite>${config().title}</cite>. <span class="address">${origin()}${r.url}</span></p></section>` : ''; },
     data: () => h`<section class="group"><h2>${t('about.data.files')}</h2><ul class="rows">${dataFiles(store).map((f) => h`<li><a href="/data/${f.name}">${f.name}</a> <span class="meta">${capital(classWord(f.cls, true))} · ${f.licence}</span>${f.credit.length ? h` <span class="desc">${t('about.data.credit')} ${f.credit.map((c) => c.source.label).join('; ')}</span>` : ''}</li>`)}<li><a href="/data/index.json">index.json</a> <span class="meta">${t('about.data.index')}</span></li></ul><p>${dataTermsLine(store)}</p><p><a href="${repositoryUrl()}" rel="external">${t('about.data.repo')}</a></p></section>`,
-    colophon: () => h`<section class="group"><h2>${t('about.colophon.family')}</h2><ul class="plain-list"><li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></section>`,
+    colophon: () => h`<section class="group"><h2>${t('about.licences.faces')}</h2><ul class="plain-list">${typefaceCredits().map((f) => h`<li>${f.family === f.cutFrom ? f.family : t('about.colophon.cut', f.family, f.cutFrom)}. ${f.copyright} <a href="https://openfontlicense.org/open-font-license-official-text/" rel="external">${t('about.licences.ofl')}</a></li>`)}</ul></section>
+<section class="group"><h2>${t('about.colophon.family')}</h2><ul class="plain-list"><li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></section>`,
   };
   ABOUT.forEach((name, i) => {
     const file = `content/en/pages/${name}.md`;

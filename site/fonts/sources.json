@@ -1,0 +1,95 @@
+{
+ "about": "The faces of Naqsh, as the @fontsource packages give them (version 6.0.0; site/fonts/src/README.md): one file for each range, weight and style. `museum fonts:subset` cuts the served files from them. The licence of each face stands beside them in site/fonts/src/.",
+ "faces": [
+  {
+   "family": "Merriweather",
+   "file": "merriweather/merriweather-latin-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "latin"
+   ],
+   "licence": "OFL-Merriweather.txt"
+  },
+  {
+   "family": "Merriweather",
+   "file": "merriweather/merriweather-latin-400-italic.woff2",
+   "weight": "400",
+   "style": "italic",
+   "subsets": [
+    "latin"
+   ],
+   "licence": "OFL-Merriweather.txt"
+  },
+  {
+   "family": "Merriweather",
+   "file": "merriweather/merriweather-latin-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "latin"
+   ],
+   "licence": "OFL-Merriweather.txt"
+  },
+  {
+   "family": "Merriweather",
+   "file": "merriweather/merriweather-latin-ext-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "latin-ext"
+   ],
+   "licence": "OFL-Merriweather.txt"
+  },
+  {
+   "family": "Merriweather",
+   "file": "merriweather/merriweather-latin-ext-400-italic.woff2",
+   "weight": "400",
+   "style": "italic",
+   "subsets": [
+    "latin-ext"
+   ],
+   "licence": "OFL-Merriweather.txt"
+  },
+  {
+   "family": "Merriweather",
+   "file": "merriweather/merriweather-latin-ext-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "latin-ext"
+   ],
+   "licence": "OFL-Merriweather.txt"
+  },
+  {
+   "family": "Noto Nastaliq Urdu",
+   "file": "noto-nastaliq-urdu/noto-nastaliq-urdu-arabic-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "licence": "OFL-NotoNastaliqUrdu.txt"
+  },
+  {
+   "family": "Lateef",
+   "file": "lateef/lateef-arabic-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "licence": "OFL-Lateef.txt"
+  },
+  {
+   "family": "Noto Sans Gurmukhi",
+   "file": "noto-sans-gurmukhi/noto-sans-gurmukhi-gurmukhi-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "guru"
+   ],
+   "licence": "OFL-NotoSansGurmukhi.txt"
+  }
+ ]
+}

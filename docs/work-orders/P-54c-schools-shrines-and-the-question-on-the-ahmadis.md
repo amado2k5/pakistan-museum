@@ -64,7 +64,7 @@ A reader can learn what Muslims of this land differ on, from the books of each s
   | `topic/the-sufi-shrines` | `As Shi'i tradition tells it` | wished | **none known.** Wanted: a Shi'i book on visits to tombs. Until then the label is not in the frame of step 3, and the closing part says that the museum has not read this account |
   | `topic/the-question-on-the-ahmadis` | `As Sunni tradition tells it` | needed | **none known.** Wanted: a book or a statement of a Sunni school. Until then the gap sentence |
   | `topic/the-question-on-the-ahmadis` | `Academic consensus` | needed | Ali Qadir, “Doors to the Imaginal”, Religions 9 (2018) 91, `https://www.mdpi.com/2077-1444/9/4/91` (CC BY 4.0): a scholar: sets the claims of the founder beside older Persian thought, and tells of the amendment of 1974 |
-  | `topic/the-question-on-the-ahmadis` | `Ahmadi's own account` | needed | the Review of Religions 1902, `in.ernet.dli.2015.219408`; The Teachings of Islam 1910, `in.ernet.dli.2015.215977` |
+  | `topic/the-question-on-the-ahmadis` | `The Ahmadi community's own account` | needed | the Review of Religions 1902, `in.ernet.dli.2015.219408`; The Teachings of Islam 1910, `in.ernet.dli.2015.215977` |
 
   **What is missing today,** as the writer of this order found it on 27 December 2026. A document counts as in hand only when its text was opened; one that is known, asked for or queued counts as missing. `python3 -I docs/work-orders/proof.py sources` counts this table again. It is a warning and no decision: the search of step 1 may fill a gap, and a document that proves to say something else opens one.
   - Goes in: `topic/shii-and-sunni-in-pakistan` (one gap: `As Sunni tradition tells it`); `topic/the-sufi-shrines` (one gap: `As Sunni tradition tells it`); `topic/the-question-on-the-ahmadis` (one gap: `As Sunni tradition tells it`).
@@ -93,7 +93,7 @@ A reader can learn what Muslims of this land differ on, from the books of each s
    "topic/shii-and-sunni-in-pakistan": {"frame": "schools-and-shrines", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus", "As Shi'i tradition tells it"], "left_to_others": ["grave worship", "innovation", "Wahhabi", "sectarian"], "way_out": "place/multan"},
    "topic/deobandi-barelvi-and-ahl-i-hadith": {"frame": "schools-and-shrines", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus"], "left_to_others": ["grave worship", "innovation", "Wahhabi", "sectarian"], "way_out": "area/punjab"},
    "topic/the-sufi-shrines": {"frame": "schools-and-shrines", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus", "As Sufi tradition tells it"], "left_to_others": ["grave worship", "innovation", "Wahhabi", "sectarian"], "way_out": "area/sindh"},
-   "topic/the-question-on-the-ahmadis": {"frame": "ahmadis", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus", "Ahmadi's own account"], "left_to_others": ["Qadiani", "Mirzai", "sect", "heretic"], "way_out": "area/punjab"}
+   "topic/the-question-on-the-ahmadis": {"frame": "ahmadis", "kind": "F", "labels": ["As Sunni tradition tells it", "Academic consensus", "The Ahmadi community's own account"], "left_to_others": ["Qadiani", "Mirzai", "sect", "heretic"], "way_out": "area/punjab"}
    }
    ```
 

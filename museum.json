@@ -7,8 +7,8 @@
   "iso": "PK"
  },
  "engine": {
-  "ref": "0380d9d475a50d92f2c2ee7c86869cf29cc6e1bd",
-  "sha": "0380d9d475a50d92f2c2ee7c86869cf29cc6e1bd"
+  "ref": "v0.1.2",
+  "sha": "16258cf900b889082298d993ce90e4d50573b1bc"
  },
  "lang": "en",
  "title": "Naqsh",
@@ -66,6 +66,7 @@
   "max_writes": 2000
  },
  "budgets": {
-  "scripts": 60000
+  "scripts": 60000,
+  "fonts": 175000
  }
 }

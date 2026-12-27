@@ -21,7 +21,7 @@ export function signSvg(design = read('site/design.json'), seals = read('site/da
 }
 
 const page = (design, body, css) => `<!doctype html><meta charset="utf-8"><style>
-@font-face { font-family: M; font-weight: 700; src: url(data:font/woff2;base64,${readFileSync(join(ROOT, 'site', 'fonts', read('site/fonts/fonts.json').find((f) => f.family === design.faces.reading && f.weight === '700' && f.subset === 'latin').file)).toString('base64')}); }
+@font-face { font-family: M; font-weight: 700; src: url(data:font/woff2;base64,${readFileSync(join(ROOT, 'site', 'fonts', read('site/fonts/fonts.json').find((f) => (f.cutFrom ?? f.family) === design.faces.reading && f.weight === '700' && f.subset === 'latin').file)).toString('base64')}); }
 html, body { margin: 0; } body { background: ${design.themes.light.tokens.ground}; color: ${design.themes.light.tokens.ink}; font-family: M, serif; font-weight: 700; }
 ${css}</style>${body}`;
 

@@ -2,12 +2,12 @@
  "by": "Claude Opus 5.6",
  "written": "2026-12-26",
  "question": "Whose is Jammu and Kashmir?",
- "agreed": "India, Pakistan and China each administer a part of Jammu and Kashmir. The final status of Jammu and Kashmir has not been agreed. By the Simla Agreement of 1972 India and Pakistan are to meet again on a final settlement.",
- "open": "Each state and each party sees the question in its own way. The museum has one text of each voice below, and has not read the people of Gilgit-Baltistan in their own words.",
+ "agreed": "India, Pakistan and China each administer a part of Jammu and Kashmir. The final status of Jammu and Kashmir has not been agreed. By the Simla Agreement of 1972 India and Pakistan are to meet again on a final settlement. On 5 August 2019 India ended the special status that its constitution gave to the part it administers, and divided that part into two territories under its central government. Two of the readings below answer this step.",
+ "open": "Each state and each party sees the question in its own way. The museum has one text of each voice below, and India's is older than 2009. It has read the step of 2019 only in an article of Wikipedia, which tells that many in Jammu and Ladakh welcomed it, and that in the Kashmir valley communications were cut and leaders were held. It has not read the people of Jammu, of Ladakh, of Azad Jammu and Kashmir or of Gilgit-Baltistan in their own words, nor the Kashmiri Pandits.",
  "readings": [
   {
    "label": "Finding of the UN Security Council",
-   "says": "On 30 March 1951 the Council said that the final decision on the State is to follow the will of the people, by a free and impartial plebiscite under the United Nations.",
+   "says": "On 21 April 1948 the Council asked first that Pakistan work to bring the tribesmen and its own fighters out, then that India reduce its forces, and then for a free and impartial plebiscite. On 30 March 1951 it said again that the people are to decide by a plebiscite under the United Nations, and that what an assembly of a part of the State decides cannot take its place.",
    "sources": [
     "source/un-security-council-resolutions-wikisource"
    ]
@@ -28,13 +28,13 @@
   },
   {
    "label": "Official position of Pakistan",
-   "says": "On 5 August 2019 its foreign ministry called the land a disputed territory by the resolutions of the Security Council, which no step of India alone can change, and spoke of the right of its people to self-determination.",
+   "says": "On 5 August 2019, in answer to India's step of that day, its foreign ministry called the land a disputed territory by the resolutions of the Security Council, which no step of India alone can change, and spoke of the right of its people to self-determination.",
    "sources": [
     "source/pakistan-mofa-5-august-2019"
    ]
   },
   {
-   "label": "Kashmiri's own account",
+   "label": "The Kashmiri community's own account",
    "says": "Bhawani Bashir Yasir of Srinagar, who writes as “a Kashmiri nationalist”, wrote in 2020 that the State had been one in politics and was divided by force. This is one voice, and the museum has not read others yet.",
    "sources": [
     "source/chronicles-from-kashmir-2020"

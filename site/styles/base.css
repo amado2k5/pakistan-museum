@@ -7,7 +7,7 @@ body {
   margin: 0;
   background: var(--ground);
   color: var(--ink);
-  font-family: Merriweather, "Merriweather fallback Georgia", "Merriweather fallback Times New Roman", Georgia, "Times New Roman", serif;
+  font-family: "Naqsh Text", "Merriweather fallback Georgia", "Merriweather fallback Times New Roman", Georgia, "Times New Roman", serif;
   font-size: 1rem;
   line-height: var(--leading);
   overflow-wrap: break-word;
@@ -32,9 +32,9 @@ sup { line-height: 1; }
 
 /* Names in the scripts of the land, each in its own face. Nastaliq is set larger and with a high line, and its block is never cut.
    The rule names the element that carries the language itself, so that a name inside a name does not grow twice. */
-[lang="ur"], [lang="pnb"] { font-family: "Noto Nastaliq Urdu", Merriweather, serif; font-size: calc(1em * var(--nastaliq-scale)); line-height: var(--nastaliq-leading); overflow: visible; }
-[lang="ar"], [lang="fa"], [lang="sd"], [lang="ps"], [lang="bal"] { font-family: Lateef, Merriweather, serif; font-size: 1.35em; line-height: 1.5; }
-[lang="pa"] { font-family: "Noto Sans Gurmukhi", Merriweather, sans-serif; }
+[lang="ur"], [lang="pnb"] { font-family: "Noto Nastaliq Urdu", "Naqsh Text", serif; font-size: calc(1em * var(--nastaliq-scale)); line-height: var(--nastaliq-leading); overflow: visible; }
+[lang="ar"], [lang="fa"], [lang="sd"], [lang="ps"], [lang="bal"] { font-family: "Naqsh Arabic", "Naqsh Text", serif; font-size: 1.35em; line-height: 1.5; }
+[lang="pa"] { font-family: "Noto Sans Gurmukhi", "Naqsh Text", sans-serif; }
 
 /* Links: crimson, and always with a line under them. */
 a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
