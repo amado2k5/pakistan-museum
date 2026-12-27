@@ -55,7 +55,21 @@ Every place page shows where it lies, and `/map/` shows the land with its rivers
    ```
 
    The first names the files that may be used, and the credits. The second makes two archives, `light-<yyyymmdd>.pmtiles` and `dark-<yyyymmdd>.pmtiles`. The third writes `schema/geo/water.json`, and the outline again. The fourth draws the still map `site/static/map-pakistan.svg`: coast and rivers, at most 40,000 bytes, no border. The fifth writes the list. E-09 made the third and the fourth: when `--help` of one names other words than `--work`, use its words and say so in the pull request. `$MUSEUM_WORK/report.json` then has the tiles and bytes by zoom, the credit line and the Class A operations of an upload.
-5. **Borders: none.** No line of a country, of a land, of the Line of Control or of the frontier with Afghanistan stands in the tiles, in the still map or over them, and no state's claim is drawn or coloured. `schema/geo/units-1.json` answers which place lies in this land and is not drawn. The sentence “The final status of Jammu and Kashmir has not been agreed” stands beside every map as text (`kashmir.note`), and with it the sentence that names the three parts (`kashmir.parts`), seen without a click at every width, never in the picture.
+5. **Borders: none.** No line of a country, of a land, of the Line of Control or of the frontier with Afghanistan stands in the tiles, in the still map or over them, and no state's claim is drawn or coloured. `schema/geo/units-1.json` answers which place lies in this land and is not drawn. The sentence “The final status of Jammu and Kashmir has not been agreed” stands beside every map as text (`kashmir.note`), and with it the sentence that names the three parts (`kashmir.parts`), seen without a click at every width, never in the picture. Should an overlay ever be allowed here: `frame` has one exact form, and the tools stop at any other: `05-editorial-frames.md, section 2`, and behind it, when one row is meant, a comma and the first cell of that row, letter for letter.
+
+5a. **The notes on printed maps,** `schema/map-notes.json` (contract, section 7b). A scan of a printed map that shows land with a disputed border, or whose date is doubtful, waits in the import until this file has a note for it. The note then stands before the credit of the map on every page. An engine without `schema/disputed-borders.json` does not know the file: stop and tell. The file is `{ "notes": [ … ] }`, and its rows are:
+
+   - **a disputed land,** `{ "land": "<id>", "note": "…" }`: one or two sentences in the words of its row in section 2 of `docs/engineering/05-editorial-frames.md`, without a verdict and without a word that the row does not carry:
+
+     | `land` | The row of the frames | Scans that show it |
+     |---|---|---|
+     | `kashmir` | “Jammu and Kashmir” | 1 |
+     | `durand-line` | “The frontier with Afghanistan” | 0 |
+
+   - **a doubtful date,** `{ "map": "<local_path of its line>", "note": "…" }`, for each such map that a page or a list of the museum uses: the date that is printed on the map itself, or the one in the record of its holder, and the note says which of the two. Open the map or the record; nobody guesses a year. When both are silent, the note says that. A row for a map takes the place of the notes on lands: when the map also shows a land of the table, the note says both.
+
+   Counted on 27 December 2026: the harvest has one scan, `maps/kashmir/kashmir_disputed_2003.jpg`. The rule of the maker holds it until a person has read it, whatever the note says; the notes stand ready for it and for the maps that come later. A map without its note stays out, and the hand-back says how many. The import reads the file by itself.
+
 6. **The points.** The kit writes `/map/index.json`, the files of points and the scripts itself; the museum only cuts. `site/templates/map-points.ts` exports `cut`, a function from a record to `{ file, group, step, rank }` or `null` (`MapCut`, `contracts/maps.md`, section 6a):
    - `group`: the slug of the land. `file`: `<slug of the land>-2` for step 2 and `<slug of the land>-3` for step 3, in small letters, digits and dashes; `index` and `first` are taken by the kit, which puts step 1 of all lands into `/map/first.json`, so that no land comes before another.
    - `step`: 1 for a record of importance 1, 2 for 2, 3 for all others. `rank`: 0 to 99, from the number of language editions of Wikipedia inside the land, the most first.
@@ -108,6 +122,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `ls -l site/static/map-pakistan.svg` | at most 40,000 bytes |
 | `python3 -I docs/work-orders/proof.py lies P-60` | seven pairs, all right |
+| `node -e 'import("./.engine/tools/ingest/lib/map-notes.ts").then((m) => console.log(m.mapRules().notes.length))'` | 2 or more: the notes on printed maps are read, and no row has a fault |
 | `python3 -I -c "import json;print(len(json.load(open('ingest/maps.json'))['pairs']))"` | 7 |
 | `git ls-files derived/tiles` | `derived/tiles/tiles.json`, and nothing else |
 | `git diff --stat origin/main -- site/map-styles.json` | prints nothing |
