@@ -28,3 +28,17 @@
 - `place/rajgurunagar`: 1 name(s) dropped by the name guard
 - `place/salisbury`: 1 name(s) dropped by the name guard
 - `place/susa`: 1 name(s) dropped by the name guard
+
+## im
+
+- `person/hakim-ghulam-nabi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-e-insha`: 1 name(s) dropped by the name guard
+- `person/josh-malihabadi`: 2 name(s) dropped by the name guard
+- `person/muhammad-shafee-okarvi`: 1 name(s) dropped by the name guard
+- `person/mulla-shah-badakhshi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/obaidullah-sindhi`: 1 name(s) dropped by the name guard
+- `person/zulfikar-ali-bhutto`: 1 name(s) dropped by the name guard
+
+## What waits for a record
+
+- 99 edge(s) lead to a Wikidata number that no record of the museum has yet; they are written when a step makes the record
