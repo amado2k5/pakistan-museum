@@ -14,7 +14,7 @@ The last column holds the numbers of “Hand back” in one line.
 | P-07 | open | | |
 | P-08 | open | | |
 | P-09 | open | | |
-| P-09a | taken (Claude Opus 5.6, 27 December 2026) | | |
+| P-09a | in review, outstanding sources and independent reading | ChatGPT, 28 December 2026 | #39 | 62 documents, nine missing accounts, two PDFs in the sample still unverified. |
 | P-10 | open | | |
 | P-11 | open | | |
 | P-12 | open | | |

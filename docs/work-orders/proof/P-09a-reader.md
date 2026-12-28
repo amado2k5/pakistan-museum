@@ -1,0 +1,19 @@
+# P-09a. Source checks, 28 December 2026
+
+ChatGPT checked this sample in Chrome. The independent review remains open. The two PDFs marked unverified still need a reader.
+
+| Row | Page | Label | Address | Reading | Result |
+|---|---|---|---|---|---|
+| 1 | `group/people-of-gilgit-baltistan` | `the people of Gilgit-Baltistan's own account` | https://www.ismaililiterature.com/wp-content/uploads/2018/11/Jang-Special-Interview.pdf | The interview PDF did not open for a check of page 10. | unverified |
+| 6 | `group/bengalis-of-pakistan` | `The Bengali community's own account` | https://discovery.ucl.ac.uk/id/eprint/10210826/ | The project reports 85 interviews on the experiences of Bengalis in Karachi when registering for citizenship. | The text on pages 13 and 14 still needs checking. |
+| 11 | `event/partition-1947` | `The Sindhi community's own account` | https://www.storiesofsindh.com/stories/bhagwan-sadhwani-s-story | Sadhwani grew up in Hyderabad. The family moved through Jodhpur and Bombay to Penang, then to Singapore. | right |
+| 16 | `topic/attacks-on-schools-shrines-and-markets-since-2001` | `The Twelver Shi'i community's own account` | https://www.sistani.org/english/statement/26925/ | The office in Najaf responds to the attack on travellers from Parachinar and calls for protection. | right, with the speaker’s location stated |
+| 21 | `event/sindh-in-1983-and-1986` | `Academic consensus` | https://sujo.usindh.edu.pk/index.php/Grassroots/article/view/4603 | The abstract dates the movement to 1981 and describes the second phase of civil disobedience in 1983. | right for 1983, one study only |
+| 26 | `event/the-trial-of-zulfikar-ali-bhutto` | `Finding of the Supreme Court of Pakistan` | https://pakistancaselaw.com/case/193763/reference-by-the-president-of-islamic-republic-of-pakistan-under-article-186-of | The court considers the fairness of the proceedings against Bhutto in an advisory reference. | right on due process, check the printed paragraph number |
+| 31 | `topic/deobandi-barelvi-and-ahl-i-hadith` | `Academic consensus` | https://contendingmodernities.nd.edu/theorizing-modernities/modern-islam-story-south-asia/ | The essay discusses the dispute between the Barelvi and Deobandi schools in the context of South Asian Muslim history. | right on the dispute |
+| 36 | `monument/shrine-of-baba-farid` | `Academic debate` | https://www.humapub.com/admin/alljournals/grr/papers/fnXcJY171L.pdf | The PDF did not open for checking the page range on succession to the shrine. | unverified |
+| 41 | `event/sindh-in-711-and-712` | `Official position of Pakistan` | https://www.sindh.gov.pk/history | The provincial history dates the conquest to 712 and describes the following period of rule. | right on the year, the page is undated |
+| 46 | `person/aurangzeb` | `The Hindu community's own account` | https://culturalsamvaad.com/shivajis-letter-to-aurangzeb-on-the-levy-of-jizya/ | The article presents a letter attributed to Shivaji opposing the levy, in a version taken from Sarkar’s history. | right, the editor identifies changes to the text |
+| 51 | `topic/the-princely-states-1947-to-1949` | `Official position of Pakistan` | https://nasirlawsite.com/laws/junagadh.htm | The site prints the instrument of accession of Junagadh, including the schedule of subjects. | right for the instrument, a private host |
+| 56 | `topic/the-sufi-shrines` | `As Sunni tradition tells it` | https://islamqa.org/hanafi/darululoomtt/150350/ | The answer rejects the construction of domes at graves and visits seeking blessings there. | right |
+| 61 | `topic/jammu-and-kashmir` | `Official position of Pakistan` | https://mofa.gov.pk/press-releases/kashmir-black-day-24?mission=Rabat%20Embassy | The ministry disputes the circumstances of accession and refers to the wishes of the inhabitants. | right |
