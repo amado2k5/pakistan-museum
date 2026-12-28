@@ -14,7 +14,7 @@ The last column holds the numbers of “Hand back” in one line.
 | P-07 | open | | |
 | P-08 | open | | |
 | P-09 | open | | |
-| P-09a | in review, outstanding sources and independent reading | ChatGPT, 28 December 2026 | #39 | 62 documents, nine missing accounts, two PDFs in the sample still unverified. |
+| P-09a | in review (Devin, 28 December 2026; independent reading owed) | #45 | 114 rows found, 13 not found; after 54 of 56 in hand, 2 wait; proof no fault; the reading of ChatGPT stands in the proof folder, a fresh reading of the new rows is still owed |
 | P-10 | open | | |
 | P-11 | open | | |
 | P-12 | open | | |
