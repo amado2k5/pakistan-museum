@@ -7,22 +7,45 @@
    "stage": "base"
   },
   {
-   "name": "first-records",
+   "name": "territories",
    "run": "selected",
-   "stage": "objects",
-   "list": "first"
+   "stage": "places",
+   "list": "territories"
   },
   {
    "name": "collections-and-remains",
    "run": "selected",
-   "stage": "library",
+   "stage": "places",
    "list": "collections-and-remains"
   },
   {
    "name": "places-of-pilgrimage",
    "run": "selected",
-   "stage": "library",
+   "stage": "places",
    "list": "places-of-pilgrimage"
+  },
+  {
+   "name": "communities",
+   "run": "selected",
+   "stage": "places",
+   "list": "communities"
+  },
+  {
+   "name": "wars-and-attacks-since-1979",
+   "run": "selected",
+   "stage": "places",
+   "list": "wars-and-attacks-since-1979"
+  },
+  {
+   "name": "places",
+   "run": "places",
+   "stage": "places"
+  },
+  {
+   "name": "first-records",
+   "run": "selected",
+   "stage": "objects",
+   "list": "first"
   },
   {
    "name": "kashmir-the-states-and-the-frontier",
@@ -35,18 +58,6 @@
    "run": "selected",
    "stage": "library",
    "list": "1947-and-1971"
-  },
-  {
-   "name": "communities",
-   "run": "selected",
-   "stage": "library",
-   "list": "communities"
-  },
-  {
-   "name": "wars-and-attacks-since-1979",
-   "run": "selected",
-   "stage": "library",
-   "list": "wars-and-attacks-since-1979"
   }
  ]
 }

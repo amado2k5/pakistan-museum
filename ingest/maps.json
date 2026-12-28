@@ -1,0 +1,42 @@
+{
+ "frame": [
+  60.5,
+  23.5,
+  78,
+  37.5
+ ],
+ "units": [
+  "places/admin-divisions/geoBoundaries-PAK-ADM1.geojson"
+ ],
+ "overlays": [],
+ "pairs": [
+  {
+   "shape": "Balochistan",
+   "place": "place/balochistan"
+  },
+  {
+   "shape": "Sindh",
+   "place": "place/sindh"
+  },
+  {
+   "shape": "Gilgit-Baltistan",
+   "place": "place/gilgit-baltistan"
+  },
+  {
+   "shape": "Azad Kashmir",
+   "place": "place/azad-jammu-and-kashmir"
+  },
+  {
+   "shape": "Khyber Pakhtunkhwa",
+   "place": "place/khyber-pakhtunkhwa"
+  },
+  {
+   "shape": "Punjab",
+   "place": "place/punjab"
+  },
+  {
+   "shape": "Islamabad Capital Territory",
+   "place": "place/islamabad-capital-territory"
+  }
+ ]
+}

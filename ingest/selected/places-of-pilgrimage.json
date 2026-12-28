@@ -27,7 +27,8 @@
    "x": {
     "s": {
      "desc": 1,
-     "geo": 0
+     "geo": 0,
+     "ext": 0
     }
    },
    "src": [
@@ -40,6 +41,48 @@
      "id": "source/wikipedia-en",
      "loc": "the article Nankana Sahib, revision 1386014251",
      "url": "https://en.wikipedia.org/w/index.php?title=Nankana_Sahib&oldid=1386014251"
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q2353077",
+     "line": "wikidata/entities/part-00003.jsonl.gz"
+    },
+    "geonames": {
+     "id": "1169372",
+     "line": "wikidata/entities/part-00003.jsonl.gz"
+    }
+   },
+   "names": [
+    {
+     "t": "ننکانہ صاحب",
+     "lang": "ur",
+     "s": 0
+    },
+    {
+     "t": "ننکاݨا صاحب",
+     "lang": "pnb",
+     "s": 0
+    },
+    {
+     "t": "نانڪانا صاحب",
+     "lang": "sd",
+     "s": 0
+    },
+    {
+     "t": "ننکانه صاحب",
+     "lang": "fa",
+     "s": 0
+    },
+    {
+     "t": "ننكانة صاحب",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "ਨਨਕਾਣਾ ਸਾਹਿਬ",
+     "lang": "pa",
+     "s": 0
     }
    ]
   },

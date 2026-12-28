@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "by": "ChatGPT",
+ "model": "ChatGPT",
+ "about": "The selected territory and its area in the museum.",
+ "records": [
+  {
+   "id": "place/azad-jammu-and-kashmir",
+   "kind": "territory",
+   "label": "Azad Jammu and Kashmir",
+   "imp": 2,
+   "geo": [
+    33.93808,
+    73.76456
+   ],
+   "geop": "centroid",
+   "names": [
+    {
+     "t": "آزاد جموں کشمیر",
+     "lang": "ur",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q200130",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/azad-jammu-and-kashmir",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "unit": "ajk",
+    "s": {
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q200130"
+    },
+    {
+     "id": "source/pakistan-museum",
+     "loc": "schema/areas.json"
+    }
+   ]
+  }
+ ]
+}

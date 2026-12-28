@@ -1,0 +1,40 @@
+{
+ "map": [
+  [
+   "Q4814017",
+   "division of Pakistan",
+   "place",
+   "region"
+  ],
+  [
+   "Q2379075",
+   "district of Pakistan",
+   "place",
+   "district"
+  ],
+  [
+   "Q18670606",
+   "tehsil of Pakistan",
+   "place",
+   "subdistrict"
+  ],
+  [
+   "Q2592651",
+   "union council of Pakistan",
+   "place",
+   "settlement"
+  ],
+  [
+   "Q15058985",
+   "province of Pakistan",
+   "place",
+   "province"
+  ],
+  [
+   "Q270496",
+   "administrative territorial entity of Pakistan",
+   "place",
+   "territory"
+  ]
+ ]
+}

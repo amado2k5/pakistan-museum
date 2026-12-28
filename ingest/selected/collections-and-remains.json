@@ -27,7 +27,8 @@
    "x": {
     "s": {
      "desc": 1,
-     "geo": 0
+     "geo": 0,
+     "ext": 0
     }
    },
    "src": [
@@ -40,6 +41,70 @@
      "id": "source/wikipedia-en",
      "loc": "the article Mohenjo-daro, revision 1393114429",
      "url": "https://en.wikipedia.org/w/index.php?title=Mohenjo-daro&oldid=1393114429"
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q5725",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    },
+    "geonames": {
+     "id": "1170156",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "names": [
+    {
+     "t": "موہن جو دڑو",
+     "lang": "ur",
+     "s": 0
+    },
+    {
+     "t": "موئن جو دڑو",
+     "lang": "pnb",
+     "s": 0
+    },
+    {
+     "t": "موهن جو دڙو",
+     "lang": "sd",
+     "s": 0
+    },
+    {
+     "t": "موينجو دېړو",
+     "lang": "ps",
+     "s": 0
+    },
+    {
+     "t": "موہن جو دڑو",
+     "lang": "skr",
+     "s": 0
+    },
+    {
+     "t": "موهن‌جو دارو",
+     "lang": "fa",
+     "s": 0
+    },
+    {
+     "t": "موهينجو دارو",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "ਮੋਹਿਨਜੋਦੜੋ",
+     "lang": "pa",
+     "s": 0
+    },
+    {
+     "t": "موئن جو دڙو",
+     "lang": "sd",
+     "type": "variant",
+     "s": 0
+    },
+    {
+     "t": "Mohenjo Daro",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
     }
    ]
   },

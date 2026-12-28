@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "floor": "A",
+ "max_records": 20000,
+ "nature_wikipedias": 5,
+ "pleiades_only": true,
+ "join_km": {
+  "pleiades": 25,
+  "thurayya": 10,
+  "same_name": 3
+ },
+ "units": null,
+ "name_languages": {
+  "ur": [
+   "Arab"
+  ],
+  "pnb": [
+   "Arab"
+  ],
+  "sd": [
+   "Arab"
+  ],
+  "ps": [
+   "Arab"
+  ],
+  "bal": [
+   "Arab"
+  ],
+  "bcc": [
+   "Arab"
+  ],
+  "bgn": [
+   "Arab"
+  ],
+  "ks": [
+   "Arab"
+  ],
+  "skr": [
+   "Arab"
+  ],
+  "brh": [
+   "Arab",
+   "Latn"
+  ],
+  "fa": [
+   "Arab"
+  ],
+  "ar": [
+   "Arab"
+  ],
+  "khw": [
+   "Arab"
+  ],
+  "en": [
+   "Latn"
+  ],
+  "pa": [
+   "Guru"
+  ]
+ },
+ "hold_types": [],
+ "keep": [],
+ "leave_out": [],
+ "contested": [],
+ "expect": {
+  "records": 2281,
+  "within": 0.15
+ },
+ "hold_points": [
+  [
+   "Q4695196",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q4841881",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q4842539",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q4849358",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q4880676",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q4900750",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q5068184",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q5068237",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q6127787",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q3695241",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q3243626",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q7070175",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q7188307",
+   "The coordinates are shared by several independently named settlements. The source does not distinguish their positions."
+  ],
+  [
+   "Q5451",
+   "This point represents an entire mountain range beyond the map frame."
+  ],
+  [
+   "Q17055962",
+   "The point is the centre of a historical region described by Herodotus, beyond the map frame."
+  ]
+ ]
+}
