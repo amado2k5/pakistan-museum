@@ -18,6 +18,48 @@
    "The robots.txt names ClaudeBot and disallows it",
    "2026-12-26",
    "programs"
+  ],
+  [
+   "aljazeera.com",
+   "The robots.txt names ClaudeBot and anthropic-ai and disallows them",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "supremecourt.gov.pk",
+   "The site refuses our programs; papers of the court are saved by hand",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "tandfonline.com",
+   "The host answers with a bot check that nobody passes",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "academic.oup.com",
+   "The host answers with a bot check that nobody passes",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "core.ac.uk",
+   "The host answers with a bot check that nobody passes",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "pmindia.gov.in",
+   "The site refused our program on 27 December 2026",
+   "2026-12-27",
+   "programs"
+  ],
+  [
+   "iranicaonline.org",
+   "The site refuses our programs",
+   "2026-12-27",
+   "programs"
   ]
  ]
 }

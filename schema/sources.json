@@ -539,6 +539,8 @@
    "lic": "read-only",
    "url": "https://www.tandfonline.com/doi/full/10.1080/23311886.2022.2087325",
    "publisher": "Taylor & Francis",
+   "read": "chrome",
+   "read_on": "2026-12-28",
    "facts": [
     [
      "author",
