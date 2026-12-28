@@ -27,7 +27,8 @@
    "x": {
     "s": {
      "desc": 1,
-     "geo": 0
+     "geo": 0,
+     "ext": 0
     }
    },
    "src": [
@@ -40,6 +41,54 @@
      "id": "source/wikipedia-en",
      "loc": "the article Chitral, revision 1389212063",
      "url": "https://en.wikipedia.org/w/index.php?title=Chitral&oldid=1389212063"
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q12126543",
+     "line": "wikidata/entities/part-00027.jsonl.gz"
+    },
+    "geonames": {
+     "id": "1181065",
+     "line": "wikidata/entities/part-00027.jsonl.gz"
+    }
+   },
+   "names": [
+    {
+     "t": "چترال وادی",
+     "lang": "ur",
+     "s": 0
+    },
+    {
+     "t": "چترال",
+     "lang": "pnb",
+     "s": 0
+    },
+    {
+     "t": "چترال",
+     "lang": "sd",
+     "s": 0
+    },
+    {
+     "t": "چترال",
+     "lang": "fa",
+     "s": 0
+    },
+    {
+     "t": "شيترال",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "چھترار",
+     "lang": "khw",
+     "s": 0
+    },
+    {
+     "t": "چیترال",
+     "lang": "fa",
+     "type": "variant",
+     "s": 0
     }
    ]
   },

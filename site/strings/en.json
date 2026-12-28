@@ -91,6 +91,7 @@
  "tongue.poets": "poet",
  "tongue.verse": "verse",
  "tongue.wordsOf": "name of a record",
+ "tongue.index": "Browse the full index of names",
  "tongue.words": "Names in this tongue",
  "age.rulers": "Rulers of this age",
  "age.lands": "This age, land by land",
@@ -320,5 +321,6 @@
  "donate.when.monthly": "Monthly membership",
  "donate.when.either": "Monthly or once",
  "donate.other": "Other ways to help",
- "page.unwritten": "Its page is not written yet."
+ "page.unwritten": "Its page is not written yet.",
+ "kind.place.subdistrict": "tehsil"
 }

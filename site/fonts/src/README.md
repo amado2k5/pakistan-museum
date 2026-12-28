@@ -1,6 +1,6 @@
 # The typefaces of Naqsh
 
-The folders here hold files of these packages, byte for byte. `museum fonts:subset` cuts the served files in
+The original packages supplied the WOFF2 files. The current subsets use the four full families from [Google Fonts](https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl), with each family’s licence alongside the source font. `museum fonts:subset` cuts the served files in
 `site/fonts/text/` from them (`site/fonts/sources.json` lists each). Each face is under the SIL Open Font License 1.1; its
 licence text stands beside this file. The licences of Merriweather and of Lateef keep their names for the unchanged font, so
 the cut files have names of the museum's own.

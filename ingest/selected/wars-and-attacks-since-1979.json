@@ -27,7 +27,8 @@
    "x": {
     "s": {
      "desc": 1,
-     "geo": 0
+     "geo": 0,
+     "ext": 0
     }
    },
    "src": [
@@ -40,6 +41,78 @@
      "id": "source/wikipedia-en",
      "loc": "the article Peshawar, revision 1393100965",
      "url": "https://en.wikipedia.org/w/index.php?title=Peshawar&oldid=1393100965"
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1113311",
+     "line": "wikidata/entities/part-00002.jsonl.gz"
+    },
+    "geonames": {
+     "id": "1168197",
+     "line": "wikidata/entities/part-00002.jsonl.gz"
+    }
+   },
+   "names": [
+    {
+     "t": "پشاور",
+     "lang": "ur",
+     "s": 0,
+     "type": "native"
+    },
+    {
+     "t": "پشاور",
+     "lang": "pnb",
+     "s": 0
+    },
+    {
+     "t": "پشاور",
+     "lang": "sd",
+     "s": 0
+    },
+    {
+     "t": "پېښور",
+     "lang": "ps",
+     "s": 0,
+     "type": "native"
+    },
+    {
+     "t": "پِشاوَر",
+     "lang": "ks",
+     "s": 0
+    },
+    {
+     "t": "پیشاور",
+     "lang": "fa",
+     "s": 0
+    },
+    {
+     "t": "بيشاور",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "ਪਿਸ਼ੌਰ",
+     "lang": "pa",
+     "s": 0
+    },
+    {
+     "t": "Peshawur",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    },
+    {
+     "t": "Peshawer",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    },
+    {
+     "t": "Pesháwar",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
     }
    ]
   },
