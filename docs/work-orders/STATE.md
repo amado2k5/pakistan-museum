@@ -14,7 +14,7 @@ The last column holds the numbers of “Hand back” in one line.
 | P-07 | open | | |
 | P-08 | open | | |
 | P-09 | open | | |
-| P-09a | taken (Claude Opus 5.6, 27 December 2026) | | |
+| P-09a | taken (Devin, 28 December 2026) | #39 | 107 rows found, 13 not found; after 54 of 56 in hand, 2 wait; proof no fault; second reader still owed |
 | P-10 | open | | |
 | P-11 | open | | |
 | P-12 | open | | |
