@@ -1,0 +1,104 @@
+{
+ "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
+ "museum": "pakistan",
+ "rev": "6ab6456887f9594e",
+ "limits": {
+  "nodes": 200000,
+  "relationships": 400000,
+  "share": 0.85
+ },
+ "budget": {
+  "nodes": 170000,
+  "relationships": 340000
+ },
+ "records": 3667,
+ "nodes": 2886,
+ "relationships": 2325,
+ "used_percent": {
+  "nodes": 1.44,
+  "relationships": 0.58
+ },
+ "labels": {
+  "Area": 7,
+  "Event": 32,
+  "Group": 4,
+  "Holder": 15,
+  "Monument": 6,
+  "Object": 1,
+  "Period": 15,
+  "Person": 218,
+  "Place": 2584,
+  "State": 2,
+  "Topic": 2
+ },
+ "types": {
+  "BORN_IN": 102,
+  "BURIED_IN": 17,
+  "CAPITAL_OF": 1,
+  "CHILD_OF": 4,
+  "COMMISSIONED_BY": 2,
+  "DIED_IN": 67,
+  "FOLLOWS": 14,
+  "HAD_PARTICIPANT": 1,
+  "HELD_BY": 1,
+  "INFLUENCED_BY": 2,
+  "IN_REIGN_OF": 1,
+  "LIVED_IN": 39,
+  "LOCATED_IN": 2013,
+  "MADE_IN": 1,
+  "OCCURRED_AT": 30,
+  "PART_OF": 16,
+  "RELATED_TO": 1,
+  "RULER_OF": 6,
+  "SIBLING_OF": 1,
+  "SPOUSE_OF": 2,
+  "STUDENT_OF": 1,
+  "SUCCESSOR_OF": 2,
+  "TRAVELLED_TO": 1
+ },
+ "steps": [
+  {
+   "name": "first rank",
+   "records": 862,
+   "loaded": 862,
+   "left_out": 0
+  },
+  {
+   "name": "people, states, events",
+   "records": 248,
+   "loaded": 248,
+   "left_out": 0
+  },
+  {
+   "name": "things",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  },
+  {
+   "name": "places",
+   "records": 1776,
+   "loaded": 1776,
+   "left_out": 0
+  },
+  {
+   "name": "roads",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  }
+ ],
+ "left_out": {
+  "never": {
+   "source": 781
+  },
+  "no_step": 0,
+  "cut": 0,
+  "cut_by": null,
+  "relationships": 0
+ },
+ "properties": {
+  "in_area": 2112,
+  "in_period": 6
+ }
+}

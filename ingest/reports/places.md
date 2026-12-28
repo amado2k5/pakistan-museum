@@ -1,0 +1,1393 @@
+# Places: what came in, and what a person must look at
+
+Written by the importer of places (contracts/places.md, section 9). A name in it is as the source writes it.
+
+## Records
+
+- in the country: 2291
+- abroad, named by a record: 266
+- from Pleiades alone: 25
+
+## Records in the country by rule of the floor (one place can pass several)
+
+- a: 680
+- b: 638
+- c: 34
+- d: 953
+- e: 944
+- f: 258
+
+## Records by kind
+
+- settlement: 543
+- subdistrict: 487
+- town: 428
+- city: 396
+- district: 185
+- mountain: 133
+- village: 129
+- river: 45
+- quarter: 43
+- lake: 35
+- region: 32
+- valley: 31
+- ancient-place: 25
+- pass: 20
+- ancient-city: 15
+- island: 9
+- desert: 6
+- province: 6
+- territory: 4
+- cave: 3
+- former-settlement: 3
+- bay: 2
+- peninsula: 2
+
+## Items in the country that are left out, by kind and reason
+
+- mountain: below the floor: 5887
+- settlement: below the floor: 5431
+- river: below the floor: 4861
+- spring: below the floor: 1767
+- hill: below the floor: 1201
+- village: below the floor: 853
+- quarter: below the floor: 224
+- valley: below the floor: 97
+- lake: below the floor: 85
+- region: below the floor: 73
+- plain: below the floor: 65
+- protected-area: below the floor: 56
+- cave: below the floor: 31
+- pass: below the floor: 31
+- subdistrict: no name in Latin letters: 28
+- island: below the floor: 17
+- bay: below the floor: 6
+- desert: below the floor: 6
+- settlement: no name in Latin letters: 3
+- city: no name in Latin letters: 2
+- town: no name in Latin letters: 2
+- peninsula: below the floor: 1
+- reef: below the floor: 1
+
+## The gazetteer of the ground work
+
+- items: 7119
+- with a record: 1245
+- left out: 5636
+
+## Types that are in no table, of items in the country
+
+- Q67015940 "Government Boys' Primary School": 26161
+- Q67015944 "Government Girls Primary School": 5293
+- Q47521 "no label": 4863
+- Q12284 "no label": 3063
+- Q2231510 "no label": 2092
+- Q55488 "no label": 1187
+- Q25391 "no label": 1092
+- Q67015947 "no label": 1052
+- Q67015942 "no label": 858
+- Q740445 "no label": 857
+- Q192611 "no label": 627
+- Q591942 "no label": 543
+- Q67015950 "no label": 508
+- Q33513247 "constituency of the National Assembly of Pakistan": 445
+- Q67015949 "no label": 426
+- Q4421 "no label": 414
+- Q67015946 "no label": 316
+- Q59147545 "constituency of the provincial assembly of Punjab Province": 299
+- Q35666 "no label": 273
+- Q190429 "no label": 217
+- Q15642541 "no label": 212
+- Q59147732 "constituency of the provincial assembly of Khyber Pakhtunkhwa": 188
+- Q43229 "no label": 177
+- Q67015952 "no label": 172
+- Q55468440 "no label": 162
+- Q67015953 "no label": 160
+- Q55463514 "no label": 159
+- Q3914 "no label": 138
+- Q59147846 "constituency of the provincial assembly of Sindh Province": 132
+- Q16917 "no label": 130
+- Q163740 "no label": 109
+- Q17376093 "no label": 109
+- Q4671277 "no label": 97
+- Q34442 "no label": 91
+- Q40231 "no label": 90
+- Q74817647 "no label": 83
+- Q494230 "no label": 80
+- Q67015955 "no label": 73
+- Q50846468 "no label": 65
+- Q618123 "no label": 61
+- Q105190 "no label": 60
+- Q38033430 "no label": 60
+- Q2385804 "no label": 54
+- Q2935978 "no label": 54
+- Q59147678 "constituency of the provincial assembly of Balochistan": 53
+- Q1400565 "no label": 52
+- Q1685869 "Pakistani Badminton Championships": 51
+- Q2485448 "no label": 49
+- Q3917681 "no label": 47
+- Q56061 "no label": 46
+
+## Types without a label
+
+- Q4: 2
+- Q349: 1
+- Q474: 1
+- Q1525: 1
+- Q2095: 1
+- Q2811: 1
+- Q3887: 1
+- Q3914: 138
+- Q3950: 1
+- Q4421: 414
+- Q5084: 5
+- Q5503: 1
+- Q6235: 1
+- Q6256: 1
+- Q7188: 2
+- Q7397: 2
+- Q7748: 1
+- Q7935: 3
+- Q7944: 28
+- Q8065: 7
+- Q8068: 18
+- Q8072: 1
+- Q8092: 1
+- Q8094: 1
+- Q8142: 1
+- Q8425: 2
+- Q8436: 3
+- Q9687: 4
+- Q9826: 42
+- Q9842: 4
+- Q11042: 1
+- Q11303: 2
+- Q11315: 8
+- Q11416: 1
+- Q11451: 1
+- Q11660: 1
+- Q11691: 4
+- Q12284: 3063
+- Q12570: 3
+- Q14350: 12
+- Q14660: 5
+- Q15284: 3
+- Q15324: 5
+- Q16917: 130
+- Q17898: 1
+- Q18127: 6
+- Q19097: 1
+- Q19705: 1
+- Q22652: 1
+- Q22687: 1
+- Q22731: 1
+- Q22746: 4
+- Q23691: 1
+- Q25391: 1092
+- Q28077: 1
+- Q28108: 2
+- Q28337: 2
+- Q28640: 1
+- Q28653: 1
+- Q29553: 1
+- Q29925: 2
+- Q30103: 1
+- Q30198: 7
+- Q30515: 2
+- Q30849: 1
+- Q31603: 2
+- Q33685: 1
+- Q33829: 2
+- Q34038: 19
+- Q34442: 91
+- Q34876: 1
+- Q35127: 22
+- Q35535: 1
+- Q35666: 273
+- Q35798: 1
+- Q38723: 13
+- Q38829: 3
+- Q39546: 1
+- Q39825: 3
+- Q40050: 1
+- Q40056: 1
+- Q40080: 10
+- Q40231: 90
+- Q40244: 1
+- Q40357: 22
+- Q41253: 9
+- Q41291: 1
+- Q42195: 1
+- Q43197: 1
+- Q43229: 177
+- Q43483: 3
+- Q43501: 17
+- Q43812: 1
+- Q44342: 1
+- Q44377: 1
+- Q44497: 1
+- Q45382: 3
+- Q46622: 21
+- Q47053: 1
+- Q47089: 2
+- Q47521: 4863
+- Q48204: 2
+- Q49371: 1
+- Q49773: 11
+- Q53060: 5
+- Q53463: 1
+- Q54114: 1
+- Q55488: 1187
+- Q55678: 1
+- Q56019: 12
+- Q56061: 46
+- Q57598: 1
+- Q62447: 36
+- Q62832: 1
+- Q66344: 1
+- Q75520: 7
+- Q75848: 2
+- Q79894: 1
+- Q79913: 23
+- Q81054: 1
+- Q81672: 1
+- Q81851: 1
+- Q82594: 1
+- Q83405: 2
+- Q83620: 1
+- Q88372: 1
+- Q92069: 1
+- Q93288: 1
+- Q94951: 2
+- Q101352: 1
+- Q101401: 1
+- Q105190: 60
+- Q105985: 1
+- Q107679: 5
+- Q121182: 1
+- Q124964: 1
+- Q129238: 1
+- Q130003: 3
+- Q130989: 1
+- Q131862: 2
+- Q132510: 3
+- Q132821: 5
+- Q133346: 6
+- Q134447: 3
+- Q134556: 1
+- Q134830: 1
+- Q141140: 2
+- Q141683: 4
+- Q144019: 1
+- Q148319: 3
+- Q149013: 1
+- Q149086: 3
+- Q149621: 3
+- Q149918: 1
+- Q151885: 1
+- Q152450: 3
+- Q154015: 1
+- Q155271: 10
+- Q156744: 1
+- Q157031: 2
+- Q158454: 2
+- Q159334: 14
+- Q159675: 1
+- Q162602: 1
+- Q162633: 4
+- Q163740: 109
+- Q164099: 1
+- Q166142: 1
+- Q166620: 1
+- Q166735: 6
+- Q167037: 1
+- Q167346: 7
+- Q167903: 1
+- Q168983: 4
+- Q169534: 1
+- Q169950: 4
+- Q169994: 1
+- Q170321: 4
+- Q170584: 2
+- Q171441: 1
+- Q171558: 2
+- Q175331: 4
+- Q176799: 39
+- Q177380: 2
+- Q178790: 11
+- Q178843: 1
+- Q179057: 3
+- Q179461: 1
+- Q180684: 6
+- Q180958: 22
+- Q180987: 11
+- Q181292: 1
+- Q181860: 1
+- Q181916: 2
+- Q182060: 1
+- Q183288: 1
+- Q185113: 1
+- Q185451: 1
+- Q186117: 3
+- Q186427: 1
+
+## Points withheld by the museum
+
+- Q4695196: 30.94889, 73.74333 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q4841881: 30.94889, 73.74333 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q4842539: 30.94889, 73.74333 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q4849358: 32.18833, 73.02861 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q4880676: 30.94889, 73.74333 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q4900750: 30.94889, 73.74333 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q5068184: 32.18833, 73.02861 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q5068237: 32.18833, 73.02861 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q6127787: 30.94889, 73.74333 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q3695241: 32.18833, 73.02861 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q3243626: 32.18833, 73.02861 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q7070175: 32.18833, 73.02861 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q7188307: 32.18833, 73.02861 — The coordinates are shared by several independently named settlements. The source does not distinguish their positions.
+- Q5451: 30.24776, 81.17261 — This point represents an entire mountain range beyond the map frame.
+- Q17055962: 20.63674, 79.53326 — The point is the centre of a historical region described by Herodotus, beyond the map frame.
+
+## Places without an area
+
+- place/aberdyfi: abroad, named by another record
+- place/aburaj: abroad, named by another record
+- place/agra-taj-colony: the chain reaches no unit of an area
+- place/agra: abroad, named by another record
+- place/ahmedabad: abroad, named by another record
+- place/ajdabiya: abroad, named by another record
+- place/ajmer: abroad, named by another record
+- place/akbarabad: the chain reaches no unit of an area
+- place/akhtar-colony: the chain reaches no unit of an area
+- place/alexandria-on-the-caucasus: abroad, named by another record
+- place/alexandrou-limen-portus-macedonum: Pleiades alone, without a Wikidata unit chain
+- place/aligarh: abroad, named by another record
+- place/almaty: abroad, named by another record
+- place/almora: abroad, named by another record
+- place/ambala: abroad, named by another record
+- place/amber: abroad, named by another record
+- place/amilo: abroad, named by another record
+- place/amirabad: abroad, named by another record
+- place/amol: abroad, named by another record
+- place/amritsar: abroad, named by another record
+- place/amroha: abroad, named by another record
+- place/arigaion-acadira: Pleiades alone, without a Wikidata unit chain
+- place/aristobathra-orobatis: Pleiades alone, without a Wikidata unit chain
+- place/arundu: the chain reaches no unit of an area
+- place/asigramma: Pleiades alone, without a Wikidata unit chain
+- place/askole: the chain reaches no unit of an area
+- place/atlanta: abroad, named by another record
+- place/aurangabad: abroad, named by another record
+- place/aurora: abroad, named by another record
+- place/awali: abroad, named by another record
+- place/ayodhya: abroad, named by another record
+- place/azamgarh: abroad, named by another record
+- place/babusar-pass: the chain leads to more than one area
+- place/bactria: abroad, named by another record
+- place/badarpur: abroad, named by another record
+- place/bagerhat: abroad, named by another record
+- place/baghdad: abroad, named by another record
+- place/baghsar-lake: the chain reaches no unit of an area
+- place/bahadurgarh: abroad, named by another record
+- place/bakot: the chain reaches no unit of an area
+- place/balachaur: abroad, named by another record
+- place/balawaristan: the chain reaches no unit of an area
+- place/balochistan-region: the chain reaches no unit of an area
+- place/baltimore: abroad, named by another record
+- place/baltistan: the chain reaches no unit of an area
+- place/bandobene: Pleiades alone, without a Wikidata unit chain
+- place/bangaon: abroad, named by another record
+- place/bangkok: abroad, named by another record
+- place/bantva: abroad, named by another record
+- place/barawal: the chain reaches no unit of an area
+- place/bareilly: abroad, named by another record
+- place/barishal: abroad, named by another record
+- place/barmang: the chain reaches no unit of an area
+- place/barna: Pleiades alone, without a Wikidata unit chain
+- place/barshore-district-district: the chain reaches no unit of an area
+- place/barshore-district: the chain reaches no unit of an area
+- place/barshore: the chain reaches no unit of an area
+- place/basna: abroad, named by another record
+- place/basol-river: the chain reaches no unit of an area
+- place/batala: abroad, named by another record
+- place/bauterna: Pleiades alone, without a Wikidata unit chain
+- place/behlol-pur-gujrat: the chain reaches no unit of an area
+- place/beirut: abroad, named by another record
+- place/bengal: abroad, named by another record
+- place/bengalai: the chain reaches no unit of an area
+- place/bengaluru: abroad, named by another record
+- place/berkeley: abroad, named by another record
+- place/bhairab: abroad, named by another record
+- place/bhola: abroad, named by another record
+- place/bhopal: abroad, named by another record
+- place/bhoun-rawalpindi: the chain reaches no unit of an area
+- place/biarchedi: the chain reaches no unit of an area
+- place/bijnor: abroad, named by another record
+- place/bikaner: abroad, named by another record
+- place/bishigram-valley: the chain reaches no unit of an area
+- place/boston: abroad, named by another record
+- place/boukephala: Pleiades alone, without a Wikidata unit chain
+- place/bradford: abroad, named by another record
+- place/brahmanbaria: abroad, named by another record
+- place/broad-peak: the chain reaches no unit of an area
+- place/broghol: the chain reaches no unit of an area
+- place/broughty-ferry: abroad, named by another record
+- place/budaun: abroad, named by another record
+- place/bukhara: abroad, named by another record
+- place/bulandshahr: abroad, named by another record
+- place/bularung-sar: the chain reaches no unit of an area
+- place/burhanpur: abroad, named by another record
+- place/buynaksk: abroad, named by another record
+- place/cagayan-de-oro: abroad, named by another record
+- place/cambridge-city: abroad, named by another record
+- place/cambridge: abroad, named by another record
+- place/cannes: abroad, named by another record
+- place/central-asia: abroad, named by another record
+- place/chak-haryam: the chain reaches no unit of an area
+- place/chandigarh: abroad, named by another record
+- place/channa-mohallah: the chain reaches no unit of an area
+- place/chapar: the chain reaches no unit of an area
+- place/charlotte: abroad, named by another record
+- place/chatorkhand: the chain reaches no unit of an area
+- place/chauddagram: abroad, named by another record
+- place/chhattar: the chain reaches no unit of an area
+- place/chicago: abroad, named by another record
+- place/chinsurah: abroad, named by another record
+- place/chisht-nagar: the chain reaches no unit of an area
+- place/chittagong: abroad, named by another record
+- place/churna-island: the chain reaches no unit of an area
+- place/colombo: abroad, named by another record
+- place/congleton: abroad, named by another record
+- place/constantinople: abroad, named by another record
+- place/copenhagen: abroad, named by another record
+- place/cumilla: abroad, named by another record
+- place/dallas: abroad, named by another record
+- place/damascus: abroad, named by another record
+- place/dambudas: the chain reaches no unit of an area
+- place/dar-es-salaam: abroad, named by another record
+- place/dasht: the chain reaches no unit of an area
+- place/debal: the chain reaches no unit of an area
+- place/defence-housing-authority-islamabad: the chain reaches no unit of an area
+- place/dehradun: abroad, named by another record
+- place/delhi: abroad, named by another record
+- place/denver: abroad, named by another record
+- place/deoband: abroad, named by another record
+- place/detroit: abroad, named by another record
+- place/dhal-qazian-bagh-azad-kashmir: the chain reaches no unit of an area
+- place/dibai: abroad, named by another record
+- place/dori-river: the chain reaches no unit of an area
+- place/dover: abroad, named by another record
+- place/drigh-bala: the chain reaches no unit of an area
+- place/dubai: abroad, named by another record
+- place/duki-tehsil: the chain reaches no unit of an area
+- place/durg: abroad, named by another record
+- place/dyrta: Pleiades alone, without a Wikidata unit chain
+- place/dzialoszyn: abroad, named by another record
+- place/eidghah: the chain reaches no unit of an area
+- place/einasleigh: abroad, named by another record
+- place/eluru: abroad, named by another record
+- place/embolima: Pleiades alone, without a Wikidata unit chain
+- place/fatehgarh-churian: abroad, named by another record
+- place/fatehpur-sikri: abroad, named by another record
+- place/federal-capital-territory: the chain reaches no unit of an area
+- place/federally-administered-tribal-areas: the chain reaches no unit of an area
+- place/fergana: abroad, named by another record
+- place/funder: abroad, named by another record
+- place/gandhara: abroad, named by another record
+- place/garhshanker: abroad, named by another record
+- place/gasherbrum-i: the chain reaches no unit of an area
+- place/gasherbrum-ii: the chain reaches no unit of an area
+- place/gasherbrum-iii: the chain reaches no unit of an area
+- place/geneva: abroad, named by another record
+- place/ghazni: abroad, named by another record
+- place/ghor: abroad, named by another record
+- place/ghorabari: the chain reaches no unit of an area
+- place/ghurki: the chain reaches no unit of an area
+- place/golconda: abroad, named by another record
+- place/gomal-river: the chain reaches no unit of an area
+- place/gondia: abroad, named by another record
+- place/gondogoro-pass: the chain reaches no unit of an area
+- place/gopalganj: abroad, named by another record
+- place/great-yeldham: abroad, named by another record
+- place/greater-iran: the chain reaches no unit of an area
+- place/greensboro: abroad, named by another record
+- place/gujo: the chain reaches no unit of an area
+- place/gumal-pass: the chain reaches no unit of an area
+- place/gurdaspur: abroad, named by another record
+- place/gurgaon: abroad, named by another record
+- place/guwahati: abroad, named by another record
+- place/gynaikon-limen-morontobara: Pleiades alone, without a Wikidata unit chain
+- place/halar: the chain reaches no unit of an area
+- place/hapur: abroad, named by another record
+- place/haramosh-peak: the chain reaches no unit of an area
+- place/harare: abroad, named by another record
+- place/harnai-subdistrict: the chain reaches no unit of an area
+- place/haslemere: abroad, named by another record
+- place/hattian-dupatta: the chain reaches no unit of an area
+- place/hazara: the chain reaches no unit of an area
+- place/hejaz: abroad, named by another record
+- place/himalayas: the chain reaches no unit of an area
+- place/hindu-kush: the chain reaches no unit of an area
+- place/hindu-raj: the chain leads to more than one area
+- place/hisar: abroad, named by another record
+- place/hoshiarpur: abroad, named by another record
+- place/houston: abroad, named by another record
+- place/hub-river: the chain leads to more than one area
+- place/hyderpora: abroad, named by another record
+- place/india: the chain reaches no unit of an area
+- place/indianapolis: abroad, named by another record
+- place/indore: abroad, named by another record
+- place/indus-river: the chain leads to more than one area
+- place/indus-valley: the chain reaches no unit of an area
+- place/innsbruck: abroad, named by another record
+- place/irshad-pass: the chain reaches no unit of an area
+- place/isfahan: abroad, named by another record
+- place/jabalpur: abroad, named by another record
+- place/jafarabad-hunza: the chain reaches no unit of an area
+- place/jaffna: abroad, named by another record
+- place/jagot-colony: the chain reaches no unit of an area
+- place/jahanabad: the chain reaches no unit of an area
+- place/jaipur: abroad, named by another record
+- place/jajjah-abbasian: the chain reaches no unit of an area
+- place/jalandhar: abroad, named by another record
+- place/jalgaon: abroad, named by another record
+- place/jalpaiguri: abroad, named by another record
+- place/jammu: abroad, named by another record
+- place/jashore: abroad, named by another record
+- place/jatoi: the chain reaches no unit of an area
+- place/jaunpur: abroad, named by another record
+- place/jeddah: abroad, named by another record
+- place/jerusalem: abroad, named by another record
+- place/jhelum-river: the chain leads to more than one area
+- place/jheol: the chain reaches no unit of an area
+- place/jiwani-tehsil-subdistrict: the chain reaches no unit of an area
+- place/junagadh: abroad, named by another record
+- place/k2: the chain reaches no unit of an area
+- place/k6: the chain reaches no unit of an area
+- place/k7: the chain reaches no unit of an area
+- place/kabul: abroad, named by another record
+- place/kabulistan: the chain reaches no unit of an area
+- place/kaduna: abroad, named by another record
+- place/kai-caves: the chain reaches no unit of an area
+- place/kaimganj: abroad, named by another record
+- place/kakar-khurasan-subdistrict: the chain reaches no unit of an area
+- place/kala-chitta-range: the chain leads to more than one area
+- place/kalosha: the chain reaches no unit of an area
+- place/kamigara: Pleiades alone, without a Wikidata unit chain
+- place/kandahar: abroad, named by another record
+- place/kanjut-sar-ii: the chain reaches no unit of an area
+- place/kanpur: abroad, named by another record
+- place/kansas-city: abroad, named by another record
+- place/kapurthala: abroad, named by another record
+- place/karakar-pass: the chain reaches no unit of an area
+- place/karakoram: the chain reaches no unit of an area
+- place/karianwala-tehsil: the chain reaches no unit of an area
+- place/karnal: abroad, named by another record
+- place/kashkar: abroad, named by another record
+- place/kathiawar: abroad, named by another record
+- place/kerman: abroad, named by another record
+- place/kerto: abroad, named by another record
+- place/khambhat: abroad, named by another record
+- place/khipro-pakistan: the chain reaches no unit of an area
+- place/khost: abroad, named by another record
+- place/khulna: abroad, named by another record
+- place/khurja: abroad, named by another record
+- place/kirthar-mountains: the chain leads to more than one area
+- place/kishoreganj: abroad, named by another record
+- place/kochi: abroad, named by another record
+- place/kohe-shakhawr: the chain reaches no unit of an area
+- place/kokala-horaia-argenuus: Pleiades alone, without a Wikidata unit chain
+- place/kolky: abroad, named by another record
+- place/korphe: the chain reaches no unit of an area
+- place/kot-lalu: the chain reaches no unit of an area
+- place/kota: abroad, named by another record
+- place/kunar-valley: the chain reaches no unit of an area
+- place/kundar-river: the chain reaches no unit of an area
+- place/kunhar-river: the chain leads to more than one area
+- place/kurram-river: the chain leads to more than one area
+- place/kuwait-city: abroad, named by another record
+- place/laharpur: abroad, named by another record
+- place/laila-peak-gilgit-baltistan: the chain leads to more than one area
+- place/lakshmipur: abroad, named by another record
+- place/laskani-wala: the chain reaches no unit of an area
+- place/leicester: abroad, named by another record
+- place/leipzig: abroad, named by another record
+- place/lewan: Pleiades alone, without a Wikidata unit chain
+- place/liberec: abroad, named by another record
+- place/ling-stream: the chain reaches no unit of an area
+- place/link-sar: the chain reaches no unit of an area
+- place/london: abroad, named by another record
+- place/long-ashton: abroad, named by another record
+- place/lora-tehsil: the chain reaches no unit of an area
+- place/los-angeles: abroad, named by another record
+- place/lower-tanawal-tehsil: the chain reaches no unit of an area
+- place/lucknow: abroad, named by another record
+- place/lunkho-e-dosare: the chain reaches no unit of an area
+- place/lviv: abroad, named by another record
+- place/lyari-river: the chain reaches no unit of an area
+- place/lytchett-minster: abroad, named by another record
+- place/maidan: the chain reaches no unit of an area
+- place/mainz: abroad, named by another record
+- place/majupur: abroad, named by another record
+- place/makran: the chain reaches no unit of an area
+- place/malan-island: the chain reaches no unit of an area
+- place/malerkotla: abroad, named by another record
+- place/malihabad: abroad, named by another record
+- place/malwa: abroad, named by another record
+- place/mangaluru: abroad, named by another record
+- place/manikganj: abroad, named by another record
+- place/margalla-hills: the chain leads to more than one area
+- place/marwand: abroad, named by another record
+- place/massaka: Pleiades alone, without a Wikidata unit chain
+- place/mawand: the chain reaches no unit of an area
+- place/mazagae: Pleiades alone, without a Wikidata unit chain
+- place/mecca: abroad, named by another record
+- place/medina: abroad, named by another record
+- place/medinipur: abroad, named by another record
+- place/meerut: abroad, named by another record
+- place/mehar: the chain reaches no unit of an area
+- place/melbourne: abroad, named by another record
+- place/miar-peak: the chain reaches no unit of an area
+- place/mina: abroad, named by another record
+- place/minnagara: the chain reaches no unit of an area
+- place/mintaka-pass: the chain reaches no unit of an area
+- place/miranzai-valley: the chain reaches no unit of an area
+- place/mohakhali: abroad, named by another record
+- place/mohali: abroad, named by another record
+- place/mosarna: Pleiades alone, without a Wikidata unit chain
+- place/moscow: abroad, named by another record
+- place/mount-imeon: the chain reaches no unit of an area
+- place/mula-river: the chain reaches no unit of an area
+- place/mumbai: abroad, named by another record
+- place/munich: abroad, named by another record
+- place/munshiganj: abroad, named by another record
+- place/muscat: abroad, named by another record
+- place/mussoorie: abroad, named by another record
+- place/mustagh-pass: the chain reaches no unit of an area
+- place/mymensingh: abroad, named by another record
+- place/naagramma: Pleiades alone, without a Wikidata unit chain
+- place/nai-gaj: the chain leads to more than one area
+- place/nakhalpara: abroad, named by another record
+- place/nakhchivan: abroad, named by another record
+- place/namangan: abroad, named by another record
+- place/narayanganj: abroad, named by another record
+- place/narwar: abroad, named by another record
+- place/nepal: abroad, named by another record
+- place/new-delhi: abroad, named by another record
+- place/new-york-city: abroad, named by another record
+- place/newmarket: abroad, named by another record
+- place/nicaea: the chain reaches no unit of an area
+- place/nikaia: Pleiades alone, without a Wikidata unit chain
+- place/nj9842: the chain reaches no unit of an area
+- place/noida: abroad, named by another record
+- place/north-west-frontier-province-1901-1955: the chain reaches no unit of an area
+- place/north-west-frontier-province: the chain reaches no unit of an area
+- place/nushki-subdistrict: the chain reaches no unit of an area
+- place/old-delhi: abroad, named by another record
+- place/ora: Pleiades alone, without a Wikidata unit chain
+- place/oslo: abroad, named by another record
+- place/oxford: abroad, named by another record
+- place/pabna: abroad, named by another record
+- place/pagala: Pleiades alone, without a Wikidata unit chain
+- place/paharpur-district: the chain reaches no unit of an area
+- place/pamir-mountains: the chain reaches no unit of an area
+- place/paniala-tehsil: the chain reaches no unit of an area
+- place/panipat: abroad, named by another record
+- place/panjpai: the chain reaches no unit of an area
+- place/panr-i: Pleiades alone, without a Wikidata unit chain
+- place/paris: abroad, named by another record
+- place/patalene: the chain reaches no unit of an area
+- place/pathankot: abroad, named by another record
+- place/patiala: abroad, named by another record
+- place/patna: abroad, named by another record
+- place/peiwar-pass: the chain reaches no unit of an area
+- place/peukelaotis-kaspatyros: Pleiades alone, without a Wikidata unit chain
+- place/pind-malkan: the chain leads to more than one area
+- place/pir-ilahi-buksh-colony: the chain reaches no unit of an area
+- place/pol-e-alam: abroad, named by another record
+- place/poonch: abroad, named by another record
+- place/prague: abroad, named by another record
+- place/prayagraj: abroad, named by another record
+- place/pune: abroad, named by another record
+- place/punjab-region: the chain reaches no unit of an area
+- place/qadian: abroad, named by another record
+- place/qazvin: abroad, named by another record
+- place/qila-abdullah: the chain reaches no unit of an area
+- place/quetta-west-district: the chain reaches no unit of an area
+- place/rajauri: abroad, named by another record
+- place/rajgurunagar: abroad, named by another record
+- place/rajpur: abroad, named by another record
+- place/rajshahi: abroad, named by another record
+- place/rampur: abroad, named by another record
+- place/ranchi: abroad, named by another record
+- place/rangpur: abroad, named by another record
+- place/rawat: the chain reaches no unit of an area
+- place/rigvedic-rivers: the chain reaches no unit of an area
+- place/river-jindi: the chain reaches no unit of an area
+- place/riyadh: abroad, named by another record
+- place/rome: abroad, named by another record
+- place/rush-peak: the chain reaches no unit of an area
+- place/rustam-tehsil: the chain reaches no unit of an area
+- place/sagala: the chain reaches no unit of an area
+- place/saharanpur: abroad, named by another record
+- place/sakar-sar: the chain reaches no unit of an area
+- place/sakwar: the chain reaches no unit of an area
+- place/salisbury: abroad, named by another record
+- place/samrala: abroad, named by another record
+- place/san-francisco: abroad, named by another record
+- place/sandal-bar: the chain reaches no unit of an area
+- place/sangemarmar-sar: the chain reaches no unit of an area
+- place/sann: the chain reaches no unit of an area
+- place/santoshpur: abroad, named by another record
+- place/sasaram: abroad, named by another record
+- place/savar: abroad, named by another record
+- place/seoul: abroad, named by another record
+- place/shah-dhar: the chain reaches no unit of an area
+- place/shaigiri: the chain reaches no unit of an area
+- place/shaistabad: abroad, named by another record
+- place/shaksgam-river: the chain reaches no unit of an area
+- place/shamakhi: abroad, named by another record
+- place/sheffield: abroad, named by another record
+- place/sher-qilla-valley: the chain reaches no unit of an area
+- place/sherani-tehsil: the chain reaches no unit of an area
+- place/shergarh: abroad, named by another record
+- place/shillingstone: abroad, named by another record
+- place/shillong: abroad, named by another record
+- place/shimla: abroad, named by another record
+- place/shujabad-tehsil-sindh: the chain reaches no unit of an area
+- place/sia-kangri: the chain reaches no unit of an area
+- place/siachen-muztagh: the chain reaches no unit of an area
+- place/siberia: abroad, named by another record
+- place/sibipura: Pleiades alone, without a Wikidata unit chain
+- place/sigal: abroad, named by another record
+- place/sigerdis: the chain reaches no unit of an area
+- place/silat-al-harithiya: abroad, named by another record
+- place/silkeborg: abroad, named by another record
+- place/singapore: abroad, named by another record
+- place/sirsyedan: the chain reaches no unit of an area
+- place/sivalik-hills: the chain reaches no unit of an area
+- place/skyang-kangri: the chain reaches no unit of an area
+- place/soan-river: the chain leads to more than one area
+- place/sonmiani-bay: the chain reaches no unit of an area
+- place/south-asia: the chain reaches no unit of an area
+- place/south-bend: abroad, named by another record
+- place/spinkai: the chain reaches no unit of an area
+- place/sri-ganganagar: abroad, named by another record
+- place/sribhumi: abroad, named by another record
+- place/stiffkey: abroad, named by another record
+- place/stobera: Pleiades alone, without a Wikidata unit chain
+- place/stratfield-mortimer: abroad, named by another record
+- place/sukhochak: the chain reaches no unit of an area
+- place/sulaiman-mountains: the chain leads to more than one area
+- place/sundavi: the chain reaches no unit of an area
+- place/surat: abroad, named by another record
+- place/susa: abroad, named by another record
+- place/swansea: abroad, named by another record
+- place/sydney: abroad, named by another record
+- place/sylhet: abroad, named by another record
+- place/takht-e-nasrati: the chain reaches no unit of an area
+- place/talash-tehsil: the chain reaches no unit of an area
+- place/tamboo: the chain reaches no unit of an area
+- place/tangail: abroad, named by another record
+- place/tarmon: abroad, named by another record
+- place/tashkent: abroad, named by another record
+- place/tetulia-upazila: abroad, named by another record
+- place/thakurgaon-paurashava: abroad, named by another record
+- place/thar-desert: the chain leads to more than one area
+- place/thatta-khairo-matmal: the chain reaches no unit of an area
+- place/toba-kakar-range: the chain reaches no unit of an area
+- place/toba-kakri: the chain reaches no unit of an area
+- place/tokyo: abroad, named by another record
+- place/tonk: abroad, named by another record
+- place/toronto: abroad, named by another record
+- place/transbaikal: abroad, named by another record
+- place/trieste: abroad, named by another record
+- place/tump-balochistan: the chain reaches no unit of an area
+- place/tump-district: the chain reaches no unit of an area
+- place/tump-tehsil: the chain reaches no unit of an area
+- place/turin: abroad, named by another record
+- place/upper-dera-bugti-district: the chain reaches no unit of an area
+- place/urdok-kangri: the chain reaches no unit of an area
+- place/uri: abroad, named by another record
+- place/urumqi: abroad, named by another record
+- place/utmankhel: the chain reaches no unit of an area
+- place/vadodara: abroad, named by another record
+- place/varanasi: abroad, named by another record
+- place/vijayawada: abroad, named by another record
+- place/wahova-tehsil: the chain reaches no unit of an area
+- place/warah: the chain reaches no unit of an area
+- place/washington-d-c: abroad, named by another record
+- place/waziristan: the chain reaches no unit of an area
+- place/wurzburg: abroad, named by another record
+- place/yangon: abroad, named by another record
+- place/yukshin-gardan-sar: the chain reaches no unit of an area
+- place/yutmaru-sar: the chain reaches no unit of an area
+
+## What is missing
+
+- without a position: 506
+- without a name beside the label: 263
+- without a unit: 549
+- in the country without an area: 181
+- relations to a place without a record: 142
+- a population without a year, left out: 26
+
+## Heights
+
+- from Wikidata with a source: 44
+- from Wikidata without a source: 762
+- none: 1751
+- with a unit that the table does not have: 0
+
+## Places whose units lead to two areas
+
+- Q7348 "Indus River": area/gilgit-baltistan, area/punjab, area/sindh
+- Q172691 "Thar Desert": area/punjab, area/sindh
+- Q214874 "Jhelum River": area/azad-jammu-and-kashmir, area/khyber-pakhtunkhwa, area/punjab
+- Q626055 "Margalla Hills": area/islamabad-territory, area/khyber-pakhtunkhwa
+- Q784189 "Sulaiman Mountains": area/balochistan, area/khyber-pakhtunkhwa, area/punjab
+- Q796556 "Kala Chitta Range": area/khyber-pakhtunkhwa, area/punjab
+- Q797792 "Babusar Pass": area/gilgit-baltistan, area/khyber-pakhtunkhwa
+- Q1316155 "Kunhar River": area/azad-jammu-and-kashmir, area/khyber-pakhtunkhwa
+- Q2140102 "Kirthar Mountains": area/balochistan, area/sindh
+- Q2433305 "Hindu Raj": area/gilgit-baltistan, area/khyber-pakhtunkhwa
+- Q2665231 "Soan River": area/islamabad-territory, area/punjab
+- Q3248039 "Hub River": area/balochistan, area/sindh
+- Q3634002 "Kurram River": area/khyber-pakhtunkhwa, area/punjab
+- Q6473885 "Laila Peak": area/azad-jammu-and-kashmir, area/gilgit-baltistan
+- Q13140080 "Pind-Malkan": area/islamabad-territory, area/punjab
+- Q29345257 "Nai Gaj": area/balochistan, area/sindh
+
+## Places that say their own area (schema/record-fixes.json)
+
+- Q417635 "Akher Tsagh": area/khyber-pakhtunkhwa; the chain gives none
+- Q697038 "Makra Peak": area/khyber-pakhtunkhwa; the chain gives none
+- Q807754 "Barbarikon": area/sindh; the chain gives none
+- Q1071206 "Frontier Region Peshawar": area/punjab; the chain gives none
+- Q1158127 "Damadola": area/khyber-pakhtunkhwa; the chain gives none
+- Q2731170 "Indus Valley desert": area/punjab; the chain gives none
+- Q2989498 "Naseerabad": area/balochistan; the chain gives none
+- Q3244552 "Malakand Pass": area/khyber-pakhtunkhwa; the chain gives none
+- Q3410224 "Alexandria on the Indus": area/punjab; the chain gives none
+- Q3695736 "Karka": area/khyber-pakhtunkhwa; the chain gives none
+- Q3695741 "Buni Zom": area/khyber-pakhtunkhwa; the chain gives none
+- Q3696019 "Takht-e-Sulaiman": area/balochistan; the chain gives none
+- Q4284313 "Shams Pir Island": area/sindh; the chain gives none
+- Q4692377 "Agham Kot": area/sindh; the chain gives none
+- Q4695970 "Ahmad Pur Lamma": area/punjab; the chain gives none
+- Q4730334 "Allahabad, Sindh": area/sindh; the chain gives none
+- Q4730348 "Allahdino": area/sindh; the chain gives none
+- Q4842252 "Bahadur Pur": area/punjab; the chain gives none
+- Q4868932 "Bath Island": area/sindh; the chain gives none
+- Q4901707 "Bhikhi Khurd": area/punjab; the chain gives none
+- Q4901817 "Bhiria": area/sindh; the chain gives none
+- Q4984756 "Buddo Island": area/sindh; the chain gives none
+- Q5033163 "Canoiwala Mohra": area/punjab; the chain gives none
+- Q5066832 "Chagai Hills": area/balochistan; the chain gives none
+- Q5276367 "Digri": area/sindh; the chain gives none
+- Q5307522 "Drigh Colony": area/sindh; the chain gives none
+- Q5501691 "French Beach, Karachi": area/sindh; the chain gives none
+- Q5523243 "Garhi Khuda Bakhsh": area/sindh; the chain gives none
+- Q5523251 "Garhi Yasin": area/sindh; the chain gives none
+- Q5558079 "Giandari": area/punjab; the chain gives none
+- Q5639935 "Hajiabad": area/khyber-pakhtunkhwa; the chain gives none
+- Q5644007 "Hamal Lake": area/sindh; the chain gives none
+- Q6127550 "Jamal Garhi": area/khyber-pakhtunkhwa; the chain gives none
+- Q6403716 "Kiamari": area/sindh; the chain gives none
+- Q6425851 "Koh-i-Murdaar": area/balochistan; the chain gives none
+- Q6433958 "Kotha": area/khyber-pakhtunkhwa; the chain gives none
+- Q6540201 "Liaquatabad": area/sindh; the chain gives none
+- Q6884745 "Mizri Ghar": area/balochistan; the chain gives none
+- Q7133041 "Papnakha": area/punjab; the chain gives none
+- Q7238349 "Prang, Khyber Pakhtunkhwa": area/khyber-pakhtunkhwa; the chain gives none
+- Q7267237 "Qayyumabad": area/khyber-pakhtunkhwa; the chain gives none
+- Q7267727 "Qila Gujar Singh": area/punjab; the chain gives none
+- Q7288466 "Ram Garh": area/punjab; the chain gives none
+- Q7294662 "Ras Koh Hills": area/balochistan; the chain gives none
+- Q7295343 "Rasulnagar": area/punjab; the chain gives none
+- Q7409016 "Sambaza": area/balochistan; the chain gives none
+- Q7461294 "Shah Latif Town": area/punjab; the chain gives none
+- Q7461477 "Shahbaz Garhi": area/khyber-pakhtunkhwa; the chain gives none
+- Q7461859 "Shahpur Chakar": area/sindh; the chain gives none
+- Q7462323 "Shahu Khel": area/khyber-pakhtunkhwa; the chain gives none
+- Q7462386 "Shai Mehr Ali": area/punjab; the chain gives none
+- Q7508570 "Sidh, Gujrat": area/punjab; the chain gives none
+- Q7554679 "Sohawa Bolani": area/punjab; the chain gives none
+- Q7678244 "Takht Hazara": area/punjab; the chain gives none
+- Q7680281 "Talokar": area/khyber-pakhtunkhwa; the chain gives none
+- Q7811441 "Toba Qalandar Shah": area/punjab; the chain gives none
+- Q7825281 "Tor Zawar": area/balochistan; the chain gives none
+- Q11904922 "Alexandria in Orietai": area/sindh; the chain gives none
+- Q12429216 "Jamesabad": area/punjab; the chain gives none
+- Q15260185 "Muhammadpur Diwan": area/punjab; the chain gives none
+- Q15260997 "Narang, Gujrat": area/punjab; the chain gives none
+- Q15982932 "Turlandi": area/khyber-pakhtunkhwa; the chain gives none
+- Q15983133 "Ghanghran": area/punjab; the chain gives none
+- Q18357472 "Shakoor Lake": area/sindh; the chain gives none
+- Q19894545 "Nathot": area/punjab; the chain gives none
+- Q25110922 "Dinan Bashnoian Wala": area/punjab; the chain gives none
+- Q25652788 "Nawabshah": area/sindh; the chain gives none
+- Q29057436 "Lahoot Lamakan": area/balochistan; the chain gives none
+- Q30624171 "Dargah Sharif Pir Jhando": area/sindh; the chain gives none
+- Q43183628 "Alexandria of Hyphases": area/khyber-pakhtunkhwa; the chain gives none
+- Q47009122 "Madeji": area/sindh; the chain gives none
+- Q60775586 "Paristan Lake": area/khyber-pakhtunkhwa; the chain gives none
+- Q61074099 "Talwandi Bhindran": area/punjab; the chain gives none
+- Q65416904 "Bulri Shah Karim": area/sindh; the chain gives none
+- Q110922943 "Daulat Pur": area/punjab; the chain gives none
+- Q112050459 "Chowk Sarwar Shaheed Tehsil": area/punjab; the chain gives none
+- Q122463569 "Manhala": area/punjab; the chain gives none
+- Q130051427 "Sindhri Tehsil": area/sindh; the chain gives none
+- Q132450512 "Patala": area/sindh; the chain gives none
+- Q134613677 "Chowk Sarwar Shaheed": area/punjab; the chain gives none
+- Q134892110 "Dinpur": area/khyber-pakhtunkhwa; the chain gives none
+- Q135002614 "Mashkay Tehsil": area/balochistan; the chain gives none
+- Q135346311 "Ghazni Khel Tehsil": area/khyber-pakhtunkhwa; the chain gives none
+- Q136995149 "Shirani": area/khyber-pakhtunkhwa; the chain gives none
+- Q137393009 "Ajmera": area/khyber-pakhtunkhwa; the chain gives none
+- Q138026615 "Killa Abdullah Tehsil": area/balochistan; the chain gives none
+- Q138026628 "Baghbana Tehsil": area/balochistan; the chain gives none
+- Q138026634 "Dasht e Goran": area/balochistan; the chain gives none
+- Q139965421 "Sarai Sidhu": area/punjab; the chain gives none
+- Q139965674 "Qaboola": area/punjab; the chain gives none
+- Q141458681 "Ghouspur, Sindh": area/sindh; the chain gives none
+- Q141592159 "Mustafaabad, Kasur": area/punjab; the chain gives none
+- Q141592252 "Alipur, Punjab, Pakistan": area/punjab; the chain gives none
+- Q141611680 "Nowshera Virkan, Punjab": area/punjab; the chain gives none
+- Q141805262 "Kahror Pacca, Pakistan": area/punjab; the chain gives none
+
+## Tests with the outline of the country
+
+- points more than 5 km outside, left out: 22
+- Q161750 "Pamir Mountains": 39.00194, 71.99975
+- Q172691 "Thar Desert": 26.98444, 71.00167
+- Q613624 "Sivalik Hills": 27.76667, 82.4
+- Q771405 "South Asia": 26.9, 72.2
+- Q798422 "Ghaggar-Hakra river": 29.4875, 74.8925
+- Q925110 "Shaksgam River": 36.08333, 76.65
+- Q1521967 "Ghulam Khan": 34.13333, 70.04583
+- Q1550815 "Shispare": 6.44083, 74.68111
+- Q1741308 "Kilik Pass": 37.08317, 74.67565
+- Q2642331 "Mount Imeon": 38.1975, 73.21111
+- Q3246640 "Gwadar Bay": 25.07528, 61.6025
+- Q3305996 "Shingo River": 34.58333, 76.11667
+- Q3306370 "Churna Island": 24.8977, 66.6053
+- Q3516788 "Angoor Adda": 32.51556, 69.2825
+- Q4283228 "Astola Island": 25.1225, 63.8475
+- Q4791589 "Arjun Singhwali": 30.46, 74.11
+- Q5067517 "Chahal, Kasur": 30.46, 74.1
+- Q5589932 "Govindpura": 30.46, 74.13
+- Q7561928 "Sonmiani Bay": 25.16667, 66.5
+- Q11925162 "Halar": 22.78333, 70.08333
+- Q12812038 "Taftan, Balochistan": 28.28, 62.35
+- Q111169953 "Gorakhpur": 31.09874, 76.1548
+
+## Joins
+
+- Pleiades: 41
+- al-Thurayya: 14
+- the list of units: 0
+
+## Joins that were refused
+
+- Pleiades 187516 and Q1735 "Innsbruck": the points lie 85 km apart
+- Pleiades 971705 and Q132646 "Bactria": the points lie 76 km apart
+- Pleiades 59851 and Q7348 "Indus River": the points lie 928 km apart
+- Pleiades 60110 and Q171675 "Sutlej": the points lie 499 km apart
+- Pleiades 84624811 and Q181103 "Balochistan": the points lie 114 km apart
+- Pleiades 59837 and Q214874 "Jhelum River": the points lie 271 km apart
+- Pleiades 59664 and Q216875 "Chenab River": the points lie 38 km apart
+- Pleiades 59838 and Q317899 "Ravi River": the points lie 220 km apart
+- Pleiades 663790806 and Q891257 "Bolan Pass": the points lie 34 km apart
+- Pleiades 60088 and Q1030189 "Hingol River": the points lie 41 km apart
+- Pleiades 170334781 and Q1062208 "Chāñhu-daro": the dump has no such place
+- Pleiades 59812 and Q1069204 "Sagala": the points lie 30 km apart
+- Pleiades 60055 and Q2665231 "Soan River": the points lie 145 km apart
+- Pleiades 59690 and Q3248039 "Hub River": the points lie 273 km apart
+- Pleiades 60090 and Q3306198 "Tawi River": the points lie 27 km apart
+- Pleiades 59675 and Q11904922 "Alexandria in Orietai": the points lie 184 km apart
+- al-Thurayya ISBAHAN_516E326N_S_JIBA and Q42053 "Isfahan": the item answers to a second place of the list
+- al-Thurayya ISBAHAN_516E326N_R_JIBA and Q42053 "Isfahan": the item answers to a second place of the list
+- al-Thurayya SUS_482E322N_S_KHUZ and Q180773 "Susa": the item answers to a second place of the list
+- al-Thurayya SUS_482E322N_R_KHUZ and Q180773 "Susa": the item answers to a second place of the list
+- al-Thurayya QANDAHAR_656E316N_R_SIJI and Q45604 "Kandahar": the item answers to a second place of the list
+- al-Thurayya QANDAHAR_656E316N_S_SIJI and Q45604 "Kandahar": the item answers to a second place of the list
+- al-Thurayya GHAZNA_684E335N_S_SIJI and Q173731 "Ghazni": the item answers to a second place of the list
+- al-Thurayya GHAZNA_684E335N_R_SIJI and Q173731 "Ghazni": the item answers to a second place of the list
+
+## Places of Pleiades with the name of a place within 3 km: neither joined nor written
+
+- Pleiades 60092 "Tulamba" and `place/tulamba`
+
+## Places abroad without the fact "country"
+
+- Q71 "Geneva": Q39 has no label
+- Q84 "London": Q145 has no label
+- Q90 "Paris": Q142 has no label
+- Q220 "Rome": Q38 has no label
+- Q350 "Cambridge": Q145 has no label
+- Q495 "Turin": Q38 has no label
+- Q546 "Trieste": Q38 has no label
+- Q585 "Oslo": Q20 has no label
+- Q612 "Dubai": Q878 has no label
+- Q649 "Moscow": Q159 has no label
+- Q1085 "Prague": Q213 has no label
+- Q1218 "Jerusalem": its item names 2 countries
+- Q1490 "Tokyo": Q17 has no label
+- Q1530 "Baghdad": Q796 has no label
+- Q1645 "Cagayan de Oro": Q928 has no label
+- Q1720 "Mainz": Q183 has no label
+- Q1726 "Munich": Q183 has no label
+- Q1735 "Innsbruck": Q40 has no label
+- Q1748 "Copenhagen": Q35 has no label
+- Q1861 "Bangkok": its item names 2 countries
+- Q1960 "Dar es Salaam": Q924 has no label
+- Q2079 "Leipzig": Q183 has no label
+- Q2999 "Würzburg": Q183 has no label
+- Q3130 "Sydney": Q408 has no label
+- Q3141 "Melbourne": Q408 has no label
+- Q3692 "Riyadh": Q851 has no label
+- Q3766 "Damascus": Q858 has no label
+- Q3820 "Beirut": Q822 has no label
+- Q3826 "Muscat": Q842 has no label
+- Q3921 "Harare": Q954 has no label
+- Q5428 "Siberia": Q159 has no label
+- Q5806 "Mecca": Q851 has no label
+- Q8684 "Seoul": Q884 has no label
+- Q16869 "Constantinople": Q43 has no label
+- Q16959 "Ürümqi": Q148 has no label
+- Q21180 "Silkeborg": Q35 has no label
+- Q22905 "Bradford": Q145 has no label
+- Q23051 "Swansea": Q145 has no label
+- Q27275 "Central Asia": its item names 7 countries
+- Q34217 "Oxford": Q145 has no label
+- Q35381 "Colombo": Q854 has no label
+- Q35484 "Medina": Q851 has no label
+- Q35493 "Almaty": Q232 has no label
+- Q36036 "Lviv": Q212 has no label
+- Q37995 "Yangon": Q836 has no label
+- Q39984 "Cannes": Q142 has no label
+- Q42448 "Sheffield": Q145 has no label
+- Q80338 "Bengal": its item names 2 countries
+- Q83065 "Leicester": Q145 has no label
+- Q132646 "Bactria": its item names 4 countries
+- Q132931 "Buynaksk": Q159 has no label
+- Q146351 "Liberec": Q213 has no label
+- Q160642 "Salisbury": Q145 has no label
+- Q169977 "Hejaz": Q851 has no label
+- Q179224 "Dover": Q145 has no label
+- Q208318 "Kaduna": Q1033 has no label
+- Q215277 "Jaffna": Q854 has no label
+- Q230104 "Nakhchivan": Q227 has no label
+- Q319536 "Aberdyfi": Q145 has no label
+- Q374365 "Jeddah": Q851 has no label
+- Q388224 "Shamakhi": Q227 has no label
+- Q459773 "Broughty Ferry": Q145 has no label
+- Q640932 "Stiffkey": Q145 has no label
+- Q644111 "Transbaikal": Q159 has no label
+- Q753276 "Mina": Q851 has no label
+- Q1010088 "Kolky": Q212 has no label
+- Q1015152 "Działoszyn": Q36 has no label
+- Q1125738 "Congleton": Q145 has no label
+- Q1382713 "Newmarket": Q145 has no label
+- Q1771075 "Lytchett Minster": Q145 has no label
+- Q1868437 "Shillingstone": Q145 has no label
+- Q1982217 "Stratfield Mortimer": Q145 has no label
+- Q2449644 "Haslemere": Q145 has no label
+- Q2648635 "Great Yeldham": Q145 has no label
+- Q2898808 "Silat al-Harithiya": Q219060 has no label
+- Q4115261 "Awali": Q398 has no label
+- Q4990691 "Long Ashton": Q145 has no label
+- Q6374392 "Kashkar": Q796 has no label
+- Q7686364 "Tarmon": Q27 has no label
+- Q12313176 "Funder": Q35 has no label
+- Q14935409 "Einasleigh": Q408 has no label
+- Q213651 "Gandhara": its item names no country
+
+## Places whose item names no country
+
+- Q213651 "Gandhara"
+
+## Labels from a published spelling, because the item has none in Latin letters
+
+- Q1718347 "K7": spelling as at Wikidata (fr)
+- Q7049913 "Noorpur Thal": spelling as at Wikidata (fr)
+
+## Places without a published name in Latin letters
+
+- 35: they are listed in places-without-a-label.md
+
+## Aliases that are left out, for a person
+
+- 2342 in all; the first 200:
+- Q60 "New York City": the en alias "NYC" is not like a label
+- Q60 "New York City": the en alias "NY" is not like a label
+- Q60 "New York City": the en alias "N.Y." is no plain name
+- Q60 "New York City": the en alias "N.Y.C." is no plain name
+- Q60 "New York City": the en alias "N. Y. C." is no plain name
+- Q60 "New York City": the en alias "N. Y." is no plain name
+- Q60 "New York City": the en alias "Big Apple" is not like a label
+- Q60 "New York City": the en alias "New York, New York" is not like a label
+- Q60 "New York City": the fa alias "سیب بزرگ" is not like a label
+- Q60 "New York City": the fa alias "گوتام" is not like a label
+- Q60 "New York City": the fa alias "شهری که هرگز نمی خوابد" is no plain name
+- Q60 "New York City": the ar alias "نيورك" is not like a label
+- Q60 "New York City": the en alias "the five boroughs" is not like a label
+- Q60 "New York City": the en alias "NY City" is not like a label
+- Q60 "New York City": the en alias "New York City, New York" is no plain name
+- Q60 "New York City": the en alias "New York, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, NY" is not like a label
+- Q60 "New York City": the en alias "Capital of the World" is not like a label
+- Q60 "New York City": the en alias "New York City (NYC)" is not like a label
+- Q60 "New York City": the en alias "Center of the Universe" is not like a label
+- Q60 "New York City": the en alias "New York City, USA" is not like a label
+- Q60 "New York City": the en alias "New York City, United States of America" is no plain name
+- Q60 "New York City": the en alias "New York, New York, USA" is no plain name
+- Q60 "New York City": the en alias "New York (NY)" is not like a label
+- Q60 "New York City": the en alias "New York, N.Y." is no plain name
+- Q60 "New York City": the en alias "NY, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, United States" is no plain name
+- Q60 "New York City": the en alias "N. Y., N. Y." is no plain name
+- Q60 "New York City": the en alias "New York City, New York, United States" is no plain name
+- Q60 "New York City": the en alias "Empire City" is not like a label
+- Q61 "Washington, D.C.": the en alias "US-DC" is not like a label
+- Q61 "Washington, D.C.": the en alias "D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "D. C." is no plain name
+- Q61 "Washington, D.C.": the en alias "DC" is not like a label
+- Q61 "Washington, D.C.": the en alias "WDC" is not like a label
+- Q61 "Washington, D.C.": the en alias "District of Columbia" is not like a label
+- Q61 "Washington, D.C.": the en alias "Washington D.C." is no plain name
+- Q61 "Washington, D.C.": the ur alias "واشنگٹن" is not like a label
+- Q61 "Washington, D.C.": the ur alias "ڈی سی" is not like a label
+- Q61 "Washington, D.C.": the ur alias "ڈسٹرکٹ آف کولمبیا" is not like a label
+- Q61 "Washington, D.C.": the ur alias "واشنگٹن، ڈسٹرکٹ آف کولمبیا" is not like a label
+- Q61 "Washington, D.C.": the ur alias "دی ڈسٹرکٹ" is not like a label
+- Q61 "Washington, D.C.": the en alias "D.C. Washington" is not like a label
+- Q61 "Washington, D.C.": the en alias "The District" is not like a label
+- Q61 "Washington, D.C.": the en alias "City of Washington, D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "Washington City, D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "Nation's Capital (D.C.)" is not like a label
+- Q61 "Washington, D.C.": the en alias "Federal City (D.C.)" is not like a label
+- Q62 "San Francisco": the ar alias "مقاطعة سان فرانسيسكو، كاليفورنيا" is not like a label
+- Q62 "San Francisco": the ar alias "مقاطعه سان فرانسيسكو، كاليفورنيا" is not like a label
+- Q62 "San Francisco": the en alias "San Francisco, California" is not like a label
+- Q62 "San Francisco": the en alias "The City by the Bay" is no plain name
+- Q62 "San Francisco": the en alias "SF" is not like a label
+- Q62 "San Francisco": the en alias "SFO" is not like a label
+- Q62 "San Francisco": the en alias "The Golden City" is not like a label
+- Q62 "San Francisco": the en alias "Paris of the West" is not like a label
+- Q62 "San Francisco": the en alias "Baghdad by the Bay" is not like a label
+- Q62 "San Francisco": the en alias "San Francisco County" is not like a label
+- Q62 "San Francisco": the en alias "San Francisco County, California" is not like a label
+- Q62 "San Francisco": the en alias "San Fran" is not like a label
+- Q62 "San Francisco": the en alias "Frisco" is not like a label
+- Q62 "San Francisco": the en alias "City and County of San Francisco" is no plain name
+- Q62 "San Francisco": the en alias "San Francisco, CA" is not like a label
+- Q62 "San Francisco": the en alias "San Francisco, Calif." is no plain name
+- Q65 "Los Angeles": the en alias "LA" is not like a label
+- Q65 "Los Angeles": the en alias "L.A." is no plain name
+- Q65 "Los Angeles": the ar alias "لوس انجيلوس" is not like a label
+- Q65 "Los Angeles": the ar alias "لوس أنجلس" is not like a label
+- Q65 "Los Angeles": the ar alias "إل آي" is not like a label
+- Q65 "Los Angeles": the en alias "Pink City" is not like a label
+- Q65 "Los Angeles": the en alias "The town of Our Lady the Queen of the Angels of the Little Portion" is no plain name
+- Q65 "Los Angeles": the en alias "La La Land" is not like a label
+- Q65 "Los Angeles": the en alias "Tinsel Town" is not like a label
+- Q65 "Los Angeles": the en alias "City of Angels" is not like a label
+- Q65 "Los Angeles": the en alias "LA, California" is not like a label
+- Q65 "Los Angeles": the en alias "Double Dubuque" is not like a label
+- Q65 "Los Angeles": the en alias "Los Angeles, CA" is not like a label
+- Q71 "Geneva": the sd alias "جينيوا" is not like a label
+- Q71 "Geneva": the sd alias "جينوا" is not like a label
+- Q71 "Geneva": the en alias "Geneva GE" is not like a label
+- Q71 "Geneva": the en alias "Genf" is not like a label
+- Q84 "London": the en alias "London, UK" is not like a label
+- Q84 "London": the en alias "London, United Kingdom" is not like a label
+- Q84 "London": the en alias "London, England" is not like a label
+- Q84 "London": the en alias "London UK" is not like a label
+- Q84 "London": the en alias "London U.K." is no plain name
+- Q84 "London": the en alias "Londinium" is not like a label
+- Q84 "London": the en alias "Loñ" is not like a label
+- Q84 "London": the en alias "Lundenwic" is not like a label
+- Q84 "London": the en alias "Londiniensium" is not like a label
+- Q84 "London": the en alias "Augusta" is not like a label
+- Q84 "London": the en alias "Trinovantum" is not like a label
+- Q84 "London": the en alias "Kaerlud" is not like a label
+- Q84 "London": the en alias "Karelundein" is not like a label
+- Q84 "London": the en alias "Big Smoke" is not like a label
+- Q84 "London": the en alias "the Big Smoke" is not like a label
+- Q84 "London": the en alias "Lundenburh" is not like a label
+- Q84 "London": the en alias "Lundenburgh" is not like a label
+- Q84 "London": the en alias "Loniniensi" is not like a label
+- Q84 "London": the en alias "Lon." is no plain name
+- Q84 "London": the en alias "Loñ." is no plain name
+- Q84 "London": the en alias "Lond." is no plain name
+- Q84 "London": the en alias "LDN" is not like a label
+- Q84 "London": the pa alias "ਲੰਡਨ" is not like a label
+- Q90 "Paris": the ur alias "روشنی کا شہر" is not like a label
+- Q90 "Paris": the ur alias "محبت کا شہر" is not like a label
+- Q90 "Paris": the fa alias "پاریز، پَریز، پری" is not like a label
+- Q90 "Paris": the en alias "City of Light" is not like a label
+- Q90 "Paris": the en alias "City of Love" is not like a label
+- Q90 "Paris": the en alias "Lutetia" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts" is not like a label
+- Q100 "Boston": the ar alias "بُسْطُنُ" is not like a label
+- Q100 "Boston": the en alias "Beantown" is not like a label
+- Q100 "Boston": the en alias "The Cradle of Liberty" is not like a label
+- Q100 "Boston": the en alias "The Hub" is not like a label
+- Q100 "Boston": the en alias "The Cradle of Modern America" is no plain name
+- Q100 "Boston": the en alias "The Athens of America" is not like a label
+- Q100 "Boston": the en alias "The Walking City" is not like a label
+- Q100 "Boston": the en alias "The Hub of the Universe" is no plain name
+- Q100 "Boston": the en alias "Boston, MA" is not like a label
+- Q100 "Boston": the en alias "Boston, Mass." is no plain name
+- Q100 "Boston": the en alias "Puritan City" is not like a label
+- Q100 "Boston": the en alias "Boston (MA)" is not like a label
+- Q100 "Boston": the en alias "The hub of the universe" is no plain name
+- Q100 "Boston": the en alias "City of Boston" is not like a label
+- Q100 "Boston": the en alias "Boston, USA" is not like a label
+- Q100 "Boston": the en alias "Capital of Massachusetts" is not like a label
+- Q100 "Boston": the en alias "Bean Town" is not like a label
+- Q100 "Boston": the en alias "Boston, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, US" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, United States of America" is no plain name
+- Q100 "Boston": the en alias "Boston MA, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Mass" is not like a label
+- Q172 "Toronto": the ar alias "تورونتو" is not like a label
+- Q172 "Toronto": the en alias "The Six" is not like a label
+- Q172 "Toronto": the en alias "T-O" is not like a label
+- Q172 "Toronto": the en alias "The 416" is no plain name
+- Q172 "Toronto": the en alias "Hogtown" is not like a label
+- Q172 "Toronto": the en alias "Toronto, Ontario" is not like a label
+- Q172 "Toronto": the en alias "Toronto, ON" is not like a label
+- Q172 "Toronto": the en alias "Toronto, Canada" is not like a label
+- Q220 "Rome": the ur alias "سات پہاڑیوں کا شہر" is not like a label
+- Q220 "Rome": the ar alias "رومية" is not like a label
+- Q220 "Rome": the ar alias "رومة" is not like a label
+- Q220 "Rome": the en alias "The Eternal City" is not like a label
+- Q220 "Rome": the en alias "Rome, Italy" is not like a label
+- Q220 "Rome": the en alias "City of Seven Hills" is not like a label
+- Q220 "Rome": the en alias "Eternal City" is not like a label
+- Q220 "Rome": the en alias "The City of Marble" is not like a label
+- Q220 "Rome": the en alias "City of Marble" is not like a label
+- Q220 "Rome": the en alias "The Capital of the World" is no plain name
+- Q220 "Rome": the en alias "Capital of the World" is not like a label
+- Q269 "Tashkent": the en alias "Chach" is not like a label
+- Q269 "Tashkent": the en alias "Choch" is not like a label
+- Q269 "Tashkent": the en alias "Shosh" is not like a label
+- Q269 "Tashkent": the en alias "Shash" is not like a label
+- Q269 "Tashkent": the en alias "Binkath" is not like a label
+- Q269 "Tashkent": the en alias "Tashkand" is not like a label
+- Q334 "Singapore": the en alias "SG" is not like a label
+- Q334 "Singapore": the en alias "SGP" is not like a label
+- Q334 "Singapore": the en alias "SIN" is not like a label
+- Q334 "Singapore": the ur alias "سنگھپور" is not like a label
+- Q334 "Singapore": the sd alias "سنگاپور شهر" is not like a label
+- Q334 "Singapore": the fa alias "سنگپور" is not like a label
+- Q334 "Singapore": the en alias "sg" is not like a label
+- Q334 "Singapore": the en alias "Singapore City" is not like a label
+- Q334 "Singapore": the en alias "Lion City" is not like a label
+- Q334 "Singapore": the en alias "Garden City" is not like a label
+- Q334 "Singapore": the en alias "S'pore" is not like a label
+- Q495 "Turin": the fa alias "تورینو" is not like a label
+- Q495 "Turin": the en alias "Turin, Italy" is not like a label
+- Q546 "Trieste": the ar alias "إصطاجانكو" is not like a label
+- Q546 "Trieste": the ar alias "إسطاجانكو" is not like a label
+- Q546 "Trieste": the ar alias "اسطاجانكو" is not like a label
+- Q546 "Trieste": the ar alias "اصطاجانكو" is not like a label
+- Q585 "Oslo": the en alias "Christiania" is not like a label
+- Q585 "Oslo": the en alias "Kristiania" is not like a label
+- Q585 "Oslo": the en alias "NOOSL" is not like a label
+- Q585 "Oslo": the en alias "Oslo, Norway" is not like a label
+- Q612 "Dubai": the ks alias "دُبایؠ" is not like a label
+- Q612 "Dubai": the ar alias "إمارة دبي" is not like a label
+- Q612 "Dubai": the en alias "Dubai (city)" is not like a label
+- Q612 "Dubai": the en alias "Dubai city" is not like a label
+- Q612 "Dubai": the en alias "Dubai, Emirate of Dubai" is not like a label
+- Q612 "Dubai": the en alias "Dubai, United Arab Emirates" is not like a label
+- Q649 "Moscow": the en alias "Moskva" is not like a label
+- Q649 "Moscow": the ur alias "ماسکوا" is not like a label
+- Q649 "Moscow": the ur alias "ماسکو شہر" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russia" is not like a label
+- Q649 "Moscow": the en alias "Moskva Federal City, Russia" is not like a label
+- Q649 "Moscow": the en alias "Moscow, USSR" is not like a label
+- Q649 "Moscow": the en alias "Moskva, Russia" is not like a label
+- Q649 "Moscow": the en alias "City of Moscow" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russian Federation" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Soviet Union" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russian SFSR" is not like a label
+- Q649 "Moscow": the en alias "Moskva, Rossiya" is not like a label
+- Q649 "Moscow": the en alias "Mosky" is not like a label
+- Q649 "Moscow": the en alias "Moskovĭ" is not like a label
+
+## Dates that are left out, for a person
+
+- Q220 "Rome": founded in -753
+- Q1218 "Jerusalem": founded in -4000
+- Q1353 "Delhi": founded in -500
+- Q3766 "Damascus": founded in -2000
+- Q35484 "Medina": founded in -900
+- Q180773 "Susa": founded in -4000
+- Q230104 "Nakhchivan": founded in -1500
+- Q213651 "Gandhara": founded in -750
+
+## Must not miss: the items of the list without a place record
+
+- 47 of 1000
+- Q185562 "Harappa": is a monument
+- Q156093 "Taxila": is a monument
+- Q242148 "Mehrgarh": is a monument
+- Q117623 "Takht-i-Bahi": is a monument
+- Q1511531 "Seri Bahlol": is a monument
+- Q2131024 "Ranikot Fort": is a monument
+- Q7818612 "tomb of Bibi Jawindi": is a monument
+- Q3346415 "Great Bath, Mohenjo-daro": is a monument
+- Q477620 "Amri": is a monument
+- Q491993 "Banbhore": is a monument
+- Q1340954 "Sirkap": is a monument
+- Q2592651 "union council of Pakistan": no mapped type
+- Q625407 "Pushkalavati": is a monument
+- Q3765487 "Sharada Peeth": is a monument
+- Q25379332 "Mankiala Stupa": is a monument
+- Q4393874 "Rehman Dheri": is a monument
+- Q5269314 "Dharmarajika Stupa": is a monument
+- Q3095220 "Ganeriwala": is a monument
+- Q40889216 "Amb Temples": is a monument
+- Q7293050 "Ranigat": is a monument
+- Q32395 "Faisalabad Clock Tower": is a monument
+- Q1438714 "Skardu Fort": is a monument
+- Q4363252 "Pirak": is a monument
+- Q5586577 "Gorkhatri": is a monument
+- Q2039702 "Nausharo": is a monument
+- Q6751573 "Mansehra Rock Edicts": is a monument
+- Q6751906 "Brahmanabad (Mansura, Sindh)": is a monument
+- Q7694323 "Teen Talwar": is a monument
+- Q28163477 "Jandial": is a monument
+- Q854989 "Bhir Mound": is a monument
+- Q7506675 "Sialkot Fort": is a monument
+- Q18126603 "Kargah Buddha": is a monument
+- Q2369920 "Sutkagan Dor": is a monument
+- Q6963180 "Nandana Fort": is a monument
+- Q3938071 "Riwat": is a monument
+- Q6125940 "Jalalabad village": no mapped type
+- Q12427461 "no label": no name in Latin letters
+- Q18110458 "Bhamala Stupa": is a monument
+- Q51445191 "Ali Murad Mound": is a monument
+- Q52791921 "Loriyan Tangai": is a monument
+- Q96393851 "Moomal Ji Mari": is a monument
+- Q6479625 "Lakhueen-jo-daro": is a monument
+- Q48728025 "Kalawan": is a monument
+- Q52084093 "Jhukar-Jo-Daro": is a monument
+- Q1568926 "Sokhta Koh": is a monument
+- Q3695597 "Hund": is a monument
+- Q5074348 "Charing Cross, Lahore": is a monument
+
+## Places already in a selected list
+
+- Q1113311: place/peshawar
+- Q11739: place/lahore
+- Q12126543: place/chitral
+- Q2353077: place/nankana-sahib
+- Q5725: place/mohenjo-daro

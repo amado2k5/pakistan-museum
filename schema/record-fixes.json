@@ -1,0 +1,1261 @@
+{
+ "about": "Points in one ADM1 shape where the item has no stated administrative parent.",
+ "leftOut": [
+  [
+   "Q281247",
+   "Swabi District",
+   "name",
+   "ﺻﻮﺍﺑﯽ",
+   "The Saraiki label uses Arabic presentation forms. The item supplies صوابی in Urdu and Punjabi."
+  ]
+ ],
+ "labels": [],
+ "words": [],
+ "descs": [],
+ "dates": [],
+ "rels": [
+  {
+   "wikidata": "Q4692377",
+   "label": "Agham Kot",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 25.23056, 68.77222 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4695970",
+   "label": "Ahmad Pur Lamma",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 28.517, 70.05 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q137393009",
+   "label": "Ajmera",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.67222, 73.01944 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q417635",
+   "label": "Akher Tsagh",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 36.6725, 72.23167 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q11904922",
+   "label": "Alexandria in Orietai",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 27.5, 67.5 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q43183628",
+   "label": "Alexandria of Hyphases",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 32.15056, 71.02167 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q3410224",
+   "label": "Alexandria on the Indus",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 29.24082, 71.05232 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q141592252",
+   "label": "Alipur, Punjab, Pakistan",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 29.38194, 70.90972 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4730334",
+   "label": "Allahabad, Sindh",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 26.89167, 67.75 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4730348",
+   "label": "Allahdino",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.95, 67.31 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q138026628",
+   "label": "Baghbana Tehsil",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 28.015, 66.60028 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4842252",
+   "label": "Bahadur Pur",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 29.48583, 71.29556 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q807754",
+   "label": "Barbarikon",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.92407, 69.02154 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4868932",
+   "label": "Bath Island",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.83333, 67.03333 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4901707",
+   "label": "Bhikhi Khurd",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.35, 73 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4901817",
+   "label": "Bhiria",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 26.91667, 68.2 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4984756",
+   "label": "Buddo Island",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.73306, 67.21028 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q65416904",
+   "label": "Bulri Shah Karim",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.863, 68.331 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q3695741",
+   "label": "Buni Zom",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 36.15417, 72.3275 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5033163",
+   "label": "Canoiwala Mohra",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 33.24, 73.23 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5066832",
+   "label": "Chagai Hills",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 29.32657, 64.10479 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q134613677",
+   "label": "Chowk Sarwar Shaheed",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 30.58089, 71.23568 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q112050459",
+   "label": "Chowk Sarwar Shaheed Tehsil",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 30.58089, 71.23568 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q1158127",
+   "label": "Damadola",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.8, 71.46667 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q30624171",
+   "label": "Dargah Sharif Pir Jhando",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 26, 68.35 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q138026634",
+   "label": "Dasht e Goran",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 28.92056, 66.42222 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q110922943",
+   "label": "Daulat Pur",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 30.13556, 73.58722 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5276367",
+   "label": "Digri",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 25.15556, 69.11139 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q25110922",
+   "label": "Dinan Bashnoian Wala",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 29.76, 73.26 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q134892110",
+   "label": "Dinpur",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 31.8265, 70.8794 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5307522",
+   "label": "Drigh Colony",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.88333, 67.15 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5501691",
+   "label": "French Beach, Karachi",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.84028, 66.81694 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q1071206",
+   "label": "Frontier Region Peshawar",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 30.39, 71.32 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5523243",
+   "label": "Garhi Khuda Bakhsh",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 27.69409, 68.34015 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5523251",
+   "label": "Garhi Yasin",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 27.9, 68.51667 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q15983133",
+   "label": "Ghanghran",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.1368, 75.0274 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q135346311",
+   "label": "Ghazni Khel Tehsil",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 32.55833, 70.73944 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q141458681",
+   "label": "Ghouspur, Sindh",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 28.13944, 69.08028 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5558079",
+   "label": "Giandari",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 29.09583, 69.71806 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5639935",
+   "label": "Hajiabad",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.403, 71.926 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q5644007",
+   "label": "Hamal Lake",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 27.449, 67.632 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q2731170",
+   "label": "Indus Valley desert",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 29.38333, 71.03333 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q6127550",
+   "label": "Jamal Garhi",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.31667, 72.06667 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q12429216",
+   "label": "Jamesabad",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 30.35, 71.85 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q141805262",
+   "label": "Kahror Pacca, Pakistan",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 29.62292, 71.91291 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q3695736",
+   "label": "Karka",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 36.72917, 73.89028 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q6403716",
+   "label": "Kiamari",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.81667, 66.98333 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q138026615",
+   "label": "Killa Abdullah Tehsil",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 30.72889, 66.66139 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q6425851",
+   "label": "Koh-i-Murdaar",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 30.76667, 67.16667 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q6433958",
+   "label": "Kotha",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.06667, 72.58333 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q29057436",
+   "label": "Lahoot Lamakan",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 25.75722, 67.04611 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q6540201",
+   "label": "Liaquatabad",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.9002, 67.0446 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q47009122",
+   "label": "Madeji",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 27.75, 68.45 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q697038",
+   "label": "Makra Peak",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.57389, 73.49528 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q3244552",
+   "label": "Malakand Pass",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.58333, 71.95 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q122463569",
+   "label": "Manhala",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 31.5288, 74.5433 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q135002614",
+   "label": "Mashkay Tehsil",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 27.12472, 65.66944 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q6884745",
+   "label": "Mizri Ghar",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 31.34083, 70.02917 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q15260185",
+   "label": "Muhammadpur Diwan",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 29.46667, 70.51667 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q141592159",
+   "label": "Mustafaabad, Kasur",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 31.25176, 74.42211 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q15260997",
+   "label": "Narang, Gujrat",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 31.91028, 74.51361 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q2989498",
+   "label": "Naseerabad",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 28.20222, 67.90861 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q19894545",
+   "label": "Nathot",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.85, 73.2167 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q25652788",
+   "label": "Nawabshah",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 26.24529, 68.40402 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q141611680",
+   "label": "Nowshera Virkan, Punjab",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 31.96224, 73.97258 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7133041",
+   "label": "Papnakha",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.16667, 74.06667 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q60775586",
+   "label": "Paristan Lake",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 35.4065, 72.4138 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q132450512",
+   "label": "Patala",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.72237, 68.06508 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7238349",
+   "label": "Prang, Khyber Pakhtunkhwa",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.8, 71.44 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q139965674",
+   "label": "Qaboola",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 30.14806, 73.07278 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7267237",
+   "label": "Qayyumabad",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.48333, 72.48333 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7267727",
+   "label": "Qila Gujar Singh",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 31.56667, 74.33333 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7288466",
+   "label": "Ram Garh",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 31.18, 73.17 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7294662",
+   "label": "Ras Koh Hills",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 28.82853, 65.19495 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7295343",
+   "label": "Rasulnagar",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.2, 73.47 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7409016",
+   "label": "Sambaza",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 31.77417, 69.34889 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q139965421",
+   "label": "Sarai Sidhu",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 30.55, 72.03278 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7461294",
+   "label": "Shah Latif Town",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.33333, 71.91667 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7461477",
+   "label": "Shahbaz Garhi",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.23556, 72.16 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7461859",
+   "label": "Shahpur Chakar",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 26.15, 68.65 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7462323",
+   "label": "Shahu Khel",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 33.58333, 71.11667 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7462386",
+   "label": "Shai Mehr Ali",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 33.27, 73.27 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q18357472",
+   "label": "Shakoor Lake",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.2577, 69.0721 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q4284313",
+   "label": "Shams Pir Island",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 24.84306, 66.91944 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q136995149",
+   "label": "Shirani",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 32.89083, 69.64056 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7508570",
+   "label": "Sidh, Gujrat",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.79278, 74.01028 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q130051427",
+   "label": "Sindhri Tehsil",
+   "pred": "in_area",
+   "target": "area/sindh",
+   "targetLabel": "Sindh",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Sindh"
+   },
+   "says": "The point 25.15667, 69.11222 falls within the Sindh shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7554679",
+   "label": "Sohawa Bolani",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.55, 73.46667 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q3696019",
+   "label": "Takht-e-Sulaiman",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 31.68268, 69.93657 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7678244",
+   "label": "Takht Hazara",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.1167, 73.2333 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7680281",
+   "label": "Talokar",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 33.98528, 72.94194 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q61074099",
+   "label": "Talwandi Bhindran",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 32.1, 74.692 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7811441",
+   "label": "Toba Qalandar Shah",
+   "pred": "in_area",
+   "target": "area/punjab",
+   "targetLabel": "Punjab",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Punjab"
+   },
+   "says": "The point 30.0833, 73.3 falls within the Punjab shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q7825281",
+   "label": "Tor Zawar",
+   "pred": "in_area",
+   "target": "area/balochistan",
+   "targetLabel": "Balochistan",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Balochistan"
+   },
+   "says": "The point 30.47916, 67.49166 falls within the Balochistan shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  },
+  {
+   "wikidata": "Q15982932",
+   "label": "Turlandi",
+   "pred": "in_area",
+   "target": "area/khyber-pakhtunkhwa",
+   "targetLabel": "Khyber Pakhtunkhwa",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2019 ADM1, Khyber Pakhtunkhwa"
+   },
+   "says": "The point 34.2, 72.3167 falls within the Khyber Pakhtunkhwa shape in the 2019 outline. The item lists Pakistan and gives no administrative parent."
+  }
+ ],
+ "names": [],
+ "notes": [],
+ "texts": [],
+ "wikidataOf": [],
+ "imSame": [],
+ "onePerson": [],
+ "pleiadesOf": [],
+ "former": []
+}

@@ -6,8 +6,8 @@ The last column holds the numbers of “Hand back” in one line.
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
 | P-01 | in review | #36 | 15 ages, 15 holders, 58 sources, 25 of 25 own files, 0 faults; check 40 of 40, check:built 21 of 21, tests 12 of 12, 15 age pages |
-| P-02 | open | | |
-| P-03 | open | | |
+| P-02 | taken by ChatGPT, 28 December 2026 | | 2,583 places, seven units, 100 checks, 472 without an area. The area test is open. |
+| P-03 | taken by ChatGPT, 28 December 2026 | | 249 copies and four joins. Ten public records checked. The area test of P-02 is open. |
 | P-04 | open | | |
 | P-05 | open | | |
 | P-06 | open | | |

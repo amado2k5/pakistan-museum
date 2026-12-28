@@ -2,6 +2,8 @@
  "v": 1,
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
+  "im": "im",
+  "places": "places",
   "schema": "base",
   "selected-1947-and-1971": "1947-and-1971",
   "selected-collections-and-remains": "collections-and-remains",
@@ -9,8 +11,1326 @@
   "selected-first": "first-records",
   "selected-kashmir-the-states-and-the-frontier": "kashmir-the-states-and-the-frontier",
   "selected-places-of-pilgrimage": "places-of-pilgrimage",
+  "selected-territories": "territories",
   "selected-wars-and-attacks-since-1979": "wars-and-attacks-since-1979"
  },
  "heirs": {},
- "open": {}
+ "open": {
+  "event/ahmad-shah-lahore-1161": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q46798",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q199481",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/arghun-multan-1526": {
+   "rel": [
+    [
+     1,
+     [
+      "in_reign_of",
+      "wikidata:Q8474",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/durrani-multan-1752": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q46798",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q199481",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ghurid-multan-571": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q1647182",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "event/iltutmish-multan-625": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q6967114",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "event/lahore-humayun-reoccupies-962": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q486188",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q8474",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/lahore-mughal-occupation-930": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q797848",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q8474",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/lahore-timur-khokar-801": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q8462",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q3389106",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q198038",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/mongol-raids-multan-643": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q1391172",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "event/multan-siege": {
+   "rel": [
+    [
+     0,
+     [
+      "had_participant",
+      "wikidata:Q32991",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284003",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/shah-rukn-alam-tomb-715": {
+   "rel": [
+    [
+     1,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/siege-of-lahore-1186": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q3918363",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "event/siege-of-multan-1222": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q6967114",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "event/siege-of-multan-1398": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q8462",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/sikh-occupation-of-lahore-1799": {
+   "rel": [
+    [
+     1,
+     [
+      "in_reign_of",
+      "wikidata:Q199633",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abdul-qadeer-khan": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abdul-sattar-edhi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ahmad-yar-khan-naimi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ahmed-ghulamali-chagla": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/alam-lohar": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/amin-ahsan-islahi": {
+   "rel": [
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q5644718",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/asaf-khan-iv": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q2603229",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "sibling_of",
+      "wikidata:Q541530",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ayub-khan": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/aziz-mian": {
+   "rel": [
+    [
+     0,
+     [
+      "died_in",
+      "wikidata:Q794",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/benazir-bhutto": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q7296924",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q6794060",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/bulleh-shah": {
+   "rel": [
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q137108",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/chaudhry-ghulam-abbas": {
+   "rel": [
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q2571484",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "born_in",
+      "wikidata:Q129286",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "died_in",
+      "wikidata:Q843",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/chaudhry-khaliquzzaman": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q1192683",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/edulji-dinshaw": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q4918",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/faqir-of-ipi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/fateh-ali-khan-qizilbash": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q843",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "buried_in",
+      "wikidata:Q199909",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/fawad-ahmed": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ghulam-hussain-hidayatullah": {
+   "rel": [
+    [
+     3,
+     [
+      "died_in",
+      "wikidata:Q843",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hakim-said": {
+   "rel": [
+    [
+     2,
+     [
+      "sibling_of",
+      "wikidata:Q19891676",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/inayatullah-khan-mashriqi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q2385925",
+      {
+       "cert": "medium",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/jahaniyan-jahangasht": {
+   "rel": [
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q1693532",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/jalaluddin-surkh-posh-bukhari": {
+   "rel": [
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q1693532",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/josh-malihabadi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q1498",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q129286",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "died_in",
+      "wikidata:Q843",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/khadim-hussain-rizvi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/khan-abdul-jabbar-khan": {
+   "rel": [
+    [
+     0,
+     [
+      "sibling_of",
+      "wikidata:Q312966",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/khizar-hayat-tiwana": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q30",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "child_of",
+      "wikidata:Q5907820",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/khwaja-ghulam-farid": {
+   "rel": [
+    [
+     1,
+     [
+      "member_of",
+      "wikidata:Q137111",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/liaquat-ali-khan": {
+   "rel": [
+    [
+     2,
+     [
+      "died_in",
+      "wikidata:Q2342822",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "buried_in",
+      "wikidata:Q2571455",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mahabat-khan-ii": {
+   "rel": [
+    [
+     1,
+     [
+      "child_of",
+      "wikidata:Q6732704",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mahmud-brelvi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 6
+      }
+     ]
+    ]
+   ]
+  },
+  "person/maqsudul-alam": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/meher-ali-shah": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q18209210",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "member_of",
+      "wikidata:Q137111",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mir-ahmad-yar-khan": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q139948",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mirwaiz-yusuf-shah": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q170115",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-asad": {
+   "rel": [
+    [
+     0,
+     [
+      "author_of",
+      "wikidata:Q7751139",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q8810",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-shafee-okarvi": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q32078",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-yusuf-kandhlawi": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q659028",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-zia-ul-haq": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q500983",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mulla-shah-badakhshi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q32056",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mumtaz-daultana": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q134951730",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/musa-ibn-kab": {
+   "rel": [
+    [
+     1,
+     [
+      "ruler_of",
+      "wikidata:Q79",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/nusrat-abdullah-haroon": {
+   "rel": [
+    [
+     0,
+     [
+      "spouse_of",
+      "wikidata:Q8704030",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q794",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/obaidullah-sindhi": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q6734521",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q3696193",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q2366025",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/raana-liaquat-ali-khan": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q2571455",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/riazuddin": {
+   "rel": [
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q200123",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ruth-pfau": {
+   "rel": [
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q183",
+      {
+       "cert": "low",
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sahibzada-abdul-qaiyum": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/shaista-suhrawardy-ikramullah": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q1348",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sulaiman-nadvi": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q773259",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q348127",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q32078",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "member_of",
+      "wikidata:Q2366025",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "born_in",
+      "wikidata:Q1165",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/syed-sadaqat-ali": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q308535",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/tariq-ali": {
+   "rel": [
+    [
+     1,
+     [
+      "author_of",
+      "wikidata:Q17512406",
+      {
+       "s": 5
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "author_of",
+      "wikidata:Q5654337",
+      {
+       "s": 5
+      }
+     ]
+    ]
+   ]
+  },
+  "person/tariq-masood": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q2366025",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/uthman-ibn-farooq": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q843",
+      {
+       "cert": "low",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ziauddin-yousafzai": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q843",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/zulfikar-ali-bhutto": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q6794060",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/zulfikar-ghose": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q16559",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q1439",
+      {
+       "cert": "low",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  }
+ }
 }

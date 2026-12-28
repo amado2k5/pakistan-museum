@@ -19,43 +19,65 @@
    "words": [
     "Territory"
    ]
+  },
+  {
+   "kind": "district",
+   "rank": 3
+  },
+  {
+   "kind": "subdistrict",
+   "rank": 2
   }
  ],
  "units": [
   {
    "unit": "gb",
    "kind": "territory",
-   "name": "Gilgit-Baltistan"
+   "name": "Gilgit-Baltistan",
+   "item": "Q200697",
+   "record": "place/gilgit-baltistan"
   },
   {
    "unit": "ajk",
    "kind": "territory",
-   "name": "Azad Jammu and Kashmir"
+   "name": "Azad Jammu and Kashmir",
+   "item": "Q200130",
+   "record": "place/azad-jammu-and-kashmir"
   },
   {
    "unit": "kp",
    "kind": "province",
-   "name": "Khyber Pakhtunkhwa"
+   "name": "Khyber Pakhtunkhwa",
+   "item": "Q183314",
+   "record": "place/khyber-pakhtunkhwa"
   },
   {
    "unit": "ict",
    "kind": "territory",
-   "name": "Islamabad"
+   "name": "Islamabad",
+   "item": "Q848613",
+   "record": "place/islamabad-capital-territory"
   },
   {
    "unit": "pb",
    "kind": "province",
-   "name": "Punjab"
+   "name": "Punjab",
+   "item": "Q4478",
+   "record": "place/punjab"
   },
   {
    "unit": "ba",
    "kind": "province",
-   "name": "Balochistan"
+   "name": "Balochistan",
+   "item": "Q163239",
+   "record": "place/balochistan"
   },
   {
    "unit": "sd",
    "kind": "province",
-   "name": "Sindh"
+   "name": "Sindh",
+   "item": "Q37211",
+   "record": "place/sindh"
   }
  ]
 }

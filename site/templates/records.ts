@@ -253,6 +253,7 @@ function tonguePage(ctx: Ctx, v: RecordView): void {
   const { store } = ctx;
   const lang = String(v.r.facts?.find((f) => f.k === 'ISO 639-1')?.v ?? '');
   const own = v.r.names?.find((n) => n.lang === lang);
+  const nameLimit = 100;
   const words = lang ? [...store.byId.values()].filter((x) => x !== v.r && x.cls !== 'media' && x.cls !== 'source' && hasPage(store, x) && x.names?.some((n) => n.lang === lang)).sort(byImportance) : [];
   const said = textOf(store, v);
   const others = (store.byClass.get('topic') ?? []).filter((x) => x.kind === 'language' && hasPage(store, x)).sort((a, b) => (a.sort < b.sort ? -1 : 1));
@@ -262,7 +263,7 @@ function tonguePage(ctx: Ctx, v: RecordView): void {
     where: [{ href: '/tongue/', text: DESIGN.header[4]! }], kind: v.kind, title: v.title, under: [own ? name(own.t, own.lang) : '', ...v.remarks], tongue: tongue(v, false), text: said.text,
     outer: [said.lines],
     more: [groups(store, v), none(t('tongue.poets')), none(t('tongue.verse')),
-      words.length ? h`<section class="group"><h2>${t('tongue.words')}</h2><ul class="rows">${words.map((x) => { const n = x.names!.find((y) => y.lang === lang)!; return h`<li>${name(n.t, n.lang)} <a href="${x.url}">${x.label}</a> <span class="meta">${rowOf(store, x).kind || classWord(x.cls)}</span></li>`; })}</ul></section>` : none(t('tongue.wordsOf'))],
+      words.length ? h`<section class="group"><h2>${t('tongue.words')}</h2><ul class="rows">${words.slice(0, nameLimit).map((x) => { const n = x.names!.find((y) => y.lang === lang)!; return h`<li>${name(n.t, n.lang)} <a href="${x.url}">${x.label}</a> <span class="meta">${rowOf(store, x).kind || classWord(x.cls)}</span></li>`; })}</ul>${words.length > nameLimit ? h`<p><a href="/names/">${t('tongue.index')}</a></p>` : ''}</section>` : none(t('tongue.wordsOf'))],
     inner: [block(t('margin.facts'), facts(v)), alsoWritten(v), identifiers(v)],
     after: [said.foot, sources(v.sources, v.citeName, v.r.url), lastNote([next && next !== v.r ? { href: next.url, text: next.label, says: t('last.tongue') } : undefined, { href: '/tongue/', text: DESIGN.header[4]!, says: t('last.tongues') }])],
   }));
